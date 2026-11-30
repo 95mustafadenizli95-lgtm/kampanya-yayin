@@ -1,6 +1,6 @@
-=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (29/11/2026 04:28) ===
+=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (30/11/2026 04:30) ===
 TOPLANAN BENZERSİZ KAMPANYA: 41
-KONTROL TARİHİ: 29 Kasım 2026
+KONTROL TARİHİ: 30 Kasım 2026
 
 
 --- MASTERPASS KAMPANYA 1/41 ---
@@ -362,7 +362,7 @@ Mastercard
 Silver logolu Mastercard'ını ekle, ayrıcalıklardan yararlan
 Detaylı bilgi
 Benzer kampanyalar
-Son 1 gün
+19:27:28
 Enuygun'da uçak biletlerinde 1000 TL indirim
 Kupon al
 31.12.2026
@@ -805,7 +805,7 @@ DESTEK
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/enuygunda-ucak-biletlerinde-1000-tlye-varan-indirim-c19
 KAYNAK: DETAY SAYFASI
-SON TARİH: 31 Aralık 2026
+SON TARİH: 30 Kasım 2026
 1000 TL indirim
 Bitiş Tarihi: 30.11.2026
 ENUYGUN.com mobil uygulamasında geçerli 4.000 TL ve üzeri uçak biletlerinde 1.000 TL indirim!
@@ -832,10 +832,9 @@ Mastercard
 Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
 Detaylı bilgi
 Benzer kampanyalar
-!
-Kampanya tükenmiştir
-Bitiş tarihi: 31.12.2026
+31.12.2026
 Galataport'ta otopark 1 TL
+Kupon al
 31.12.2026
 Martı Süper Üye Paketi alımlarında 200 TL indirim
 Kupon al
@@ -872,11 +871,10 @@ Mastercard
 Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
 Detaylı bilgi
 Benzer kampanyalar
-!
-Kampanya tükenmiştir
-Bitiş tarihi: 31.12.2026
+31.12.2026
 Galataport'ta otopark 1 TL
-Son 1 gün
+Kupon al
+19:27:00
 Enuygun'da uçak biletlerinde 1000 TL indirim
 Kupon al
 31.12.2026
@@ -912,11 +910,10 @@ Mastercard
 Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
 Detaylı bilgi
 Benzer kampanyalar
-!
-Kampanya tükenmiştir
-Bitiş tarihi: 31.12.2026
+31.12.2026
 Galataport'ta otopark 1 TL
-Son 1 gün
+Kupon al
+19:26:57
 Enuygun'da uçak biletlerinde 1000 TL indirim
 Kupon al
 31.12.2026
@@ -1047,7 +1044,7 @@ DESTEK
 BAŞLIK: 150 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/enuygunda-300tl-uzeri-otobus-biletlerinde-150-tl-indirim-c13
 KAYNAK: DETAY SAYFASI
-SON TARİH: 31 Aralık 2026
+SON TARİH: 30 Kasım 2026
 150 TL indirim
 Bitiş Tarihi: 30.11.2026
 Enuygun'dan alacağın 300 TL üzeri ilk otobüs biletinde 150 TL indirim!
@@ -1076,11 +1073,10 @@ Mastercard
 Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
 Detaylı bilgi
 Benzer kampanyalar
-!
-Kampanya tükenmiştir
-Bitiş tarihi: 31.12.2026
+31.12.2026
 Galataport'ta otopark 1 TL
-Son 1 gün
+Kupon al
+19:26:47
 Enuygun'da uçak biletlerinde 1000 TL indirim
 Kupon al
 31.12.2026
@@ -1614,8 +1610,8 @@ KAYNAK: DETAY SAYFASI
 SON TARİH: 31 Aralık 2026
 İstanbul Havalimanı buggy ayrıcalığı ücretsiz
 Bitiş Tarihi: 31.12.2026
+Kampanya tükenmiştir!
 Mastercard World Legend kartınla İstanbul Havalimanı buggy hizmetinden ücretsiz yararlan.
-Kupon al
 Kurallar ve koşullar
 • 01.01.2026 - 31.12.2026 tarihleri arasında Mastercard World Legend sahipleri, İstanbul Havalimanı terminallerindeki buggy noktalarında Mastercard World Legend kartlarını göstererek ücretsiz buggy hizmeti hakkı kazanacaktır.
 • Bu kart faydası Mastercard World Legend kredi kartlarında geçerlidir. Yıllık 6 adet kullanım ile sınırlıdır ve kullanım hakkı her takvim yılında yenilenir.
