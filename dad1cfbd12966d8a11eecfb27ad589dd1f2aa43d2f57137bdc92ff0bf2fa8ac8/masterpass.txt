@@ -1,9 +1,9 @@
-=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (01/12/2026 04:24) ===
-TOPLANAN BENZERSİZ KAMPANYA: 39
-KONTROL TARİHİ: 1 Aralık 2026
+=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (02/12/2026 04:26) ===
+TOPLANAN BENZERSİZ KAMPANYA: 43
+KONTROL TARİHİ: 2 Aralık 2026
 
 
---- MASTERPASS KAMPANYA 1/39 ---
+--- MASTERPASS KAMPANYA 1/43 ---
 BAŞLIK: sürpriz indirim kuponu
 LINK: https://www.masterpassturkiye.com/kampanya/trendyolda-surpriz-indirim-kuponu-c118
 KAYNAK: DETAY SAYFASI
@@ -57,7 +57,49 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 2/39 ---
+--- MASTERPASS KAMPANYA 2/43 ---
+BAŞLIK: 150 TL indirim
+LINK: https://www.masterpassturkiye.com/kampanya/yemeksepetinde-150-tl-indirim-c101
+KAYNAK: DETAY SAYFASI
+SON TARİH: 31 Aralık 2026
+150 TL indirim
+Bitiş Tarihi: 31.12.2026
+Masterpass’e kayıtlı Mastercard sahiplerine Yemeksepeti’nde 600 TL ve üzeri siparişlerde 150 TL indirim!
+Kupon al
+Kuponunu kullan
+Kurallar ve koşullar
+01.12.2026 - 31.12.2026 tarihleri arasında Masterpass’e kayıtlı Mastercard sahipleri, kampanya kapsamında Yemeksepeti mobil uygulamasında verilen 600 TL ve üzeri siparişlerde 150 TL indirim kuponu kazanacaktır.
+Kampanyadan yararlanmak için Masterpass mobil uygulaması üzerinden kupon alınması ve Yemeksepeti mobil uygulamasında sipariş aşamasını tamamlamadan önce sepette yer alan "Kupon Kodu / Giriniz / Seçiniz" alanına girilmesi gerekmektedir.
+Masterpass üyesi olmayanlar, Masterpass mobil uygulaması veya https://www.masterpassturkiye.com/ web sitesi üzerinden üye olduktan sonra ilgili kampanya sayfasından kupon alabilir.
+Kampanya sayfasından kupon alındıktan sonra kampanya koşulları kabul edilmiş sayılır.
+İndirimden yararlanmak için ödemenin Yemeksepeti mobil uygulamasından Masterpass’e kayıtlı Mastercard logolu kartlar (kredi kartı, banka kartı veya ön ödemeli kart) ile yapılması gerekmektedir.
+Masterpass’e kayıtlı Mastercard logolu kartlar dışında bir ödeme aracı ile işlem yapmak isteyen kullanıcılar indirimden yararlanamaz.
+Alınan kupon kişiye özel ve tek kullanımlıktır. Kampanya süresince her kullanıcı kampanyadan yalnızca 1 kez yararlanabilir.
+Kupon kodu 31.12.2026 tarihine kadar geçerlidir. Bu tarihten sonra kullanılmayan kodlar geçersiz sayılacaktır.
+Kuponun kullanılabilmesi için gerekli minimum sipariş tutarına teslimat ücreti dahil değildir. Minimum sepet tutarları restorana göre farklılık gösterebilir. Kampanyadan yararlanmadan önce ilgili restoran sayfasından kontrol edilmesi önerilir.
+Kampanya yalnızca Yemeksepeti mobil uygulamasındaki yemek, market ve mağaza siparişlerinde online ödemelerde geçerlidir. Gel Al siparişlerinde ve yemeksepeti.com.tr web sitesi üzerinden verilen siparişlerde geçerli değildir.
+Siparişin iptal olması durumunda yalnızca kullanıcının ödediği tutarın iadesi yapılacaktır.
+Sipariş onay ekranında ödeme yöntemlerinden "Online Kredi Kartı/Banka Kartı" seçeneğini seçip, kart bilgilerinizi girdikten sonra aynı ekranda bulunan Masterpass kutucuğunu işaretleyerek kartınızı Masterpass’e kaydedebilirsiniz.
+Kampanya, Türkiye ve KKTC'den verilecek siparişlerde geçerlidir.
+Kampanyadan faydalanabilmek için Yemeksepeti uygulamasının güncel sürümü kullanılmalıdır.
+Hesaptaki bilgiler kişiye özeldir. Yemeksepeti ve Mastercard, güvenlik şüphesi doğuran ya da kötüye kullanım tespit edilen durumlarda ilgili kullanıcıların kampanyadan yararlanmasını önleme, durdurma ve siparişi iptal etme hakkını saklı tutar.
+Kampanya, Joker indirimleri ve/veya kullanıcının hesabında tanımlı diğer kampanyalarla birleştirilemez.
+Kampanya stoklarla sınırlıdır. Kota dolduğunda kampanya belirtilen tarihten önce otomatik olarak sona erebilir.
+Yemeksepeti ve Mastercard, kampanya tarihleri ve koşullarında değişiklik yapma hakkını saklı tutar.
+Kampanya ile ilgili soru ve geri bildirimler için mastercard@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
+Geçerli kartlar
+Mastercard
+Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
+Detaylı bilgi
+Benzer kampanyalar
+23.12.2026
+Starbucks'ta 1 içecek hediye
+Hemen katıl
+İhtiyaç duyduğunda yanındayız
+DESTEK
+
+
+--- MASTERPASS KAMPANYA 3/43 ---
 BAŞLIK: 150 TL CarrefourSA Puan hediye
 LINK: https://www.masterpassturkiye.com/kampanya/carrefoursada-150-tl-carrefoursa-puan-hediye-c119
 KAYNAK: DETAY SAYFASI
@@ -102,7 +144,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 3/39 ---
+--- MASTERPASS KAMPANYA 4/43 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/fashfed-1000-tl-indirim-c93
 KAYNAK: DETAY SAYFASI
@@ -149,7 +191,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 4/39 ---
+--- MASTERPASS KAMPANYA 5/43 ---
 BAŞLIK: %15 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-restoran-harcamalarinda-yuzde-15-indirim-c97
 KAYNAK: DETAY SAYFASI
@@ -199,7 +241,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 5/39 ---
+--- MASTERPASS KAMPANYA 6/43 ---
 BAŞLIK: %15 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-duty-free-harcamalarinda-yuzde-15-indirim-c96
 KAYNAK: DETAY SAYFASI
@@ -249,7 +291,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 6/39 ---
+--- MASTERPASS KAMPANYA 7/43 ---
 BAŞLIK: Kurallar ve koşullar
 LINK: https://www.masterpassturkiye.com/kampanya/galataportta-otopark-1-tl-c2
 KAYNAK: DETAY SAYFASI
@@ -286,7 +328,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 7/39 ---
+--- MASTERPASS KAMPANYA 8/43 ---
 BAŞLIK: 1 içecek hediye
 LINK: https://www.masterpassturkiye.com/kampanya/starbucks-1icecek-c116
 KAYNAK: DETAY SAYFASI
@@ -313,11 +355,15 @@ Geçerli kartlar
 Mastercard
 Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
 Detaylı bilgi
+Benzer kampanyalar
+31.12.2026
+Yemeksepeti’nde 150 TL indirim
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 8/39 ---
+--- MASTERPASS KAMPANYA 9/43 ---
 BAŞLIK: %50 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/google-play-harcamalarinda-yuzde-50-indirim-c1
 KAYNAK: DETAY SAYFASI
@@ -363,7 +409,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 9/39 ---
+--- MASTERPASS KAMPANYA 10/43 ---
 BAŞLIK: %10 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-otel-harcamalarinda-yuzde-10-indirim-c37
 KAYNAK: DETAY SAYFASI
@@ -411,15 +457,15 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 10/39 ---
+--- MASTERPASS KAMPANYA 11/43 ---
 BAŞLIK: ücretsiz hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-hizli-gecis-c33
 KAYNAK: DETAY SAYFASI
 SON TARİH: 31 Aralık 2026
 ücretsiz hızlı geçiş
 Bitiş Tarihi: 31.12.2026
-Kampanya tükenmiştir!
 Mastercard sahiplerine İstanbul Havalimanı'nda ücretsiz hızlı geçiş hizmeti!
+Kupon al
 Kurallar ve koşullar
 Türkiye'de basılmış Silver logolu Mastercard sahipleri, 21.09.2026 – 31.12.2026 tarihleri arasında İstanbul Havalimanı'nda ücretsiz hızlı geçiş hizmetinden yararlanabilir.
 Kampanyadan yararlanmak için https://www.masterpassturkiye.com/ web sitesi üzerinden ilgili kampanya sayfasından kupon alınması ve hizmet noktasındaki yetkili personele ibraz edilmesi gerekmektedir.
@@ -461,15 +507,15 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 11/39 ---
+--- MASTERPASS KAMPANYA 12/43 ---
 BAŞLIK: ücretsiz buggy hizmeti
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-buggy-hizmeti-c32
 KAYNAK: DETAY SAYFASI
 SON TARİH: 31 Aralık 2026
 ücretsiz buggy hizmeti
 Bitiş Tarihi: 31.12.2026
-Kampanya tükenmiştir!
 Mastercard sahiplerine İstanbul Havalimanı'nda ücretsiz buggy hizmeti!
+Kupon al
 Kurallar ve koşullar
 Türkiye'de basılmış Silver logolu Mastercard sahipleri, 21.09.2026 – 31.12.2026 tarihleri arasında İstanbul Havalimanı'nda ücretsiz buggy hizmetinden yararlanabilir.
 Kampanyadan yararlanmak için https://www.masterpassturkiye.com/ web sitesi üzerinden ilgili kampanya sayfasından kupon alınması ve hizmet noktasındaki yetkili personele ibraz edilmesi gerekmektedir.
@@ -511,15 +557,15 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 12/39 ---
+--- MASTERPASS KAMPANYA 13/43 ---
 BAŞLIK: ücretsiz otopark ve vale hizmeti
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-otopark-ve-vale-hizmeti-c31
 KAYNAK: DETAY SAYFASI
 SON TARİH: 31 Aralık 2026
 ücretsiz otopark ve vale hizmeti
 Bitiş Tarihi: 31.12.2026
-Kampanya tükenmiştir!
 Mastercard sahiplerine İstanbul Havalimanı'nda ücretsiz vale ve 4 gün otopark hizmeti!
+Kupon al
 Kurallar ve koşullar
 Türkiye'de basılmış Silver logolu Mastercard sahipleri, 21.09.2026 – 31.12.2026 tarihleri arasında İstanbul Havalimanı'nda ücretsiz vale ve 4 gün otopark hizmetlerinden yararlanabilir.
 Kampanyadan yararlanmak için https://www.masterpassturkiye.com/ web sitesi üzerinden ilgili kampanya sayfasından kupon alınması ve vale hizmet noktasındaki yetkili personele ibraz edilmesi gerekmektedir.
@@ -562,15 +608,15 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 13/39 ---
+--- MASTERPASS KAMPANYA 14/43 ---
 BAŞLIK: hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/sabiha-gokcen-dis-hatlarda-mastercarda-ozel-hizli-gecis-c16
 KAYNAK: DETAY SAYFASI
 SON TARİH: 31 Aralık 2026
 hızlı geçiş
 Bitiş Tarihi: 31.12.2026
-Kampanya tükenmiştir!
 Mastercard sahiplerine Sabiha Gökçen dış hatlarda ücretsiz hızlı geçiş hizmeti!
+Kupon al
 Kurallar ve koşullar
 Türkiye'de basılmış Silver logolu Mastercard ile 1 Mayıs 2025 – 31 Aralık 2026 tarihleri arasında Sabiha Gökçen Havalimanı dış hatlar terminalinde ALLWAYS Fast Track/Hızlı Geçiş hizmetinden ücretsiz yararlanılabilir.
 Kampanyadan yararlanmak için https://www.masterpassturkiye.com/ Masterpass web sitesi üzerinden ilgili kampanya sayfasından kupon alınması ve hizmet noktasındaki yetkili personele ibraz edilmesi gerekmektedir.
@@ -611,7 +657,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 14/39 ---
+--- MASTERPASS KAMPANYA 15/43 ---
 BAŞLIK: ücretsiz hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/sabiha-gokcen-ic-hatlarda-mastercarda-ozel-hizli-gecis-c17
 KAYNAK: DETAY SAYFASI
@@ -660,7 +706,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 15/39 ---
+--- MASTERPASS KAMPANYA 16/43 ---
 BAŞLIK: havalimanı transferi 1500 TL
 LINK: https://www.masterpassturkiye.com/kampanya/progo-ile-havalimani-transferi-1500-tl-c10
 KAYNAK: DETAY SAYFASI
@@ -706,7 +752,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 16/39 ---
+--- MASTERPASS KAMPANYA 17/43 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/enuygunda-ucak-biletlerinde-1000-tlye-varan-indirim-c19
 KAYNAK: DETAY SAYFASI
@@ -749,7 +795,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 17/39 ---
+--- MASTERPASS KAMPANYA 18/43 ---
 BAŞLIK: 200 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/marti-super-uye-paketi-alimlarinda-200-tl-indirim-c5
 KAYNAK: DETAY SAYFASI
@@ -788,7 +834,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 18/39 ---
+--- MASTERPASS KAMPANYA 19/43 ---
 BAŞLIK: %50 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/galataport-istanbul-deniz-dolmuslarinda-yuzde-50-indirim-c15
 KAYNAK: DETAY SAYFASI
@@ -827,7 +873,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 19/39 ---
+--- MASTERPASS KAMPANYA 20/43 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/atelier-rebulde-1000-tl-indirim-c35
 KAYNAK: DETAY SAYFASI
@@ -870,7 +916,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 20/39 ---
+--- MASTERPASS KAMPANYA 21/43 ---
 BAŞLIK: 1 Bilet Alana 2. Bilet hediye
 LINK: https://www.masterpassturkiye.com/kampanya/zorlu-psmde-mastercard-sahiplerine-bir-bilet-alana-ikinci-bilet-hediye-c20
 KAYNAK: DETAY SAYFASI
@@ -903,7 +949,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 21/39 ---
+--- MASTERPASS KAMPANYA 22/43 ---
 BAŞLIK: ücretsiz dijital kimlik koruma
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-sahiplerine-ozel-ucretsiz-dijital-kimlik-koruma-c18
 KAYNAK: DETAY SAYFASI
@@ -944,7 +990,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 22/39 ---
+--- MASTERPASS KAMPANYA 23/43 ---
 BAŞLIK: %7'ye varan cüzdan kredisi
 LINK: https://www.masterpassturkiye.com/kampanya/bookingcom-rezervasyonlarinda-yuzde-yediye-varan-cuzdan-kredisi-c80
 KAYNAK: DETAY SAYFASI
@@ -999,7 +1045,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 23/39 ---
+--- MASTERPASS KAMPANYA 24/43 ---
 BAŞLIK: Kurallar ve koşullar
 LINK: https://www.masterpassturkiye.com/kampanya/the-mastercard-collection-ile-tanisin-c79
 KAYNAK: DETAY SAYFASI
@@ -1016,11 +1062,51 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 24/39 ---
+--- MASTERPASS KAMPANYA 25/43 ---
+BAŞLIK: COMMUNITÉ MEMBERS No. 2 üyelik ayrıcalığı
+LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ile-communitede-loyalty-statu-yukseltme-c110
+KAYNAK: DETAY SAYFASI
+SON TARİH: 31 Aralık 2027
+COMMUNITÉ MEMBERS No. 2 üyelik ayrıcalığı
+Bitiş Tarihi: 31.12.2027
+Mastercard World Legend kartınla COMMUNITÉ 'de alışveriş yap, COMMUNITÉ MEMBERS’da ayrıcalıklı üyelik seviyesinden faydalan.
+Mağazaya git
+Kurallar ve koşullar
+01.12.2026 - 31.12.2027 tarihleri arasında Mastercard World Legend ve World Legend Exclusive kart sahiplerine özel COMMUNITÉ Members üyelik programında seviye yükseltme hakkına sahip olacaktır.
+Mastercard World Legend kart sahipleri COMMUNITÉ Members’da No.2 seviyesine yükseltilecektir.
+Üyelik seviyesi COMMUNITÉ mağazalarında veya online kanallarında Mastercard World Legend kart ile gerçekleştirilen ilk alışveriş sonrasında otomatik olarak tanımlanacaktır.
+Türkiye'deki tüm COMMUNITÉ mağazaları, butikler ve COMMUNITÉ online satış kanalları kampanya kapsamındadır. COMMUNITÉ mağazaları için Tıklayınız.
+Seviye yükseltmesi uygun alışverişin yapıldıktan sonra en geç 2 gün içerisinde gerçekleştirilecektir. COMMUNITÉ üyelik seviyesindeki değişim müşterinin kendisine gelen e-mail iletişimi ve COMMUNITÉ online üyelik alanından takip edilebilir. İletişim izni verilmediği durumlarda e-mail ile bilgilendirme yapılamamaktadır.
+Mevcutta No.2 statüsünde bulunan kart sahipleri yeniden yükseltilmeyecektir.
+COMMUNITÉ Members program detayları Tıklayınız. COMMUNITÉ program koşullarında değişiklik yapma hakkında sahiptir.
+Kampanyanın sona ermesi durumunda COMMUNITÉ Members üyelik seviyesi genel program koşullarına göre yeniden değerlendirilebilecektir.
+Mastercard bu kart faydası koşullarında ve paket içeriğinde değişiklik yapma hakkını saklı tutar.
+Kampanya ile ilgili soru ve geri bildirimler için mastercard@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
+Geçerli kartlar
+Mastercard
+Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
+Detaylı bilgi
+Benzer kampanyalar
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
+İhtiyaç duyduğunda yanındayız
+DESTEK
+
+
+--- MASTERPASS KAMPANYA 26/43 ---
 BAŞLIK: ücretsiz hızlı geçiş ayrıcalığı
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-secili-havalimanlarinda-hizli-gecis-ucretsiz-c23
 KAYNAK: DETAY SAYFASI
@@ -1048,11 +1134,19 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 25/39 ---
+--- MASTERPASS KAMPANYA 27/43 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-secili-havalimanlarinda-lounge-girisi-ucretsiz-c24
 KAYNAK: DETAY SAYFASI
@@ -1082,11 +1176,19 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 26/39 ---
+--- MASTERPASS KAMPANYA 28/43 ---
 BAŞLIK: sınırsız hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-istanbul-havalimaninda-mastercarda-ozel-hizli-gecis-alanlarinda-sinirsiz-hizli-gecis-hakki-ucretsiz-c26
 KAYNAK: DETAY SAYFASI
@@ -1107,11 +1209,19 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 27/39 ---
+--- MASTERPASS KAMPANYA 29/43 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-iksv-kirmizi-lale-kart-ucretsiz-c27
 KAYNAK: DETAY SAYFASI
@@ -1134,11 +1244,19 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 28/39 ---
+--- MASTERPASS KAMPANYA 30/43 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-istanbul-havalimaninda-vale-hizmeti-ucretsiz-c21
 KAYNAK: DETAY SAYFASI
@@ -1162,11 +1280,19 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 29/39 ---
+--- MASTERPASS KAMPANYA 31/43 ---
 BAŞLIK: %20 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-uber-ile-yurtdisi-seyahatlerde-yuzde-20-indirim-c41
 KAYNAK: DETAY SAYFASI
@@ -1189,11 +1315,19 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 30/39 ---
+--- MASTERPASS KAMPANYA 32/43 ---
 BAŞLIK: ön satış ve ayrıcalıklı koltuklar
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-uluslararasi-bilet-platformlarinda-cesitli-ayricaliklar-c42
 KAYNAK: DETAY SAYFASI
@@ -1218,11 +1352,19 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 31/39 ---
+--- MASTERPASS KAMPANYA 33/43 ---
 BAŞLIK: öncelikli rezervasyon
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-rezervasyon-uygulamalarinda-cesitli-ayricaliklar-c43
 KAYNAK: DETAY SAYFASI
@@ -1247,11 +1389,19 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 32/39 ---
+--- MASTERPASS KAMPANYA 34/43 ---
 BAŞLIK: %20 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/the-bulumsta-yuzde-20-indirim-c76
 KAYNAK: DETAY SAYFASI
@@ -1293,7 +1443,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 33/39 ---
+--- MASTERPASS KAMPANYA 35/43 ---
 BAŞLIK: 30 EUR nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/galeries-lafayette-haussmann-harcamalarinda-30-eur-nakit-iade-c102
 KAYNAK: DETAY SAYFASI
@@ -1338,7 +1488,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 34/39 ---
+--- MASTERPASS KAMPANYA 36/43 ---
 BAŞLIK: 30 USD nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/abdde-bulunan-secili-sunglass-hut-magazalarinda-30-usd-nakit-iade-c103
 KAYNAK: DETAY SAYFASI
@@ -1381,7 +1531,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 35/39 ---
+--- MASTERPASS KAMPANYA 37/43 ---
 BAŞLIK: %4 nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/birlesik-kralliktaki-annouskha-magazalarinda-percent-4-nakit-iade-c104
 KAYNAK: DETAY SAYFASI
@@ -1423,7 +1573,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 36/39 ---
+--- MASTERPASS KAMPANYA 38/43 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/wl-telefon-sigortasi-ucretsiz-c105
 KAYNAK: DETAY SAYFASI
@@ -1454,19 +1604,27 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 37/39 ---
+--- MASTERPASS KAMPANYA 39/43 ---
 BAŞLIK: İstanbul Havalimanı buggy ayrıcalığı ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-iga-buggy-c107
 KAYNAK: DETAY SAYFASI
 SON TARİH: 31 Aralık 2026
 İstanbul Havalimanı buggy ayrıcalığı ücretsiz
 Bitiş Tarihi: 31.12.2026
-Kampanya tükenmiştir!
 Mastercard World Legend kartınla İstanbul Havalimanı buggy hizmetinden ücretsiz yararlan.
+Kupon al
 Kurallar ve koşullar
 • 01.01.2026 - 31.12.2026 tarihleri arasında Mastercard World Legend sahipleri, İstanbul Havalimanı terminallerindeki buggy noktalarında Mastercard World Legend kartlarını göstererek ücretsiz buggy hizmeti hakkı kazanacaktır.
 • Bu kart faydası Mastercard World Legend kredi kartlarında geçerlidir. Yıllık 6 adet kullanım ile sınırlıdır ve kullanım hakkı her takvim yılında yenilenir.
@@ -1482,11 +1640,51 @@ Geçerli kartlar
 Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+31.12.2027
+World Legend ücretsiz Istanbul Modern Aile Üyeliği
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 38/39 ---
+--- MASTERPASS KAMPANYA 40/43 ---
+BAŞLIK: ücretsiz İstanbul Modern Aile Üyeliği
+LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ucretsiz-istanbul-modern-aile-uyeligi-c111
+KAYNAK: DETAY SAYFASI
+SON TARİH: 31 Aralık 2027
+ücretsiz İstanbul Modern Aile Üyeliği
+Bitiş Tarihi: 31.12.2027
+Mastercard World Legend kartınla İstanbul Modern Aile üyeliği paketine ücretsiz sahip ol.
+Kupon al
+Kuponunu kullan
+Kurallar ve koşullar
+01.12.2026 - 31.12.2027 tarihleri arasında Mastercard World Legend kart sahipleri ücretsiz Istanbul Modern Aile Üyeliği sahibi olmaya hak kazanacaktır.
+Bu üyelik kapsamında aile bireylerine ek üyelik kartı (1 Bireysel + 18 Yaş ve altı için 2 İndirimli kategoride ek kart) verilecektir.
+Masterpass web sitesi üzerinden üye olduktan sonra ilgili kampanya sayfasından kupon kodu alınmalıdır.
+Aile üyeliği için; linkini ziyaret ederek “Satın al” tuşuna basılmalı, açılan sayfada kategori kısmından 5000 TL değerindeki “Aile” kısmı işaretlenmelidir.
+Kişisel bilgiler doldurulduktan sonra, “Promosyon Kodu” kısmına Masterpass+ üzerinden aldığınız kupon kodunu girerek ücretsiz bir şekilde üyelik işlemlerinizi tamamlayabilirsiniz.
+Kupon kodu 31.12.2027 tarihine kadar kullanılabilir. Bu tarihten sonra geçersizdir.
+Mastercard bu kart faydası koşullarında ve paket içeriğinde değişiklik yapma hakkını saklı tutar.
+Kampanya ile ilgili soru ve geri bildirimler için mastercard@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
+Geçerli kartlar
+Mastercard
+Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
+Detaylı bilgi
+Benzer kampanyalar
+Yeni
+31.12.2027
+World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
+Keşfet
+İhtiyaç duyduğunda yanındayız
+DESTEK
+
+
+--- MASTERPASS KAMPANYA 41/43 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/muzeverse-1000-tl-indirim-c112
 KAYNAK: DETAY SAYFASI
@@ -1516,7 +1714,59 @@ Detaylı bilgi
 DESTEK
 
 
---- MASTERPASS KAMPANYA 39/39 ---
+--- MASTERPASS KAMPANYA 42/43 ---
+BAŞLIK: 600 TL'ye varan indirim
+LINK: https://www.masterpassturkiye.com/kampanya/pamukkale-otobus-biletlerinde-600-tlye-varan-indirim-c117
+KAYNAK: DETAY SAYFASI
+SON TARİH: 31 Aralık 2026
+600 TL'ye varan indirim
+Bitiş Tarihi: 31.12.2026
+Pamukkale Turizm web sayfası ve mobil uygulamasında geçerli otobüs biletlerinde 600 TL'ye varan indirim!
+Kupon al
+Kuponunu kullan
+Kurallar ve koşullar
+01.12.2026 – 31.12.2026 tarihleri arasında Masterpass’e kayıtlı olan tüm Mastercard sahipleri, Masterpass uygulamasından kupon kodu alarak Pamukkale Turizm web sayfası ve mobil uygulaması üzerinden otobüs bileti alımlarında geçerli 600 TL’ye varan indirimden yararlanabilir.
+Kampanyada yararlanmak için Masterpass uygulaması üzerinden ilgili kampanya sayfasından kupon kodu alınması gerekmektedir.
+Masterpass üyesi olmayanlar, Masterpass uygulaması veya web sitesi üzerinden üzerinden üye olduktan ve Mastercard kartını Masterpass’e kaydettikten sonra ilgili kampanya sayfasından kupon kodlarını alabilir.
+Kampanyadan yararlanmak için Masterpass’e kayıtlı Mastercard logolu banka kartı, ön ödemeli kart veya kredi kartı ile işlem yapılması gerekmektedir.
+Masterpass’e kayıtlı kartı olmayanlar, kampanya tarihleri içerisinde ilgili günde sepet oluşturularak, ödeme özet sayfasına gelindiğinde “Kartımı Masterpass güvenli altyapısına kaydetmek istiyorum.” seçeneği işaretlenerek Masterpass’e kaydolduktan sonra Masterpass uygulaması üzerinden indirim kodu alınarak kampanyadan yararlanılabilir.
+Kampanya Pamukkale Turizm web sayfası ve mobil uygulaması üzerinden yalnızca Masterpass’e kayıtlı Mastercard ile satın alınan biletlerde geçerlidir.
+Kampanya kapsamında aynı sepet içerisinde satın alınan her bir bilet için 150 TL indirim uygulanır.
+İndirim en fazla 4 bilet için geçerlidir. Bir işlemde uygulanabilecek toplam indirim tutarı en fazla 600 TL’dir.
+İndirim tutarlar, aynı sepet içerisinde satın alınan bilet sayısına göre aşağıdaki şekilde uygulanır:
+1 bilet için toplam 150 TL,
+2 bilet için toplam 300 TL,
+3 bilet için toplam 450 TL,
+4 bilet için toplam 600 TL indirim uygulanır.
+Kampanya kodu alan kullanıcılar, satın alma aşamasında “İndirim/Kampanya Kodu” bölümüne aldıkları kodu girerek kampanyadan yararlanabilir. Uygun şartlar sağlandığında toplam tutardan her bilet için 150 TL otomatik olarak düşecektir.
+Kampanya dahilinde her kullanıcı, 600 TL’ye varan indirimden yalnızca bir defaya mahsus olarak yaralanabilecektir. Tekrar eden veya ikinci defa yapılan işlemlerde kampanya indirimi geçerli olmayacaktır.
+Kampanyaya katılan kullanıcılar, tüm Pamukkale Turizm seferlerinde satın alma sırasında geçerli indirim kodunu kullanarak anında 600 TL’ye varan indirimden yararlanabilir.
+Kampanya ilk 2.000 bilet ile sınırlıdır. Bu bilet adedine ulaşıldığında herhangi bir ön bildirimde bulunmaksızın kampanya sona erecektir.
+Kampanyaya katılan herkes kampanya şart ve koşullarını kabul etmiş sayılır.
+Pamukkale Turizm ve Mastercard kampanya tarihleri ve koşullarında değişiklik yapma hakkını saklı tutar.
+Kampanya ile ilgili soru ve geri bildirimler için mastercard@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
+Geçerli kartlar
+Mastercard
+Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
+Detaylı bilgi
+Benzer kampanyalar
+31.12.2026
+Galataport'ta otopark 1 TL
+Kupon al
+31.12.2026
+Enuygun'da uçak biletlerinde 1000 TL indirim
+Kupon al
+31.12.2026
+Martı Süper Üye Paketi alımlarında 200 TL indirim
+Kupon al
+31.12.2026
+Galataport İstanbul Deniz Dolmuşlarında %50 indirim
+Keşfet
+İhtiyaç duyduğunda yanındayız
+DESTEK
+
+
+--- MASTERPASS KAMPANYA 43/43 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/boynerde-5000-tl-uzeri-alisverislerde-1000-tl-indirim-c7
 KAYNAK: DETAY SAYFASI
@@ -1567,7 +1817,7 @@ DESTEK
 
 
 === MASTERPASS ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ KAMPANYA: 39
-GÜNCEL VEYA TARİHİ BELİRSİZ: 39
+TOPLAM BENZERSİZ KAMPANYA: 43
+GÜNCEL VEYA TARİHİ BELİRSİZ: 43
 SÜRESİ DOLMUŞ: 0
 HATALI: 0

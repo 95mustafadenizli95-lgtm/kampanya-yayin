@@ -1,18 +1,81 @@
-=== ON GÜNCEL KAMPANYA HAVUZU (01/12/2026 04:55) ===
-TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 60
-BAŞARIYLA OKUNAN KAMPANYA: 60
+=== ON GÜNCEL KAMPANYA HAVUZU (02/12/2026 05:00) ===
+TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 59
+BAŞARIYLA OKUNAN KAMPANYA: 59
 HATALI KAMPANYA LİNKİ: 0
 ANA SAYFA: https://on.com.tr/kampanyalar
 NOT: Bu dosya ON'un güncel kampanyalar sayfasında listelenen kampanyaları içerir. Kart/ürün uygunluğu kampanya detay metninden ayrıca kontrol edilmelidir.
 
 
---- ON KAMPANYA 1/60 ---
+--- ON KAMPANYA 1/59 ---
+BAŞLIK: ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi!
+LINK: https://on.com.tr/kampanyalar/on-dijitalde-yeni-musterilere-ozel-vadeli-hesap-faizi
+KART / ÜRÜN SINIFI: ON Kredi Kartı
+DETAY:
+ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi!
+Starbucks® Kampanyası
+Maximum Kampanyası
+Migros Yemek Kampanyası
+Migros Online Kampanyası
+Biletinial Kampanyası
+Pluxee Kampanyası
+Apsiyon Kampanyası
+ON Prestige Hediye Kahve Ayrıcalığı
+Hediye Kahve Ayrıcalığı
+Europcar Kampanyası
+Bambu Çiçek Kampanyası
+Nota Çiçek Kampanyası
+Yoyo %50 İndirim Kampanyası
+Yoyo %20 İndirim Kampanyası
+Petlebi Kampanyası
+Mr Usta Kampanyası
+Adile Sultan Ev Yemekleri
+n11 Kampanyası
+Obilet Kampanyası
+Otomatik Fatura Talimatı Kampanyası
+ON Kredi Kartı ve Banka Kartı Pamukkale Seyahat İndirim Kampanyası
+ON Kredi Kartı ChatGPT Kampanyası
+ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası
+ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
+ON Extra
+Bellona Kampanyası
+Troy Club Üyelerine Özel Kampanya
+ON Banka Kartı Akaryakıt Kampanyası
+ON Banka Kartı Market Kampanyası
+Kasko Akaryakıt Kampanyası
+ON Kredi Kartı İstanbulkart Kampanyası
+ON Kredi Kartı İzmir Ulaşım Kampanyası
+ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
+Trafik Sigortası Akaryakıt Kampanyası
+ON Kredi Kartı Market Kampanyası
+%0 Komisyon Kampanyası
+ON Kredi Kartı Ankara Ulaşım Kampanyası
+Xiaomi Kampanyası
+Vatan Kampanyası
+İtopya Bilgisayar Kampanyası
+Mieko Kampanyası
+Özturanlar Mobilya Kampanyası
+Gündoğdu Mobilya Kampanyası
+Modalife Kampanyası
+Türk Lirası birikimlerinize özel faiz kazanmak için hemen ON Dijital’e gelin. Avantajlar Dünyası’ndan kampanyaya katılın ve aynı gün 17:30’a kadar TL Vadeli Hesabınızı açarak size özel oranlardan yararlanın.
+Kampanya Koşulları
+Kampanya, 1 Aralık 2026 - 31 Aralık 2026 tarihleri arasında geçerli olacaktır. Bu tarihler arasında müşteri olma sürecinin ve vadeli hesap açılışının tamamlanması gerekmektedir.
+ON Dijital mobil uygulaması üzerinden ilk kez müşteri olanlar, dijital kanallardan yeni açacakları TL mevduat hesaplarında avantajlı faiz oranlarından faydalanabilir.
+Avantajlı faiz oranından yararlanabilmek için ON Dijital’e giriş yapıp “Kampanyaya Katıl’’ butonuna tıklayarak kampanyaya kaydolunması gerekmektedir.
+Kampanyadan hesap açılış bakiyesi minimum 500 TL ve maksimum 10.000.000 TL olan hesaplar yararlanabilir.
+Kampanyalı faiz oranı yıllık %38,50’yi aşmayacaktır.
+TL vadeli hesaplarda 32-91 gün vade aralığında; 500 TL–1.000.000 TL tutar aralığı için yıllık %38,50; 1.000.000 TL–2.500.000 TL tutar aralığı için yıllık %38,50; 2.500.000 TL–5.000.000 TL tutar aralığı için yıllık %38,50; 5.000.000 TL–7.500.000 TL tutar aralığı için yıllık %38,50; 7.500.000 TL–10.000.000 TL tutar aralığı için yıllık %38,50 faiz oranı uygulanır.
+Vade tarihinden önce hesabın kapatılması durumunda vade bozulur ve faiz getirisi elde edilemez. Kampanya süresi sona erdikten sonra açılan yeni hesaplar bu kampanya kapsamı dışında kalacaktır.
+Faiz oranları gün içinde değişiklik gösterebilir. Hesap açılışından önce ON Dijital üzerinden güncel faiz oranlarının kontrol edilmesi önerilmektedir
+ON Dijital Burgan Bank kampanyayı değiştirme ve durdurma hakkını saklı tutar.
+
+
+--- ON KAMPANYA 2/59 ---
 BAŞLIK: Starbucks® Kampanyası
 LINK: https://on.com.tr/kampanyalar/starbucks-kampanyasi-1
 KART / ÜRÜN SINIFI: Yeni ON müşterisi / edinim kampanyası
 DETAY:
 Kampanya Detayları
-Kampanya 25 Kasım 2026 12:00 - 30 Kasım 2026 23:59 tarihleri arasında geçerlidir.
+Kampanya 1 Aralık 2026 12:00 - 31 Aralık 2026 23:59 tarihleri arasında geçerlidir.
 Kampanyadan, STARON davet kodunu kullanıp yeni müşteri olma sürecini tamamlayarak ilk kez yeni ON Dijital müşterisi olacaklar faydalanabilir.
 Kampanya süresi boyunca 1 kişi en fazla 1 kez kampanyadan faydalanabilir.
 Kampanya kodu tek kullanımlıktır.
@@ -46,7 +109,7 @@ Kampanya kullanımına hak kazanan müşterilerin hediye kupon kodu kullanım s�
 Starbucks® Türkiye ve ON Dijital kampanya süresi boyunca kampanyayı durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 2/60 ---
+--- ON KAMPANYA 3/59 ---
 BAŞLIK: Maximum Kampanyası
 LINK: https://on.com.tr/kampanyalar/maximum-kampanyasi
 KART / ÜRÜN SINIFI: ON Kredi Kartı
@@ -57,6 +120,8 @@ Migros Online Kampanyası
 Biletinial Kampanyası
 Pluxee Kampanyası
 Apsiyon Kampanyası
+ON Prestige Hediye Kahve Ayrıcalığı
+Hediye Kahve Ayrıcalığı
 Europcar Kampanyası
 Bambu Çiçek Kampanyası
 Nota Çiçek Kampanyası
@@ -71,9 +136,6 @@ Otomatik Fatura Talimatı Kampanyası
 ON Kredi Kartı ve Banka Kartı Pamukkale Seyahat İndirim Kampanyası
 ON Kredi Kartı ChatGPT Kampanyası
 ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası
-Oyun Platformu Kampanyası
-ON Maximum Kredi Kartı Sonradan Taksitlendirme Kampanyası
-ON Maximum Efsane Kasım Kampanyası
 ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
 ON Extra
 Bellona Kampanyası
@@ -87,7 +149,6 @@ ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
 Trafik Sigortası Akaryakıt Kampanyası
 ON Kredi Kartı Market Kampanyası
 %0 Komisyon Kampanyası
-ON Maximum E-Ticaret Taksit Kampanyaları
 ON Kredi Kartı Ankara Ulaşım Kampanyası
 Xiaomi Kampanyası
 Vatan Kampanyası
@@ -116,22 +177,22 @@ ON Dijital’i indirin Görüntülü görüşmeyle müşterimiz olun Maximum ava
 Hemen ON Dijital’e girin, ON Kredi Kartı’na başvurun; Maximum avantajlarından yararlanmaya başlayın!
 
 
---- ON KAMPANYA 3/60 ---
+--- ON KAMPANYA 4/59 ---
 BAŞLIK: Migros Online Kampanyası
 LINK: https://on.com.tr/kampanyalar/migros-online-kampanyasi
 KART / ÜRÜN SINIFI: ON Banka Kartı
 DETAY:
 Kampanya Detayları
-Kampanya 2 Kasım 2026 12:00 – 30 Kasım 2026 23:59 tarihleri arasında MERHABAON davet kodu ile ilk kez ON Dijital müşterisi olacak ve sonrasında ON Dijital’den kampanyaya katılacak kişiler için geçerlidir.
-Kampanya kapsamında, ON Maximum Kredi Kartı/Sanal Kredi Kartı ile yapılan ve aşağıdaki koşulları sağlayan harcamaların %50’si, 2 Kasım 2026 – 30 Kasım 2026 dönemi ile birlikte Aralık ve Ocak aylarında yapılacak harcamalar için, her ay en fazla 1.000 TL olmak üzere toplamda en fazla 3.000 TL’ye kadar iade edilir.
-Kampanyadan yararlanmak için, ilk harcama öncesinde ON Dijital’de “Hemen Katıl” butonuna tıklayarak kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım için son tarih 30 Kasım 2026 saat 23.59’dur . Bu tarihe kadar kampanyaya katılan müşteriler, kendileri için geçerli üç aylık yararlanma dönemi sona erinceye kadar kampanya kapsamında iade kazanmaya devam edebilir.
+Kampanya 1 Aralık 2026 12:00 – 31 Aralık 2026 23:59 tarihleri arasında MERHABAON davet kodu ile ilk kez ON Dijital müşterisi olacak ve sonrasında ON Dijital’den kampanyaya katılacak kişiler için geçerlidir.
+Kampanya kapsamında, ON Maximum Kredi Kartı/Sanal Kredi Kartı ile yapılan ve aşağıdaki koşulları sağlayan harcamaların %50’si, 1 Aralık 2026 – 31 Aralık 2026 dönemi ile birlikte Ocak ve Şubat aylarında yapılacak harcamalar için, her ay en fazla 1.000 TL olmak üzere toplamda en fazla 3.000 TL’ye kadar iade edilir.
+Kampanyadan yararlanmak için ilk harcamadan önce, en geç 31 Aralık 2026 tarihinde, ON Dijital’deki ‘Hemen Katıl’ butonuna tıklayarak kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım için son tarih 31 Aralık 2026 saat 23.59’dur . Bu tarihe kadar kampanyaya katılan müşteriler, kendileri için geçerli üç aylık yararlanma dönemi sona erinceye kadar kampanya kapsamında iade kazanmaya devam edebilir.
 Kampanya ON Maximum Kredi Kartı/Sanal Kredi Kartı ile https://www.migros.com.tr/sanalmarket, https://www.migros.com.tr/hemen, https://www.migros.com.tr/elektronik, https://www.migros.com.tr/mion, https://www.migros.com.tr/pet, https://www.tazedirekt.com/, https://www.macrocenter.com.tr/ “Migros” mobil uygulaması içinde yer alan Migros Sanal Market, Hemen, Macroonline, Tazedirekt, Migros Sanal Market Ekstra,Mion, Petimo sekmelerinden ON Maximum Kredi Kartı/Sanal Kredi Kartı ile harcama yapacak müşteriler için geçerlidir. Migros Yemek harcamaları kampanya kapsamına dahil değildir.
-Her bir kullanıcının kampanyadan yararlanılabileceği ilk dönem, ON Maximum Kredi Kartı/Sanal Kredi Kartı edinilmiş olmak kaydıyla kampanyaya katılımın tamamlandığı tarihte başlar ve 30.11.2026 tarihi saat 23:59’da sona erer. İkinci ve üçüncü dönemler, Kasım ayını izleyen iki takvim ayıdır. Katılım öncesinde yapılan harcamalar kampanyaya dahil değildir.
+Her bir kullanıcının kampanyadan yararlanılabileceği ilk dönem, ON Maximum Kredi Kartı/Sanal Kredi Kartı edinilmiş olmak kaydıyla kampanyaya katılımın tamamlandığı tarihte başlar ve 31.12.2026 tarihi saat 23:59’da sona erer. İkinci ve üçüncü dönemler, Aralık ayını izleyen iki takvim ayıdır. Katılım öncesinde yapılan harcamalar kampanyaya dahil değildir.
 Kampanya kapsamında tarih bazında yapılabilecek azami iade tutarları:
-02.11.2026 – 30.11.2026 tarihleri arasındaki dönemde yapılacak harcamalar için en fazla 1000 TL’dir.
 01.12.2026 – 31.12.2026 tarihleri arasındaki dönemde yapılacak harcamalar için en fazla 1000 TL’dir.
-01.01.2027 – 31.01.2027 tarihleri arasındaki dönemde yapılacak harcamalar için en fazla 1000 TL’dir.
-Örneğin, 15 Kasım 2026 tarihinde kampanyaya katılımını tamamlayan bir müşteri, katılımından sonra 30 Kasım 2026 saat 23:59’a kadar yaptığı uygun harcamalardan en fazla 1.000 TL, Aralık 2026’daki uygun harcamalarından en fazla 1.000 TL ve Ocak 2027’deki uygun harcamalarından en fazla 1.000 TL iade kazanabilir. Böylece üç aylık dönemde kazanılabilecek toplam iade tutarı en fazla 3.000 TL’dir.
+01.01.2027 – 30.01.2027 tarihleri arasındaki dönemde yapılacak harcamalar için en fazla 1000 TL’dir.
+01.02.2027 – 28.02.2027 tarihleri arasındaki dönemde yapılacak harcamalar için en fazla 1000 TL’dir.
+Örneğin, 15 Aralık 2026 tarihinde kampanyaya katılımını tamamlayan bir müşteri, katılımından sonra 31 Aralık 2026 saat 23:59’a kadar yaptığı uygun harcamalardan en fazla 1.000 TL, Ocak 2027’deki uygun harcamalarından en fazla 1.000 TL ve Şubat 2027’deki uygun harcamalarından en fazla 1.000 TL iade kazanabilir. Böylece üç aylık dönemde kazanılabilecek toplam iade tutarı en fazla 3.000 TL’dir.
 Kampanya kapsamında firmaların kendi cüzdan uygulamalarına para yüklenerek yapılan alışveriş işlemleri ve cüzdan ödemeleri veya bakiye yüklemeleri kampanya kapsamı dışındadır. MoneyPay cüzdana para yatırma/çıkarma işlemleri kampanyaya dahil değildir.
 İade tutarı aylık toplamda en fazla 1000 TL’dir. Aylık üst limite ulaşılıncaya kadar yapılan kampanya koşullarına uygun harcamalar için iade gerçekleştirilir. 1000 TL limite ulaşıldıktan sonra aynı ay içindeki sonraki harcamalar için iade yapılmaz. Örneğin aynı ay içinde 500 TL harcamaya 250 TL, 1000 TL harcamaya 500 TL ve 2000 TL harcamaya 250 TL iade ile toplam 1000 TL iade alınır.
 ON Maximum Kredi Kartı/ Sanal Kredi Kartı kampanyaya dahildir. ON Banka Kartı/Sanal Banka Kartı kampanyaya dahil değildir.
@@ -143,14 +204,14 @@ https://www.migros.com.tr/hemen, https://www.migros.com.tr/elektronik, https://w
 Burgan Bank A.Ş. (“ON Dijital”) ve Dijital Platform Gıda Hizmetleri A.Ş. (“Migros Sanal Market”), mevzuata ve kampanya koşullarına aykırı kullanımlardan doğabilecek zarar ve ziyanları için her türlü hakkını saklı tutar. ON Dijital ve Migros Sanal Market, kampanya süresi boyunca kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 4/60 ---
+--- ON KAMPANYA 5/59 ---
 BAŞLIK: Migros Yemek Kampanyası
 LINK: https://on.com.tr/kampanyalar/migros-yemek-kampanyasi
 KART / ÜRÜN SINIFI: ON Banka Kartı
 DETAY:
 Kampanya Detayları
-Kampanya 1 Kasım 2026 12:00 – 30 Kasım 2026 23:59 tarihleri arasında “MIGROSYEMEKON” Davet Kodu ile ilk kez yeni ON Dijital Müşterisi olacak kişiler için geçerlidir.
-Kampanyadan yararlanmak için, ilk harcama öncesinde ON Dijital’de “Hemen Katıl” butonuna tıklayarak kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım için son tarih 30.11.2026’dır (bu tarih dahil). Kampanyadan yararlanma süresi, katılım tarihinden itibaren 12 aydır. Bu süre her müşteri için katılım tarihine göre ayrı ayrı hesaplanır.
+Kampanya 1 Aralık 2026 12:00 – 31 Aralık 2026 23:59 tarihleri arasında “MIGROSYEMEKON” Davet Kodu ile ilk kez yeni ON Dijital Müşterisi olacak kişiler için geçerlidir.
+Kampanyadan yararlanmak için, ilk harcama öncesinde ON Dijital’de “Hemen Katıl” butonuna tıklayarak kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım için son tarih 31.12.2026’dır (bu tarih dahil). Kampanyadan yararlanma süresi, katılım tarihinden itibaren 12 aydır. Bu süre her müşteri için katılım tarihine göre ayrı ayrı hesaplanır.
 Kampanya kapsamında firmaların kendi cüzdan uygulamalarına para yüklenerek yapılan alışveriş işlemler ve cüzdan ödemeleri veya bakiye yüklemeleri kampanya kapsamı dışındadır. MoneyPay cüzdana para yatırma/çıkarma işlemleri kampanyaya dahil değildir.
 Kampanya kapsamında, Migros Yemek üzerinden ON Maximum Kredi Kartı/Sanal Kredi Kartı ile yapılan harcamaların %50’si iade edilir. İade tutarı aylık toplamda en fazla 300 TL’dir. Aylık üst limite ulaşılıncaya kadar yapılan uygun harcamalar için iade devam eder; 300 TL limite ulaşıldıktan sonra aynı ay içindeki sonraki harcamalar için iade yapılmaz. Örneğin aynı ay içinde 300 TL harcamaya 150 TL, 200 TL harcamaya 100 TL ve 500 TL harcamaya 50 TL iade ile toplam 300 TL iade alınır.
 Kampanya sadece “Migros” mobil uygulaması içinde yer alan “Migros Yemek” sekmesi ve “www.migros.com.tr/yemek üzerinden gerçekleşecek harcamalarda geçerlidir.
@@ -172,14 +233,14 @@ ON Dijital ve Migros Yemek, mevzuata ve kampanya koşullarına aykırı kullanı
 ON Dijital ve Migros Yemek, kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 5/60 ---
+--- ON KAMPANYA 6/59 ---
 BAŞLIK: Pluxee Kampanyası
 LINK: https://on.com.tr/kampanyalar/pluxee-kampanyasi-3414
 KART / ÜRÜN SINIFI: Yeni ON müşterisi / edinim kampanyası
 DETAY:
 Kampanya Detayları
-Kampanya 1 Kasım 2026 12:00 – 30 Kasım 2026 23:59 tarihleri arasında PLUXEEON davet kodu ile yeni ON müşterisi olacaklar için geçerlidir.
-Kampanyadan yararlanmak için, Pluxee hesabına ilk bakiye yüklemesi öncesinde ON Dijital’de “Hemen Katıl” butonuna tıklayarak kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım için son tarih 30.11.2026’dır (bu tarih dahil).
+Kampanya 1 Aralık 2026 12:00 – 31 Aralık 2026 23:59 tarihleri arasında PLUXEEON davet kodu ile yeni ON müşterisi olacaklar için geçerlidir.
+Kampanyadan yararlanmak için, Pluxee hesabına ilk bakiye yüklemesi öncesinde ON Dijital’de “Hemen Katıl” butonuna tıklayarak kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım için son tarih 31.12.2026’dır (bu tarih dahil).
 Kampanya ON Maximum Kredi Kartı/Sanal Kredi Kartı ile Pluxee Türkiye uygulamasından Pluxee Yemek/ Pluxee Hediye / Pluxee Gıda hesaplarına bireysel olarak ekstra bakiye yüklemesi yapacak müşteriler için geçerlidir. İade tutarı aylık en fazla 500 TL, toplam iade tutarı yılda en fazla 3000 TL olacaktır.
 Kampanya kapsamında, Pluxee Türkiye uygulaması üzerinden ON Maximum Kredi Kartı/Sanal Kredi Kartı ile yapılan ekstra bakiye yükleme işleminin %50’si iade edilir. İade tutarı aylık toplamda en fazla 500 TL’dir. Aylık üst limite ulaşılıncaya kadar yapılan uygun yüklemeler için iade devam eder; 500 TL limite ulaşıldıktan sonra aynı ay içindeki sonraki yüklemeler için iade yapılmaz. Örneğin aynı ay içinde 500 TL yüklemeye 250 TL, 300 TL harcamaya 150 TL ve 500 TL harcamaya 100 TL iade ile toplam 500 TL iade alınır ve aynı ay içinde takip eden yüklemeler için iade yapılmaz.
 Pluxee Türkiye uygulamasından yapılacak Extra Yükle işleminin ON Maximum Kredi Kartı/Sanal Kredi Kartıyla yapılması gerekmektedir.
@@ -192,14 +253,14 @@ ON Dijital, mevzuata ve kampanya koşullarına aykırı kullanımlardan doğabil
 ON Dijital ve Pluxee kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.
 
 
---- ON KAMPANYA 6/60 ---
+--- ON KAMPANYA 7/59 ---
 BAŞLIK: Biletinial Kampanyası
 LINK: https://on.com.tr/kampanyalar/biletinial-kampanyasi
 KART / ÜRÜN SINIFI: Yeni ON müşterisi / edinim kampanyası
 DETAY:
 Kampanya Detayları
-Kampanya 1 Kasım 2026 12:00 – 30 Kasım 2026 23:59 tarihleri arasında BILETINIALON davet kodu ile ilk kez ON Dijital müşterisi olacak ve sonrasında ON Dijital’den kampanyaya katılacak kişiler bakımından 31 Ekim 2026 23:59’a kadar yapılacak harcamalar için geçerlidir.
-Kampanyadan yararlanmak için, biletinial.com.tr ve Biletinial mobil uygulamasından yapılacak harcamalar öncesinde ON Dijital’de “Hemen Katıl” butonuna tıklayarak kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım için son tarih 30.11.2026’dır (bu tarih dahil).
+Kampanya 1 Aralık 2026 12:00 – 31 Aralık 2026 23:59 tarihleri arasında BILETINIALON davet kodu ile ilk kez ON Dijital müşterisi olacak ve sonrasında ON Dijital’den kampanyaya katılacak kişiler bakımından 31 Aralık 2026 23:59’a kadar yapılacak harcamalar için geçerlidir.
+Kampanyadan yararlanmak için, biletinial.com.tr ve Biletinial mobil uygulamasından yapılacak harcamalar öncesinde ON Dijital’de “Hemen Katıl” butonuna tıklayarak kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım için son tarih 31.12.2026’dır (bu tarih dahil).
 Kampanya ON Maximum Kredi Kartı/Sanal Kredi Kartı ile https://biletinial.com/tr-tr ve Biletinial mobil uygulamasından harcama yapacak müşteriler için geçerlidir. İade tutarı aylık en fazla 500 TL, toplam iade tutarı yılda en fazla 3000 TL olacaktır.
 Kampanya kapsamında, https://biletinial.com/tr-tr ve Biletinial mobil üzerinden ON Maximum Kredi Kartı/Sanal Kredi Kartı ile yapılan etkinlik harcamalarının %50’si iade edilir. İade tutarı aylık toplamda en fazla 500 TL’dir. Aylık üst limite ulaşılıncaya kadar yapılan uygun harcamalar için iade devam eder; 500 TL limite ulaşıldıktan sonra aynı ay içindeki sonraki harcamalar için iade yapılmaz. Örneğin aynı ay içinde 500 TL harcamaya 250 TL, 300 TL harcamaya 150 TL ve 500 TL harcamaya 100 TL iade ile toplam 500 TL iade alınır ve aynı ay içinde takip eden harcamalar için iade yapılmaz.
 https://biletinial.com/tr-tr ve Biletinial mobil uygulamasından yapılacak harcamaların ON Maximum Kredi Kartı/Sanal Kredi Kartıyla yapılması gerekmektedir.
@@ -213,14 +274,87 @@ ON Dijital, mevzuata ve kampanya koşullarına aykırı kullanımlardan doğabil
 ON Dijital ve Biletinial kampanya süresi içerisinde kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.
 
 
---- ON KAMPANYA 7/60 ---
+--- ON KAMPANYA 8/59 ---
+BAŞLIK: Hediye Kahve Ayrıcalığı
+LINK: https://on.com.tr/kampanyalar/hediye-kahve-ayricaligi
+KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
+DETAY:
+Kampanya Detayları
+Hediye Kahve Ayrıcalığı, ON Prime varlık kriterlerini sağlayan müşterilerimize özeldir.
+Kampanya kapsamında, 2 adet kahve kodu (30 Yıldız) kazanılabilir.
+Kampanya 1 Aralık 2026 00:00 - 31 Aralık 2026 23:59 tarihleri arasında geçerlidir.
+Kampanya 01.12.2026 tarihi itibarıyla geçerli olup; müşteriler kampanya ayrıcalıklarından bu tarihten önce olmamak üzere, bankamız nezdindeki ilgili segment için belirlenen varlık koşullarını karşıladıkları tarih itibarıyla faydalanabilir.
+Varlık birikim tutarının belirlenen kriterlerin altına düşmesi durumunda, içinde bulunulan ay ve takip eden iki takvim ayı boyunca mevcut segment ayrıcalıklarından faydalanmaya devam edilebilir.
+Kampanya kodu tek kullanımlıktır.
+1 kupon kodu 15 yıldıza karşılık gelmektedir.
+Hediye kahve boyutları için müşterinin Starbucks® üyelik durumu koşulları geçerlidir. Green Segment Üyelerde Tall ve Short boy tüm içecek, Gold Segment üyelerde diledikleri boy tüm içecek koşulu geçerlidir.
+Hediye kupon kodu müşteri ON Dijital Avantajlar Dünyası’nda ilgili kampanya içerisinden alınabilir.
+Kazanılan yıldızlar 1 ay süreyle geçerlidir.
+Kampanya, Starbucks® mağazalarından verilecek siparişlerde geçerlidir.
+Kampanya kapsamında kazanılan haklar bölünemez, başkasına satılamaz, nakde çevrilemez, iade edilemez ve devredilemez.
+Kampanya; başka bir promosyon, kampanya veya indirim koduyla birleştirilemez.
+Starbucks®’ın hizmete ilişkin kendi kural ve koşulları saklıdır.
+Siparişin iptal veya iade yapılması durumlarında indirim hakkı sona erer.
+Starbucks® Mobil uygulama altyapısı bulunmaması nedeniyle aşağıda belirtilen mağazalarda kod kullanımı geçerli değildir:
+Hmshost Antalya T1 International
+Hmshost Antalya T2 Airside
+Hmshost Antalya T3 Domestic
+Hmshost Sabiha Dış Hatlar
+Hmshost Sabiha İç Hatlar
+Hmshost Sabiha İç Gidiş
+Hmshost T2 Landside
+İncirlik Mağazası
+Starbucks® kaynaklı hususlar ile yasal olarak bu firmanın sorumluluğunda bulunan durumlardan ON Dijital Burgan Bank sorumlu tutulamaz.
+Faydalanılmak istenilen kampanyaların kullanımdan kaynaklı konularla ilgili Starbucks® ile iletişime geçilmesi gerekmektedir.
+Starbucks® Mobil Uygulaması ve Rewards Programı ile ilgili olası sorular ve konularla ilgili 0850 800 07 29 numarasından Starbucks® ile iletişime geçilebilir. İletişim hattı hafta içi 09:00-21:00 saatleri arasında faaliyet vermektedir.
+ON Dijital Burgan Bank, mevzuata ve kampanya koşullarına aykırı kullanımlardan doğabilecek zarar ve ziyanları için her türlü hakkını saklı tutar.
+
+
+--- ON KAMPANYA 9/59 ---
+BAŞLIK: ON Prestige Hediye Kahve Ayrıcalığı
+LINK: https://on.com.tr/kampanyalar/on-prestige-hediye-kahve-ayricaligi
+KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
+DETAY:
+Kampanya Detayları
+Hediye Kahve Ayrıcalığı, ON Prestige varlık kriterlerini sağlayan müşterilerimize özeldir.
+Kampanya kapsamında, 4 adet kahve kodu (60 Yıldız) kazanılabilir.
+Kampanya 1 Aralık 2026 00:00 - 31 Aralık 2026 23:59 tarihleri arasında geçerlidir.
+Kampanya 01.12.2026 tarihi itibarıyla geçerli olup; müşteriler kampanya ayrıcalıklarından bu tarihten önce olmamak üzere, bankamız nezdindeki ilgili segment için belirlenen varlık koşullarını karşıladıkları tarih itibarıyla faydalanabilir.
+Varlık birikim tutarının belirlenen kriterlerin altına düşmesi durumunda, içinde bulunulan ay ve takip eden iki takvim ayı boyunca mevcut segment ayrıcalıklarından faydalanmaya devam edilebilir.
+Kampanya kodu tek kullanımlıktır.
+1 kupon kodu 15 yıldıza karşılık gelmektedir.
+Hediye kahve boyutları için müşterinin Starbucks® üyelik durumu koşulları geçerlidir. Green Segment Üyelerde Tall ve Short boy tüm içecek, Gold Segment üyelerde diledikleri boy tüm içecek koşulu geçerlidir.
+Hediye kupon kodu müşteri ON Dijital Avantajlar Dünyası’nda ilgili kampanya içerisinden alınabilir.
+Kazanılan yıldızlar 1 ay süreyle geçerlidir.
+Kampanya, Starbucks® mağazalarından verilecek siparişlerde geçerlidir.
+Kampanya kapsamında kazanılan haklar bölünemez, başkasına satılamaz, nakde çevrilemez, iade edilemez ve devredilemez.
+Kampanya; başka bir promosyon, kampanya veya indirim koduyla birleştirilemez.
+Starbucks®’ın hizmete ilişkin kendi kural ve koşulları saklıdır.
+Siparişin iptal veya iade yapılması durumlarında indirim hakkı sona erer.
+Starbucks® Mobil uygulama altyapısı bulunmaması nedeniyle aşağıda belirtilen mağazalarda kod kullanımı geçerli değildir:
+Hmshost Antalya T1 International
+Hmshost Antalya T2 Airside
+Hmshost Antalya T3 Domestic
+Hmshost Sabiha Dış Hatlar
+Hmshost Sabiha İç Hatlar
+Hmshost Sabiha İç Gidiş
+Hmshost T2 Landside
+İncirlik Mağazası
+Starbucks® kaynaklı hususlar ile yasal olarak bu firmanın sorumluluğunda bulunan durumlardan ON Dijital Burgan Bank sorumlu tutulamaz.
+Faydalanılmak istenilen kampanyaların kullanımdan kaynaklı konularla ilgili Starbucks® ile iletişime geçilmesi gerekmektedir.
+Starbucks® Mobil Uygulaması ve Rewards Programı ile ilgili olası sorular ve konularla ilgili 0850 800 07 29 numarasından Starbucks® ile iletişime geçilebilir. İletişim hattı hafta içi 09:00-21:00 saatleri arasında faaliyet vermektedir.
+ON Dijital Burgan Bank, mevzuata ve kampanya koşullarına aykırı kullanımlardan doğabilecek zarar ve ziyanları için her türlü hakkını saklı tutar.
+Starbucks® mağazalarında yapılacak harcamaya konu ürünlerde meydana gelebilecek herhangi bir hata, ayıp, geç teslim veya yanlış ürün tesliminden ON Dijital Burgan Bank sorumlu değildir.
+
+
+--- ON KAMPANYA 10/59 ---
 BAŞLIK: Apsiyon Kampanyası
 LINK: https://on.com.tr/kampanyalar/apsiyon-kampanyasi
 KART / ÜRÜN SINIFI: Yeni ON müşterisi / edinim kampanyası
 DETAY:
 Kampanya Detayları
-Kampanya 1 Kasım 2026 12:00 – 30 Kasım 2026 23:59 tarihleri arasında APSIYON davet kodu ile yeni ON müşterisi olacaklar için geçerlidir.
-Kampanyadan yararlanmak için, Apsiyon mobil uygulamasından yapılacak aidat ödemeleri öncesinde ON Dijital’de “Hemen Katıl” butonuna tıklayarak kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım için son tarih 30.11.2026 23:59'dur (bu tarih dahil)
+Kampanya 1 Aralık 2026 12:00 – 31 Aralık 2026 23:59 tarihleri arasında APSIYON davet kodu ile yeni ON müşterisi olacaklar için geçerlidir.
+Kampanyadan yararlanmak için, Apsiyon mobil uygulamasından yapılacak aidat ödemeleri öncesinde ON Dijital’de “Hemen Katıl” butonuna tıklayarak kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım için son tarih 31.12.2026 23:59'dur (bu tarih dahil)
 Kampanya ON Maximum Kredi Kartı/Sanal Kredi Kartı ile Apsiyon mobil uygulamasından aidat ödemesi yapacak müşteriler için geçerlidir. İade tutarı aylık en fazla 500 TL, toplam iade tutarı yılda en fazla 6000 TL olacaktır.
 Kampanya kapsamında, Apsiyon mobil uygulaması üzerinden ON Maximum Kredi Kartı/Sanal Kredi Kartı ile yapılan aidat ödemelerinin %50’si iade edilir. İade tutarı aylık toplamda en fazla 500 TL’dir. Aylık üst limite ulaşılıncaya kadar yapılan uygun ödemeler için iade devam eder; 500 TL limite ulaşıldıktan sonra aynı ay içindeki sonraki ödemeler için iade yapılmaz.
 Apsiyon mobil uygulamasından yapılacak ödemelerin ON Maximum Kredi Kartı/Sanal Kredi Kartıyla yapılması gerekmektedir.
@@ -234,7 +368,7 @@ ON Dijital, mevzuata ve kampanya koşullarına aykırı kullanımlardan doğabil
 ON Dijital ve Apsiyon kampanya süresi içerisinde kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.
 
 
---- ON KAMPANYA 8/60 ---
+--- ON KAMPANYA 11/59 ---
 BAŞLIK: n11 Kampanyası
 LINK: https://on.com.tr/kampanyalar/n11-kampanyasi-3502
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -266,7 +400,7 @@ Kampanya Detayları
 • ON Dijital ve N11, kampanyayı kampanya süresi boyunca durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 9/60 ---
+--- ON KAMPANYA 12/59 ---
 BAŞLIK: n11 Kampanyası
 LINK: https://on.com.tr/kampanyalar/n11-kampanyasi-yeni
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -297,13 +431,13 @@ Kampanya kullanımına hak kazanan müşterilerin indirim kodu kullanım sıras�
 ON Dijital ve N11, kampanyayı kampanya süresi boyunca durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 10/60 ---
+--- ON KAMPANYA 13/59 ---
 BAŞLIK: Adile Sultan Ev Yemekleri
 LINK: https://on.com.tr/kampanyalar/adile-sultan-ev-yemekleri
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
 Kampanya Detayları
-Kampanya 1 Kasım 2026 12:00 - 30 Kasım 2026 23:59 tarihleri arasında geçerlidir.
+Kampanya 1 Aralık 2026 12:00 - 31 Aralık 2026 23:59 tarihleri arasında geçerlidir.
 Kampanya kapsamında, Adile Sultan Ev Yemekleri uygulaması ve Adile Sultan Ev Yemekleri web sitesi üzerinden verilen 500TL ve üzeri paket servis, restoranda ye ve gel-al siparişlerinde 150 TL indirim uygulanacaktır.
 Kampanyadan, tüm ON Dijital müşterileri faydalanabilir
 Kampanyadan faydalanabilmek için Adile Sultan Ev Yemekleri uygulamasına veya Adile Sultan Ev Yemekleri web sitesine Adile Sultan Ev Yemekleri üyesi olarak giriş yapılması gerekir. Kampanyadan faydalanabilmek için Adile Sultan Ev Yemekleri üyesi olunması gerekmektedir.
@@ -322,7 +456,7 @@ Kampanya kullanımına hak kazanan müşterilerin indirim kodu kullanım sıras�
 Adile Sultan Ev Yemekleri ve ON Dijital kampanya süresi boyunca kampanyayı durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 11/60 ---
+--- ON KAMPANYA 14/59 ---
 BAŞLIK: Mr Usta Kampanyası
 LINK: https://on.com.tr/kampanyalar/mr-usta-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -349,7 +483,7 @@ Kampanya kullanımına hak kazanan müşterilerin indirim kodu kullanım sıras�
 Mr Usta ve ON Dijital kampanya süresi boyunca kampanyayı durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 12/60 ---
+--- ON KAMPANYA 15/59 ---
 BAŞLIK: Petlebi Kampanyası
 LINK: https://on.com.tr/kampanyalar/petlebi-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -374,7 +508,7 @@ Kampanya kullanımına hak kazanan müşterilerin indirim kodu kullanım sıras�
 Petlebi ve ON Dijital kampanya süresi boyunca kampanyayı durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 13/60 ---
+--- ON KAMPANYA 16/59 ---
 BAŞLIK: Yoyo %20 İndirim Kampanyası
 LINK: https://on.com.tr/kampanyalar/yoyo-20-indirim-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -399,7 +533,7 @@ ON Dijital, mevzuata ve kampanya koşullarına aykırı kullanımlardan doğabil
 ON Dijital ve YOYO, kampanya süresi boyunca kampanyayı durdurma, sona erdirme, kampanyanın kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 14/60 ---
+--- ON KAMPANYA 17/59 ---
 BAŞLIK: Yoyo %50 İndirim Kampanyası
 LINK: https://on.com.tr/kampanyalar/yoyo-50-indirim-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -424,7 +558,7 @@ ON Dijital, mevzuata ve kampanya koşullarına aykırı kullanımlardan doğabil
 ON Dijital ve YOYO, kampanya süresi boyunca kampanyayı durdurma, sona erdirme, kampanyanın kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 15/60 ---
+--- ON KAMPANYA 18/59 ---
 BAŞLIK: Nota Çiçek Kampanyası
 LINK: https://on.com.tr/kampanyalar/nota-cicek-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -446,7 +580,7 @@ Kampanya kullanımına hak kazanan müşterilerin indirim kodu kullanım sıras�
 Nota Çiçek ve ON Dijital kampanya süresi boyunca kampanyayı durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 16/60 ---
+--- ON KAMPANYA 19/59 ---
 BAŞLIK: Bambu Çiçek Kampanyası
 LINK: https://on.com.tr/kampanyalar/bambu-cicek-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -468,7 +602,7 @@ Kampanya kullanımına hak kazanan müşterilerin indirim kodu kullanım sıras�
 Bambu Çiçek ve ON Dijital kampanya süresi boyunca kampanyayı durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 17/60 ---
+--- ON KAMPANYA 20/59 ---
 BAŞLIK: Europcar Kampanyası
 LINK: https://on.com.tr/kampanyalar/europcar-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -495,7 +629,7 @@ Kampanya kullanımına hak kazanan müşterilerin indirim kodu kullanım sıras�
 Europcar ve ON Dijital kampanya süresi boyunca kampanyayı durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 18/60 ---
+--- ON KAMPANYA 21/59 ---
 BAŞLIK: ON'A DAVET KAMPANYASI
 LINK: https://on.com.tr/ona-davet-kampanyasi-3279
 KART / ÜRÜN SINIFI: ON Kredi Kartı + yeni müşteri/edinim şartı
@@ -522,7 +656,7 @@ Katılım koşullarını https://on.com.tr/kampanyalar internet sitesinden veya 
 Burgan Bank A.Ş. kampanyayı durdurma, değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 19/60 ---
+--- ON KAMPANYA 22/59 ---
 BAŞLIK: Obilet Kampanyası
 LINK: https://on.com.tr/kampanyalar/obilet-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -549,7 +683,7 @@ Obilet ve ON Dijital, mevzuata ve kampanya koşullarına aykırı kullanımlarda
 Obilet Bilişim Sistemleri A.Ş. ve ON Dijital, kampanya kapsamı, süresi ve koşullarında tek taraflı değişiklik yapma veya kampanyayı bitirme yahut dondurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 20/60 ---
+--- ON KAMPANYA 23/59 ---
 BAŞLIK: King Kampanyası
 LINK: https://on.com.tr/king-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -574,7 +708,7 @@ Kampanya kullanımına hak kazanan müşterilerin indirim kodu kullanım sıras�
 King ve ON Dijital kampanyayı durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 21/60 ---
+--- ON KAMPANYA 24/59 ---
 BAŞLIK: Otomatik Fatura Talimatı Kampanyası
 LINK: https://on.com.tr/kampanyalar/otomatik-fatura-talimati-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -594,7 +728,7 @@ Kampanyadan sadece ON Dijital'in belirlediği kitle faydalanabilecektir.
 ON Dijital, kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 22/60 ---
+--- ON KAMPANYA 25/59 ---
 BAŞLIK: Dijital Üyeliklerde %50 İade ON’da!
 LINK: https://on.com.tr/dijital-uyeliklerde-50-iade-onda
 KART / ÜRÜN SINIFI: ON Kredi Kartı
@@ -615,144 +749,12 @@ Bir müşteri kampanya döneminde farklı firmalar üzerinden yapacağı ayrı i
 Banka kampanyayı durdurma, kampanya ödüllerini değiştirme hakkını saklı tutar. Banka ödemesini aldığı Dijital Platform firmalarına yenisini ekleyebileceği gibi mevcut firmaları kampanya kapsamından çıkartabilir.
 
 
---- ON KAMPANYA 23/60 ---
-BAŞLIK: ON Maximum Efsane Kasım Kampanyası
-LINK: https://on.com.tr/kampanyalar/on-maximum-efsane-kasim-kampanyasi
-KART / ÜRÜN SINIFI: ON Kredi Kartı
-DETAY:
-ON Maximum Efsane Kasım Kampanyası
-ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
-ON Extra
-Bellona Kampanyası
-Troy Club Üyelerine Özel Kampanya
-ON Banka Kartı Akaryakıt Kampanyası
-ON Banka Kartı Market Kampanyası
-Kasko Akaryakıt Kampanyası
-ON Kredi Kartı İstanbulkart Kampanyası
-ON Kredi Kartı İzmir Ulaşım Kampanyası
-ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
-Trafik Sigortası Akaryakıt Kampanyası
-ON Kredi Kartı Market Kampanyası
-%0 Komisyon Kampanyası
-ON Maximum E-Ticaret Taksit Kampanyaları
-ON Kredi Kartı Ankara Ulaşım Kampanyası
-Xiaomi Kampanyası
-Vatan Kampanyası
-İtopya Bilgisayar Kampanyası
-Mieko Kampanyası
-Özturanlar Mobilya Kampanyası
-Gündoğdu Mobilya Kampanyası
-Modalife Kampanyası
-ON Maximum Kredi Kartı’nızla Giyim, Elektronik ve Kozmetik tek seferde yapacağınız 10.000 TL ve üzeri online ilk harcamanızda 1.000 TL iade fırsatı sizi bekliyor.
-Kampanya Koşulları
-Kampanya 17.11 2026 00:01 ile 30.11 2026 23:59 tarihleri arasında yapılan online harcamalar için geçerli olacaktır.
-Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
-Kampanya sadece online olarak yapılan harcamalar için geçerlidir, fiziki işlemler kampanya kapsamında değerlendirilmeyecektir.
-Kampanya kapsamında Giyim, Elektronik ve Kozmetik sektörlerinde yapacağınız 10.000 TL ve üzeri ilk online harcamanıza 1.000 TL iade verilecektir.
-Kampanya kapsamında bir müşteri en fazla 1.000 TL iade alabilirsiniz.
-Alışverişinizi Fiziki veya Sanal ON Maximum Kredi Kartı ile yapmanız gerekmektedir.
-Kampanya kapsamında yaptığınız harcamalarda iade ve iptal işlemleri dikkate alınacaktır; iptal veya iade sonucunda kazanımınız değişiklik gösterebilir.
-Kampanyaya yalnızca yurt içinde yaptığınız işlemler dahildir.
-Firmaların kendi cüzdan uygulamaları üzerinden yaptığınız alışveriş işlemleri, cüzdan ödemeleri veya bakiye yüklemeleri kampanya kapsamı dışındadır.
-Kampanyadan kazandığınız iadeler, 5 iş günü içerisinde kredi kartınıza yansıtılacaktır.
-İadenin yüklenebilmesi için Kredi Kartının açık statüde olması gerekmektedir.
-ON Dijital Burgan Bank, kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
-
-
---- ON KAMPANYA 24/60 ---
-BAŞLIK: ON Maximum Kredi Kartı Sonradan Taksitlendirme Kampanyası
-LINK: https://on.com.tr/kampanyalar/on-maximum-kredi-karti-sonradan-taksitlendirme-kampanyasi-3501
-KART / ÜRÜN SINIFI: ON Kredi Kartı
-DETAY:
-ON Maximum Kredi Kartı Sonradan Taksitlendirme Kampanyası
-ON Maximum Efsane Kasım Kampanyası
-ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
-ON Extra
-Bellona Kampanyası
-Troy Club Üyelerine Özel Kampanya
-ON Banka Kartı Akaryakıt Kampanyası
-ON Banka Kartı Market Kampanyası
-Kasko Akaryakıt Kampanyası
-ON Kredi Kartı İstanbulkart Kampanyası
-ON Kredi Kartı İzmir Ulaşım Kampanyası
-ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
-Trafik Sigortası Akaryakıt Kampanyası
-ON Kredi Kartı Market Kampanyası
-%0 Komisyon Kampanyası
-ON Maximum E-Ticaret Taksit Kampanyaları
-ON Kredi Kartı Ankara Ulaşım Kampanyası
-Xiaomi Kampanyası
-Vatan Kampanyası
-İtopya Bilgisayar Kampanyası
-Mieko Kampanyası
-Özturanlar Mobilya Kampanyası
-Gündoğdu Mobilya Kampanyası
-Modalife Kampanyası
-30 Kasım’a kadar ON Maximum Kredi Kartınızla 2.000 TL ile 100.000 TL arasında yapacağınız ilk Emlak Vergisi, Gelir Vergisi veya MTV ödemenize 3 Taksit imkanı için hemen kampanyaya katılın.
-Kampanya Koşulları
-Kampanya 11.11.2026 00:01 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
-Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital 'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
-Kampanya kapsamında yapılacak ilk Emlak Vergisi, Gelir Vergisi veya MTV vergi ödemesi 3 taksit olarak taksitlendirilecektir.
-Kampanya kapsamında 2.000 TL ve 100.000 TL arasında yapılan ilk işlem dikkate alınacaktır.
-Taksitlendirme işlemi alışverişiniz sonrasında, provizyonda bekleyen işleminiz dönem içine yansıdıktan sonra otomatik olarak taksitlendirilecektir.
-Kampanya kapsamında bir müşteri en fazla 1 kez yararlanabilir.
-İşlemin yapıldığı tarihle ekstre kesim tarihi aynı ise kampanyadan yararlanılamaz.
-ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar. Bu durumda müşteriler hiçbir hak iddia etmeyeceklerini kabul eder.
-
-
---- ON KAMPANYA 25/60 ---
-BAŞLIK: Oyun Platformu Kampanyası
-LINK: https://on.com.tr/kampanyalar/oyun-platformu-kampanyasi
-KART / ÜRÜN SINIFI: ON Kredi Kartı
-DETAY:
-Oyun Platformu Kampanyası
-ON Maximum Kredi Kartı Sonradan Taksitlendirme Kampanyası
-ON Maximum Efsane Kasım Kampanyası
-ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
-ON Extra
-Bellona Kampanyası
-Troy Club Üyelerine Özel Kampanya
-ON Banka Kartı Akaryakıt Kampanyası
-ON Banka Kartı Market Kampanyası
-Kasko Akaryakıt Kampanyası
-ON Kredi Kartı İstanbulkart Kampanyası
-ON Kredi Kartı İzmir Ulaşım Kampanyası
-ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
-Trafik Sigortası Akaryakıt Kampanyası
-ON Kredi Kartı Market Kampanyası
-%0 Komisyon Kampanyası
-ON Maximum E-Ticaret Taksit Kampanyaları
-ON Kredi Kartı Ankara Ulaşım Kampanyası
-Xiaomi Kampanyası
-Vatan Kampanyası
-İtopya Bilgisayar Kampanyası
-Mieko Kampanyası
-Özturanlar Mobilya Kampanyası
-Gündoğdu Mobilya Kampanyası
-Modalife Kampanyası
-İstek listenizde bekleyen o oyunları almanın ya da favori oyununuzda yepyeni içerikleri keşfetmenin şimdi tam zamanı! PlayStation Store'dan Steam'e, Epic Games'ten Xbox'a, Riot Games'ten Battle.net’e kadar tüm favori platformlarınızda 300 TL iade ile oyun keyfinizi ON’la katlayın.
-Kampanya 01.11.2026 00:01 – 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
-Kampanyaya katılmak için ON Mobil uygulamasından ilgili kampanya sayfasına girip “Hemen Katıl” butonuna tıklanmalıdır.
-Kampanya kapsamında fiziki veya sanal ON Maximum Kredi Kartı ile yapılacak ilk 3.000 TL ve üzeri işlem için 300 TL iade verilecektir.
-Kampanya süresince bir müşteri en fazla 300 TL iade kazanılabilecektir.
-Kampanya kapsamında sadece PlayStation Store, Steam, Epic Games, Microsoft Store (Xbox), Riot Games ve Battle.net üzerinden yapılan harcamalar dahildir.
-Ödemeler ilgili platformun kendi web sitesi veya mobil uygulaması üzerinden yapılmalıdır. Diğer platformlar (App Store, Google Play, Apple TV vb.) ve aracı ödeme yöntemleri (operatör faturalandırması, cüzdan uygulamaları, bakiye yüklemeleri vb.) üzerinden yapılan harcamalarda iade kazanılamaz.
-Kampanya kapsamında yapılan ödemelerde iade ve iptal işlemleri dikkate alınacaktır. İptal veya iade sonrasında aylık toplam harcama tutarının düşmesi durumunda iade tutarı yeniden hesaplanır; hesaba veya karta yansıtılmış iade tutarı geri tahsil edilebilir.
-Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin doğru olmasının sorumluluğu iş yerine aittir.
-Kampanyadan kazanılan nakit iadeler 5 iş gününde kredi kartına yansıtılacaktır.
-Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikayet ilgili platformun müşteri hizmetleri kanallarına iletilmelidir. Banka, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.
-ON Dijital Bankacılık kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
-
-
---- ON KAMPANYA 26/60 ---
+--- ON KAMPANYA 26/59 ---
 BAŞLIK: ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası
 LINK: https://on.com.tr/kampanyalar/on-kredi-karti-saglik-sonradan-taksitlendirme-kampanyasi-3472
 KART / ÜRÜN SINIFI: ON Kredi Kartı
 DETAY:
 ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası
-Oyun Platformu Kampanyası
-ON Maximum Kredi Kartı Sonradan Taksitlendirme Kampanyası
-ON Maximum Efsane Kasım Kampanyası
 ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
 ON Extra
 Bellona Kampanyası
@@ -766,7 +768,6 @@ ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
 Trafik Sigortası Akaryakıt Kampanyası
 ON Kredi Kartı Market Kampanyası
 %0 Komisyon Kampanyası
-ON Maximum E-Ticaret Taksit Kampanyaları
 ON Kredi Kartı Ankara Ulaşım Kampanyası
 Xiaomi Kampanyası
 Vatan Kampanyası
@@ -777,7 +778,7 @@ Gündoğdu Mobilya Kampanyası
 Modalife Kampanyası
 Hastane ve Eczanede yapacağınız ilk harcamanıza 3 taksit imkanı!
 Kampanya Koşulları
-Kampanya 01.11.2026 00:01 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
+Kampanya 01.12.2026 00:01 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
 Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
 Kampanya sadece Hastane ve Eczane sektöründe yapılacak harcamalar için geçerlidir.
 Kampanya kapsamında 1.000 TL ve 100.000 TL arasında yapılan ilk fiziki işlem dikkate alınacaktır.
@@ -789,16 +790,13 @@ Kampanya kapsamında bir müşteri en fazla 1 kez yararlanabilir.
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar. Bu durumda müşteriler hiçbir hak iddia etmeyeceklerini kabul eder.
 
 
---- ON KAMPANYA 27/60 ---
+--- ON KAMPANYA 27/59 ---
 BAŞLIK: ON Kredi Kartı ChatGPT Kampanyası
 LINK: https://on.com.tr/kampanyalar/on-kredi-karti-chatgpt-kampanyasi
 KART / ÜRÜN SINIFI: ON Kredi Kartı
 DETAY:
 ON Kredi Kartı ChatGPT Kampanyası
 ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası
-Oyun Platformu Kampanyası
-ON Maximum Kredi Kartı Sonradan Taksitlendirme Kampanyası
-ON Maximum Efsane Kasım Kampanyası
 ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
 ON Extra
 Bellona Kampanyası
@@ -812,7 +810,6 @@ ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
 Trafik Sigortası Akaryakıt Kampanyası
 ON Kredi Kartı Market Kampanyası
 %0 Komisyon Kampanyası
-ON Maximum E-Ticaret Taksit Kampanyaları
 ON Kredi Kartı Ankara Ulaşım Kampanyası
 Xiaomi Kampanyası
 Vatan Kampanyası
@@ -822,7 +819,7 @@ Mieko Kampanyası
 Gündoğdu Mobilya Kampanyası
 Modalife Kampanyası
 ChatGPT harcamalarınıza %50, en fazla 250 TL iade fırsatını kaçırma !
-Kampanya 01.11.2026 09:00 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
+Kampanya 01.12.2026 09:00 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
 Kampanyadan sadece ON Dijital müşterileri faydalanabilir.
 Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
 Kampanya kapsamında ChatGPT üyelikleriniz için yapacağınız harcamaların %50’si, en fazla 250 TL iade verilecektir
@@ -838,7 +835,7 @@ Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilg
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 28/60 ---
+--- ON KAMPANYA 28/59 ---
 BAŞLIK: ON Kredi Kartı ve Banka Kartı Pamukkale Seyahat İndirim Kampanyası
 LINK: https://on.com.tr/kampanyalar/on-kredi-karti-pamukkale-seyahat-indirim-kampanyasi
 KART / ÜRÜN SINIFI: ON Kredi Kartı
@@ -846,9 +843,6 @@ DETAY:
 ON Kredi Kartı ve Banka Kartı Pamukkale Seyahat İndirim Kampanyası
 ON Kredi Kartı ChatGPT Kampanyası
 ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası
-Oyun Platformu Kampanyası
-ON Maximum Kredi Kartı Sonradan Taksitlendirme Kampanyası
-ON Maximum Efsane Kasım Kampanyası
 ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
 ON Extra
 Bellona Kampanyası
@@ -862,7 +856,6 @@ ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
 Trafik Sigortası Akaryakıt Kampanyası
 ON Kredi Kartı Market Kampanyası
 %0 Komisyon Kampanyası
-ON Maximum E-Ticaret Taksit Kampanyaları
 ON Kredi Kartı Ankara Ulaşım Kampanyası
 Xiaomi Kampanyası
 Vatan Kampanyası
@@ -898,7 +891,7 @@ Pamukkale Turizm ve Mastercard kampanya tarihleri ve koşullarında değişiklik
 Kampanya ile ilgili soru ve geri bildirimler için masterpassturkiye@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
 
 
---- ON KAMPANYA 29/60 ---
+--- ON KAMPANYA 29/59 ---
 BAŞLIK: Havale/EFT/FAST Kampanyası
 LINK: https://on.com.tr/kampanyalar/onda-masrafsiz-havale-eft-fast-kampanyasi
 KART / ÜRÜN SINIFI: Yeni ON müşterisi / edinim kampanyası
@@ -918,7 +911,7 @@ Alıcının Kolay Adres bilgisine (cep telefonu numarası, e-posta adresi, T.C. 
 EFT/havale işlemlerin için dilersen tek seferlik veya düzenli transfer talimatı oluşturabilirsin. Diğer bankalardaki hesaplara yapacağın EFT işlemlerinizi saat 17:00’a kadar gerçekleştirebilirsin.
 
 
---- ON KAMPANYA 30/60 ---
+--- ON KAMPANYA 30/59 ---
 BAŞLIK: ON FX ile İşlemler Artık 7/24
 LINK: https://on.com.tr/on-fx-ile-islemler-artik-724
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -940,7 +933,7 @@ Teknik grafik ile fiyat geçmişi
 Altın, Gümüş, Platin, Paladyum, Amerikan Doları, Euro, İngiliz Sterlini, Avustralya Doları, Kanada Doları, İsviçre Frangı, Japon Yeni, İsveç Kronu, Norveç Kronu, Danimarka Kronu
 
 
---- ON KAMPANYA 31/60 ---
+--- ON KAMPANYA 31/59 ---
 BAŞLIK: ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
 LINK: https://on.com.tr/on-kredi-karti-otomatik-fatura-odeme-kampanyasi-2921
 KART / ÜRÜN SINIFI: ON Kredi Kartı
@@ -959,7 +952,7 @@ Turknet ve Millenicom kurumları için verilen fatura talimatları kampanya kaps
 ON Dijital, kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 32/60 ---
+--- ON KAMPANYA 32/59 ---
 BAŞLIK: ON Extra
 LINK: https://on.com.tr/on-plus-mevduat-faizi
 KART / ÜRÜN SINIFI: Yeni ON müşterisi / edinim kampanyası
@@ -1003,7 +996,7 @@ Gizlilik Politikası
 Bilgi Toplumu Hizmetleri
 
 
---- ON KAMPANYA 33/60 ---
+--- ON KAMPANYA 33/59 ---
 BAŞLIK: ON Maximum Kredi Kartı ve ON Banka Kartı Sürpriz Trendyol İndirim Kodu Kampanyası
 LINK: https://on.com.tr/on-maximum-kredi-karti-ve-on-banka-karti-surpriz-trendyol-indirim-kodu-kampanyasi
 KART / ÜRÜN SINIFI: ON Banka Kartı
@@ -1033,13 +1026,13 @@ Kampanyaya katılan herkes kampanya koşullarını kabul etmiş sayılır. Katı
 Kampanya ile ilgili soru ve geri bildirimler için mastercard@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
 
 
---- ON KAMPANYA 34/60 ---
+--- ON KAMPANYA 34/59 ---
 BAŞLIK: ON Maximum Kredi Kartı ve ON Banka Kartı Martı Üye Paketi Kampanyası
 LINK: https://on.com.tr/on-maximum-kredi-karti-ve-banka-karti-marti-uye-paketi-kampanyasi
 KART / ÜRÜN SINIFI: ON Banka Kartı
 DETAY:
 Kampanya Detayları
-25.11.2026 – 30.11.2026 tarihleri arasında Masterpass’e kayıtlı Mastercard sahipleri, kampanya kapsamında Martı mobil uygulamasında geçerli Martı Süper Üye Paketi satın alımlarında 200 TL indirim kazanacaktır.
+25.11.2026 – 31.12.2026 tarihleri arasında Masterpass’e kayıtlı Mastercard sahipleri, kampanya kapsamında Martı mobil uygulamasında geçerli Martı Süper Üye Paketi satın alımlarında 200 TL indirim kazanacaktır.
 Kampanyadan yararlanmak için Masterpass https://www.masterpassturkiye.com/ web sitesi üzerinden ilgili kampanya sayfasından kupon alınması ve Martı mobil uygulamasında “Kampanyalar” sayfasında yer alan "Kupon kodu ekle" alanına yazılması gerekmektedir.
 Masterpass üyesi olmayanlar, Masterpass web sitesi üzerinden üye olduktan sonra ilgili kampanya sayfasından kupon alabilir.
 Kampanya Masterpass’e kayıtlı Mastercard kredi kartlarında, banka kartlarında ve ön ödemeli kartlarda geçerlidir.
@@ -1050,13 +1043,13 @@ Martı İleri Teknoloji A.Ş. ve Mastercard, kampanya koşullarında değişikli
 Kampanya ile ilgili soru ve geri bildirimler için masterpassturkiye@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
 
 
---- ON KAMPANYA 35/60 ---
+--- ON KAMPANYA 35/59 ---
 BAŞLIK: ON Kredi Kartı Ankara Ulaşım Kampanyası
 LINK: https://on.com.tr/kampanyalar/on-kredi-karti-ankara-ulasim-kampanyasi
 KART / ÜRÜN SINIFI: ON Kredi Kartı
 DETAY:
 Kampanya Detayları
-Kampanya 01.11.2026 00:01 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
+Kampanya 01.12.2026 00:01 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
 Kampanyadan sadece ON Dijital müşterileri faydalanabilir.
 Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
 İşlemin Ankara ulaşım kartının resmi mobil uygulaması veya WEB sitesinden ON Kredi Kartları ile yapılması gerekmektedir.
@@ -1071,59 +1064,7 @@ Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilg
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 36/60 ---
-BAŞLIK: ON Maximum E-Ticaret Taksit Kampanyaları
-LINK: https://on.com.tr/kampanyalar/on-maximum-e-ticaret-taksit-kampanyalari
-KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
-DETAY:
-Kampanya Detayları
-Trendyol’da Peşin Fiyatına 9 Taksit Fırsatı!
-02 Kasım - 02 Aralık 2026 tarihleri arasında ON Maximum Kredi Kart'ınız ile Trendyol‘dan yapacağınız alışverişlerinizde 9 taksit fırsatı!
-1.000 TL ve üzeri taksitli alışverişlerinizde peşin fiyatına 3 taksit,
-6.000 TL ve üzeri taksitli alışverişlerinizde peşin fiyatına 6 taksit,
-10.000 TL ve üzeri taksitli alışverişlerinizde peşin fiyatına 9 taksit fırsatından yararlanabilirsiniz.
-Kampanya yalnızca sepette ödeme esnasında geçerlidir. Kampanya, Bankacılık Düzenleme ve Denetleme Kurulu tarafından taksit yasağı kapsamında yer almayan ürünlerde geçerlidir.
-BDDK’nın taksit kısıtlamaları gereğince; basılı ve külçe halinde olmayan kuyumla ilgili harcamalarda 3 ay, elektronik eşya harcamalarında (video, kamera, ses sistemleri, fiyatı 5.000 TL ve üzerinde olan televizyon vb.) 4 ay, tablet harcamalarında 6 ay, mobilya, elektrikli eşya (Buzdolabı, çamaşır makinesi, bulaşık makinesi, elektrikli ev aletleri vb.) ve fiyatı 5.000 TL’nin altında olan televizyon harcamalarında 9 ay, bilgisayar harcamalarında 12 taksit sınırı bulunmaktadır.
-Birden fazla üründen oluşan siparişlerin taksitlendirilebilmesi için siparişlere konu ürünlerin tamamının taksitlendirmeye elverişli olması gerekmektedir.
-Kampanya dönemi içinde piyasa koşulları ve yasal düzenlemeler doğrultusunda kampanya avantajlarında değişiklik yapılabilecektir.
-Trendyolmilla ve Dolap'tan gerçekleştirilecek alışverişler dahil değildir.
-Kampanya sonradan taksitlendirme kampanyası değildir.
-ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
-Hepsiburada'da Peşin Fiyatına 9 Taksit Fırsatı!
-1-30 Kasım 2026 tarihleri arasında ON Maximum Kredi Kart'ınız ile Hepsiburada‘dan yapacağınız alışverişlerinizde peşin fiyatına 9 taksit fırsatı!
-6.000 TL ve üzeri alışverişlerinizde peşin fiyatına 6 taksit,
-10.000 TL ve üzeri alışverişlerinizde peşin fiyatına 9 taksit fırsatlarından yararlanabilirsiniz.
-Kampanya yalnızca sepette ödeme esnasında geçerlidir.
-Kampanya dönemi içinde piyasa koşulları ve yasal düzenlemeler doğrultusunda kampanya avantajlarında değişiklik yapılabilecektir.
-Ürün gruplarında uygulanacak taksit adetleri 10 Mart 2007 tarihinde 26458 no’lu Resmi Gazete’de Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) tarafından yayımlanan Banka Kartları ve Kredi Kartları Hakkında Yönetmelik doğrultusunda belirlenmektedir.
-Yasal Mevzuat gereğince telekomünikasyon, kuyum, yemek ve gıda, kozmetik, ofis malzemesi alımlarında taksit uygulanamamaktadır.
-Bankamızca alışverişin içeriği tespit edilememekte olup, taksitlendirme kısıtlaması ve taksitli işlem alt limiti firma tarafından yönetilmektedir.
-Kampanya sonradan taksitlendirme kampanyası değildir.
-ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
-Amazon.com.tr'de Peşin Fiyatına 9 Taksit Fırsatı!
-26 Ekim-30 Kasım 2026 tarihleri arasında ON Maximum Kredi Kart'ınız ile Amazon.com.tr’den yapacağınız alışverişlerinizde peşin fiyatına 9 taksit fırsatı!
-1.000 TL ve üzeri taksitli alışverişlerinizde peşin fiyatına 2, 3 veya 6 taksit,
-6.000 TL ve üzeri taksitli alışverişlerinizde peşin fiyatına 9 taksit fırsatından yararlanabilirsiniz.
-Kampanya yalnızca sepette ödeme esnasında geçerlidir. Kampanya dönemi içinde piyasa koşulları ve yasal düzenlemeler doğrultusunda kampanya avantajlarında değişiklik yapılabilecektir.
-Kampanya, Bankacılık Düzenleme ve Denetleme Kurulu tarafından taksit yasağı kapsamında yer almayan ürünlerde geçerlidir.
-BDDK’nın taksit kısıtlamaları gereğince; basılı ve külçe halinde olmayan kuyumla ilgili harcamalarda 3 ay, elektronik eşya harcamalarında (video, kamera, ses sistemleri, fiyatı 5.000 TL ve üzerinde olan televizyon vb.) 4 ay, tablet harcamalarında 6 ay, mobilya, elektrikli eşya (Buzdolabı, çamaşır makinesi, bulaşık makinesi, elektrikli ev aletleri vb.) ve fiyatı 5.000 TL’nin altında olan televizyon harcamalarında 9 ay, bilgisayar harcamalarında 12 taksit sınırı bulunmaktadır.
-Birden fazla üründen oluşan siparişlerin taksitlendirilebilmesi için siparişlere konu ürünlerin tamamının taksitlendirmeye elverişli olması gerekmektedir.
-Kampanya sonradan taksitlendirme kampanyası değildir.
-ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
-Pazarama'da Peşin Fiyatına 9 Taksit Fırsatı!
-30 Ekim - 30 Kasım 2026 tarihleri arasında ON Maximum Kredi Kart'ınız ile Pazarama'dan yapacağınız alışverişlerinizde peşin fiyatına 9 taksit fırsatı!
-1.000 TL ve üzeri alışverişlerinizde peşin fiyatına 2-3 taksit,
-4.000 TL ve üzeri alışverişlerinizde peşin fiyatına 4-5-6 taksit,
-5.000 TL ve üzeri alışverişlerinizde peşin fiyatına 7-8-9 taksit fırsatlarından yararlanabilirsiniz.
-Ürün gruplarında uygulanacak taksit adetleri 10 Mart 2007 tarihinde 26458 numaralı Resmi Gazete’de Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) tarafından yayımlanan Banka Kartları ve Kredi Kartları Hakkında Yönetmelik doğrultusunda belirlenmektedir.
-Yasal düzenleme uyarınca belirli sektörlerde yer alan ürünlerin satışında taksitlendirme yapılamamakta, diğer ürün gruplarında ise farklı taksit seçenekleri sunulmaktadır.
-Gerçekleştirdiğiniz alışveriş yönetmelikte belirtilen ürün gruplarında yer alıyor ise taksit yapılamamakta ya da taksit limitleri doğrultusunda taksitlendirme seçeneği sunulmaktadır.
-Bankamızca alışverişin içeriği tespit edilememekte olup, taksitlendirme kısıtlaması ve taksitli işlem alt limiti firma tarafından yönetilmektedir.
-Kampanya yalnızca sepette ödeme esnasında geçerli olup, sonradan taksitlendirme ya da erteleme kampanyası değildir.
-ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar
-
-
---- ON KAMPANYA 37/60 ---
+--- ON KAMPANYA 36/59 ---
 BAŞLIK: Troy Club Üyelerine Özel Kampanya
 LINK: https://on.com.tr/troy-clup-uyelerine-ozel-kampanya
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1143,7 +1084,7 @@ Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı 
 100.000 TL 3 0% 33.333,33 TL 100.000 TL 0% 0%
 
 
---- ON KAMPANYA 38/60 ---
+--- ON KAMPANYA 37/59 ---
 BAŞLIK: %0 Komisyon Kampanyası
 LINK: https://on.com.tr/kampanyalar/0-komisyon-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1170,13 +1111,13 @@ Hemen hesap açıp, yıl boyunca faydalanın.
 Hemen ON Dijital İndir
 
 
---- ON KAMPANYA 39/60 ---
+--- ON KAMPANYA 38/59 ---
 BAŞLIK: ON Kredi Kartı Market Kampanyası
 LINK: https://on.com.tr/kampanyalar/on-kredi-karti-market-kampanyasi
 KART / ÜRÜN SINIFI: ON Kredi Kartı
 DETAY:
 Kampanya Detayları
-Kampanya 01.11.2026 00:01 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
+Kampanya 01.12.2026 00:01 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
 Kampanyadan sadece ON Dijital müşterileri faydalanabilir.
 Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
 Kampanya kapsamında Market sektöründe tek seferde yapacağın 1.500 TL ve üzeri 2. harcamana 200 TL iade verilecektir.
@@ -1190,7 +1131,7 @@ Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilg
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 40/60 ---
+--- ON KAMPANYA 39/59 ---
 BAŞLIK: Trafik Sigortası Akaryakıt Kampanyası
 LINK: https://on.com.tr/kampanyalar/trafik-sigortasi-akaryakit-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1217,7 +1158,7 @@ Akaryakıt kod kullanımı ile ilgili oluşabilecek teknik aksaklıklardan Banka
 Burgan Bank personeli kampanyaya dahil değildir.
 
 
---- ON KAMPANYA 41/60 ---
+--- ON KAMPANYA 40/59 ---
 BAŞLIK: DASK ile 250 TL Hediye Çeki
 LINK: https://on.com.tr/dask-ile-250-tl-hediye-ceki
 KART / ÜRÜN SINIFI: Yeni ON müşterisi / edinim kampanyası
@@ -1250,13 +1191,13 @@ Burgan Bank A.Ş'nin kampanyayı değiştirme ve durdurma hakkı saklıdır.
 Hediye kodun firmada kullanımı ile ilgili oluşabilecek teknik aksaklıklardan Banka sorumlu olmayacaktır.
 
 
---- ON KAMPANYA 42/60 ---
+--- ON KAMPANYA 41/59 ---
 BAŞLIK: ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
 LINK: https://on.com.tr/on-kredi-karti-elektrikli-arac-sarj-kampanyasi
 KART / ÜRÜN SINIFI: ON Kredi Kartı
 DETAY:
 Kampanya Detayları
-Kampanya 01.11.2026 00:01 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
+Kampanya 01.12.2026 00:01 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
 Kampanyadan sadece ON Dijital müşterileri faydalanabilir.
 Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
 Kampanya kapsamında Elektrikli Araç Şarj sektöründe yapacağın harcamaların %20’si, en fazla 500 TL iade verilecektir.
@@ -1270,13 +1211,13 @@ Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilg
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 43/60 ---
+--- ON KAMPANYA 42/59 ---
 BAŞLIK: ON Kredi Kartı İzmir Ulaşım Kampanyası
 LINK: https://on.com.tr/on-kredi-karti-izmir-ulasim-kampanyasi
 KART / ÜRÜN SINIFI: ON Kredi Kartı
 DETAY:
 Kampanya Detayları
-Kampanya 01.11.2026 00:01 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
+Kampanya 01.12.2026 00:01 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
 Kampanyadan sadece ON Dijital müşterileri faydalanabilir.
 Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
 İşlemin İzmir ulaşım kartının resmi mobil uygulaması veya WEB sitesinden ON Kredi Kartları ile yapılması gerekmektedir.
@@ -1291,13 +1232,13 @@ Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilg
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 44/60 ---
+--- ON KAMPANYA 43/59 ---
 BAŞLIK: ON Kredi Kartı İstanbulkart Kampanyası
 LINK: https://on.com.tr/on-kredi-karti-istanbulkart-kampanyasi
 KART / ÜRÜN SINIFI: ON Kredi Kartı
 DETAY:
 Kampanya Detayları
-Kampanya 01.11.2026 00:01 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
+Kampanya 01.12.2026 00:01 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
 Kampanyadan sadece ON Dijital müşterileri faydalanabilir.
 Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
 İşlemin İstanbulkart uygulamasından ON Kredi Kartları ile yapılması gerekmektedir.
@@ -1313,13 +1254,13 @@ Kampanya kapsamında İstanbulkart kiosklarından yapılan fiziki işlemler geç
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 45/60 ---
+--- ON KAMPANYA 44/59 ---
 BAŞLIK: ON Kredi Kartı Sinema ve Tiyatro Kampanyası
 LINK: https://on.com.tr/on-kredi-karti-sinema-ve-tiyatro-kampanyasi
 KART / ÜRÜN SINIFI: ON Kredi Kartı
 DETAY:
 Kampanya Detayları
-Kampanya 01.11.2026 00:01 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
+Kampanya 01.12.2026 00:01 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
 Kampanyadan sadece ON Dijital müşterileri faydalanabilir.
 Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
 Kampanya kapsamında Sinema ve Tiyatro sektörlerinde yapacağın bilet alımlarının yarısı, en fazla 250 TL iade verilecektir.
@@ -1334,7 +1275,7 @@ Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilg
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 46/60 ---
+--- ON KAMPANYA 45/59 ---
 BAŞLIK: Kasko Akaryakıt Kampanyası
 LINK: https://on.com.tr/kasko-akaryakit-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1361,15 +1302,15 @@ Akaryakıt kod kullanımı ile ilgili oluşabilecek teknik aksaklıklardan Banka
 Burgan Bank personeli kampanyaya dahil değildir.
 
 
---- ON KAMPANYA 47/60 ---
+--- ON KAMPANYA 46/59 ---
 BAŞLIK: ON Banka Kartı Market Kampanyası
 LINK: https://on.com.tr/on-banka-karti-market-kampanyasi
 KART / ÜRÜN SINIFI: ON Banka Kartı
 DETAY:
 Kampanya Detayları
-Kampanya 01.11.2026 00:01 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
+Kampanya 01.12.2026 00:01 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
 Kampanyadan sadece ON Dijital müşterileri faydalanabilir.
-30 Kasım'a kadar, ON Banka Kartınla Market sektöründe tek seferde yapılacak 1500 TL ve üzeri dördüncü harcamana 400 TL iade verilecektir.
+31 Aralık'a kadar, ON Banka Kartınla Market sektöründe tek seferde yapılacak 1500 TL ve üzeri dördüncü harcamana 400 TL iade verilecektir.
 Bir müşteri kampanya kapsamında en fazla 400 TL indirim kazanabilir.
 Kampanya kapsamında yapılan harcamalarda iade ve iptal işlemleri dikkate alınacaktır, iptal veya iade sonucu harcama tutarında değişiklik olması halinde yapılacak iade tutarı da değişiklik gösterebilir.
 Aynı gün aynı iş yerinden yapılan işlemlerden sadece ilki kampanyaya dahil edilecektir.
@@ -1379,15 +1320,15 @@ Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilg
 ON Dijital, kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 48/60 ---
+--- ON KAMPANYA 47/59 ---
 BAŞLIK: ON Banka Kartı Akaryakıt Kampanyası
 LINK: https://on.com.tr/on-banka-karti-akaryakit-kampanyasi
 KART / ÜRÜN SINIFI: ON Banka Kartı
 DETAY:
 Kampanya Detayları
-Kampanya 01.11.2026 00:01 ile 30.11.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
+Kampanya 01.12.2026 00:01 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
 Kampanyadan sadece ON Dijital müşterileri faydalanabilir.
-30 Kasım'a kadar, ON Banka Kartınla Akaryakıt sektöründe tek seferde yapılacak 1500 TL ve üzeri dördüncü harcamana 400 TL iade verilecektir.
+31 Aralık'a kadar, ON Banka Kartınla Akaryakıt sektöründe tek seferde yapılacak 1500 TL ve üzeri dördüncü harcamana 400 TL iade verilecektir.
 Bir müşteri kampanya kapsamında en fazla 400 TL indirim kazanabilir.
 Kampanya kapsamında yapılan harcamalarda iade ve iptal işlemleri dikkate alınacaktır, iptal veya iade sonucu harcama tutarında değişiklik olması halinde yapılacak iade tutarı da değişiklik gösterebilir.
 Aynı gün aynı iş yerinden yapılan işlemlerden sadece ilki kampanyadan iade kazanır.
@@ -1397,7 +1338,7 @@ Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilg
 ON Dijital, kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- ON KAMPANYA 49/60 ---
+--- ON KAMPANYA 48/59 ---
 BAŞLIK: Bellona Kampanyası
 LINK: https://on.com.tr/bellona-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1416,7 +1357,7 @@ Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maaliyet Oranı
 100.000 TL 9 0% 11.111,11 TL 100.000 TL 0% 0%
 
 
---- ON KAMPANYA 50/60 ---
+--- ON KAMPANYA 49/59 ---
 BAŞLIK: Wise&Rise Kampanyası
 LINK: https://on.com.tr/wise-rise-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1442,7 +1383,7 @@ Kampanya kullanımına hak kazanan müşterilerin indirim kodu kullanım sıras�
 Wise&Rise ve ON Dijital kampanyayı durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 51/60 ---
+--- ON KAMPANYA 50/59 ---
 BAŞLIK: Taze Çiçek Kampanyası
 LINK: https://on.com.tr/taze-cicek-kampanyasi-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1467,7 +1408,7 @@ Kampanya kullanımına hak kazanan müşterilerin indirim kodu kullanım sıras�
 Taze Çiçek ve ON Dijital kampanyayı durdurma, sona erdirme ve kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- ON KAMPANYA 52/60 ---
+--- ON KAMPANYA 51/59 ---
 BAŞLIK: Xiaomi Kampanyası
 LINK: https://on.com.tr/kampanyalar/xiaomi-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1486,7 +1427,7 @@ Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı 
 0% 0%
 
 
---- ON KAMPANYA 53/60 ---
+--- ON KAMPANYA 52/59 ---
 BAŞLIK: MİGROS ALIŞVERİŞ KREDİSİ
 LINK: https://on.com.tr/kampanyalar/migros-cep-telefonu-alisveris-kredisi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1503,7 +1444,7 @@ Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı 
 20.000 TL 6 1,05% 3.494,38 TL 20.966,32 TL 17,6682% 1,3651%
 
 
---- ON KAMPANYA 54/60 ---
+--- ON KAMPANYA 53/59 ---
 BAŞLIK: Modalife Kampanyası
 LINK: https://on.com.tr/kampanyalar/modalife-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1522,7 +1463,7 @@ Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı 
 0% 0%
 
 
---- ON KAMPANYA 55/60 ---
+--- ON KAMPANYA 54/59 ---
 BAŞLIK: Gündoğdu Mobilya Kampanyası
 LINK: https://on.com.tr/kampanyalar/gundogdu-mobilya-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1542,7 +1483,7 @@ Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı 
 0% 0%
 
 
---- ON KAMPANYA 56/60 ---
+--- ON KAMPANYA 55/59 ---
 BAŞLIK: Özturanlar Mobilya Kampanyası
 LINK: https://on.com.tr/kampanyalar/ozturanlar-mobilya-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1560,7 +1501,7 @@ Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı 
 0% 0%
 
 
---- ON KAMPANYA 57/60 ---
+--- ON KAMPANYA 56/59 ---
 BAŞLIK: Mieko Kampanyası
 LINK: https://on.com.tr/mieko-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1579,7 +1520,7 @@ Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı 
 78,0931% 4,9270%
 
 
---- ON KAMPANYA 58/60 ---
+--- ON KAMPANYA 57/59 ---
 BAŞLIK: İtopya Bilgisayar Kampanyası
 LINK: https://on.com.tr/itopya-bilgisayar-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1598,7 +1539,7 @@ Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maaliyet Oranı
 15.000 3 ay 3,79% 5.500,60 TL 16.501,80 TL %78,0931 %4,9270
 
 
---- ON KAMPANYA 59/60 ---
+--- ON KAMPANYA 58/59 ---
 BAŞLIK: TROY Kampanyası
 LINK: https://on.com.tr/troy-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
@@ -1617,7 +1558,7 @@ Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı 
 20.000 3 ay 3,79% 7.334,13 TL 22.002,39 TL 78,0931% 4,9270%
 
 
---- ON KAMPANYA 60/60 ---
+--- ON KAMPANYA 59/59 ---
 BAŞLIK: Vatan Kampanyası
 LINK: https://on.com.tr/vatan-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer

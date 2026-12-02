@@ -1,9 +1,33 @@
-=== UPTION GÜNCEL KAMPANYA HAVUZU (01/12/2026 05:12) ===
-TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 17
-KONTROL TARİHİ: 1 Aralık 2026
+=== UPTION GÜNCEL KAMPANYA HAVUZU (02/12/2026 05:16) ===
+TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 16
+KONTROL TARİHİ: 2 Aralık 2026
 
 
---- UPTION KAMPANYA 1/17 ---
+--- UPTION KAMPANYA 1/16 ---
+BAŞLIK: uption-kampanyalar
+LINK: https://www.uption.com.tr/en-son-kampanyalar/yemeksepetinde-150-tl-indirim-kuponu
+SON TARİH: 31 Aralık 2026
+Kampanya Bilgileri:
+• 01.12.2026- 31.12.2026 tarihleri arasında Masterpass’e kayıtlı UPTION Kart sahipleri, kampanya kapsamında Yemeksepeti mobil uygulamasında verilen 600 TL ve üzeri siparişlerde 150 TL indirim kuponu kazanacaktır.
+• Kampanyadan yararlanmak için Masterpass mobil uygulaması üzerinden kupon alınması ve Yemeksepeti mobil uygulamasında sipariş aşamasını tamamlamadan önce sepette yer alan "Kupon Kodu / Giriniz / Seçiniz" alanına girilmesi gerekmektedir.
+• Masterpass üyesi olmayanlar, Masterpass mobil uygulaması üzerinden üye olduktan sonra ilgili kampanya sayfasından kupon alabilir.
+• Kampanya sayfasından kupon alındıktan sonra kampanya koşulları kabul edilmiş sayılır.
+• İndirimden yararlanmak için ödemenin Yemeksepeti mobil uygulamasından Masterpass’e kayıtlı Mastercard® logolu UPTION Kart ile yapılması gerekmektedir.
+• Masterpass’e kayıtlı Mastercard logolu kartlar dışında bir ödeme aracı ile işlem yapmak isteyen kullanıcılar indirimden yararlanamaz.
+• Alınan kupon kişiye özel ve tek kullanımlıktır. Kampanya süresince her kullanıcı kampanyadan yalnızca 1 kez yararlanabilir.
+• Kupon kodu 31.12.2026 tarihine kadar geçerlidir. Bu tarihten sonra kullanılmayan kodlar geçersiz sayılacaktır.
+• Kuponun kullanılabilmesi için gerekli minimum sipariş tutarına teslimat ücreti dahil değildir. Minimum sepet tutarları restorana göre farklılık gösterebilir. Kampanyadan yararlanmadan önce ilgili restoran sayfasından kontrol edilmesi önerilir.
+• Kampanya yalnızca Yemeksepeti mobil uygulamasındaki yemek, market ve mağaza siparişlerinde online ödemelerde geçerlidir. Gel Al siparişlerinde ve yemeksepeti.com.tr web sitesi üzerinden verilen siparişlerde geçerli değildir.
+• Siparişin iptal olması durumunda yalnızca kullanıcının ödediği tutarın iadesi yapılacaktır.
+• Sipariş onay ekranında ödeme yöntemlerinden "Online Kredi Kartı/Banka Kartı" seçeneğini seçip, kart bilgilerinizi girdikten sonra aynı ekranda bulunan Masterpass kutucuğunu işaretleyerek kartınızı Masterpass’e kaydedebilirsiniz.
+• Kampanya, Türkiye ve KKTC'den verilecek siparişlerde geçerlidir.
+• Kampanyadan faydalanabilmek için Yemeksepeti uygulamasının güncel sürümü kullanılmalıdır.
+• Hesaptaki bilgiler kişiye özeldir. Yemeksepeti ve Mastercard, güvenlik şüphesi doğuran ya da kötüye kullanım tespit edilen durumlarda ilgili kullanıcıların kampanyadan yararlanmasını önleme, durdurma ve siparişi iptal etme hakkını saklı tutar.
+• Kampanya, Joker indirimleri ve/veya kullanıcının hesabında tanımlı diğer kampanyalarla birleştirilemez.
+‍
+
+
+--- UPTION KAMPANYA 2/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/hesaba-al-yapan-yeni-musterilere-200-tl-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -19,7 +43,7 @@ SON TARİH: 31 Aralık 2026
 ‍
 
 
---- UPTION KAMPANYA 4/17 ---
+--- UPTION KAMPANYA 3/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/tum-kartlara-sabit-1-eu-ucretle-para-gonder
 SON TARİH: 31 Aralık 2026
@@ -31,7 +55,7 @@ SON TARİH: 31 Aralık 2026
 ‍
 
 
---- UPTION KAMPANYA 5/17 ---
+--- UPTION KAMPANYA 4/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/gain
 SON TARİH: 31 Aralık 2026
@@ -46,7 +70,7 @@ Kampanya Koşulları
 ‍
 
 
---- UPTION KAMPANYA 6/17 ---
+--- UPTION KAMPANYA 5/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/chatgpt
 SON TARİH: 31 Aralık 2026
@@ -62,7 +86,7 @@ Kampanya Koşulları
 ‍
 
 
---- UPTION KAMPANYA 7/17 ---
+--- UPTION KAMPANYA 6/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/disney
 SON TARİH: 31 Aralık 2026
@@ -78,7 +102,7 @@ Kampanya Koşulları
 ‍
 
 
---- UPTION KAMPANYA 8/17 ---
+--- UPTION KAMPANYA 7/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/hbomax
 SON TARİH: 31 Aralık 2026
@@ -93,7 +117,7 @@ Kampanya Koşulları
 ‍
 
 
---- UPTION KAMPANYA 9/17 ---
+--- UPTION KAMPANYA 8/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/20den-fazla-ulkeye-sadece-1-usdye-para-gonder
 SON TARİH: 31 Aralık 2026
@@ -107,7 +131,7 @@ Bangladeş (BKASH ve ROCKET cüzdanlarına), Benin (MOOV ve MTN cüzdanlarına),
 ‍
 
 
---- UPTION KAMPANYA 10/17 ---
+--- UPTION KAMPANYA 9/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/shahid
 SON TARİH: 31 Aralık 2026
@@ -122,7 +146,25 @@ Kampanya Koşulları
 • UPT Ödeme Hiz. Ve Elektronik Para AŞ kampanya koşullarında değişiklik yapma veya kampanyayı durdurma hakkını saklı tutar.
 
 
---- UPTION KAMPANYA 12/17 ---
+--- UPTION KAMPANYA 10/16 ---
+BAŞLIK: uption-kampanyalar
+LINK: https://www.uption.com.tr/en-son-kampanyalar/uption-karttan-hos-geldin-hediyesi-500-tl-nakit-iade
+SON TARİH: 31 Aralık 2026
+‍
+• Kampanya 1 Aralık – 31 Aralık 2026 tarihleri arasında UPTION müşteri olma sürecini başlatan ve UPTION Kart’a 1 Aralık – 31 Aralık 2026 tarihleri arasında başvurmuş yeni müşterilerde geçerlidir.
+‍• UPTION Kart ile tek seferde yapacağın 2.000 TL ve üzeri harcamana 500 TL nakit iade fırsatı seni bekliyor.
+‍• Kampanya kapsamında kazanılabilecek maksimum nakit iade tutarı toplam 500 TL'dir.
+‍• Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.
+‍• Kampanyadan yararlanmak için 31 Ocak 2027 tarihine kadar harcama yapılmalıdır.
+‍• İptal ve iade olan işlemler kampanyaya dahil değildir.
+‍• Kampanya kapsamında kazanılacak nakit iade tutarı 20.02.2027 tarihinde UPTION Kart'ına yatırılır.
+‍• Bu kampanya devam etmekte olan bir başka kampanya ile birleştirilemez.
+‍• Kampanya 500 kişi ile sınırlıdır.
+‍• UPT Ödeme Hiz. Ve Elektronik Para A.Ş. kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
+‍
+
+
+--- UPTION KAMPANYA 11/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/metropolcard
 SON TARİH: 31 Aralık 2026
@@ -140,7 +182,7 @@ Hesabın sahtekârlık amacıyla açıldığı veya kullanıcı hesabının şar
 Kullanıcıya ait kimliği, ilave bilgiyi ve belgeyi teyit edemememiz hâlinde.
 
 
---- UPTION KAMPANYA 13/17 ---
+--- UPTION KAMPANYA 12/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/hepsiburada
 SON TARİH: 31 Aralık 2026
@@ -155,7 +197,7 @@ SON TARİH: 31 Aralık 2026
 ‍
 
 
---- UPTION KAMPANYA 14/17 ---
+--- UPTION KAMPANYA 13/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/spotify
 SON TARİH: 31 Aralık 2026
@@ -170,7 +212,7 @@ Kampanya Koşulları
 ‍
 
 
---- UPTION KAMPANYA 15/17 ---
+--- UPTION KAMPANYA 14/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/youtube
 SON TARİH: 31 Aralık 2026
@@ -186,7 +228,7 @@ SON TARİH: 31 Aralık 2026
 ‍
 
 
---- UPTION KAMPANYA 16/17 ---
+--- UPTION KAMPANYA 15/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/netflix
 SON TARİH: 31 Aralık 2026
@@ -201,7 +243,7 @@ SON TARİH: 31 Aralık 2026
 ‍
 
 
---- UPTION KAMPANYA 17/17 ---
+--- UPTION KAMPANYA 16/16 ---
 BAŞLIK: uption-kampanyalar
 LINK: https://www.uption.com.tr/en-son-kampanyalar/arkadasini-davet-et
 SON TARİH BELİRTİLMEMİŞ
@@ -242,7 +284,7 @@ Arkadaşına Öner Kampanyası ile ilgili tüm sorularınızı uption@upt.com.tr
 
 
 === UPTION ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ LİNK: 17
-GÜNCEL VEYA TARİHİ BELİRSİZ: 14
-SÜRESİ DOLMUŞ: 3
+TOPLAM BENZERSİZ LİNK: 16
+GÜNCEL VEYA TARİHİ BELİRSİZ: 16
+SÜRESİ DOLMUŞ: 0
 HATALI: 0
