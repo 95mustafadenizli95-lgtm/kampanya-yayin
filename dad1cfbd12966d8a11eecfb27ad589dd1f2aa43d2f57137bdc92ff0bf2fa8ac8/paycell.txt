@@ -1,9 +1,9 @@
-=== PAYCELL GÜNCEL KAMPANYA HAVUZU (02/12/2026 04:54) ===
-TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 51
-KONTROL TARİHİ: 2 Aralık 2026
+=== PAYCELL GÜNCEL KAMPANYA HAVUZU (03/12/2026 04:53) ===
+TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 56
+KONTROL TARİHİ: 3 Aralık 2026
 
 
---- PAYCELL KAMPANYA 1/51 ---
+--- PAYCELL KAMPANYA 1/56 ---
 BAŞLIK: Sticker Kart’ını aktive edene kart ücreti iade!
 LINK: https://paycell.com.tr/kampanyalar/sticker-kart-ini-aktive-edene-kart-ucreti-iade
 SON TARİH: 31 Aralık 2026
@@ -40,7 +40,7 @@ Paycell Kart’la store harcamana 100 TL nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 2/51 ---
+--- PAYCELL KAMPANYA 2/56 ---
 BAŞLIK: Fatura Talimatlarına 300 TL’ye varan nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/fatura-talimatlarina-nakit-iade-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -88,7 +88,7 @@ Paycell Kart’la store harcamana 100 TL nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 3/51 ---
+--- PAYCELL KAMPANYA 3/56 ---
 BAŞLIK: Paycell Kart’la store harcamana 100 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/paycell-kartla-store-harcamana-100-tl-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -128,7 +128,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 4/51 ---
+--- PAYCELL KAMPANYA 4/56 ---
 BAŞLIK: TROY Kartla D&R’da 1.000 TL indirim!
 LINK: https://paycell.com.tr/kampanyalar/troy-kartla-dr-da-bin-tl-indirim
 SON TARİH: 31 Aralık 2026
@@ -178,7 +178,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 5/51 ---
+--- PAYCELL KAMPANYA 5/56 ---
 BAŞLIK: Harcadıkça Puan Kazan!
 LINK: https://paycell.com.tr/kampanyalar/harcadikca-puan-kazan
 SON TARİH: 31 Aralık 2026
@@ -215,7 +215,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 6/51 ---
+--- PAYCELL KAMPANYA 6/56 ---
 BAŞLIK: Evidea’da Paycell TROY karta 1.500 TL’ye 300 TL İndirim Fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/troy-evidea-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -256,7 +256,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 7/51 ---
+--- PAYCELL KAMPANYA 7/56 ---
 BAŞLIK: Tüm Aboneliklerin Tek Ekranda!
 LINK: https://paycell.com.tr/kampanyalar/tum-aboneliklerin-tek-ekranda
 SON TARİH: 31 Aralık 2026
@@ -290,7 +290,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 8/51 ---
+--- PAYCELL KAMPANYA 8/56 ---
 BAŞLIK: Sticker Kart ile 300 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/sticker-kart-ile300-tl-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -328,7 +328,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 9/51 ---
+--- PAYCELL KAMPANYA 9/56 ---
 BAŞLIK: Okulyo Kart ile 150 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/okulyo-kart-ile-150-tl-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -366,7 +366,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 10/51 ---
+--- PAYCELL KAMPANYA 10/56 ---
 BAŞLIK: Ubisoft+ keyfini Paycell’le katla!
 LINK: https://paycell.com.tr/kampanyalar/ubisoft-keyfini-paycell-ile-katla
 SON TARİH: 3 Ocak 2027
@@ -402,7 +402,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 11/51 ---
+--- PAYCELL KAMPANYA 11/56 ---
 BAŞLIK: DeFactoFIT'te 1 aylık UP aboneliğine 2 ay hediye!
 LINK: https://paycell.com.tr/kampanyalar/defactofit-te-1-aylik-up-aboneligine-2-ay-hediye
 SON TARİH: 31 Aralık 2026
@@ -439,7 +439,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 12/51 ---
+--- PAYCELL KAMPANYA 12/56 ---
 BAŞLIK: Frink üyeliğine 190 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/frink-uyeligine-190-tl-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -483,7 +483,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 13/51 ---
+--- PAYCELL KAMPANYA 13/56 ---
 BAŞLIK: PUBG Mobile’da Yıldız Harekatçı Seti fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/pubg-mobile-da-yildiz-harekatci-seti
 SON TARİH: 31 Aralık 2026
@@ -521,7 +521,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 14/51 ---
+--- PAYCELL KAMPANYA 14/56 ---
 BAŞLIK: Instagram Plus’ın bizden!
 LINK: https://paycell.com.tr/kampanyalar/instagram-plus-bizden-app
 SON TARİH: 3 Ocak 2027
@@ -560,7 +560,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 15/51 ---
+--- PAYCELL KAMPANYA 15/56 ---
 BAŞLIK: Instagram Plus’ın bizden!
 LINK: https://paycell.com.tr/kampanyalar/instagram-plus-bizden-google
 SON TARİH: 3 Ocak 2027
@@ -599,7 +599,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 16/51 ---
+--- PAYCELL KAMPANYA 16/56 ---
 BAŞLIK: Spotify Premium Aboneliğinin Yarısı Bizden!
 LINK: https://paycell.com.tr/kampanyalar/spotify-premium-aboneliginin-yarisi-bizden
 SON TARİH: 31 Aralık 2026
@@ -642,7 +642,46 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 17/51 ---
+--- PAYCELL KAMPANYA 17/56 ---
+BAŞLIK: Google Play’de 250 TL Hediye Para!
+LINK: https://paycell.com.tr/kampanyalar/google-play-de-250tl-hediye-para
+SON TARİH: 3 Ocak 2027
+Google Play’de 250 TL Hediye Para!
+Kampanyaya Kimler Katılabilir?
+Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyen kullanıcılar katılabilir.
+Kampanya Geçerlilik Tarihi Nedir?
+Kampanya 01 Aralık 2026 – 03 Ocak 2027 tarihleri arasında geçerlidir.
+Kampanyaya Dahil Harcamalar Nelerdir?
+Kazanılan hediye para, Google Play’de Turkcell Faturana Yansıt ile kullanılabilir.
+Kampanya Faydası Nedir?
+Kampanya katılımı sonrası Google Play’de geçerli 250 TL Hediye Para kazanılacaktır.
+Kampanyadan Nasıl Kazanırım?
+Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir. Daha sonrasında Google Play’de Faturana Yansıt ile harcama yapılmalıdır. Eğer Google Play hesabınızdaki ödeme yönteminiz Turkcell Faturana Yansıt değilse bu linke tıklayarak hızlıca ödeme yönteminizi değiştirebilirsiniz.
+Diğer Koşullar
+Faturana Yansıt ile Google Play’de yapacağınız harcamalar faturalı hatlarda Turkcell faturasına yansır, ön ödemeli hatlarda ise TL bakiyesinden düşer.
+Kampanya seçili müşterilerimize özeldir.
+Kampanyadan Turkcell müşterileri yararlanabilir.
+Hediye paranın geçerlilik süresi 2 haftadır. Bu süre içinde kullanılmayan hediye para geçerliliğini yitirecektir.
+Hediye para, satın alınan ürünün tutarından düşülecek ve eğer varsa kalan tutar Turkcell faturasına yansıtılacak ya da TL bakiyesinden düşecektir. Satın alınan ürün tutarı, hediye para tutarından düşükse herhangi bir tutar yansımayacaktır.
+Kazanılan hediye para Paycell uygulaması Hediye Dünyam – Kuponlarım alanından görüntülenebilir.
+Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.
+Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
+Hediye Para: Kullanıcıların Turkcell faturasına yansıtarak yaptıkları harcamalarda indirim olarak kullanabildikleri sanal para birimidir.
+Geçerlilik Tarihi
+3 Ocak 2027
+Turkcell Müşterileri
+İlginizi Çekebilecek Diğer Kampanyalar
+Sticker Kart’ını aktive edene kart ücreti iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
+Detaylı İncele
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Detaylı İncele
+
+
+--- PAYCELL KAMPANYA 18/56 ---
 BAŞLIK: Amazon Prime Üyeliğinin Yarısı Bizden!
 LINK: https://paycell.com.tr/kampanyalar/amazon-prime-uyeliginin-yarisi-bizden
 SON TARİH: 31 Aralık 2026
@@ -684,7 +723,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 18/51 ---
+--- PAYCELL KAMPANYA 19/56 ---
 BAŞLIK: Youtube Premium Aboneliğinin Yarısı Bizden!
 LINK: https://paycell.com.tr/kampanyalar/youtube-premium-aboneliginin-yarisi-bizden
 SON TARİH: 31 Aralık 2026
@@ -727,7 +766,46 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 19/51 ---
+--- PAYCELL KAMPANYA 20/56 ---
+BAŞLIK: App Store’da 250 TL Hediye Para!
+LINK: https://paycell.com.tr/kampanyalar/app-store-da-250-tl-hediye-para
+SON TARİH: 3 Ocak 2027
+App Store’da 250 TL Hediye Para!
+Kampanyaya Kimler Katılabilir?
+Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyen kullanıcılar katılabilir.
+Kampanya Geçerlilik Tarihi Nedir?
+Kampanya 01 Aralık 2026 – 03 Ocak 2027 tarihleri arasında geçerlidir.
+Kampanyaya Dahil Harcamalar Nelerdir?
+Kazanılan hediye para, App Store’da Turkcell Faturana Yansıt ile kullanılabilir.
+Kampanya Faydası Nedir?
+Kampanya katılımı sonrası App Store’da geçerli 250 TL Hediye Para kazanılacaktır.
+Kampanyadan Nasıl Kazanırım?
+Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir. Daha sonrasında App Store’da Turkcell Faturana Yansıt ile harcama yapılmalıdır. Eğer App Store hesabınızdaki ödeme yönteminiz Turkcell Faturana Yansıt değilse bu linke tıklayarak hızlıca ödeme yönteminizi değiştirebilirsiniz.
+Diğer Koşullar
+Faturana Yansıt ile App Store’da yapacağınız harcamalar faturalı hatlarda Turkcell faturasına yansır, ön ödemeli hatlarda ise TL bakiyesinden düşer.
+Kampanya seçili müşterilerimize özeldir.
+Kampanyadan Turkcell müşterileri yararlanabilir.
+Hediye paranın geçerlilik süresi 2 haftadır. Bu süre içinde kullanılmayan hediye para geçerliliğini yitirecektir.
+Hediye para, satın alınan ürünün tutarından düşülecek ve eğer varsa kalan tutar Turkcell faturasına yansıtılacak ya da TL bakiyesinden düşecektir. Satın alınan ürün tutarı, hediye para tutarından düşükse herhangi bir tutar yansımayacaktır.
+Kazanılan hediye para Paycell uygulaması Hediye Dünyam – Kuponlarım alanından görüntülenebilir.
+Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.
+Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
+Hediye Para: Kullanıcıların Turkcell faturasına yansıtarak yaptıkları harcamalarda indirim olarak kullanabildikleri sanal para birimidir.
+Geçerlilik Tarihi
+3 Ocak 2027
+Turkcell Müşterileri
+İlginizi Çekebilecek Diğer Kampanyalar
+Sticker Kart’ını aktive edene kart ücreti iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
+Detaylı İncele
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Detaylı İncele
+
+
+--- PAYCELL KAMPANYA 21/56 ---
 BAŞLIK: Instagram ve X’te anında %20 nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/instagram-ve-x-te-aninda-yuzde-20-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -768,7 +846,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 20/51 ---
+--- PAYCELL KAMPANYA 22/56 ---
 BAŞLIK: Sigortamnet’te İndirim!
 LINK: https://paycell.com.tr/kampanyalar/sigortamnet-indirim-kodlari
 SON TARİH: 31 Ocak 2027
@@ -818,7 +896,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 21/51 ---
+--- PAYCELL KAMPANYA 23/56 ---
 BAŞLIK: Yapay zeka ve tasarım uygulamalarında anında %20 nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/yapay-zeka-ve-tasarim-uygulamalarinda-aninda-yuzde20-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -860,7 +938,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 22/51 ---
+--- PAYCELL KAMPANYA 24/56 ---
 BAŞLIK: PlayStation Network’te anında %20 nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/playstation-networkte-yuzde-20-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -901,7 +979,49 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 23/51 ---
+--- PAYCELL KAMPANYA 25/56 ---
+BAŞLIK: Spotify’ın 3 ay boyunca bizden!
+LINK: https://paycell.com.tr/kampanyalar/spotifyin-3-ay-boyunca-bizden
+SON TARİH: 31 Aralık 2026
+Spotify’ın 3 ay boyunca bizden!
+Kampanyaya Kimler Katılabilir?
+Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyenler katılabilir. Ekim ayında Turkcell faturasına yansıtarak Spotify işlemi yapmamış olan kullanıcılar Paycell uygulamasında görüntüleyebilir.
+Kampanya Geçerlilik Tarihi Nedir?
+Kampanya 1 Aralık – 31 Aralık 2026 tarihleri arasında geçerlidir.
+Kampanyaya Dahil Harcamalar Nelerdir?
+Kampanyaya katıldıktan sonra kullanıcıya 115 TL Hediye Para tanımlanacaktır. Tanımı yapılan hediye para, Aralık ayında https://www.spotify.com/tr-tr/premium/ adresinden Turkcell Faturana Yansıt ile ilk Spotify Premium ödemesinde kullanılacaktır.
+Aralık ayında kampanyaya katılıp Spotify Premium ödemesini Turkcell Faturana Yansıt ile yapan kullanıcılar, 2027 Ocak ayında geçerli olacak 115 TL Hediye Para kazanacaktır.
+Ocak ayında Spotify Premium ödemesini Turkcell Faturana Yansıt ile yapan kullanıcılar, 2027 Şubat ayında geçerli olacak 115 TL Hediye Para kazanacaktır.
+Şubat ayındaki ödeme sonrası herhangi bir kazanım olmayacaktır.
+Kampanya Faydası Nedir?
+Koşulları sağlayan kullanıcılar 3 ay boyunca Spotify Premium ödemelerini hediye para kullanarak ödemiş olacaklardır.
+Kampanyadan Nasıl Kazanırım?
+Kampanyaya Paycell uygulamasından HEMEN KATIL butonuna tıklayarak katılabilirsin.
+Diğer Koşullar
+Kampanyadan Turkcell müşterileri yararlanabilir.
+Her kullanıcı 1 ay içerisinde yalnızca 1 kere ve sadece kendisi için kampanyadan yararlanabilir.
+Kampanya katılımı 30 Aralık’ta bitecektir. Kampanya süresince katılım sağlamış olanlar koşulları sağladığı durumda 2027 Ocak ve Şubat aylarında kazanmaya devam edecektir.
+Kampanyaya katıldıktan sonra hediye para gün içerisinde hatta yüklenecektir.
+Kazanılan her hediye para 35 gün geçerlidir.
+Kampanyadan yararlanabilmek için tüm ödeme işlemlerinin https://www.spotify.com/tr-tr/premium/ adresi üzerinden yapılması gerekmektedir.
+Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.
+Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
+Hediye Para: Müşterilerin belirli bir harcama yaptıklarında kazandıkları ve sonraki alışverişlerinde indirim olarak kullanabildikleri sanal para birimidir.
+Geçerlilik Tarihi
+31 Aralık 2026
+Turkcell Müşterileri
+İlginizi Çekebilecek Diğer Kampanyalar
+Sticker Kart’ını aktive edene kart ücreti iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
+Detaylı İncele
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Detaylı İncele
+
+
+--- PAYCELL KAMPANYA 26/56 ---
 BAŞLIK: MLBB’de hediye paketi fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/mlbb-de-hediye-paketi-firsati
 SON TARİH: 31 Aralık 2026
@@ -942,7 +1062,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 24/51 ---
+--- PAYCELL KAMPANYA 27/56 ---
 BAŞLIK: Paycell ile internetin bitmez!
 LINK: https://paycell.com.tr/kampanyalar/paycell-ile-internetin-bitmez
 SON TARİH: 31 Aralık 2026
@@ -979,7 +1099,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 25/51 ---
+--- PAYCELL KAMPANYA 28/56 ---
 BAŞLIK: Paycell’den her ihtiyaca 250 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/paycell-den-her-ihtiyaca-250-tl-nakit-iade
 SON TARİH: 3 Ocak 2027
@@ -1031,7 +1151,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 26/51 ---
+--- PAYCELL KAMPANYA 29/56 ---
 BAŞLIK: PUBG Mobile’da 50 TL hediye para!
 LINK: https://paycell.com.tr/kampanyalar/pubg-mobile-da-50-tl-hediye-para
 SON TARİH: 3 Ocak 2027
@@ -1070,7 +1190,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 27/51 ---
+--- PAYCELL KAMPANYA 30/56 ---
 BAŞLIK: PUBG Mobile UC alımına %20 nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/pubg-mobile-uc-alimina-yuzde-20-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -1109,7 +1229,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 28/51 ---
+--- PAYCELL KAMPANYA 31/56 ---
 BAŞLIK: Dijital Oyun Mağazalarında Anında 200 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/dijital-oyun-magazalarinda-aninda-200-tl-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -1147,7 +1267,43 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 29/51 ---
+--- PAYCELL KAMPANYA 32/56 ---
+BAŞLIK: XBOX Game Pass Aboneliğinin 225 TL’ si Paycell’den!
+LINK: https://paycell.com.tr/kampanyalar/xbox-game-pass-aboneliginizin-225-tl-si-paycellden
+SON TARİH: 3 Ocak 2027
+XBOX Game Pass Aboneliğinin 225 TL’ si Paycell’den!
+Kampanyaya Kimler Katılabilir?
+Kampanya kişiye özeldir.
+Kampanya Geçerlilik Tarihi Nedir?
+Kampanya 01 Aralık 2026 – 03 Ocak 2027 tarihleri arasında geçerlidir.
+Kampanyaya Dahil Harcamalar Nelerdir?
+https://www.xbox.com/tr-TR/xbox-game-pass’de tıklayarak istenilen abonelik paketlerini seçerek “Ödeme Yöntemleri – Cep Telefonu” ile ödeme adımından ödeme yapılabilir.
+Kampanya Faydası Nedir?
+Kampanyaya katılan müşterilerimize XBOX’ta geçerli 225 TL Hediye Para tanımlanacaktır. Turkcell Faturana Yansıt ile yapılacak ilk XBOX GamePass işlemine 225 TL indirim yansıyacaktır.
+Kampanyadan Nasıl Kazanırım?
+Kampanyaya Paycell uygulamasından HEMEN KATIL butonuna tıklayarak katılabilirsin.
+Diğer Koşullar
+225 TL Hediye Para Turkcell Faturana Yansıt ile Microsoft Store üzerinden yapılacak XBOX GamePass aboneliği sırasında indirim olarak yansıtılacaktır.
+Kazanılan ödül 35 gün geçerlidir.
+Kampanyadan Turkcell müşterileri yararlanabilir.
+Kazanılan hediye para Paycell uygulaması Hediye Dünyam – Kuponlarım alanından görüntülenebilir.
+Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.
+Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
+Geçerlilik Tarihi
+3 Ocak 2027
+Turkcell Müşterileri
+İlginizi Çekebilecek Diğer Kampanyalar
+Sticker Kart’ını aktive edene kart ücreti iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
+Detaylı İncele
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Detaylı İncele
+
+
+--- PAYCELL KAMPANYA 33/56 ---
 BAŞLIK: Davet Et, 50.000 Puan Kazan!
 LINK: https://paycell.com.tr/kampanyalar/davet-et-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -1183,7 +1339,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 30/51 ---
+--- PAYCELL KAMPANYA 34/56 ---
 BAŞLIK: Fatura Ödemeleri Ücretsiz!
 LINK: https://paycell.com.tr/kampanyalar/fatura-odemeleri-ucretsiz
 SON TARİH: 31 Aralık 2026
@@ -1215,7 +1371,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 31/51 ---
+--- PAYCELL KAMPANYA 35/56 ---
 BAŞLIK: Kıymetli Maden İşlemlerin Artık Ücretsiz!
 LINK: https://paycell.com.tr/kampanyalar/kiymetli-maden-islemlerin-artik-ucretsiz
 SON TARİH: 31 Aralık 2026
@@ -1247,7 +1403,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 32/51 ---
+--- PAYCELL KAMPANYA 36/56 ---
 BAŞLIK: Pasaj'da anında 150 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/turkcell-pasajda-aninda-150-tl-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -1286,7 +1442,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 33/51 ---
+--- PAYCELL KAMPANYA 37/56 ---
 BAŞLIK: Yola Yolcu360 Fırsatlarıyla Çık!
 LINK: https://paycell.com.tr/kampanyalar/yola-yolcu360-firsatlariyla-cik
 SON TARİH: 31 Aralık 2026
@@ -1330,7 +1486,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 34/51 ---
+--- PAYCELL KAMPANYA 38/56 ---
 BAŞLIK: Market ve Akaryakıt Harcamana Anında 125 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/market-ve-akaryakit-harcamana-aninda-125-tl-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -1373,7 +1529,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 35/51 ---
+--- PAYCELL KAMPANYA 39/56 ---
 BAŞLIK: Simit Sarayı’nda 50 TL Nakit İade Hediye!
 LINK: https://paycell.com.tr/kampanyalar/simit-sarayinda-50-tl-nakit-iade-hediye
 SON TARİH: 3 Ocak 2027
@@ -1418,7 +1574,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 36/51 ---
+--- PAYCELL KAMPANYA 40/56 ---
 BAŞLIK: CarrefourSA TR Karekod Harcamanıza Toplamda 100 TL’ye Varan %15 İade ve 100 TL Payfour Puan!
 LINK: https://paycell.com.tr/kampanyalar/carrefoursa-tr-karekod-kampanyasi
 SON TARİH: 15 Şubat 2027
@@ -1471,7 +1627,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 37/51 ---
+--- PAYCELL KAMPANYA 41/56 ---
 BAŞLIK: Paycell’liler Şimdi YouTube Premium’da!
 LINK: https://paycell.com.tr/kampanyalar/paycellliler-simdi-youtube-premiumda
 SON TARİH: 31 Aralık 2026
@@ -1519,7 +1675,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 38/51 ---
+--- PAYCELL KAMPANYA 42/56 ---
 BAŞLIK: Etstur Rezervasyonlarında 12 Ay Vade Fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/etstur-rezervasyonlarinda-12-ay-vade-firsati
 SON TARİH: 31 Aralık 2026
@@ -1561,7 +1717,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 39/51 ---
+--- PAYCELL KAMPANYA 43/56 ---
 BAŞLIK: 2 Ay Ücretsiz YouTube Üyeliği!
 LINK: https://paycell.com.tr/kampanyalar/paycell-ile-youtube-premium-uyeligi-kazan
 SON TARİH: 31 Aralık 2026
@@ -1602,7 +1758,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 40/51 ---
+--- PAYCELL KAMPANYA 44/56 ---
 BAŞLIK: Superonline Otomatik Ödeme Talimatınıza Hediye!
 LINK: https://paycell.com.tr/kampanyalar/superonline-otomatik-odeme-talimatiniza-ekstra-hiz-ve-1-000-puan-kazanin
 SON TARİH: 31 Aralık 2026
@@ -1642,7 +1798,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 41/51 ---
+--- PAYCELL KAMPANYA 45/56 ---
 BAŞLIK: Turkcell Mağazalarında Aksesuar Alımına 36 Aya Kadar Taksit Fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/paycell-alisveris-limiti-ile-turkcell-magazalarindaki-aksesuar-harcamalarinizda-50-000-tlye-kadar-taksit-firsati
 SON TARİH: 31 Aralık 2026
@@ -1686,7 +1842,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 42/51 ---
+--- PAYCELL KAMPANYA 46/56 ---
 BAŞLIK: STEAM’de 200 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/steamde-200-tlye-varan-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -1727,7 +1883,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 43/51 ---
+--- PAYCELL KAMPANYA 47/56 ---
 BAŞLIK: Pasaj’da 36 Aya Varan Taksitle Alışveriş İmkanı!
 LINK: https://paycell.com.tr/kampanyalar/paycell-alisveris-limiti-ile-pasajda-0-faizle-taksitli-alisveris-imkani
 SON TARİH: 31 Aralık 2026
@@ -1770,7 +1926,47 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 44/51 ---
+--- PAYCELL KAMPANYA 48/56 ---
+BAŞLIK: Paycell Kart'la Trendyol'da 250 TL nakit iade!
+LINK: https://paycell.com.tr/kampanyalar/paycell-kartla-trendyolda-250-tl-nakit-iade
+SON TARİH: 31 Aralık 2026
+Paycell Kart'la Trendyol'da 250 TL nakit iade!
+Kampanyaya Kimler Katılabilir?
+Kampanyaya tüm Paycell müşterileri katılabilir.
+Kampanya Geçerlilik Tarihi Nedir?
+Kampanya 01.12.2026 - 15.12.2026 tarihleri arasında geçerlidir.
+Kampanyaya Dahil Harcamalar Nelerdir?
+Kampanya sanal ya da fiziksel Paycell Kart’lar ile Trendyol’da tek seferde yapılacak 1.250 TL ve üzeri harcamalarda geçerlidir. Paycell Kart ile Trendyol, Trendyol Yemek ve Trendyolmilla’da yapılacak harcamalarda geçerlidir.
+Kampanya Faydası Nedir?
+Paycell Kart’la yapılacak 1.250 TL ve üzeri harcamalarda 250 TL nakit iade kazanılacaktır.
+Kampanyadan Nasıl Kazanırım?
+Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.
+Diğer Koşullar
+Kampanya kişiye özeldir.
+Harcama hedeflerinin gerçekleştirilmesi durumunda hediyeler, Paycell Kart’a işlem sonrası yüklenecektir.
+Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.
+Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.
+Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
+Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.
+Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.
+Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT / Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.
+Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.
+Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
+Geçerlilik Tarihi
+15 Aralık 2026
+Paycell Müşterileri
+İlginizi Çekebilecek Diğer Kampanyalar
+Sticker Kart’ını aktive edene kart ücreti iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
+Detaylı İncele
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Detaylı İncele
+
+
+--- PAYCELL KAMPANYA 49/56 ---
 BAŞLIK: Epic Games Store’da 200 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler
 SON TARİH: 31 Aralık 2026
@@ -1811,7 +2007,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 45/51 ---
+--- PAYCELL KAMPANYA 50/56 ---
 BAŞLIK: TR Karekod Harcamanıza 100 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/tr-karekod-harcamaniza-100-tl-nakit-iade
 SON TARİH: 31 Aralık 2026
@@ -1853,7 +2049,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 46/51 ---
+--- PAYCELL KAMPANYA 51/56 ---
 BAŞLIK: Trendyol’da %3.99 ‘dan başlayan avantajlı oranlar Paycell Alışveriş Limiti fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/paycell-alisveris-limiti-ile-trendyolda-36-aya-varan-taksitle-alisveris-imkani
 SON TARİH: 31 Aralık 2026
@@ -1901,7 +2097,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 47/51 ---
+--- PAYCELL KAMPANYA 52/56 ---
 BAŞLIK: Netflix Aboneliğinin Yarısı Bizden!
 LINK: https://paycell.com.tr/kampanyalar/netflix-aboneliginin-yarisi-bizden
 SON TARİH: 31 Aralık 2026
@@ -1944,7 +2140,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 48/51 ---
+--- PAYCELL KAMPANYA 53/56 ---
 BAŞLIK: PUBG Kart ile Anında 50 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/pubg-kart-ile-aninda-50-tl-hediye
 SON TARİH: 31 Aralık 2026
@@ -1991,7 +2187,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 49/51 ---
+--- PAYCELL KAMPANYA 54/56 ---
 BAŞLIK: Turkcell Otomatik Ödeme Talimatınıza Hediye!
 LINK: https://paycell.com.tr/kampanyalar/turkcell-faturaniza-otomatik-odeme-talimatiniza-hediye
 SON TARİH: 31 Aralık 2026
@@ -2040,51 +2236,7 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 50/51 ---
-BAŞLIK: App Store Harcamanıza 75 TL Hediye Para!
-LINK: https://paycell.com.tr/kampanyalar/app-store-harcamaniza-75-tl-hediye-para
-SON TARİH: 3 Ocak 2027
-App Store Harcamanıza 75 TL Hediye Para!
-Kampanyaya Kimler Katılabilir?
-Kampanyaya tüm Turkcell müşterileri katılabilir.
-Kampanya Geçerlilik Tarihi Nedir?
-Kampanya 01 Aralık 2026 - 03 Ocak 2027 tarihleri arasında geçerlidir.
-Kampanyaya Dahil Harcamalar Nelerdir?
-Faturana Yansıt ile hediye para hariç App Store, Apple TV veya iTunes’da tek seferde 75 TL ve üzeri harcama yapıldığında kazanılacaktır.
-Kampanya Faydası Nedir?
-Paycell’den Turkcell Faturana Yansıt ile tek seferde 75 TL üzeri App Store harcamanıza tek seferde 75 TL hediye para!
-Kampanyadan Nasıl Kazanırım?
-Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.
-Diğer Koşullar
-Faturana Yansıt anlaşmalı Paycell noktalarında sadece cep telefonu numaranızı kullanarak, kolay ve güvenli ödeme yapmanızı sağlar.
-Yaptığınız harcamalarınızı Turkcell faturanıza yansıtarak veya TL bakiyenizden düşerek ödemenizi yaparsınız.
-Faturana Yansıt ile App Store, Apple TV veya iTunes’da yapacağınız harcamalar faturalı hatlarda Turkcell faturasına yansır, ön ödemeli hatlarda ise TL bakiyesinden düşer.
-Kampanyadan Turkcell müşterileri yararlanabilir.
-Kampanyaya katılmak için harcama yapmadan önce Paycell uygulaması – Fırsatlar alanındaki kampanyaya HEMEN KATIL butonuna tıklanarak katılınması gerekmektedir.
-75 TL hediye, 3 Ocak 2027 tarihine kadar Faturana Yansıt ile hediye para hariç App Store, Apple TV veya iTunes’da tek seferde 75 TL ve üzeri harcama yapıldığında kazanılacaktır.
-Harcama sonrası kazanılan hediye gün içerisinde harcama yapılan hatta yüklenecektir.
-Hediye paranın geçerlilik süresi 1 haftadır. Bu süre içinde kullanılmayan hediye para geçerliliğini yitirecektir.
-Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.
-Ayarlar ya da App Store aracılığıyla Apple Hesabım sayfasına girip “Ödemeleri Yönet” alanından “Faturana Yansıt”ı seçerek kolayca Faturana Yansıt tanımı yapabilirsiniz.
-Hediye para App Store, Apple TV veya iTunes’da yapılacak harcamalarda geçerlidir.
-Hattınızı Paycell Uygulaması’nı kullanarak, AC yazıp 5522’ye SMS göndererek ya da Çağrı merkezimizi 0850 622 60 60 numaralı telefondan arayarak Faturana Yansıt olarak açtırabilirsiniz.
-Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
-Hediye Para: Müşterilerin belirli bir harcama yaptıklarında kazandıkları ve sonraki alışverişlerinde indirim olarak kullanabildikleri sanal para birimidir.
-Geçerlilik Tarihi
-3 Ocak 2027
-Turkcell Müşterileri
-İlginizi Çekebilecek Diğer Kampanyalar
-Sticker Kart’ını aktive edene kart ücreti iade!
-Son Katılım Tarihi: 31 Aralık 2026
-Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
-Detaylı İncele
-Fatura Talimatlarına 300 TL’ye varan nakit iade!
-Son Katılım Tarihi: 31 Aralık 2026
-Fatura Talimatlarına 300 TL’ye varan nakit iade!
-Detaylı İncele
-
-
---- PAYCELL KAMPANYA 51/51 ---
+--- PAYCELL KAMPANYA 55/56 ---
 BAŞLIK: Google Play’de 75 TL hediye para!
 LINK: https://paycell.com.tr/kampanyalar/google-playde-75-tl-hediye-para
 SON TARİH: 3 Ocak 2027
@@ -2128,8 +2280,52 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
 
 
+--- PAYCELL KAMPANYA 56/56 ---
+BAŞLIK: App Store Harcamanıza 75 TL Hediye Para!
+LINK: https://paycell.com.tr/kampanyalar/app-store-harcamaniza-75-tl-hediye-para
+SON TARİH: 3 Ocak 2027
+App Store Harcamanıza 75 TL Hediye Para!
+Kampanyaya Kimler Katılabilir?
+Kampanyaya tüm Turkcell müşterileri katılabilir.
+Kampanya Geçerlilik Tarihi Nedir?
+Kampanya 01 Aralık 2026 - 03 Ocak 2027 tarihleri arasında geçerlidir.
+Kampanyaya Dahil Harcamalar Nelerdir?
+Faturana Yansıt ile hediye para hariç App Store, Apple TV veya iTunes’da tek seferde 75 TL ve üzeri harcama yapıldığında kazanılacaktır.
+Kampanya Faydası Nedir?
+Paycell’den Turkcell Faturana Yansıt ile tek seferde 75 TL üzeri App Store harcamanıza tek seferde 75 TL hediye para!
+Kampanyadan Nasıl Kazanırım?
+Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.
+Diğer Koşullar
+Faturana Yansıt anlaşmalı Paycell noktalarında sadece cep telefonu numaranızı kullanarak, kolay ve güvenli ödeme yapmanızı sağlar.
+Yaptığınız harcamalarınızı Turkcell faturanıza yansıtarak veya TL bakiyenizden düşerek ödemenizi yaparsınız.
+Faturana Yansıt ile App Store, Apple TV veya iTunes’da yapacağınız harcamalar faturalı hatlarda Turkcell faturasına yansır, ön ödemeli hatlarda ise TL bakiyesinden düşer.
+Kampanyadan Turkcell müşterileri yararlanabilir.
+Kampanyaya katılmak için harcama yapmadan önce Paycell uygulaması – Fırsatlar alanındaki kampanyaya HEMEN KATIL butonuna tıklanarak katılınması gerekmektedir.
+75 TL hediye, 3 Ocak 2027 tarihine kadar Faturana Yansıt ile hediye para hariç App Store, Apple TV veya iTunes’da tek seferde 75 TL ve üzeri harcama yapıldığında kazanılacaktır.
+Harcama sonrası kazanılan hediye gün içerisinde harcama yapılan hatta yüklenecektir.
+Hediye paranın geçerlilik süresi 1 haftadır. Bu süre içinde kullanılmayan hediye para geçerliliğini yitirecektir.
+Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.
+Ayarlar ya da App Store aracılığıyla Apple Hesabım sayfasına girip “Ödemeleri Yönet” alanından “Faturana Yansıt”ı seçerek kolayca Faturana Yansıt tanımı yapabilirsiniz.
+Hediye para App Store, Apple TV veya iTunes’da yapılacak harcamalarda geçerlidir.
+Hattınızı Paycell Uygulaması’nı kullanarak, AC yazıp 5522’ye SMS göndererek ya da Çağrı merkezimizi 0850 622 60 60 numaralı telefondan arayarak Faturana Yansıt olarak açtırabilirsiniz.
+Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
+Hediye Para: Müşterilerin belirli bir harcama yaptıklarında kazandıkları ve sonraki alışverişlerinde indirim olarak kullanabildikleri sanal para birimidir.
+Geçerlilik Tarihi
+3 Ocak 2027
+Turkcell Müşterileri
+İlginizi Çekebilecek Diğer Kampanyalar
+Sticker Kart’ını aktive edene kart ücreti iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
+Detaylı İncele
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Detaylı İncele
+
+
 === PAYCELL ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ LİNK: 51
-GÜNCEL VEYA TARİHİ BELİRSİZ: 51
+TOPLAM BENZERSİZ LİNK: 56
+GÜNCEL VEYA TARİHİ BELİRSİZ: 56
 SÜRESİ DOLMUŞ: 0
 HATALI: 0

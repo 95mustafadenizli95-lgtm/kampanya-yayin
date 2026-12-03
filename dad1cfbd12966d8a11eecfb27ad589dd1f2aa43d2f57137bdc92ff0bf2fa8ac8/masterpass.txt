@@ -1,9 +1,9 @@
-=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (02/12/2026 04:26) ===
-TOPLANAN BENZERSİZ KAMPANYA: 43
-KONTROL TARİHİ: 2 Aralık 2026
+=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (03/12/2026 04:25) ===
+TOPLANAN BENZERSİZ KAMPANYA: 44
+KONTROL TARİHİ: 3 Aralık 2026
 
 
---- MASTERPASS KAMPANYA 1/43 ---
+--- MASTERPASS KAMPANYA 1/44 ---
 BAŞLIK: sürpriz indirim kuponu
 LINK: https://www.masterpassturkiye.com/kampanya/trendyolda-surpriz-indirim-kuponu-c118
 KAYNAK: DETAY SAYFASI
@@ -57,7 +57,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 2/43 ---
+--- MASTERPASS KAMPANYA 2/44 ---
 BAŞLIK: 150 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yemeksepetinde-150-tl-indirim-c101
 KAYNAK: DETAY SAYFASI
@@ -99,7 +99,7 @@ Hemen katıl
 DESTEK
 
 
---- MASTERPASS KAMPANYA 3/43 ---
+--- MASTERPASS KAMPANYA 3/44 ---
 BAŞLIK: 150 TL CarrefourSA Puan hediye
 LINK: https://www.masterpassturkiye.com/kampanya/carrefoursada-150-tl-carrefoursa-puan-hediye-c119
 KAYNAK: DETAY SAYFASI
@@ -144,7 +144,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 4/43 ---
+--- MASTERPASS KAMPANYA 4/44 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/fashfed-1000-tl-indirim-c93
 KAYNAK: DETAY SAYFASI
@@ -191,7 +191,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 5/43 ---
+--- MASTERPASS KAMPANYA 5/44 ---
 BAŞLIK: %15 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-restoran-harcamalarinda-yuzde-15-indirim-c97
 KAYNAK: DETAY SAYFASI
@@ -241,7 +241,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 6/43 ---
+--- MASTERPASS KAMPANYA 6/44 ---
 BAŞLIK: %15 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-duty-free-harcamalarinda-yuzde-15-indirim-c96
 KAYNAK: DETAY SAYFASI
@@ -291,7 +291,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 7/43 ---
+--- MASTERPASS KAMPANYA 7/44 ---
 BAŞLIK: Kurallar ve koşullar
 LINK: https://www.masterpassturkiye.com/kampanya/galataportta-otopark-1-tl-c2
 KAYNAK: DETAY SAYFASI
@@ -328,7 +328,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 8/43 ---
+--- MASTERPASS KAMPANYA 8/44 ---
 BAŞLIK: 1 içecek hediye
 LINK: https://www.masterpassturkiye.com/kampanya/starbucks-1icecek-c116
 KAYNAK: DETAY SAYFASI
@@ -363,7 +363,52 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 9/43 ---
+--- MASTERPASS KAMPANYA 9/44 ---
+BAŞLIK: 1000 TL indirim
+LINK: https://www.masterpassturkiye.com/kampanya/gulshada-1000-tl-indirim-c120
+KAYNAK: DETAY SAYFASI
+SON TARİH: 31 Aralık 2026
+1000 TL indirim
+Bitiş Tarihi: 31.12.2026
+gülsha’da 5000 TL ve üzeri alışverişlerde 1000 TL indirim!
+Kupon al
+Kuponunu kullan
+Kurallar ve koşullar
+01.12.2026 – 31.12.2026 tarihleri arasında Silver logolu Mastercard sahipleri, kampanya kapsamında gülsha’dan tek seferde yapacakları 5.000 TL ve üzeri alışverişlerde 1.000 TL indirimden yararlanabilir.
+Kampanyadan yararlanmak için Masterpass uygulaması üzerinden ilgili kampanya sayfasından kupon alınması ve https://www.gulsha.com adresinde ödeme adımında ilgili alana girilmesi gerekmektedir.
+Masterpass üyesi olmayanlar, Masterpass uygulaması veya web sitesi üzerinden üye olduktan ve Silver logolu Mastercard kartını Masterpass’e kaydettikten sonra ilgili kampanya sayfasından kupon kodu alabilir.
+Kampanya yalnızca bireysel Silver logolu Mastercard kartlarda geçerlidir.
+Kupon kodları 31.12.2026 tarihine kadar kullanılabilir. Bu tarihten sonra geçersiz olacaktır.
+Kampanya yalnızca https://www.gulsha.com üzerinden yapılacak alışverişlerde geçerlidir.
+Kampanyadan yararlanılabilmesi için kupon kodunun https://www.gulsha.com adresinde ürünler sepete eklendikten sonra “Kampanya Kodu” alanına girilmesi ve ödemenin bireysel Silver logolu Mastercard ile yapılması gerekmektedir.
+Her Masterpass kullanıcısı kampanyadan yalnızca 1 kez yararlanabilir.
+Kampanya https://www.gulsha.com üzerinde yer alacak farklı kampanyalar ile birleştirilemez.
+Kupon kodları yalnızca bireysel kullanım içindir ve yalnızca bir kez kullanılabilir.
+Kupon kodları 1.000 adet ile sınırlıdır. Kota dolduğunda kampanya belirtilen bitiş tarihinden önce otomatik olarak sona erebilir.
+Mastercard ve Gülsha, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+Kampanya ile ilgili soru ve geri bildirimler için mastercard@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
+Geçerli kartlar
+Mastercard
+Silver logolu Mastercard'ını ekle, ayrıcalıklardan yararlan
+Detaylı bilgi
+Benzer kampanyalar
+13.12.2026
+Trendyol’da geçerli sürpriz indirim kuponu
+Kupon al
+20.12.2026
+CarrefourSA'da 150 TL CarrefourSA Puan hediye
+Kupon al
+31.12.2026
+FashFed'de 1000 TL indirim
+Kupon al
+31.12.2026
+Google Play harcamalarında %50 indirim
+Keşfet
+İhtiyaç duyduğunda yanındayız
+DESTEK
+
+
+--- MASTERPASS KAMPANYA 10/44 ---
 BAŞLIK: %50 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/google-play-harcamalarinda-yuzde-50-indirim-c1
 KAYNAK: DETAY SAYFASI
@@ -409,7 +454,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 10/43 ---
+--- MASTERPASS KAMPANYA 11/44 ---
 BAŞLIK: %10 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-otel-harcamalarinda-yuzde-10-indirim-c37
 KAYNAK: DETAY SAYFASI
@@ -457,7 +502,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 11/43 ---
+--- MASTERPASS KAMPANYA 12/44 ---
 BAŞLIK: ücretsiz hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-hizli-gecis-c33
 KAYNAK: DETAY SAYFASI
@@ -507,7 +552,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 12/43 ---
+--- MASTERPASS KAMPANYA 13/44 ---
 BAŞLIK: ücretsiz buggy hizmeti
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-buggy-hizmeti-c32
 KAYNAK: DETAY SAYFASI
@@ -557,7 +602,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 13/43 ---
+--- MASTERPASS KAMPANYA 14/44 ---
 BAŞLIK: ücretsiz otopark ve vale hizmeti
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-otopark-ve-vale-hizmeti-c31
 KAYNAK: DETAY SAYFASI
@@ -608,7 +653,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 14/43 ---
+--- MASTERPASS KAMPANYA 15/44 ---
 BAŞLIK: hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/sabiha-gokcen-dis-hatlarda-mastercarda-ozel-hizli-gecis-c16
 KAYNAK: DETAY SAYFASI
@@ -657,7 +702,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 15/43 ---
+--- MASTERPASS KAMPANYA 16/44 ---
 BAŞLIK: ücretsiz hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/sabiha-gokcen-ic-hatlarda-mastercarda-ozel-hizli-gecis-c17
 KAYNAK: DETAY SAYFASI
@@ -706,7 +751,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 16/43 ---
+--- MASTERPASS KAMPANYA 17/44 ---
 BAŞLIK: havalimanı transferi 1500 TL
 LINK: https://www.masterpassturkiye.com/kampanya/progo-ile-havalimani-transferi-1500-tl-c10
 KAYNAK: DETAY SAYFASI
@@ -752,7 +797,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 17/43 ---
+--- MASTERPASS KAMPANYA 18/44 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/enuygunda-ucak-biletlerinde-1000-tlye-varan-indirim-c19
 KAYNAK: DETAY SAYFASI
@@ -795,7 +840,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 18/43 ---
+--- MASTERPASS KAMPANYA 19/44 ---
 BAŞLIK: 200 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/marti-super-uye-paketi-alimlarinda-200-tl-indirim-c5
 KAYNAK: DETAY SAYFASI
@@ -834,7 +879,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 19/43 ---
+--- MASTERPASS KAMPANYA 20/44 ---
 BAŞLIK: %50 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/galataport-istanbul-deniz-dolmuslarinda-yuzde-50-indirim-c15
 KAYNAK: DETAY SAYFASI
@@ -873,7 +918,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 20/43 ---
+--- MASTERPASS KAMPANYA 21/44 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/atelier-rebulde-1000-tl-indirim-c35
 KAYNAK: DETAY SAYFASI
@@ -916,7 +961,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 21/43 ---
+--- MASTERPASS KAMPANYA 22/44 ---
 BAŞLIK: 1 Bilet Alana 2. Bilet hediye
 LINK: https://www.masterpassturkiye.com/kampanya/zorlu-psmde-mastercard-sahiplerine-bir-bilet-alana-ikinci-bilet-hediye-c20
 KAYNAK: DETAY SAYFASI
@@ -949,7 +994,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 22/43 ---
+--- MASTERPASS KAMPANYA 23/44 ---
 BAŞLIK: ücretsiz dijital kimlik koruma
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-sahiplerine-ozel-ucretsiz-dijital-kimlik-koruma-c18
 KAYNAK: DETAY SAYFASI
@@ -990,7 +1035,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 23/43 ---
+--- MASTERPASS KAMPANYA 24/44 ---
 BAŞLIK: %7'ye varan cüzdan kredisi
 LINK: https://www.masterpassturkiye.com/kampanya/bookingcom-rezervasyonlarinda-yuzde-yediye-varan-cuzdan-kredisi-c80
 KAYNAK: DETAY SAYFASI
@@ -1045,7 +1090,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 24/43 ---
+--- MASTERPASS KAMPANYA 25/44 ---
 BAŞLIK: Kurallar ve koşullar
 LINK: https://www.masterpassturkiye.com/kampanya/the-mastercard-collection-ile-tanisin-c79
 KAYNAK: DETAY SAYFASI
@@ -1063,7 +1108,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1074,7 +1118,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 25/43 ---
+--- MASTERPASS KAMPANYA 26/44 ---
 BAŞLIK: COMMUNITÉ MEMBERS No. 2 üyelik ayrıcalığı
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ile-communitede-loyalty-statu-yukseltme-c110
 KAYNAK: DETAY SAYFASI
@@ -1106,7 +1150,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 26/43 ---
+--- MASTERPASS KAMPANYA 27/44 ---
 BAŞLIK: ücretsiz hızlı geçiş ayrıcalığı
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-secili-havalimanlarinda-hizli-gecis-ucretsiz-c23
 KAYNAK: DETAY SAYFASI
@@ -1135,7 +1179,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1146,7 +1189,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 27/43 ---
+--- MASTERPASS KAMPANYA 28/44 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-secili-havalimanlarinda-lounge-girisi-ucretsiz-c24
 KAYNAK: DETAY SAYFASI
@@ -1177,7 +1220,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1188,7 +1230,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 28/43 ---
+--- MASTERPASS KAMPANYA 29/44 ---
 BAŞLIK: sınırsız hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-istanbul-havalimaninda-mastercarda-ozel-hizli-gecis-alanlarinda-sinirsiz-hizli-gecis-hakki-ucretsiz-c26
 KAYNAK: DETAY SAYFASI
@@ -1210,7 +1252,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1221,7 +1262,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 29/43 ---
+--- MASTERPASS KAMPANYA 30/44 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-iksv-kirmizi-lale-kart-ucretsiz-c27
 KAYNAK: DETAY SAYFASI
@@ -1245,7 +1286,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1256,7 +1296,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 30/43 ---
+--- MASTERPASS KAMPANYA 31/44 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-istanbul-havalimaninda-vale-hizmeti-ucretsiz-c21
 KAYNAK: DETAY SAYFASI
@@ -1281,7 +1321,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1292,7 +1331,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 31/43 ---
+--- MASTERPASS KAMPANYA 32/44 ---
 BAŞLIK: %20 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-uber-ile-yurtdisi-seyahatlerde-yuzde-20-indirim-c41
 KAYNAK: DETAY SAYFASI
@@ -1316,7 +1355,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1327,7 +1365,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 32/43 ---
+--- MASTERPASS KAMPANYA 33/44 ---
 BAŞLIK: ön satış ve ayrıcalıklı koltuklar
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-uluslararasi-bilet-platformlarinda-cesitli-ayricaliklar-c42
 KAYNAK: DETAY SAYFASI
@@ -1353,7 +1391,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1364,7 +1401,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 33/43 ---
+--- MASTERPASS KAMPANYA 34/44 ---
 BAŞLIK: öncelikli rezervasyon
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-rezervasyon-uygulamalarinda-cesitli-ayricaliklar-c43
 KAYNAK: DETAY SAYFASI
@@ -1390,7 +1427,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1401,7 +1437,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 34/43 ---
+--- MASTERPASS KAMPANYA 35/44 ---
 BAŞLIK: %20 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/the-bulumsta-yuzde-20-indirim-c76
 KAYNAK: DETAY SAYFASI
@@ -1443,7 +1479,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 35/43 ---
+--- MASTERPASS KAMPANYA 36/44 ---
 BAŞLIK: 30 EUR nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/galeries-lafayette-haussmann-harcamalarinda-30-eur-nakit-iade-c102
 KAYNAK: DETAY SAYFASI
@@ -1488,7 +1524,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 36/43 ---
+--- MASTERPASS KAMPANYA 37/44 ---
 BAŞLIK: 30 USD nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/abdde-bulunan-secili-sunglass-hut-magazalarinda-30-usd-nakit-iade-c103
 KAYNAK: DETAY SAYFASI
@@ -1531,7 +1567,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 37/43 ---
+--- MASTERPASS KAMPANYA 38/44 ---
 BAŞLIK: %4 nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/birlesik-kralliktaki-annouskha-magazalarinda-percent-4-nakit-iade-c104
 KAYNAK: DETAY SAYFASI
@@ -1573,7 +1609,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 38/43 ---
+--- MASTERPASS KAMPANYA 39/44 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/wl-telefon-sigortasi-ucretsiz-c105
 KAYNAK: DETAY SAYFASI
@@ -1605,7 +1641,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1616,7 +1651,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 39/43 ---
+--- MASTERPASS KAMPANYA 40/44 ---
 BAŞLIK: İstanbul Havalimanı buggy ayrıcalığı ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-iga-buggy-c107
 KAYNAK: DETAY SAYFASI
@@ -1641,7 +1676,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1652,7 +1686,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 40/43 ---
+--- MASTERPASS KAMPANYA 41/44 ---
 BAŞLIK: ücretsiz İstanbul Modern Aile Üyeliği
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ucretsiz-istanbul-modern-aile-uyeligi-c111
 KAYNAK: DETAY SAYFASI
@@ -1676,7 +1710,6 @@ Mastercard
 Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
 Detaylı bilgi
 Benzer kampanyalar
-Yeni
 31.12.2027
 World Legend ile Communite'de Loyalty Statü Yükseltme Ayrıcalığı
 Keşfet
@@ -1684,7 +1717,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 41/43 ---
+--- MASTERPASS KAMPANYA 42/44 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/muzeverse-1000-tl-indirim-c112
 KAYNAK: DETAY SAYFASI
@@ -1714,7 +1747,7 @@ Detaylı bilgi
 DESTEK
 
 
---- MASTERPASS KAMPANYA 42/43 ---
+--- MASTERPASS KAMPANYA 43/44 ---
 BAŞLIK: 600 TL'ye varan indirim
 LINK: https://www.masterpassturkiye.com/kampanya/pamukkale-otobus-biletlerinde-600-tlye-varan-indirim-c117
 KAYNAK: DETAY SAYFASI
@@ -1766,7 +1799,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 43/43 ---
+--- MASTERPASS KAMPANYA 44/44 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/boynerde-5000-tl-uzeri-alisverislerde-1000-tl-indirim-c7
 KAYNAK: DETAY SAYFASI
@@ -1817,7 +1850,7 @@ DESTEK
 
 
 === MASTERPASS ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ KAMPANYA: 43
-GÜNCEL VEYA TARİHİ BELİRSİZ: 43
+TOPLAM BENZERSİZ KAMPANYA: 44
+GÜNCEL VEYA TARİHİ BELİRSİZ: 44
 SÜRESİ DOLMUŞ: 0
 HATALI: 0
