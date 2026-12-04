@@ -1,4 +1,4 @@
-=== ON GÜNCEL KAMPANYA HAVUZU (03/12/2026 05:00) ===
+=== ON GÜNCEL KAMPANYA HAVUZU (04/12/2026 05:01) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 59
 BAŞARIYLA OKUNAN KAMPANYA: 59
 HATALI KAMPANYA LİNKİ: 0
@@ -20,7 +20,7 @@ Biletinial Kampanyası
 Pluxee Kampanyası
 Apsiyon Kampanyası
 ON Prestige Hediye Kahve Ayrıcalığı
-Hediye Kahve Ayrıcalığı
+ON Prime Hediye Kahve Ayrıcalığı
 Europcar Kampanyası
 Bambu Çiçek Kampanyası
 Nota Çiçek Kampanyası
@@ -121,7 +121,7 @@ Biletinial Kampanyası
 Pluxee Kampanyası
 Apsiyon Kampanyası
 ON Prestige Hediye Kahve Ayrıcalığı
-Hediye Kahve Ayrıcalığı
+ON Prime Hediye Kahve Ayrıcalığı
 Europcar Kampanyası
 Bambu Çiçek Kampanyası
 Nota Çiçek Kampanyası
@@ -275,7 +275,7 @@ ON Dijital ve Biletinial kampanya süresi içerisinde kampanyayı dilediği zama
 
 
 --- ON KAMPANYA 8/59 ---
-BAŞLIK: Hediye Kahve Ayrıcalığı
+BAŞLIK: ON Prime Hediye Kahve Ayrıcalığı
 LINK: https://on.com.tr/kampanyalar/hediye-kahve-ayricaligi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
@@ -290,6 +290,7 @@ Kampanya kodu tek kullanımlıktır.
 Hediye kahve boyutları için müşterinin Starbucks® üyelik durumu koşulları geçerlidir. Green Segment Üyelerde Tall ve Short boy tüm içecek, Gold Segment üyelerde diledikleri boy tüm içecek koşulu geçerlidir.
 Hediye kupon kodu müşteri ON Dijital Avantajlar Dünyası’nda ilgili kampanya içerisinden alınabilir.
 Kazanılan yıldızlar 1 ay süreyle geçerlidir.
+ON Dijital'den alınan hediye kupon kodu, Starbucks® Mobil uygulaması ayarlar menüsü altında bulunan “Stars Code” alanına girilmelidir. Akabinde 1 kupon koduna karşılık gelen 15 yıldız müşterinin Starbucks® hesabına yüklenecektir.
 Kampanya, Starbucks® mağazalarından verilecek siparişlerde geçerlidir.
 Kampanya kapsamında kazanılan haklar bölünemez, başkasına satılamaz, nakde çevrilemez, iade edilemez ve devredilemez.
 Kampanya; başka bir promosyon, kampanya veya indirim koduyla birleştirilemez.
@@ -326,6 +327,7 @@ Kampanya kodu tek kullanımlıktır.
 Hediye kahve boyutları için müşterinin Starbucks® üyelik durumu koşulları geçerlidir. Green Segment Üyelerde Tall ve Short boy tüm içecek, Gold Segment üyelerde diledikleri boy tüm içecek koşulu geçerlidir.
 Hediye kupon kodu müşteri ON Dijital Avantajlar Dünyası’nda ilgili kampanya içerisinden alınabilir.
 Kazanılan yıldızlar 1 ay süreyle geçerlidir.
+ON Dijital'den alınan hediye kupon kodu, Starbucks® Mobil uygulaması ayarlar menüsü altında bulunan “Stars Code” alanına girilmelidir. Akabinde 1 kupon koduna karşılık gelen 15 yıldız müşterinin Starbucks® hesabına yüklenecektir.
 Kampanya, Starbucks® mağazalarından verilecek siparişlerde geçerlidir.
 Kampanya kapsamında kazanılan haklar bölünemez, başkasına satılamaz, nakde çevrilemez, iade edilemez ve devredilemez.
 Kampanya; başka bir promosyon, kampanya veya indirim koduyla birleştirilemez.
@@ -738,6 +740,7 @@ Kampanya 03.02.2026 00:01-31.12.2026 23:59 tarihleri arasında yapılan harcamal
 Yapılan dijital platform ödemelerinde ödeme tutarının %50’sine kadar aylık toplam 250 TL’ye kadar iade edilecektir.
 Bir takvim ayı içinde en fazla 250 TL iade kazanılabilecektir.
 Kampanya başlangıç ve bitiş tarihleri arasında en fazla 2.000 TL iade kazanılabilecektir.
+Kampanyadan faydalanabilmek için ON Dijital'den 'Hemen Katıl' butonu üzerinden katılım sağlanması gerekmektedir.
 Kampanyadan sadece ON Dijital müşterileri faydalanabilir.
 Kampanya kapsamında sadece Amazon Prime, Netflix, HBO Max, Youtube Premium, Spotify, Exxen, Gain, Disney Plus, TV Plus, S Sport+, TOD TV, Tabii, Mubi ödemeleri dahildir.
 Kampanya kapsamında firmaların kendi cüzdan uygulamalarına para yüklenerek yapılan alışveriş işlemler ve cüzdan ödemeleri veya bakiye yüklemeleri kampanya kapsamı dışındadır.
