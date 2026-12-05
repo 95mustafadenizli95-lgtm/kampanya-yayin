@@ -1,0 +1,2856 @@
+=== CHIPPIN GÜNCEL KAMPANYA HAVUZU ===
+KONTROL TARİHİ: 2026-12-05T05:18:39.542460+03:00
+TOPLANAN BENZERSİZ KAMPANYA: 76
+BAŞARIYLA OKUNAN: 76
+OKUNAMAYAN: 0
+KAYNAK: https://www.chippin.com/kampanyalar
+
+NOTLAR:
+- Kampanya koşulları kaynak JSON'dan alınmıştır.
+- Kart uygunluğu kampanya metninden doğrulanmalıdır.
+- World kart kampanyaları tüm kartlara uygulanamaz.
+- İlk sipariş ve yeni müşteri şartları ayrıca değerlendirilmelidir.
+- Kampanya birleşmeleri otomatik varsayılmamalıdır.
+- Listelenen her kampanya aktif kabul edilmemelidir.
+- SON TARİH alanı ve koşullar birlikte kontrol edilmelidir.
+
+--- CHIPPIN KAMPANYA 1/76 ---
+BAŞLIK: TROY Kartınla Öde, 1.500 TL'ye Varan ChipPuan Kazan
+MARKA: Chippin
+SEKTÖR: Chippin
+KAMPANYA ID: ZF9VV3VXYCKYULY0DD98UX4NJILJ7DWG
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 1 Aralık 2026 saat 00.01 - 31 Aralık 2026 saat 23.59 arasında geçerlidir.
+
+Kampanyadan yararlanmak için Chippin uygulamasına TROY logolu kart eklenmesi gerekmektedir.
+
+Chippin üye iş yerlerinde Chippin uygulamasına ekli TROY logolu kart ile tek seferde yapılacak ödemelerde 1.000 TL ve 5.000 TL arasına 250 ChipPuan, 5.000 TL ve 15.000 TL arasına 750 ChipPuan, 15.000 TL ve 30.000 TL arasına 1.500 ChipPuan kazanımı sağlanacaktır.
+
+Kampanya bireysel ve ticari tüm TROY logolu banka kartı, kredi kartı ve ön ödemeli kartlar için geçerlidir. Kampanyaya sanal kartlar da dâhildir.
+
+Her kullanıcı, kampanya süresince tekliflerin her birinden sadece bir (1) kez olmak üzere, kampanyadan toplamda üç (3) kez yararlanabilir.Kampanyaya katılan herkes kampanya koşullarını kabul etmiş sayılır.
+
+ChipPuan harcayarak yapılan ödemeler üzerinden tekrar ChipPuan kazanılamaz.
+
+Kampanyaya Opet,Aygaz ve Otogaz'dan yapılan harcamalar dahil değildir.
+
+Kampanya kapsamında kazanılan ChipPuanların harcamaya açılma süresi, puan kazanılan markanın belirlediği süreye bağlı olarak değişkenlik gösterebilir.
+
+Kazanılan ChipPuanların kullanım süresi, harcamaya açıldığı tarihten itibaren 1 (bir) aydır. Bu süre içerisinde kullanılmayan ChipPuanlar, sürenin sonunda silinecektir.
+
+Kampanya kapsamında kazanılan ChipPuanların kullanılabilmesi için, ChipPuan ile yapılan ödemelerde kalan tutarın kredi kartıyla tamamlanması durumunda, ödemenin TROY logolu kredi kartı ile gerçekleştirilmesi gerekmektedir.
+
+Alışverişin iptal veya iade edilmesi durumunda yüklenen puanlar geri alınacaktır.
+
+Kampanya ile ilgili bilgilendirme, www.chippin.com web sitesi veya Chippin mobil uygulaması üzerinden yapılacaktır.
+
+Katılım koşullarını www.chippin.com web sitesi ve/veya Chippin mobil uygulamasından takip etmek kullanıcının sorumluluğundadır.
+
+Türkiye'nin Ödeme Yöntemi TROY hakkında daha fazla bilgi almak için www.troyodeme.com'u ziyaret edebilirsiniz.
+
+Bankalararası Kart Merkezi A.Ş. (BKM) ve Chippin her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
+
+Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan dışı/suistimal niteliğinde gerçekleştirilen işlemler kampanya kapsamında dikkate alınmaz; bu tür işlemler tespit edildiğinde kazanım hakkı doğmaz, ilgili işlemler kampanya değerlendirmesine dahil edilmez ve Kullanıcı Sözleşmesinde yer alan ilgili hükümler uygulanacaktır.
+
+NASIL ÖDENİR?
+Chippin ile ödeme yapabilmek için öncelikle TROY logolu kartını Chippin'e eklemen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 2/76 ---
+BAŞLIK: Arçelik'te %3 ChipPuan, toplamda 5.550 TL'ye varan Puan hediye
+MARKA: Arçelik
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: QDASJ1FA1WMPI2H2VQ4KCVDMLB36UW2A
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+04 - 15 Aralık 2026 tarihleri arasında Chippin ile Chippin üye iş yeri olan Arçelik mağazalarında 40.000 TL ve üzeri alışverişlerde 2.000 TL ChipPuan, 60.000 TL ve üzeri alışverişlerde 3.000 TL ChipPuan hediye edilecektir. Kampanya faydası Arçelik'te Chippin ile yapılan ödemelerde %3 ChipPuan kazanımına ek olarak sağlanacaktır. Ayrıca kampanyaya katılan World Üye İşyeri olan Arçelik mağazalarından Chippin uygulaması üzerinden Yapı Kredi Bireysel Worldcard ile 1-31 Aralık 2026 tarihleri arasında tek seferde yapılan 40.000 TL ve üzeri tek çekim, taksitli ya da vade farklı işlemlerden 500 TL değerinde Worldpuan, 60.000 TL ve üzeri tek çekim, taksitli ya da vade farklı işlemlerden 750 TL Worldpuan hediye edilecektir. Her müşteri kampanyadan kampanya dönemi boyunca bir kez yararlanabilir ve en fazla 750 TL Worldpuan, 3.000 TL ChipPuan kazanabilir.
+
+Ek fayda ve %3 baz ChipPuan kazanımı yalnızca kampanyaya dahil ürünlerde geçerlidir. Kampanya kapsamı dışında kalan ürünler için herhangi bir kampanya faydası sağlanmaz.
+
+Kampanya dahilindeki ChipPuan'lar anında kazanılıp 35 gün sonra harcanabilecektir. ChipPuan harcayarak yaptığın ödemeler üzerinden tekrar ChipPuan kazanılamaz. Kazanılan %3 ChipPuan Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir. 
+
+Kampanya, yalnızca kampanyaya dahil ürünlerde geçerlidir. Kampanya kapsamı dışında kalan ürünler için kampanya faydası sağlanmaz.
+
+Kullanıcının Arçelik alışverişine ilişkin faturasındaki isim ile Chippin kullanıcısının aynı kişi olması gerekmektedir. Chippin üyeliğinin bireysel alışverişler için kullanıldığını teyit amacıyla kullanıcıdan alışverişe ilişkin fatura ibrazı isteyebilecektir. Kullanıcılar bir takvim yılı içerisinde Arçelik ve Beko'da yapacakları ödemelerde toplamda 7.500 TL'ye kadar Chippin kazanacaklardır. Bu şekilde belirlenen faydanın aşılması durumunda kullanıcıdan işleme dair fatura ibrazı isteyerek işlemin kullanıcıya ait olduğunu kontrol edebilecektir. Faturanın ibrazı üzerine Şirket belirlenmiş olan sınırın üzerinde Chippin kazandırma konusunda karar verecektir. 
+
+Kampanyadan hak kazanılabilmesi için World Mobil uygulaması üzerinden kampanyaya katılım yapılması gerekmektedir. Katılım yapılmaması halinde işlemi tamamlansa dahi Worldpuan kazanılamayacaktır. Kampanya kapsamındaki işlemlerin kampanyaya dahil olan Yapı Kredi World üye işyerlerindeki, Yapı Kredi Bankası World POS sistemi üzerinden geçmesi gerekmektedir. 
+
+Kampanyaya katılım yapılması durumunda, kampanya kapsamında kazanılan Worldpuanlar 7 Ocak 2027 tarihinde en az 1 adet kullanıma açık kart olması durumunda yüklenecek olup, Worldpuanlar'ın son kullanma tarihi 7 Şubat 2027'dir. Kullanılmayan Worldpuanlar 8 Şubat 2027 tarihinde geri alınacaktır.
+
+Aynı gün aynı üye işyerinden yapılacak ilk işlem kampanyaya dahil olacaktır.
+
+Kampanyaya Yapı Kredi bireysel kredi kartları ve debit kartlar dâhildir.
+
+Kampanyaya Vakıfbank Worldcard'lar, Albaraka Worldcard'lar, Anadolubank Worldcard'lar dahil değildir.
+
+Kampanyaya World Eko kart hariç tüm Yapı Kredi bireysel kredi ve banka kartları dahildir.
+
+Business kartlar, ön ödemeli kartlar ve World Eko kartlar kampanyaya dahil değildir.
+
+Kampanyaya peşin ve taksitli işlemler dahildir.
+
+Nakit çekim, mail order işlemleri, iade ve puan kullanım işlemleri kampanyaya dahil değildir.
+
+Harcamanın iade edilmesi durumunda hak kazanılan Worldpuan'lar geri alınacaktır.
+
+Kampanyaya Worldpuan ile yapılan alışverişler dahil değildir. Alışverişin iadesi durumunda kampanya geçersiz olacaktır.
+
+YKB,Chippin ve Arçelik kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 3/76 ---
+BAŞLIK: Beko'da Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL'ye varan avantaj
+MARKA: Beko
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: VHP8FIJAN7JMCN45IZWX1U4B0DRCKTAR
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-15T23:59:00
+
+KAMPANYA KOŞULLARI:
+01 - 15 Aralık 2026 tarihleri arasında, Chippin ile Chippin üye iş yeri olan Beko mağazalarında yapılacak tek seferde gerçekleştirilen CMB 1280 YK IG Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL ChipPuan, CMX 1070 YK I Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL ChipPuan hediye edilecektir. 
+
+Kampanya döneminde her müşteri kampanyadan bir kez yararlanabilir. 
+
+Kampanya kapsamında kazanılan ChipPuan'lar işlem sonrası anında yüklenecek olup, yükleme tarihinden 35 gün sonra harcanabilir hale gelecektir. Kazanılan ChipPuan kullanım süresi 1(bir) yıldır. ChipPuan kullanılarak yapılan ödemelerden tekrar ChipPuan kazanılamaz. 
+
+Kullanıcının Beko alışverişine ilişkin faturadaki isim ile Chippin hesap sahibinin aynı kişi olması gerekmektedir. Gerekli görülmesi halinde, Chippin üyeliğinin bireysel kullanım amacıyla kullanıldığının teyidi için kullanıcıdan fatura ibrazı talep edilebilir. Kullanıcılar, bir takvim yılı içerisinde Arçelik ve Beko alışverişlerinden toplamda 7.500 TL'ye kadar Chippin kazanabilir. Bu limitin aşılması durumunda, işlem sahibinin doğrulanması amacıyla fatura ibrazı talep edilebilir. Faturanın ibrazı sonrasında, belirlenen limit üzerindeki ChipPuan kazanımına ilişkin değerlendirme Şirket tarafından yapılacaktır. 
+
+Ürünün iade edilmesi veya işlemin iptal edilmesi halinde kazanılan ChipPuan'lar geri alınacaktır. 
+
+Sepette kampanyaya dahil seçili ürünlerin aynı işlem içerisinde satın alınması halinde; CMB 1280 YK IG Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL ChipPuan, CMX 1070 YK I Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL ChipPuan kazanımı sağlanacaktır. Aynı üründen birden fazla (2 adet ve üzeri) satın alınması durumunda ise yalnızca 1 (bir) adet ürün için ilgili ChipPuan kazanımı sağlanacaktır. Farklı ürünlerin birlikte satın alınması halinde ise her bir ürün için ayrı ayrı ChipPuan kazanımı sağlanır. 
+
+Kampanya geçerli zaman dilimi içerisinde ilk satın alımda kullanıcı yalnızca kampanya ödülünden faydalanır, standart %3 ChipPuan kazanımı uygulanmaz.
+
+Kampanya tarihleri arasında ilgili ürünün aynı kişi tarafından ikinci kez satın alınması halinde kampanya kapsamında ek ChipPuan kazanımı sağlanmayacaktır.
+
+Kampanya yalnızca Chippin üye iş yeri olan Beko mağazalarında geçerli olup, online alışverişler kampanya kapsamında değildir. 
+
+Beko mağazalarında her alışverişte geçerli olan %3 ChipPuan kazanımı bu kampanya kapsamında değildir ve bu kampanya ile birleştirilemez. 
+
+Chippin ve Beko kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. 
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 4/76 ---
+BAŞLIK: World'e özel Arçelik'te 125.000 TL ve üzeri alışverişlerinizde çay makinesi hediye. Üstelik peşin fiyatına 8 taksit
+MARKA: Arçelik
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: Q1DUNKZ8QVJWPFQ04QEN6UCDMGOB9PUW
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-15T23:59:00
+
+KAMPANYA KOŞULLARI:
+World'e özel Arçelik'te 125.000 TL ve üzeri alışverişlerinizde çay makinesi hediye. Üstelik peşin fiyatına 8 taksit!" 
+
+World'e özel Arçelik'te 125.000 TL ve üzeri alışverişlerinizde çay makinesi hediye! 
+
+Kampanyası 01 - 15 Aralık 2026 tarihleri arasında World Üye işyeri marka tanımı ARÇELİK olan üye işyerlerinden ve Chippin Arçelik üye işyerlerinden yapılan işlemler için geçerlidir. 
+
+Hediye Çay Makinesi (Model:CM 3626 IC) kazanılabilmesi için alışverişlerinizin tek seferde 125.000 TL ve üzerinde olması gerekmektedir. 
+
+Chippin ile yapılan ödemelerde hediye ; CM 3626 IC model Çay Makinesi'dir ve kullanıcısına ödeme sonrasında, Chippin içerisinde çıkan 'Tebrikler! World - Arçelik'ten hediye "CM 3626 IC Çay Makinesi" kazandın. Hediyeni hemen mağazadan alabilirsin.'' bilgilendirme mesajının görünmesi ile mağaza tarafından verilecektir. 
+
+Chippin uygulaması ile yapılan ödemelerdeki kampanya katılım detayları Chippin uygulamasında veya www.chippin.com adresinde yer almaktadır. 
+
+Hediye CM 3626 IC model çay makinesi, kart hamiline alışveriş anında, kart hamili slibi üzerinde "TEBRİKLER WORLD-ARÇELİK'TEN HEDİYE CAY MAKINESI KAZANDINIZ, HEDIYENIZI ARCELIK MAGAZASINDAN ALABILIRSINIZ" mesajı çıkması sonrasında mağaza tarafından verilecektir. 
+
+Hediye ürün; CM 3626 IC model Çay Makinesi'dir.
+
+Hediye ürünün tavsiye edilen peşin satış fiyatı kdv dahil 4.699 TL'dir.
+
+Tek ödemeli, taksitli, vade farklı taksitli alışverişler ve Chippin ile yapılan ödemeler ürün hediyesi kampanyasına dâhildir. Puanla yapılan işlemler, mail order ve sanal POS ile yapılan işlemler kampanyaya dâhil değildir. 
+
+Kampanya süresi boyunca her müşteri hediye kampanyasından sadece bir kere yararlanabilir. 
+
+Kampanyaya Yapı Kredi Bireysel Worldcard'lar dahildir. 
+
+Vakıfbank Bireysel Worldcard, Albaraka Bireysel Worldcard'lar ve Anadolu Bank Bireysel Worldcard'lar dâhil değildir. 
+
+Ticari kredi kartları, banka kartları kampanyaya dâhil değildir. 
+
+Alışveriş sonrasında o an itibarıyla mağazanın stoklarında hediye ürünün olmaması durumunda, kart hamilinin bilgileri mağaza tarafından alınacak ve ürünün mağaza stoklarına girmesi sonrasında kart hamiline yine mağaza tarafından teslim edilecektir. 
+
+Hediye ürün banka tarafından verilmemektedir. 
+
+Alışveriş yapılan mağazadan teslimat sağlanacaktır. Slip mesajının çıkmaması durumunda Üye İşyeri yetkilisinin 444 0 448 numaralı Üye Isyeri Müsteri Hizmetleri Servisi'ni araması sonrasında gerekli kontroller yapılacak ve kampanya koşullarının sağlanması durumunda ürün hediyesi Worldcard hamiline mağaza tarafından verilecektir. 
+
+Chippin'den hediye kazanımı ile ilgili anlaşmazlık durumunda Chippin kayıtları esas alınacaktır. Yapı Kredi, Arçelik veya Chippin kampanyayı tek taraflı olarak bitirme, süresini uzatma veya değiştirme hakkını saklı tutar.
+
+Peşin Fiyatına 8 taksit kampanyası: 
+15 Aralık 2026 tarihine kadar geçerlidir ve kampanyaya tüm Yapı Kredi kredi kartları, Vakıfbank Bireysel Worldcard' lar dâhildir. 
+
+BDDK'nın sektör bazındaki taksit kısıtları gereğince; Bireysel kredi kartları ile cep telefonu alışverişleriniz tek çekim, beyaz eşya ürün grupları için 9 taksit, elektronik ürün grupları için 4 taksit; 5000 TL ve altında kalan TV ürün grupları için 9 taksit; tablet ürün grupları için 6 taksit yapılabilmektedir.
+
+Kampanyalar sadece World Üye Isyerleri'nde geçerlidir. 
+
+Yapı Kredi tüm kampanyalarda değişiklik yapma hakkını saklı tutar. 
+
+Yazım hataları bağlayıcı değildir. World Üye İşyerleri' nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
+
+
+--- CHIPPIN KAMPANYA 5/76 ---
+BAŞLIK: Kahve Dünyası'nda 250 TL ve üzeri alışverişe toplam 75 TL Puan hediye
+MARKA: Kahve Dünyası
+SEKTÖR: Yeme-İçme
+KAMPANYA ID: 3RVK2XTS6RLQP3CIPLGYFX52BZ2QG6GI
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+World kampanyası kapsamında 01 - 31 Aralık 2026 tarihleri arasında Kahve Dünyası'ndan tek seferde yapılacak 250 TL ve üzeri alışverişlerinizde Chippin'de geçerli 50 TL Worldpuan ve 25 TL ChipPuan kazanılacaktır.
+
+Chippin'de geçerli Worldpuan kampanyası yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup bir müşteri kampanyadan en fazla 1 kez puan kazanabilir.
+
+Kampanya müşteri bazında geçerli olup, bir müşteri kampanyadan en fazla Chippin'de geçerli 50 TL Worldpuan ve 25 TL ChipPuan kazanabilir. 
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da Chippin'de geçerli Worldpuan kazanılmaktadır. 
+
+Kampanya Chippin ile anlaşmalı Kahve Dünyası ve Kahve Dünyası Algötür şubelerinde geçerlidir.
+
+Puan yüklemesi asıl karta yapılmaktadır. 
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartları sağlanamadığı durumlarda, Chippin'de geçerli Worldpuan kazanımı olmayacaktır.
+
+Chippin üzerinden yapılan işlemler kampanyaya dahildir. Kampanyaya katılmak için iPhone veya Android cep telefonuna World Mobil uygulaması indirilmelidir. 
+
+World Mobil uygulamasından kampanyaya katılmak için "Kampanyalar" alanındaki ilgili kampanyanın ""Katıl"" butonuna tıklanması gerekmektedir.
+
+Kampanya kapsamında kazanılan Chippin'de geçerli Worldpuan'lar 7 Ocak 2027 tarihinde kredi kartlarına yüklenecektir. Chippin'de geçerli Worldpuan'ların son kullanım tarihi 7 Şubat 2027'dir. Kullanılmayan Chippin'de geçerli Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır. 
+
+Kazanılan ChipPuan'lar anında yüklenecek olup 1 gün sonra harcanabilir olacaktır. Kampanyadan kazanılan 25 TL ChipPuan için kullanım süresi 15 gündür. Kullanılmayan ChipPuan'lar 15 günün sonunda geri alınacaktır.
+
+Kazanılan ChipPuanlar Opet ve Aygaz hariç tüm Chippin üye işyerlerinde geçerlidir.
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartları sağlanamadığı durumlarda, Chippin'de geçerli Worldpuan kazanımı olmayacaktır.
+
+World Business kartlar, World Eko kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir.
+
+Chippin ile yapılan işlemler kampanyaya dahildir. 
+
+Kampanyadan her kullanıcı bir defa ve yaptığı ilk ödemesinden faydalanabilir. 
+
+Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir. 
+
+Yazım hataları bağlayıcı değildir. 
+
+Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan dışı/suistimal niteliğinde gerçekleştirilen işlemler kampanya kapsamında dikkate alınmaz; bu tür işlemler tespit edildiğinde kazanım hakkı doğmaz, ilgili işlemler kampanya değerlendirmesine dahil edilmez ve Kullanıcı Sözleşmesinde yer alan ilgili hükümler uygulanacaktır.
+
+Chippin, Yapı ve Kredi Bankası A.Ş. ve Altınkılıçlar Kahve Kakao Ürünleri Tic. ve San. A.Ş. tüm kampanyalarda değişiklik yapma ve kampanyayı sona erdirme hakkını saklı tutar.
+
+Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz 1-31 Aralık 2026 tarihleri arasında, Bankalara ait sanal POS'lardan toplanacaktır. Kişisel verileriniz, kampanya koşullarını sağlayıp sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş (""Yapı Kredi"") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/haberler/detay/52207
+
+
+--- CHIPPIN KAMPANYA 6/76 ---
+BAŞLIK: Opet istasyonlarında 450 TL Opet Puan hediye!
+MARKA: Opet
+SEKTÖR: Akaryakıt & LPG
+KAMPANYA ID: 6C0R6T9OAWMFGBR8G25BBCQWB4KMZT3O
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+16 Kasım - 31 Aralık 2026 tarihleri arasında ilk alışverişten önce World Mobil uygulamasından kampanyaya katılan Yapı Kredi World Üye İşyeri Opet istasyonlarında Chippin'e kayıtlı Yapı Kredi kartları ile tek seferde ve farklı günlerde kasada veya araçtan inmeden 4 defa 1.600 TL ve üzeri akaryakıt veya otogaz alışverişi yapan, Yapı Kredi Bireysel kredi kartı ve Yapı Kredi Bireysel TLcard sahibi müşteriler, 7 Ocak 2027 tarihinden itibaren akaryakıt ve otogaz alışverişinde kullanılmak üzere 450 TL Opet Puan kazanacaktır.
+
+Kampanya kapsamında işlemlerin Opet marka tanımlı Yapı Kredi World Üye İşyeri Opet istasyonlarındaki Yapı Kredi POS terminali üzerinden yapılması gerekmektedir, harcama yapılmadan önce ilgili işletmeden teyit alınması gerekmektedir.
+
+Kampanya kapsamındaki istasyonların listesine World Mobil'deki yönlendirme linkinden ulaşılabilir. Geçerli istasyon listesi kampanya boyunca güncellenecektir. İşlem yapmadan önce istasyon listesinin kontrol edilmesi gerekmektedir.
+
+Kampanyaya Dahil Kartlar: Kampanyaya Yapı Kredi bireysel kredi kartları ve Yapı Kredi bireysel TLcard'lar dahildir. Kampanyaya Vakıfbank Worldcard'lar, Albaraka Worldcard'lar, Anadolubank Worldcard'lar, Business kredi Kartları, Business TLcard'lar, World Eko Kartlar, Business Eko Kartlar dahil değildir; kampanya şartlarından faydalanamazlar.
+
+Kampanyaya World Mobil uygulamasından "Hemen Katıl" butonuna tıklayarak katılım yapılabilecektir. World Mobil uygulamasından katılmayan müşteriler kampanyadan puan kazanamayacaklardır.
+
+Müşterilerin kampanya katılımı yapabilmesi için açık statülü en az 1 adet Yapı Kredi bireysel kredi kartlarının veya Yapı Kredi bireysel TLcard'larının olması gerekmektedir.
+Kampanya tarihleri arasında World Mobil Uygulaması'ndaki kampanya sayfası üzerinden Chippin Opet kampanyasına katılım yapıldıktan sonra, Chippin'e ekli Yapı Kredi Bireysel kredi kartı ve Yapı Kredi Bireysel TLcard ile Opet istasyonlarında farklı günlerde 4 adet 1.600 TL ve üzeri yapılacak akaryakıt ödemelerinde 450 TL Opet Puan kazanılacaktır. Kampanyaya yalnızca Chippin ile kasada veya araçtan inmeden yapılacak akaryakıt ve otogaz ödemeleri geçerlidir.
+
+Kampanya dahilindeki World Üye İşyeri Opet istasyonlarında Chippin ile yapılacak mobil ödemelerde ChipPuan harcaması kampanya kapsamında değildir. Kampanya, sadece Chippin uygulamasına eklenen Yapı Kredi Bireysel kredi kartı ve Yapı Kredi Bireysel TLcard kartları ile gerçekleştirilen ödeme işlemleri için geçerlidir.
+
+Kazanılan Opet Puan Worldcard'ınız ile harcanabilecektir. Aynı gün aynı üye işyerinden tek seferde yapılacak 1.600 TL ve üzeri harcamanın ilki kampanyaya dahil olacaktır.
+
+Kampanya dahilindeki Opet Puan kazanımları uygulamaya eklenen ve ödeme yapılan kredi kartı TL card harcama tutarı üzerinden hesaplanacaktır.
+
+Kampanya kart bazında değil müşteri bazında geçerlidir. Chippin'e kayıtlı ek kartlar ile yapılacak harcamalar kampanyaya dahil olup, puan yüklemeleri asıl karta yapılmaktadır. Nakit çekim, iade ve puan kullanımı işlemleri dahil değildir.
+
+
+--- CHIPPIN KAMPANYA 7/76 ---
+BAŞLIK: World'e özel Beko'da 125.000 TL ve üzeri alışverişlerinizde çay makinesi hediye. Üstelik peşin fiyatına 8 taksit
+MARKA: Beko
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: YK1NI52NOB7TGZ7WKM76W4KCDF4L0HY3
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-15T23:59:00
+
+KAMPANYA KOŞULLARI:
+World'e özel Beko'da 125.000 TL ve üzeri alışverişlerinizde çay makinesi hediye. Üstelik peşin fiyatına 8 taksit!" 
+
+World'e özel Beko'da 125.000 TL ve üzeri alışverişlerinizde çay makinesi hediye! Kampanyası 1-15 Aralık 2026 tarihleri arasında World Üye işyeri marka tanımı BEKO olan üye işyerlerinden ve yapılan işlemler için geçerlidir. 
+
+Hediye Çay Makinesi (Model: CM 2626 IC) kazanılabilmesi için alışverişin tek seferde 125.000 TL ve üzerinde olması gerekmektedir. 
+
+Chippin ile yapılan ödemelerde hediye ; CM 2626 IC model Çay Makines,'dir ve kullanıcısına ödeme sonrasında, Chippin içerisinde ekranında çıkan ''Tebrikler! World - Beko'dan hediye "CM 2626 IC Çay Makinesi" kazandın. Hediyeni hemen mağazadan alabilirsin.'' bilgilendirme mesajının görünmesi ile mağaza tarafından verilecektir. 
+
+Chippin uygulaması ile yapılan ödemelerdeki kampanya katılım detayları Chippin uygulamasında veya www.chippin.com adresinde yer almaktadır. 
+
+Hediye ürün; CM 2626 IC model Çay Makinesi'dir. Hediye ürünün tavsiye edilen peşin satış fiyatı kdv dahil 4.699 TL'dir.
+
+Hediye CM 2626 IC model çay makinesi, kart hamiline alışveriş anında, kart hamili slibi üzerinde "TEBRİKLER WORLD-BEKO'DAN HEDİYE CAY MAKINESI KAZANDINIZ, HEDIYENIZI BEKO MAGAZASINDAN ALABILIRSINIZ" mesajı çıkması sonrasında mağaza tarafından verilecektir. 
+
+Tek ödemeli, taksitli, vade farklı taksitli alışverişler ve Chippin ile yapılan ödemeler ürün hediyesi kampanyasına dâhildir. Puanla yapılan işlemler, mail order ve sanal POS ile yapılan işlemler kampanyaya dâhil değildir. 
+
+Kampanya süresi boyunca her müşteri hediye kampanyasından sadece bir kere yararlanabilir. 
+
+Kampanyaya Yapı Kredi Bireysel Worldcard'lar dahildir. 
+
+Vakıfbank Bireysel Worldcard, Albaraka Bireysel Worldcard'lar ve Anadolu Bank Bireysel Worldcard'lar dâhil değildir. 
+
+Ticari kredi kartları, banka kartları kampanyaya dâhil değildir. 
+
+Alışveriş sonrasında o an itibarıyla mağazanın stoklarında hediye ürünün olmaması durumunda, kart hamilinin bilgileri mağaza tarafından alınacak ve ürünün mağaza stoklarına girmesi sonrasında kart hamiline yine mağaza tarafından teslim edilecektir. 
+
+Hediye ürün banka tarafından verilmemektedir. 
+
+Alışveriş yapılan mağazadan teslimat sağlanacaktır. Slip mesajının çıkmaması durumunda Üye İşyeri yetkilisinin 444 0 448 numaralı Üye Isyeri Müsteri Hizmetleri Servisi'ni araması sonrasında gerekli kontroller yapılacak ve kampanya koşullarının sağlanması durumunda ürün hediyesi Worldcard hamiline mağaza tarafından verilecektir. 
+
+Chippin'den hediye kazanımı ile ilgili anlaşmazlık durumunda Chippin kayıtları esas alınacaktır. Yapı Kredi, Beko veya Chippin kampanyayı tek taraflı olarak bitirme, süresini uzatma veya değiştirme hakkını saklı tutar.
+
+Peşin Fiyatına 8 taksit kampanyası: 
+15 Aralık 2026 tarihine kadar geçerlidir ve kampanyaya tüm Yapı Kredi Bireysel Worldcard'lar ve Vakıfbank Bireysel Worldcard' lar dâhildir. 
+
+BDDK'nın sektör bazındaki taksit kısıtları gereğince; Bireysel kredi kartları ile cep telefonu alışverişleriniz tek çekim, beyaz eşya ürün grupları için 9 taksit, elektronik ürün grupları için 4 taksit; 5000 TL ve altında kalan TV ürün grupları için 9 taksit; tablet ürün grupları için 6 taksit yapılabilmektedir.
+
+Kampanyalar sadece World Üye Isyerleri'nde geçerlidir. 
+
+Yapı Kredi tüm kampanyalarda değişiklik yapma hakkını saklı tutar. 
+
+Yazım hataları bağlayıcı değildir. World Üye İşyerleri' nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
+
+
+--- CHIPPIN KAMPANYA 8/76 ---
+BAŞLIK: Beko'da %3 ChipPuan, toplamda 5.550 TL'ye varan Puan hediye
+MARKA: Beko
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: 2NEU0U86T2ZIKOD0PPHHWU9OOW5OEIIL
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+04 - 15 Aralık 2026 tarihleri arasında Chippin ile Chippin üye iş yeri olan Beko mağazalarında mağazalarında 40.000 TL ve üzeri alışverişlerde 2.000 TL ChipPuan, 60.000 TL ve üzeri alışverişlerde 3.000 TL ChipPuan hediye edilecektir.   Kampanya faydası Beko'da Chippin ile yapılan ödemelerde %3 ChipPuan kazanımına ek olarak sağlanacaktır. Ayrıca kampanyaya katılan World Üye İşyeri olan Beko mağazalarından Chippin uygulaması üzerinden Yapı Kredi Bireysel Worldcard ile 1-31 Aralık 2026 tarihleri arasında tek seferde yapılan 40.000 TL ve üzeri tek çekim, taksitli ya da vade farklı işlemlerden 500 TL değerinde Worldpuan, 60.000 TL ve üzeri tek çekim, taksitli ya da vade farklı işlemlerden 750 TL Worldpuan hediye edilecektir. Her müşteri kampanyadan kampanya dönemi boyunca bir kez yararlanabilir ve en fazla 750 TL Worldpuan, 3.000 TL ChipPuan kazanabilir.
+
+Ek fayda ve %3 baz ChipPuan kazanımı yalnızca kampanyaya dahil ürünlerde geçerlidir. Kampanya kapsamı dışında kalan ürünler için herhangi bir kampanya faydası sağlanmaz.
+
+Kampanya dahilindeki ChipPuan'lar anında kazanılıp 35 gün sonra harcanabilecektir. ChipPuan harcayarak yaptığın ödemeler üzerinden tekrar ChipPuan kazanılamaz. Kazanılan %3 ChipPuan Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir. 
+
+Kampanya, yalnızca kampanyaya dahil ürünlerde geçerlidir. Kampanya kapsamı dışında kalan ürünler için kampanya faydası sağlanmaz.
+
+Kullanıcının Beko alışverişine ilişkin faturasındaki isim ile Chippin kullanıcısının aynı kişi olması gerekmektedir. Chippin üyeliğinin bireysel alışverişler için kullanıldığını teyit amacıyla kullanıcıdan alışverişe ilişkin fatura ibrazı isteyebilecektir. Kullanıcılar bir takvim yılı içerisinde Arçelik ve Beko'da yapacakları ödemelerde toplamda 7.500 TL'ye kadar Chippin kazanacaklardır. Bu şekilde belirlenen faydanın aşılması durumunda kullanıcıdan işleme dair fatura ibrazı isteyerek işlemin kullanıcıya ait olduğunu kontrol edebilecektir. Faturanın ibrazı üzerine Şirket belirlenmiş olan sınırın üzerinde Chippin kazandırma konusunda karar verecektir. 
+
+Kampanyadan hak kazanılabilmesi için World Mobil uygulaması üzerinden kampanyaya katılım yapılması gerekmektedir. Katılım yapılmaması halinde işlemi tamamlansa dahi Worldpuan kazanılamayacaktır. Kampanya kapsamındaki işlemlerin kampanyaya dahil olan Yapı Kredi World üye işyerlerindeki, Yapı Kredi Bankası World POS sistemi üzerinden geçmesi gerekmektedir. 
+
+Kampanyaya katılım yapılması durumunda, kampanya kapsamında kazanılan Worldpuanlar 7 Ocak 2027 tarihinde en az 1 adet kullanıma açık kart olması durumunda yüklenecek olup, Worldpuanlar'ın son kullanma tarihi 7 Şubat 2027'dir. Kullanılmayan Worldpuanlar 8 Şubat 2027 tarihinde geri alınacaktır.
+
+Aynı gün aynı üye işyerinden yapılacak ilk işlem kampanyaya dahil olacaktır.
+
+Kampanyaya Yapı Kredi bireysel kredi kartları ve debit kartlar dâhildir.
+
+Kampanyaya Vakıfbank Worldcard'lar, Albaraka Worldcard'lar, Anadolubank Worldcard'lar dahil değildir.
+
+Kampanyaya World Eko kart hariç tüm Yapı Kredi bireysel kredi ve banka kartları dahildir.
+
+Business kartlar, ön ödemeli kartlar ve World Eko kartlar kampanyaya dahil değildir.
+
+Kampanyaya peşin ve taksitli işlemler dahildir.
+
+Nakit çekim, mail order işlemleri, iade ve puan kullanım işlemleri kampanyaya dahil değildir.
+
+Harcamanın iade edilmesi durumunda hak kazanılan Worldpuan'lar geri alınacaktır.
+
+Kampanyaya Worldpuan ile yapılan alışverişler dahil değildir. Alışverişin iadesi durumunda kampanya geçersiz olacaktır.
+
+YKB,Chippin ve Arçelik kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 9/76 ---
+BAŞLIK: Altınyıldız Classics'te 500 TL ChipPuan hesabında
+MARKA: Altınyıldız Classics
+SEKTÖR: Giyim
+KAMPANYA ID: NB9CEA86DQVL09XYZHNB1R6UDECZCK9D
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+Chippin hesabınıza yüklenen 500 TL Altınyıldız Classics'te geçerli ChipPuan'ı kampanya tarihleri arasında Altınyıldız Classics mağazalarında Chippin'le tek seferde yapılacak 10.000 TL ve üzeri alışverişlerde anında harcayabilirsin.
+
+Hediye 500 TL ChipPuan 31 Aralık 2026 tarihine kadar kullanılabilir, kullanılmayan ChipPuan'lar 1 Ocak 2026 tarihinde geri alınacaktır.
+
+Kampanyadan her kullanıcı bir defa faydalanabilir.
+
+Bu kampanya kapsamında yüklenen 500 TL ChipPuan sadece Altınyıldız Classics mağazalarında harcanabilir.
+
+Altınyıldız Classics mağazalarında her alışverişte ödeme tutarı üzerinden %3 ChipPuan hediye edilmektedir. Bu kampanyadaki işlemlerde de yapılacak ödemelerde %3 ChipPuan kazanılacaktır. Kazanılan %3 ChipPuan Opet hariç tüm Chippin markalarında harcanabilecektir. 
+
+Altınyıldız Classics'te kazanılan %3 ChipPuan anında yüklenecek olup 15 (on beş) gün sonra harcanabilir olacaktır. ChipPuan'ların kullanım süresi 1 (bir) aydır. 1 (bir) ayın sonunda kullanılmayan ChipPuan'lar silinecektir.
+
+ChipPuan harcayarak yapılan ödemeler üzerinden tekrar ChipPuan kazanılamaz.
+
+Chippin ve Altınyıldız Classics kampanya koşullarını değiştirme hakkını saklı tutar.
+
+NASIL ÖDENİR?
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 10/76 ---
+BAŞLIK: Koçtaş'ta 3.500 TL ve üzeri alışverişlerde 335 TL Worldpuan hediye
+MARKA: Koçtaş
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: KC5D6CL5KF2I1D859YJ4Y1S7474I2OP0
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 04 - 31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+Kampanya tarihleri arasında Koçtas ve Koçtaş Fix mağazalarından, Koctas.com.tr ve Koçtaş mobil uygulamasından tek seferde yapılacak 3.500 TL ve üzeri alışverişte 335 TL Worldpuan kazanılacaktır. Koçtaş mağazalarında Chippin ile yapılan alışverişler de kampanyaya dahildir.
+
+Kampanyadan hak kazanılabilmesi için World Mobil üzerinden kampanyaya katılım sağlanması gerekmektedir. Kampanyaya katılım sağlanmaması halinde Worldpuan kazanılamayacaktır.
+
+Kampanyadan her kullanıcı 1 defa faydalanabilir ve bir müşteri en fazla 335 TL Worldpuan kazanılabilir.
+
+Kampanyadan hak kazanılabilmesi için ödemenin Yapı Kredi Bankası kredi ya da banka kartı ile yapılması gerekmektedir.Kampanyaya World Eko kart hariç tüm Yapı Kredi bireysel kredi ve banka kartları dahildir.Business kartlar ve ön ödemeli kartlar kampanyaya dahil değildir.Kampanyaya peşin ve taksitli işlemler dahildir.Nakit çekim, mail order işlemleri, iade ve puan kullanım işlemleri kampanyaya dahil değildir.
+
+Worldpuan kampanyası Koctas.com.tr ve Koçtaş Mobil uygulamasında,Koçtaş mağazaları ve Koçtaş Fix'lerde geçerlidir. Koçtaş mağazalarında Chippin ile yapılan alışverişler de kampanyaya dahildir.
+
+Kampanyaya sadece aynı gün aynı üye işyerinden yapılan ilk işlem dahildir.Harcamanın iade edilmesi durumunda hak kazanılan Worldpuan geri alınacaktır. 
+
+Kampanya kart bazında değil müşteri bazında geçerli olup ek kartlar ile yapılacak harcamalar da kampanyaya dâhildir. 
+
+Müşterilerin World Mobil uygulaması üzerinden katılım yapabilmesi için açık statülü en az 1 adet kartı olması gerekmektedir.
+
+Kampanyaya katılım yapılması durumunda, kampanya kapsamında kazanılan Worldpuan'lar 7 Ocak 2027 tarihinde en az 1 adet kullanıma açık kart olması durumunda yüklenecek olup, Worldpuanlar'ın son kullanma tarihi 7 Şubat 2027'dır. Kullanılmayan Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır.
+
+Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi kartı ve sanal kart işlem verileriniz, Kampanya 4-31 Aralık 2026  tarihleri arasında, Bankalara ait POS'lardan toplanacaktır. Kişisel verileriniz, kampanya koşullarını sağlayıp -sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş ("Yapı Kredi") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için https://www.yapikredi.com.tr/yapi-kredi-hakkinda/kvkk
+
+World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
+
+YKB ve Koçtaş kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 11/76 ---
+BAŞLIK: World'ün 35.Yılına Özel LC Waikiki'de 1.035 TL'ye varan Worldpuan hediye
+MARKA: LC Waikiki
+SEKTÖR: Giyim
+KAMPANYA ID: VWAQZH85L06CFOH7TUN49NYA8Z0H05G2
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01-31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+World Mobil kampanyası kapsamında 1-31 Aralık 2026 tarihleri arasında LC Waikiki fiziki mağazaları'dan 2.500 TL ve üzeri alışverişe 500 TL, 5.000 TL ve üzeri alışverişe 1.000 TL, World'ün 35.yılına özel ek 35 TL, toplamda 1.035 TL'ye varan Worldpuan kazanılacaktır. 
+
+Puan kampanyasına yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup, bir müşteri kampanyadan en fazla 1 kez ve ilk alışverişi üzerinden puan kazanabilir.
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır. 
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartları sağlanamadığı durumlarda, puan kazanımı olmayacaktır.
+
+Kazanılan puanlar e-ticaret alışverişlerinde kullanılamayacaktır.
+
+Kampanyaya katılmak için iPhone veya Android cep telefonuna World Mobil uygulaması indirilmelidir. World Mobil uygulamasından kampanyaya katılmak için "Kampanyalar" alanındaki ilgili kampanyanın "Katıl" butonuna tıklanması gerekmektedir. 
+
+Kampanya kapsamında kazanılan 7 Ocak 2027 tarihine kadar yüklenecektir. Puanların son kullanım tarihi 7 Şubat 2027'dır. Kullanılmayan puanlar 8 Şubat 2027 tarihinde geri alınacaktır.
+
+Business kartlar, Eko kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir. 
+
+Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir.
+
+Yapı ve Kredi Bankası A.Ş., LC Waikiki, Chippin tüm kampanyalarda değişiklik yapma hakkını saklı tutar. Yazım hataları bağlayıcı değildir. Kampanyayı World Mobil içerisinden kontrol etmek kullanıcı sorumluluğundadır.
+
+Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz 1-31 Aralık 2026 tarihleri arasında, Bankalara ait sanal ve fiziki POS'lardan toplanacaktır. Kişisel verileriniz, kampanya koşullarını sağlayıp sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş ("Yapı Kredi") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/kvkk 
+
+NASIL ÖDENİR?
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 12/76 ---
+BAŞLIK: Machka'da 6.000 TL ve üzeri alışverişlerde 950 TL Machka Puan kazan
+MARKA: Machka
+SEKTÖR: Giyim
+KAMPANYA ID: 4ES1UKKDS7M75732E83TT1SN2V0JZTKX
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Kampanya Machka mağazalarından ve online mağaza www.machka.com.tr'den  tek seferde yapılacak peşin veya taksitli 6.000 TL ve üzeri alışverişlerde 900 TL Machka Puan kazanılmaktadır. Chippin uygulaması üzerinden Machka mağazalarından yapacağınız alışverişlerde ek 50 TL Mchka Puan verilecektir. Bu kazanım Machka mağazalarında her alışverişte kazanılan %2 ChipPuan'a ek verilecektir.
+
+Puan kazanımı online ve fiziki mağazalardan yapılacak olup, kazanılan puanlar Ipekyol, Machka ve Twist fiziki mağazalarında harcanabilecektir.
+
+Puan kampanyasına yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup, bir müşteri kampanyadan en fazla 1 kez puan kazanabilir. Chippin uygulaması ile yapıldığında ek olarak en fazla 1 kez ve en fazla 50 TL puan kazanılacaktır. 
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır.
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartları sağlanamadığı durumlarda, puan kazanımı olmayacaktır. 
+
+Kazanılan puanlar www.machka.com.tr alışverişlerinde kullanılamayacaktır.
+
+Kampanya kapsamında kazanılan Worldpuan'lar gün içerisinde kartınıza yüklenecektir.            
+                                                                              
+Kampanya kapsamında kazanılan puanları 10 Ocak 2027 tarihine kadar kullanılabilecektir ve 11 Ocak 2027'de puanlar silinecektir.
+
+Kampanyadan kazanılan ChipPuan'lar anında yüklenecek olup 15 (on beş) gün sonra harcanabilir olacaktır.
+
+ChipPuan'ların kullanım süresi 1 (bir) aydır. 1 (bir) ayın sonunda kullanılmayan ChipPuanlar silinecektir. 
+
+ChipPuan harcayarak yaptığın ödemeler üzerinden tekrar ChipPuan kazanılamaz. 
+
+ChipPuan Opet, Aygaz ve Otogaz hariç tüm Chippin markalarında harcanabilecektir.
+
+Business kartlar, Eko kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir. 
+
+Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir.
+
+Detaylı bilgi Yapı Kredi World Mobil uygulamasındadır.
+
+Chippin,Yapı ve Kredi Bankası A.Ş. ve Ipekyol Giyim Sanayi Pazarlama Ve Ticaret A.Ş tüm kampanyalarda değişiklik yapma hakkını saklı tutar. Yazım hataları bağlayıcı değildir.
+
+Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/haberler/detay/52207
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 13/76 ---
+BAŞLIK: NetWork'te 3.000 TL'ye varan Worldpuan hediye
+MARKA: NetWork
+SEKTÖR: Giyim
+KAMPANYA ID: 2RDMSX3R322V4IR90NK9F70W230DEOMT
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 03 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+NetWork mağazalarından tek seferde yapılacak peşin veya taksitli 15.000 TL ve üzeri alışverişe 1.000 TL, 30.000 TL ve üzeri alışverişe 2.000 TL değerinde Worldpuan, Chippin'e ek 1.000 TL Worldpuan kazanılacaktır. Chippin faydası 30.000 TL ve üzeri alışverişler için geçerlidir.
+
+NetWork mağazalarında her alışverişte ödeme tutarı üzerinden %2 ChipPuan hediye edilmektedir. Bu kampanyadaki işlemlerde de yapılacak ödemelerde %2 ChipPuan kazanılacaktır. 
+
+Kazanılan %2 ChipPuan Opet, Aygaz, Otogaz hariç tüm Chippin markalarında harcanabilecektir. 
+
+NetWork mağazalarında kazanılan ChipPuan'lar anında yüklenecek olup 15 (on beş) gün sonra harcanabilir olacaktır. 
+
+ChipPuan'ların kullanım süresi 1 (bir) aydır. 1 (bir) ayın sonunda kullanılmayan ChipPuanlar silinecektir. 
+
+ChipPuan harcayarak yapılan ödemeler üzerinden tekrar ChipPuan kazanılamaz.
+
+Puan kampanyasına yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup, bir müşteri kampanyadan en fazla 1 kez ve ilk alışverişinden puan kazanabilir. Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır. 
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartları sağlanamadığı durumlarda, puan kazanımı olmayacaktır.
+
+World Mobil uygulamasından kampanyaya katılmak için "Kampanyalar" alanındaki ilgili kampanyanın "Katıl" butonuna tıklanması gerekmektedir. 
+
+Kampanyaya katılım yapılması durumunda kampanya kapsamında kazanılan Worldpuan'lar 7 Ocak 2027 tarihine kadar yüklenecektir. Puanların son kullanım tarihi 7 Şubat 2027'dır. Kullanılmayan puanlar 8 Şubat 2027'da geri alınacaktır.  
+
+Business kartlar, Eko Kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir. Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir.
+
+Network, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. 
+
+Yazım hataları bağlayıcı değildir. Detaylı kampanya koşulları World Mobil uygulamasında yer almaktadır. 
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 14/76 ---
+BAŞLIK: Burger King®, Popeyes®, Arby's®, Sbarro®, Subway®, Usta Dönerci®, Usta Pideci®'de 200 TL üzeri alışverişlerde 100 TL  Worldpuan kazan
+MARKA: Burger King
+SEKTÖR: Yeme-İçme
+KAMPANYA ID: 5YOFMIDZQNHEMNUQZ7EZEAT84IISZ3RO
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Kampanya World Mobil'e özel Chippin uygulaması üzerinden Sadece Chippin ile anlaşmalı Burger King®, Popeyes®, Arby's®, Usta Dönerci®, Sbarro®, Subway® ve Usta Pideci® restoranlarında geçerli olup, kampanyadan tek seferde yapılacak 200 TL ve üzeri alışverişe Chippin'de geçerli 50 TL Worldpuan, 2 farklı günde yapılacak 200 TL ve üzeri alışverişlerde toplamda Chippin'de geçerli 100 TL Worldpuan kazanılacaktır. 
+
+Yapılacak 3. ve sonraki alışverişler kampanya kapsamında değerlendirilmeyecektir.
+
+Kazanılan puanlar sadece Chippin üzerinden yapılan alışverişlerde kullanılabilecektir.
+
+Kampanya sadece Chippin ile anlaşmalı Burger King®, Popeyes®, Arby's®, Usta Dönerci®, Sbarro®, Subway® ve Usta Pideci® restoranlarında geçerlidir. 
+
+Puan kampanyası yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup, bir müşteri kampanyadan en fazla 2 kez puan kazanabilir.
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır.
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartlarının sağlanamadığı durumlarda, puan kazanımı olmayacaktır. 
+
+Kampanya kapsamında kazanılan Chippin'de geçerli Worldpuan'lar 7 Ocak 2027 tarihinde kredi kartlarına yüklenecektir. Chippin'de geçerli Worldpuan'ların son kullanım tarihi 7 Şubat 2027'dir. Kullanılmayan Chippin'de geçerli Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır. 
+
+World Business kartlar, World Eko kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir. 
+
+Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir.
+
+Detaylı bilgi Yapı Kredi World Mobil uygulamasındadır.
+
+Chippin, Yapı ve Kredi Bankası A.Ş. ve TAB Gıda Sanayi ve Ticaret A.Ş.tüm kampanyalarda değişiklik yapma ve kampanyayı sona erdirme hakkını saklı tutar. Yazım hataları bağlayıcı değildir.
+
+Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/haberler/de
+
+Detaylı bilgi Yapı Kredi World Mobil uygulamasındadır.
+
+TM & ©? 2025 Arby's IP Holder, LLC. Tüm hakları saklıdır. Arby's IP Holder, LLC. Arby's markası ve ambleminin tek hak sahibidir. TM & ©? 2025 Burger King Corporation. Tüm hakları saklıdır. Burger King Corporation, Burger King markası ve ambleminin tek hak sahibidir.  ©? 2025 Popeyes Louisiana Kitchen, Inc. All rights reserved. Tüm hakları saklıdır. Popeyes Louisiana Kitchen, Inc., Popeyes®? markası ve ambleminin tek hak sahibidir. ©? 2025 Sbarro, LLC. Tüm hakları saklıdır. Sbarro International, Sbarro markası ve ambleminin tek hak sahibidir. Subway®?, Subway IP LLC. şirketinin tescilli ticari markasıdır. ©? 2025 Subway IP LLC. Tüm Hakları Saklıdır. TAB Gıda, Usta Dönerci®? markası ve ambleminin tek hak sahibidir. TAB Gıda, Usta Pideci®? markası ve ambleminin tek hak sahibidir.
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 15/76 ---
+BAŞLIK: Beko'da seçili ürünlerde 2.900 TL'ye varan avantaj
+MARKA: Beko
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: 9JGGNVDJS6HVT4VSZHSSWC2VU5664CFJ
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-15T23:59:00
+
+KAMPANYA KOŞULLARI:
+01 - 15 Aralık 2026 tarihleri arasında, Chippin ile yapılacak Beko mağazalarından tek seferde gerçekleştirilen BKT 800 E BS 77 lt. Dijital Termosifon alışverişine 1.500 TL ChipPuan, 26343 BTVN Tavan Vantilatörü alışverişine 750 TL ChipPuan, 31643 TVN Tavan Vantilatörü alışverişine 750 TL ChipPuan, 26345 BTVN Tavan Vantilatörü alışverişine 1.000 TL ChipPuan, 31645 TVN Tavan Vantilatörü alışverişine 1.000 TL ChipPuan, BK RHC 1800 Konvektör Isıtıcı alışverişine ise 400 TL ChipPuan hediye edilecektir. Kampanya döneminde her müşteri kampanyadan bir kez yararlanabilir.
+
+Kampanya kapsamında kazanılan ChipPuan'lar işlem sonrası anında yüklenecek olup, yükleme tarihinden 35 gün sonra harcanabilir hale gelecektir. Kazanılan ChipPuan kullanım süresi 1(bir) yıldır. ChipPuan kullanılarak yapılan ödemelerden tekrar ChipPuan kazanılamaz.
+
+Kullanıcının Beko alışverişine ilişkin faturadaki isim ile Chippin hesap sahibinin aynı kişi olması gerekmektedir. Gerekli görülmesi halinde, Chippin üyeliğinin bireysel kullanım amacıyla kullanıldığının teyidi için kullanıcıdan fatura ibrazı talep edilebilir.
+
+Kullanıcılar, bir takvim yılı içerisinde Arçelik ve Beko alışverişlerinden toplamda 7.500 TL'ye kadar Chippin kazanabilir. Bu limitin aşılması durumunda, işlem sahibinin doğrulanması amacıyla fatura ibrazı talep edilebilir. Faturanın ibrazı sonrasında, belirlenen limit üzerindeki ChipPuan kazanımına ilişkin değerlendirme Şirket tarafından yapılacaktır.
+
+Ürünün iade edilmesi veya işlemin iptal edilmesi halinde kazanılan ChipPuan'lar geri alınacaktır.
+
+Sepette kampanyaya dahil seçili ürünlerin aynı işlem içerisinde satın alınması halinde; T 7380 E BS 77 lt. Dijital Termosifon alışverişine 1.500 TL, 26343 BTVN Tavan Vantilatörü alışverişine 750 TL, 31643 TVN Tavan Vantilatörü alışverişine 750 TL, 26345 BTVN Tavan Vantilatörü alışverişine 1.000 TL, 31645 TVN Tavan Vantilatörü alışverişine 1.000 TL, BK RHC 1800 Konvektör Isıtıcı alışverişine ise 400 TL ChipPuan kazanımı sağlanacaktır. Aynı üründen birden fazla (2 adet ve üzeri) satın alınması durumunda ise yalnızca 1 (bir) adet ürün için ilgili ChipPuan kazanımı sağlanacaktır. Farklı ürünlerin birlikte satın alınması halinde ise her bir ürün için ayrı ayrı ChipPuan kazanımı sağlanır.
+
+Kampanya tarihleri arasında, ilgili ürünün aynı kişi tarafından ikinci kez satın alınması durumunda ek kampanya kapsamında ChipPuan kazanımı sağlanmayacak olup, ürün için geçerli standart (%3 baz) ChipPuan kazanımı uygulanacaktır.
+
+Kampanya yalnızca Chippin üye iş yeri olan Beko mağazalarında geçerli olup, online alışverişler kampanya kapsamında değildir. Beko mağazalarında her alışverişte geçerli olan %3 ChipPuan kazanımı bu kampanya kapsamında değildir ve bu kampanya ile birleştirilemez.
+
+Chippin ve Beko kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 16/76 ---
+BAŞLIK: Arçelik'te seçili ürünlerde 2.900 TL'ye varan avantaj
+MARKA: Arçelik
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: 8ZJ6OZ9NFYC1WF9OMDAI3L2AJGTBYXB3
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-15T23:59:00
+
+KAMPANYA KOŞULLARI:
+01 - 15 Aralık 2026 tarihleri arasında, Arçelik mağazalarında Chippin ile tek seferde gerçekleştirilen T 7380 E BS 77 lt. Dijital Termosifon alışverişine 1.500 TL ChipPuan, 26343 ATVN Tavan Vantilatörü alışverişine 750 TL ChipPuan, 26345 ATVN Tavan Vantilatörü alışverişine 1.000 TL ChipPuan, 16343 TVN Tavan Vantilatörü alışverişine 750 TL ChipPuan, 16345 TVN Tavan Vantilatörü alışverişine 1.000 TL ChipPuan, AR RHC 1800 Konvektör Isıtıcı alışverişine 400 TL ChipPuan hediye edilecektir. Kampanya döneminde her müşteri kampanyadan bir kez yararlanabilir.
+
+Kampanya kapsamında kazanılan ChipPuan'lar işlem sonrası anında yüklenecek olup, yükleme tarihinden 35 gün sonra harcanabilir hale gelecektir. Kazanılan ChipPuan kullanım süresi 1(bir) yıldır. ChipPuan kullanılarak yapılan ödemelerden tekrar ChipPuan kazanılamaz.
+
+Kullanıcının Arçelik alışverişine ilişkin faturadaki isim ile Chippin hesap sahibinin aynı kişi olması gerekmektedir. Gerekli görülmesi halinde, Chippin üyeliğinin bireysel kullanım amacıyla kullanıldığının teyidi için kullanıcıdan fatura ibrazı talep edilebilir.
+
+Kullanıcılar, bir takvim yılı içerisinde Arçelik ve Beko alışverişlerinden toplamda 7.500 TL'ye kadar Chippin kazanabilir. Bu limitin aşılması durumunda, işlem sahibinin doğrulanması amacıyla fatura ibrazı talep edilebilir. Faturanın ibrazı sonrasında, belirlenen limit üzerindeki ChipPuan kazanımına ilişkin değerlendirme Şirket tarafından yapılacaktır.
+
+Ürünün iade edilmesi veya işlemin iptal edilmesi halinde kazanılan ChipPuan'lar geri alınacaktır.
+
+Sepette kampanyaya dahil seçili ürünlerin aynı işlem içerisinde satın alınması halinde; T 7380 E BS 77 lt. Dijital Termosifon alışverişine 1.500 TL,  26343 ATVN Tavan Vantilatörü alışverişine 750 TL, 26345 ATVN Tavan Vantilatörü alışverişine 1.000 TL, 16343 TVN Tavan Vantilatörü alışverişine 750 TL, 16345 TVN Tavan Vantilatörü alışverişine 1.000 TL, AR RHC 1800 Konvektör Isıtıcı alışverişine 400 TL ChipPuan kazanımı sağlanacaktır. Aynı üründen birden fazla (2 adet ve üzeri) satın alınması durumunda ise yalnızca 1 (bir) adet ürün için ilgili ChipPuan kazanımı sağlanacaktır. Farklı ürünlerin birlikte satın alınması halinde ise her bir ürün için ayrı ayrı ChipPuan kazanımı sağlanır.
+
+Kampanya yalnızca Chippin üye iş yeri olan Arçelik mağazalarında geçerli olup, online alışverişler kampanya kapsamında değildir. Arçelik mağazalarında her alışverişte geçerli olan %3 ChipPuan kazanımı bu kampanya kapsamında değildir ve bu kampanya ile birleştirilemez.
+
+Chippin ve Arçelik kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 17/76 ---
+BAŞLIK: Kim Market'te 500 TL ve üzeri alışverişlerde toplam 250 TL Puan hediye
+MARKA: Kim Market
+SEKTÖR: Gıda Market
+KAMPANYA ID: INWMEVER3BOPDD1D279JJWT892DVT215
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya kapsamında 01 - 31 Aralık 2026 tarihleri arasında Kim Market'lerinden 3 farklı günde tek seferde yapılacak 500 TL ve üzeri alışverişlerde Chippin'de geçerli 150 TL  Worldpuan ve 100 TL ChipPuan kazanılacaktır. Chippin'de geçerli 150 TL Worldpuan ve 100 TL ChipPuan kazanmak için 3 farklı günde 500 TL ve üzeri harcama yapılması gereklidir, puan hak edişi 3. harcama sonrasında olacaktır. Sadece 1 kez ya da 2 kez 500 TL ve üzeri alışveriş yapan müşteriler puan kazanamayacak olup müşterilerin 3 farklı günde 500 TL ve üzeri alışveriş yapması gerekmektedir. 
+
+Kazanılan Chippin'de geçerli Worldpuan sadece Chippin ile yapılan alışverişlerde kullanılabilecektir.
+
+Chippin ile ödeme yapmak, puanları harcamak için öncelikle kart bilgileri uygulamaya eklenmelidir. 
+
+Kampanya kazanımları ChipPuan bakiye harcaması hariç yapılan, uygulamaya eklenen kredi kartı harcama tutarı üzerinden hesaplanacaktır. 
+
+Kampanya müşteri bazında geçerli olup, bir müşteri kampanyadan en fazla Chippin'de geçerli 150 TL Worldpuan ve 100 TL ChipPuan kazanabilir. 
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır.
+
+Sanal kartla yapılan harcamalar kampanyaya dahil olup nakit çekim, mail order işlemleri ve iade gibi işlemler kampanyaya dahil değildir. 
+
+World Business kartlar, World Eko kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir.
+
+Kampanya Kim Market fiziki mağazalarından Chippin Mobil uygulamasına kayıtlı Worldcard ile yapılacak işlemler için geçerlidir. 
+
+Kazanılan puan'lar Kim Market fiziki mağazalarında kullanılabilecek olup www.kimmarket.com alışverişlerinde kullanılamayacaktır.
+
+Yasaklı ürün (Alkollü içecekler, tütün mamulleri, GSM TL yükleme, Milli Piyango bileti, E-PIN harcamaları ve kuyum) alışverişleri kampanya kapsamında değildir. 
+
+Kampanyadan farklı günlerde yapılan alışverişlerden en fazla bir kez faydalanılabilecek olup, yapılan alışveriş tutarının en az 500 TL olması gerekmektedir.  
+
+Kampanya kapsamında kazanılan Chippin'de geçerli Worldpuan'lar 7 Ocak 2027 tarihinde kredi kartlarına yüklenecektir. Chippin'de geçerli Worldpuan'ların son kullanım tarihi 7 Şubat 2027'dir. Kullanılmayan Chippin'de geçerli Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır. Kazanılan ChipPuan'lar anında yüklenecek olup 1 gün sonra harcanabilir olacaktır. Kullanılmayan ChipPuan'lar 15 günün sonunda geri alınacaktır. Kazanılan ChipPuan'lar anında yüklenecek olup 1 gün sonra harcanabilir olacaktır. Kampanyadan kazanılan 100 TL ChipPuan için kullanım süresi 15 gündür. Kullanılmayan ChipPuan'lar 15 günün sonunda geri alınacaktır. 
+
+Kazanılan ChipPuan'lar Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir.
+
+World Mobil uygulamasından kampanyaya katılmak için "Hemen Katıl" butonuna tıklanması yeterlidir.
+
+Müşterilerin World Mobil uygulaması üzerinden katılım yapabilmesi için açık statülü en az 1 adet kartı olması gerekmektedir.
+
+Kampanya kapsamındaki işlemler mutlaka World Üye İşyerlerindeki Yapı Kredi Bankası POS Sistemi üzerinden geçmelidir. 
+
+Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan dışı/suistimal niteliğinde gerçekleştirilen işlemler kampanya kapsamında dikkate alınmaz; bu tür işlemler tespit edildiğinde kazanım hakkı doğmaz, ilgili işlemler kampanya değerlendirmesine dahil edilmez ve Kullanıcı Sözleşmesinde yer alan ilgili hükümler uygulanacaktır.
+
+Kim Market, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. Yazım hataları bağlayıcı değildir.
+
+World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
+
+
+--- CHIPPIN KAMPANYA 18/76 ---
+BAŞLIK: Divarese'de 10.000 TL ve üzeri alışverişe 1.000 TL Worldpuan hediye
+MARKA: Divarese
+SEKTÖR: Giyim
+KAMPANYA ID: 6JFVS6DVLBKORH0BLNFOFQRMB1X2FH2Q
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 03 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Divarese mağazalarından veya www.divarese.com.tr 'den tek seferde yapılacak peşin veya taksitli 10.000 TL ve üzeri alışverişlerde 500 TL Worldpuan, Chippin'e ek 500 TL Worldpuan kazanılacaktır.
+
+Divarese mağazalarında her alışverişte ödeme tutarı üzerinden %2 ChipPuan hediye edilmektedir. Bu kampanyadaki işlemlerde de yapılacak ödemelerde %2 ChipPuan kazanılacaktır. 
+
+Kazanılan %2 ChipPuan Opet, Aygaz, Otogaz hariç tüm Chippin markalarında harcanabilecektir. 
+
+Divarese mağazalarında kazanılan ChipPuan'lar anında yüklenecek olup 15 (on beş) gün sonra harcanabilir olacaktır. 
+
+ChipPuan'ların kullanım süresi 1 (bir) aydır. 1 (bir) ayın sonunda kullanılmayan ChipPuanlar silinecektir. 
+
+ChipPuan harcayarak yapılan ödemeler üzerinden tekrar ChipPuan kazanılamaz.
+
+Puan kampanyasına yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup, bir müşteri kampanyadan en fazla 1 kez ve ilk alışverişinden puan kazanabilir. Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır. 
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartları sağlanamadığı durumlarda, puan kazanımı olmayacaktır.
+
+World Mobil uygulamasından kampanyaya katılmak için "Kampanyalar" alanındaki ilgili kampanyanın "Katıl" butonuna tıklanması gerekmektedir. 
+
+Kampanyaya katılım yapılması durumunda kampanya kapsamında kazanılan Worldpuan'lar 7 Ocak 2027 tarihine kadar yüklenecektir. Puanların son kullanım tarihi 7 Şubat 2027'dır. Kullanılmayan puanlar 8 Şubat 2027'da geri alınacaktır. 
+
+Business kartlar, Eko Kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir. Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir.
+
+Divarese, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. 
+
+Yazım hataları bağlayıcı değildir. Detaylı kampanya koşulları World Mobil uygulamasında yer almaktadır. 
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 19/76 ---
+BAŞLIK: Evidea'da her ödemede %2 ChipPuan'a ek 1.250 TL ve üzeri alışverişe toplam 250 TL puan
+MARKA: Evidea
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: I3XIB0M0H1GDANBPYIE83EUWGT9TMZS1
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 04 - 31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+World'e özel Chippin uygulaması üzerinden EVİDEA'dan tek seferde yapılacak 1.250 TL ve üzeri alışverişe 150 TL Chippin'de geçerli Worldpuan ve 100 TL ChipPuan kazanılacaktır.
+
+150 TL Chippin'de geçerli Worldpuan'larınızı Chippin harcamalarınızda kullanabilirsiniz.
+
+Chippin ile ödeme yapmak, puanları harcamak için öncelikle kart bilgileri uygulamaya eklenmelidir.
+
+Yapı Kredi ve Chippin kampanya koşulları değiştirme ve kampanya durdurma hakkını saklı tutar.
+
+Kampanya müşteri bazında geçerli olup, bir müşteri kampanyadan en fazla 150 TL Chippin'de geçerli Worldpuan ve 100 TL ChipPuan kazanabilir.
+
+Kampanyadan Worldpuan kazanılması için World Mobil uygulaması üzerinden mutlaka katılım yapılması gerekmektedir. 
+
+Kampanya e mağazalarından Chippin Mobil uygulamasına kayıtlı Yapı Kredi Bireysel Worldcard ile yapılacak işlemler için geçerlidir.
+
+Kampanyaya Yapı Kredi bireysel kredi kartları ve debit kartlar dahildir. Business kartlar, eko kartlar ve ön ödemeli kartlar kampanyaya dahil değildir.
+
+Sanal kartla yapılan harcamalar kampanyaya dahildir, nakit çekim, mail order işlemleri, iade ve puan kullanımı işlemleri dahil değildir. 
+
+Kazanılan Chippin'de geçerli Worldpuan'lar EVİDEA fiziki mağazalarında kullanılabilecek olup Evidea.com.tr alışverişlerinde kullanılamayacaktır.
+
+Kampanya kart bazında değil müşteri bazında geçerlidir. Ek kartlar ile yapılacak harcamalardan kampanyaya dahil olup, Chippin'de geçerli Worldpuan yüklemeleri asıl karta yapılmaktadır. 
+
+Kampanyaya katılım yapılması durumunda, kampanya kapsamında kazanılan Chippin'de geçerli Worldpuan'lar 7 Ocak 2027 tarihinde en az 1 adet kullanıma açık kart olması durumunda yüklenecek olup, Chippin'de geçerli Worldpuan'ların son kullanma tarihi 07 Şubat 2027'dır. Kullanılmayan Chippin'de geçerli Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır. 
+
+Hediye 100 TL ChipPuan ve her ödemede kazanılan %2 ChipPuan, uygulamaya ekli kartı ile yapılan ödeme tutarı üzerinden hesaplanır. Kampanya dahilindeki ChipPuan'lar anında kazanılıp 14 gün sonra harcanabilecektir.  ChipPuan harcayarak yaptığın ödemeler üzerinden tekrar ChipPuan kazanılamaz. Kazanılan  ChipPuanlar Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir.Kampanyadan kazanılan 100 TL ChipPuan için kullanım süresi 30 gündür. Kullanılmayan ChipPuan'lar 30 günün sonunda geri alınacaktır.
+
+Müşterilerin World Mobil uygulaması üzerinden katılım yapabilmesi için açık statülü en az 1 adet kartı olması gerekmektedir.
+
+Chippin ile ödeme yapmak veya puan harcamak için öncelikle kredi kartını uygulamaya eklenmelidir.
+
+Kampanya kazanımları ChipPuan bakiye harcaması hariç yapılan, uygulamaya eklenen kredi kartı harcama tutarı üzerinden hesaplanacaktır.
+
+Kampanya kapsamındaki işlemler mutlaka World Üye İşyerlerindeki Yapı Kredi Bankası POS Sistemi üzerinden geçmelidir. 
+
+EVİDEA, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan dışı/suistimal niteliğinde gerçekleştirilen işlemler kampanya kapsamında dikkate alınmaz; bu tür işlemler tespit edildiğinde kazanım hakkı doğmaz, ilgili işlemler kampanya değerlendirmesine dahil edilmez ve Kullanıcı Sözleşmesinde yer alan ilgili hükümler uygulanacaktır.
+
+Detaylar World Mobil'de.
+
+
+--- CHIPPIN KAMPANYA 20/76 ---
+BAŞLIK: Arçelik'te Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL avantaj
+MARKA: Arçelik
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: NGNN7RGI2W1GNCFGSCMSTN48PUTS4S64
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+01 - 15 Aralık 2026 tarihleri arasında, Chippin ile Chippin üye iş yeri olan Beko mağazalarında yapılacak tek seferde gerçekleştirilen CMB 1280 YK IG Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL ChipPuan, CMX 1070 YK I Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL ChipPuan hediye edilecektir. 
+
+Kampanya döneminde her müşteri kampanyadan bir kez yararlanabilir. 
+
+Kampanya kapsamında kazanılan ChipPuan'lar işlem sonrası anında yüklenecek olup, yükleme tarihinden 35 gün sonra harcanabilir hale gelecektir. Kazanılan ChipPuan kullanım süresi 1(bir) yıldır. ChipPuan kullanılarak yapılan ödemelerden tekrar ChipPuan kazanılamaz. 
+
+Kullanıcının Beko alışverişine ilişkin faturadaki isim ile Chippin hesap sahibinin aynı kişi olması gerekmektedir. Gerekli görülmesi halinde, Chippin üyeliğinin bireysel kullanım amacıyla kullanıldığının teyidi için kullanıcıdan fatura ibrazı talep edilebilir. Kullanıcılar, bir takvim yılı içerisinde Arçelik ve Beko alışverişlerinden toplamda 7.500 TL'ye kadar Chippin kazanabilir. Bu limitin aşılması durumunda, işlem sahibinin doğrulanması amacıyla fatura ibrazı talep edilebilir. Faturanın ibrazı sonrasında, belirlenen limit üzerindeki ChipPuan kazanımına ilişkin değerlendirme Şirket tarafından yapılacaktır. 
+
+Ürünün iade edilmesi veya işlemin iptal edilmesi halinde kazanılan ChipPuan'lar geri alınacaktır. 
+
+Sepette kampanyaya dahil seçili ürünlerin aynı işlem içerisinde satın alınması halinde; CMB 1280 YK IG Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL ChipPuan, CMX 1070 YK I Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL ChipPuan kazanımı sağlanacaktır. Aynı üründen birden fazla (2 adet ve üzeri) satın alınması durumunda ise yalnızca 1 (bir) adet ürün için ilgili ChipPuan kazanımı sağlanacaktır. Farklı ürünlerin birlikte satın alınması halinde ise her bir ürün için ayrı ayrı ChipPuan kazanımı sağlanır. 
+
+Kampanya geçerli zaman dilimi içerisinde ilk satın alımda kullanıcı yalnızca kampanya ödülünden faydalanır, standart %3 ChipPuan kazanımı uygulanmaz.
+
+Kampanya tarihleri arasında ilgili ürünün aynı kişi tarafından ikinci kez satın alınması halinde kampanya kapsamında ek ChipPuan kazanımı sağlanmayacaktır.
+
+Kampanya yalnızca Chippin üye iş yeri olan Beko mağazalarında geçerli olup, online alışverişler kampanya kapsamında değildir. 
+
+Beko mağazalarında her alışverişte geçerli olan %3 ChipPuan kazanımı bu kampanya kapsamında değildir ve bu kampanya ile birleştirilemez. 
+
+Chippin ve Beko kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. 
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 21/76 ---
+BAŞLIK: Ipekyol'da 4.500 TL üzeri alışverişlerde 800 TL Ipekyol Puan hediye
+MARKA: Ipekyol
+SEKTÖR: Giyim
+KAMPANYA ID: 3L2VXJ6JQSLTWOS57YTBJ3V4P7YEU4HR
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Kampanya Ipekyol mağazalarından ve online mağaza www.ipekyol.com.tr'den tek seferde yapılacak peşin veya taksitli 4.500 TL ve üzeri alışverişlerde 750 TL Ipekyol Puan kazanılmaktadır. Chippin uygulaması üzerinden Ipekyol fiziki mağazalarından yapacağınız alışverişlerde ek 50 TL Ipekyol Puan verilecektir. Bu kazanım Ipekyol mağazalarında her alışverişte kazanılan %2 ChipPuan'a ek verilecektir.
+
+Puan kazanımı online ve fiziki mağazalardan yapılacak olup, kazanılan puanlar Ipekyol, Machka ve Twist fiziki mağazalarında harcanabilecektir.
+
+Puan kampanyasına yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup, bir müşteri kampanyadan en fazla 1 kez puan kazanabilir. Chippin uygulaması ile yapıldığında ek olarak en fazla 1 kez ve en fazla 50 TL puan kazanılacaktır. 
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır.
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartları sağlanamadığı durumlarda, puan kazanımı olmayacaktır. 
+
+Kazanılan puanlar www.ipekyol.com.tr alışverişlerinde kullanılamayacaktır.
+
+Kampanya kapsamında kazanılan Worldpuan'lar gün içerisinde kartınıza yüklenecektir.         
+                                                                                 
+Kampanya kapsamında kazanılan puanları 10 Ocak 2027 tarihine kadar kullanılabilecektir ve 11 Ocak 2027'de puanlar silinecektir.
+
+Kampanyadan kazanılan ChipPuan'lar anında yüklenecek olup 15 (on beş) gün sonra harcanabilir olacaktır.
+
+ChipPuan'ların kullanım süresi 1 (bir) aydır. 1 (bir) ayın sonunda kullanılmayan ChipPuanlar silinecektir. 
+
+ChipPuan harcayarak yaptığın ödemeler üzerinden tekrar ChipPuan kazanılamaz. 
+
+ChipPuan Opet, Aygaz ve Otogaz hariç tüm Chippin markalarında harcanabilecektir.
+
+Business kartlar, Eko kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir. 
+
+Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir.
+
+Detaylı bilgi Yapı Kredi World Mobil uygulamasındadır.
+
+Chippin,Yapı ve Kredi Bankası A.Ş. ve Ipekyol Giyim Sanayi Pazarlama Ve Ticaret A.Ş tüm kampanyalarda değişiklik yapma hakkını saklı tutar. Yazım hataları bağlayıcı değildir.
+
+Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/haberler/detay/52207 
+
+NASIL ÖDENİR?
+ Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 22/76 ---
+BAŞLIK: Happy Center'da 500 TL ve üzeri alışverişlerde toplam 250 TL puan hediye
+MARKA: Happy Center
+SEKTÖR: Gıda Market
+KAMPANYA ID: 2RR1G2W52J8H4JW7WSSYNJD5FXGJIS1O
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya kapsamında 01 - 31 Aralık 2026 tarihleri arasında Happy Center'dan 3 farklı günde tek seferde yapılacak 500 TL ve üzeri alışverişlerde Chippin'de geçerli 150 TL  Worldpuan ve 100 TL ChipPuan kazanılacaktır. 
+
+Chippin'de geçerli 150 TL Worldpuan ve 100 TL ChipPuan kazanmak için 3 farklı günde 500 TL ve üzeri harcama yapılması gereklidir, puan hak edişi 3. harcama sonrasında olacaktır. Sadece 1 kez ya da 2 kez 500 TL ve üzeri alışveriş yapan müşteriler puan kazanamayacak olup müşterilerin 3 farklı günde 500 TL ve üzeri alışveriş yapması gerekmektedir. 
+
+Kazanılan Chippin'de geçerli Worldpuan sadece Chippin ile yapılan alışverişlerde kullanılabilecektir.
+
+Chippin ile ödeme yapmak, puanları harcamak için öncelikle kart bilgileri uygulamaya eklenmelidir. 
+
+Kampanya kazanımları ChipPuan bakiye harcaması hariç yapılan, uygulamaya eklenen kredi kartı harcama tutarı üzerinden hesaplanacaktır. 
+
+Kampanya müşteri bazında geçerli olup, bir müşteri kampanyadan en fazla Chippin'de geçerli 150 TL Worldpuan ve 100 TL ChipPuan kazanabilir.
+ 
+Kampanyadan hak kazanılması için ödemenin, World Mobil uygulamasından kampanyaya katılım sağlandıktan sonra Chippin'e ekli World özellikli Yapı Kredi kredi veya banka kartı ile yapılması gerekmektedir. 
+
+World Business kartlar, World Eko kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir.
+
+Yasaklı ürün (Alkollü içecekler, tütün mamulleri, GSM TL yükleme, Milli Piyango bileti, E-PIN harcamaları ve kuyum) alışverişleri kampanya kapsamında değildir. 
+
+Sanal kartla yapılan harcamalar kampanyaya dahildir, nakit çekim, mail order işlemleri, iade ve puan kullanımı işlemleri dahil değildir.
+
+Kampanyadan farklı günlerde yapılan alışverişlerden en fazla bir kez faydalanılabilecek olup, yapılan alışveriş tutarının en az 500 TL olması gerekmektedir.  
+
+Kampanya kart bazında değil müşteri bazında geçerlidir. Ek kartlar ile yapılacak harcamalardan kampanyaya dahil olup, puan yüklemeleri asıl karta yapılmaktadır. 
+
+Kampanya kapsamında kazanılan Chippin'de geçerli Worldpuan'lar 7 Ocak 2027 tarihinde kredi kartlarına yüklenecektir. Chippin'de geçerli Worldpuan'ların son kullanım tarihi 7 Şubat 2027'dir. Kullanılmayan Chippin'de geçerli Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır. Kazanılan ChipPuan'lar anında yüklenecek olup 1 gün sonra harcanabilir olacaktır. Kampanyadan kazanılan 100 TL ChipPuan için kullanım süresi 15 gündür. Kullanılmayan ChipPuan'lar 15 günün sonunda geri alınacaktır. Kazanılan ChipPuan'lar Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir.
+
+World Mobil uygulamasından kampanyaya katılmak için "Hemen Katıl" butonuna tıklanması yeterlidir.
+
+Müşterilerin World Mobil uygulaması üzerinden katılım yapabilmesi için açık statülü en az 1 adet kartı olması gerekmektedir.
+
+Kampanya kapsamındaki işlemler mutlaka World Üye İşyerlerindeki Yapı Kredi Bankası POS Sistemi üzerinden geçmelidir. 
+
+Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan dışı/suistimal niteliğinde gerçekleştirilen işlemler kampanya kapsamında dikkate alınmaz; bu tür işlemler tespit edildiğinde kazanım hakkı doğmaz, ilgili işlemler kampanya değerlendirmesine dahil edilmez ve Kullanıcı Sözleşmesinde yer alan ilgili hükümler uygulanacaktır.
+
+Happy Center, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. Yazım hataları bağlayıcı değildir.World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
+
+Detaylar World Mobil'de.
+
+
+--- CHIPPIN KAMPANYA 23/76 ---
+BAŞLIK: Kiğılı'da 5.000 TL ve üzeri alışverişlerde 250 TL ChipPuan hediye
+MARKA: Kiğılı
+SEKTÖR: Giyim
+KAMPANYA ID: 8S4W92QG2CRKB0TLHOZP38IQV8ATC2YO
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Kampanya tarihleri arasında Kiğılı mağazalarında Chippin ile tek seferde yapılan 5.000 TL ve üzeri alışverişlerde 250 TL ChipPuan hediye edilecektir.
+
+Kampanya yalnızca Kiğılı fiziksel mağazalarında geçerli olup, online alışverişler kampanyaya dahil değildir.
+
+ChipPuan tutarı hesaplanırken ChipPuan harcaması hariç, uygulamaya eklenen kredi kartı harcama tutarı üzerinden hesaplanma yapılmaktadır. Bu ChipPuan Opet ve Aygaz Otogaz hariç tüm Chippin noktalarında harcanabilir.
+
+Kampanyadan her kullanıcı 1 defa faydalanabilir ve bir müşteri en fazla 250 TL ChipPuan kazanabilir.
+
+Firmadan kazanılan ChipPuan'lar 15 gün sonunda kullanılabilir. Kullanılmayan ChipPuan'lar 1 ayın sonunda geri alınacaktır.
+
+World'ün 35. yılına özel, 1-31 Aralık 2026 tarihleri arasında Yapı Kredi Worldcard ile yapacağın 5.000 TL ve üzeri Kiğılı alışverişlerinde 635 TL Worldpuan ve 6 taksit fırsatından da yararlanabilirsin. Worldpuan kampanyasının detaylarına ve katılım koşullarına https://chippin.com/kampanyalar/5L08V6WX ulaşabilirsin.
+
+Chippin ve Kiğılı kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+NASIL ÖDENİR?
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 24/76 ---
+BAŞLIK: Hotiç'te 250 TL ChipPuan hesabında
+MARKA: Hotiç Ayakkabı
+SEKTÖR: Giyim
+KAMPANYA ID: WR3K0FZHJ2KKCFF48SXY1NRRTDLPWHFN
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+'Kampanya 1-31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+Chippin hesabına yüklenen 250 TL Hotiç'te geçerli ChipPuan'ı kampanya tarihleri arasında Hotiç mağazalarında Chippin'le tek seferde yapılacak 3.000 TL ve üzeri alışverişlerde anında harcayabilirsin.
+
+Hediye 250 TL ChipPuan 31 Aralık 2026 tarihine kadar kullanılabilir, kullanılmayan ChipPuan'lar 1 Ocak 2027 tarihinde geri alınacaktır.
+
+Kampanyadan her kullanıcı bir defa faydalanabilir.
+
+Bu kampanya kapsamında yüklenen 250 TL ChipPuan sadece Hotiç mağazalarında harcanabilir.
+
+Hotiç Mağazalarında her alışverişte ödeme tutarı üzerinden %2,5 ChipPuan hediye edilmektedir. Bu kampanyadaki işlemlerde de yapılacak ödemelerde %2,5 ChipPuan kazanılacaktır. Kazanılan %2,5 ChipPuan Opet hariç tüm Chippin markalarında harcanabilecektir. 
+
+Hotiç'te kazanılan %2,5 ChipPuan anında yüklenecek olup 15 (on beş) gün sonra harcanabilir olacaktır. ChipPuan'ların kullanım süresi 1 (bir) aydır. 1 (bir) ayın sonunda kullanılmayan ChipPuan'lar silinecektir.
+
+ChipPuan harcayarak yapılan ödemeler üzerinden tekrar ChipPuan kazanılamaz.
+
+Chippin ve Hotiç kampanya koşullarını değiştirme hakkını saklı tutar.
+
+NASIL ÖDENİR?
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 25/76 ---
+BAŞLIK: Koçtaş'ta %2,99 Faizli World Pay Alışveriş Kredisi Fırsatı
+MARKA: Koçtaş
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: IZ1LYI6OP1NO2K9BBB8IL598CSIW1WNT
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya, 31 Aralık 2026 tarihine kadar Koçtaş mağazalarında Chippin uygulamasından World Pay Alışveriş Kredisi ile yapılacak işlemlerde geçerlidir.
+
+7-24 ay arası vadelerde geçerli %2,99 faizli Koçtaş alışveriş kredisi kampanyasından her müşteri yalnızca 1 defa yararlanabilir.
+
+Kampanya 500 ? 500.000 TL arasında yaptığınız harcamalarda geçerlidir.
+
+Kampanya kapsamında kullanılabilecek en fazla kredi tutarı 500.000 TL ve en fazla vade 24 ay, minimum vade 7 aydır.
+
+World Pay Alışveriş Kredisi için tahsis ücreti ve dosya masrafı yoktur.
+
+Örnek olarak, 10.000 TL tutarında 7 ay vadeli %2,99 faizli bir kredinin, taksit tutarı ?1.659,15 , geri ödeme tutarı ?11.613,98 , aylık maaliyeti %3,84 , yıllık maaliyeti %57,20'dir.
+
+World Pay Alışveriş Kredisi Chippin üzerinden direkt Koçtaş'ın hesabına aktarılarak rezervasyonun ödemesi gerçekleştirilecektir.
+
+Ürünün iade edilmesi veya kredinin kapatılması durumunda müşteri kampanyadan bir kez daha yararlanamayacaktır.
+
+Müşterinin kredi işleminden aynı gün içerisinde cayması durumunda kredi iptal edilir ve herhangi bir faiz alınmazken, ertesi gün yapılan iadelerde tutar müşterinin hesabına aktarılır ve müşterinin açık kredisini kapatması beklenir.
+
+Alışveriş kredili ödemelerde Chippin kazanımı olmayacaktır.
+
+Katılım koşullarını siteden takip etmek kullanıcının sorumluluğundadır.
+
+Kredi başvuruları, bankamız kredi politikaları çerçevesinde değerlendirilmekte olup uygun bulunması durumunda kullandırım yapılır. Kredi başvurularınızı değerlendirirken, KKB skoru, gelir bilgisi, demografik özellikler ve borçluluk durumu gibi kriterler dikkate alınır. Başvurular olumsuz sonuçlanabilir.
+
+Yapı Kredi, Chippin ve Koçtaş tüm kampanyalarda değişiklik yapma ve durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 26/76 ---
+BAŞLIK: Arçelik'te Hava Soğutucu alışverişine 1.100 TL'ye varan avantaj
+MARKA: Arçelik
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: 1Q8PMBTBJHY58T3XJYJOFL0ARO2HAGJQ
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-15T23:59:00
+
+KAMPANYA KOŞULLARI:
+01 - 15 Aralık 2026 tarihleri arasında, Chippin ile Chippin üye iş yeri olan Arçelik mağazalarında tek seferde gerçekleştirilen AC 8030 Hava Serinletici alışverişine 1.100 TL ChipPuan, AC 7030 S Hava Serinletici alışverişine 800 TL ChipPuan, AC 7030 Hava Serinletici alışverişine 800 TL ChipPuan, AC 6030 Hava Serinletici alışverişine 600 TL ChipPuan Hediye. edilecektir.
+
+Kampanya döneminde her müşteri kampanyadan bir kez yararlanabilir. 
+
+Kampanya kapsamında kazanılan ChipPuan'lar işlem sonrası anında yüklenecek olup, yükleme tarihinden 35 gün sonra harcanabilir hale gelecektir. Kazanılan ChipPuan kullanım süresi 1(bir) yıldır. ChipPuan kullanılarak yapılan ödemelerden tekrar ChipPuan kazanılamaz. 
+
+Kullanıcının Arçelik alışverişine ilişkin faturadaki isim ile Chippin hesap sahibinin aynı kişi olması gerekmektedir. Gerekli görülmesi halinde, Chippin üyeliğinin bireysel kullanım amacıyla kullanıldığının teyidi için kullanıcıdan fatura ibrazı talep edilebilir. Kullanıcılar, bir takvim yılı içerisinde Arçelik ve Beko alışverişlerinden toplamda 7.500 TL'ye kadar Chippin kazanabilir. Bu limitin aşılması durumunda, işlem sahibinin doğrulanması amacıyla fatura ibrazı talep edilebilir. Faturanın ibrazı sonrasında, belirlenen limit üzerindeki ChipPuan kazanımına ilişkin değerlendirme Şirket tarafından yapılacaktır. 
+
+Ürünün iade edilmesi veya işlemin iptal edilmesi halinde kazanılan ChipPuan'lar geri alınacaktır. 
+
+Sepette kampanyaya dahil seçili ürünlerin aynı işlem içerisinde satın alınması halinde; AC 8030 Hava Serinletici alışverişine 1.100 TL ChipPuan, AC 7030 S Hava Serinletici alışverişine 800 TL ChipPuan, AC 7030 Hava Serinletici alışverişine 800 TL ChipPuan, AC 6030 Hava Serinletici alışverişine 600 TL ChipPuan kazanımı sağlanacaktır. 
+
+Aynı üründen birden fazla (2 adet ve üzeri) satın alınması durumunda ise yalnızca 1 (bir) adet ürün için ilgili ChipPuan kazanımı sağlanacaktır. 
+
+Farklı ürünlerin birlikte satın alınması halinde ise her bir ürün için ayrı ayrı ChipPuan kazanımı sağlanır. 
+
+Kampanya geçerli zaman dilimi içerisinde ilk satın alımda kullanıcı yalnızca kampanya ödülünden faydalanır, standart %3 ChipPuan kazanımı uygulanmaz.
+
+Kampanya tarihleri arasında ilgili ürünün aynı kişi tarafından ikinci kez satın alınması halinde kampanya kapsamında ek ChipPuan kazanımı sağlanmayacaktır.
+
+Kampanya yalnızca Chippin üye iş yeri olan Arçelik mağazalarında geçerli olup, online alışverişler kampanya kapsamında değildir. 
+
+Arçelik mağazalarında her alışverişte geçerli olan %3 ChipPuan kazanımı bu kampanya kapsamında değildir ve bu kampanya ile birleştirilemez.
+
+Chippin ve Arçelik kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. 
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 27/76 ---
+BAŞLIK: Mudo'da her ödemede %2 ChipPuan hediye
+MARKA: Mudo
+SEKTÖR: Giyim
+KAMPANYA ID: 4M1Q86I85F4NH8BE0ZOZKVFL7OP82NRF
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Koleksiyonlarında yenilikçi ve cesur izler taşıyan Mudo; modern, rahat, kaliteli ve erişilebilir ürün seçkisiyle Chippin'de.
+
+Üstelik her alışverişte Chippin'le ödemeye %2 ChipPuan hediye.
+
+Mudo alışverişinde %2 ChipPuan kazanmak için tek yapman gereken kasa yetkilisine Chippin ile ödeyeceğini söylemek.
+
+Alışverişe başlamadan önce kredi ya da banka kartını Chippin'e eklediğinden emin ol. Eğer birikmiş ChipPuan'ların varsa ChipPuan bakiyeni Mudo'da harcayabilirsin.
+
+Hediye %2 ChipPuan, uygulamaya ekli kart üzerinden yapılan ödeme tutarı üzerinden hesaplanır. ChipPuan tutarı üzerinden ChipPuan kazanılmaz.
+
+Kazanılan ChipPuan'lar 30 gün sonra kullanılabilir.
+
+ Kampanya boyunca her kullanıcı en fazla 1.000 TL, 1 yıl içerisinde maximum 12.000 TL ChipPuan kazanabilir.
+
+Chippin ve Mudo kampanya koşullarını değiştirme hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 28/76 ---
+BAŞLIK: Arçelik'te Isıtıcı alışverişine 1.300 TL avantaj
+MARKA: Arçelik
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: 2LT5WYKLKI4L42BVN33GNKJ67QLZY57D
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-15T23:59:00
+
+KAMPANYA KOŞULLARI:
+01 - 15 Aralık 2026 tarihleri arasında, Chippin ile Chippin üye iş yeri olan Arçelik mağazalarında tek seferde gerçekleştirilen AR RHO 11D Soba alışverişine 800 TL ChipPuan, ARC II 2000 M Soba alışverişine 500 TL ChipPuan hediye edilecektir.
+
+Kampanya döneminde her müşteri kampanyadan bir kez yararlanabilir. 
+
+Kampanya kapsamında kazanılan ChipPuan'lar işlem sonrası anında yüklenecek olup, yükleme tarihinden 35 gün sonra harcanabilir hale gelecektir. Kazanılan ChipPuan kullanım süresi 1(bir) yıldır. ChipPuan kullanılarak yapılan ödemelerden tekrar ChipPuan kazanılamaz. 
+
+Kullanıcının Arçelik alışverişine ilişkin faturadaki isim ile Chippin hesap sahibinin aynı kişi olması gerekmektedir. Gerekli görülmesi halinde, Chippin üyeliğinin bireysel kullanım amacıyla kullanıldığının teyidi için kullanıcıdan fatura ibrazı talep edilebilir. Kullanıcılar, bir takvim yılı içerisinde Arçelik ve Beko alışverişlerinden toplamda 7.500 TL'ye kadar Chippin kazanabilir. Bu limitin aşılması durumunda, işlem sahibinin doğrulanması amacıyla fatura ibrazı talep edilebilir. Faturanın ibrazı sonrasında, belirlenen limit üzerindeki ChipPuan kazanımına ilişkin değerlendirme Şirket tarafından yapılacaktır. 
+
+Ürünün iade edilmesi veya işlemin iptal edilmesi halinde kazanılan ChipPuan'lar geri alınacaktır. 
+
+Sepette kampanyaya dahil seçili ürünlerin aynı işlem içerisinde satın alınması halinde; AR RHO 11D Soba alışverişine 800 TL ChipPuan, ARC II 2000 M Soba alışverişine 500 TL ChipPuan kazanımı sağlanacaktır. 
+
+Aynı üründen birden fazla (2 adet ve üzeri) satın alınması durumunda ise yalnızca 1 (bir) adet ürün için ilgili ChipPuan kazanımı sağlanacaktır. 
+
+Farklı ürünlerin birlikte satın alınması halinde ise her bir ürün için ayrı ayrı ChipPuan kazanımı sağlanır. 
+
+Kampanya geçerli zaman dilimi içerisinde ilk satın alımda kullanıcı yalnızca kampanya ödülünden faydalanır, standart %3 ChipPuan kazanımı uygulanmaz.
+
+Kampanya tarihleri arasında ilgili ürünün aynı kişi tarafından ikinci kez satın alınması halinde kampanya kapsamında ek ChipPuan kazanımı sağlanmayacaktır.
+
+Kampanya yalnızca Chippin üye iş yeri olan Arçelik mağazalarında geçerli olup, online alışverişler kampanya kapsamında değildir. 
+
+Arçelik mağazalarında her alışverişte geçerli olan %3 ChipPuan kazanımı bu kampanya kapsamında değildir ve bu kampanya ile birleştirilemez.
+
+Chippin ve Arçelik kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. 
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 29/76 ---
+BAŞLIK: Beko'da Isıtıcı alışverişine 1.300 TL avantaj
+MARKA: Beko
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: RNL05HWO27KUI7M0GWNEGYHZT5Z96XEW
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-15T23:59:00
+
+KAMPANYA KOŞULLARI:
+01 - 15 Aralık 2026 tarihleri arasında, Chippin ile Chippin üye iş yeri olan Beko mağazalarında tek seferde gerçekleştirilen BK RHO 11D Soba alışverişine 800 TL ChipPuan, BK II 2000 M Soba alışverişine 500 TL ChipPuan hediye edilecektir.
+
+Kampanya döneminde her müşteri kampanyadan bir kez yararlanabilir. 
+
+Kampanya kapsamında kazanılan ChipPuan'lar işlem sonrası anında yüklenecek olup, yükleme tarihinden 35 gün sonra harcanabilir hale gelecektir. Kazanılan ChipPuan kullanım süresi 1(bir) yıldır. ChipPuan kullanılarak yapılan ödemelerden tekrar ChipPuan kazanılamaz. 
+
+Kullanıcının Beko alışverişine ilişkin faturadaki isim ile Chippin hesap sahibinin aynı kişi olması gerekmektedir. Gerekli görülmesi halinde, Chippin üyeliğinin bireysel kullanım amacıyla kullanıldığının teyidi için kullanıcıdan fatura ibrazı talep edilebilir. Kullanıcılar, bir takvim yılı içerisinde Arçelik ve Beko alışverişlerinden toplamda 7.500 TL'ye kadar Chippin kazanabilir. Bu limitin aşılması durumunda, işlem sahibinin doğrulanması amacıyla fatura ibrazı talep edilebilir. Faturanın ibrazı sonrasında, belirlenen limit üzerindeki ChipPuan kazanımına ilişkin değerlendirme Şirket tarafından yapılacaktır. 
+
+Ürünün iade edilmesi veya işlemin iptal edilmesi halinde kazanılan ChipPuan'lar geri alınacaktır. 
+
+Sepette kampanyaya dahil seçili ürünlerin aynı işlem içerisinde satın alınması halinde; BK RHO 11D Soba alışverişine 800 TL ChipPuan, BK II 2000 M Soba alışverişine 500 TL ChipPuan kazanımı sağlanacaktır. 
+
+Aynı üründen birden fazla (2 adet ve üzeri) satın alınması durumunda ise yalnızca 1 (bir) adet ürün için ilgili ChipPuan kazanımı sağlanacaktır. 
+
+Farklı ürünlerin birlikte satın alınması halinde ise her bir ürün için ayrı ayrı ChipPuan kazanımı sağlanır. 
+
+Kampanya geçerli zaman dilimi içerisinde ilk satın alımda kullanıcı yalnızca kampanya ödülünden faydalanır, standart %3 ChipPuan kazanımı uygulanmaz.
+
+Kampanya tarihleri arasında ilgili ürünün aynı kişi tarafından ikinci kez satın alınması halinde kampanya kapsamında ek ChipPuan kazanımı sağlanmayacaktır.
+
+Kampanya yalnızca Chippin üye iş yeri olan Beko mağazalarında geçerli olup, online alışverişler kampanya kapsamında değildir. 
+
+Beko mağazalarında her alışverişte geçerli olan %3 ChipPuan kazanımı bu kampanya kapsamında değildir ve bu kampanya ile birleştirilemez.
+
+Chippin ve Beko kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. 
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 30/76 ---
+BAŞLIK: Migros'ta 1.000 TL ve üzeri alışverişlerde toplam 150 TL Worldpuan hediye
+MARKA: Migros
+SEKTÖR: Gıda Market
+KAMPANYA ID: 6SIZOLBUNCY67OQ21S4XMC0P2VLCWVII
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+World kampanyası kapsamında 01 - 31 Aralık 2026 tarihleri arasında Migros'tan 3 farklı günde yapılacak 1.000 TL ve üzeri alışverişlerde Chippin'de geçerli 150 TL Worldpuan kazanılacaktır. Chippin'de geçerli 150 TL Worldpuan kazanmak için 3 farklı günde 1.000 TL ve üzeri harcama yapılması gereklidir, puan hak edişi 3. harcama sonrasında olacaktır. Sadece 1 kez ya da 2 kez 1.000 TL ve üzeri alışveriş yapan müşteriler puan kazanamayacak olup müşterilerin 3 farklı günde 1.000 TL ve üzeri alışveriş yapması gerekmektedir. Kazanılan Chippin'de geçerli Worldpuan sadece Chippin ile yapılan alışverişlerde kullanılabilecektir. 
+
+Kampanya tüm Migros ve Macro mağazalarında geçerlidir. 
+
+Kampanyadan puan kazanılması için World Mobil uygulaması üzerinden mutlaka katılım yapılması ve işlemin Chippin uygulaması üzerinden yapılması gerekmektedir. 
+
+Kampanya dahilindeki Chippin'de geçerli puan kazanımları bakiye harcaması hariç yapılan, uygulamaya eklenen kredi kartı harcama tutarı üzerinden hesaplanacaktır. 
+
+Kampanya fiziki Migros mağazalarından Chippin Mobil uygulamasına kayıtlı World kart ile yapılacak işlemler için geçerlidir. 
+
+Online harcamalar kampanyaya dahil değildir. 
+
+Kampanyaya Yapı Kredi bireysel kredi kartları ve banka kartları dahildir. 
+
+World Business kartlar, World Eko kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir.
+
+Kampanyaya sadece peşin (tek çekim) harcamalar dahildir, taksitli işlemler dahil değildir. 
+
+Yasaklı ürün (Alkollü içecekler, tütün mamulleri, GSM TL yükleme, Milli Piyango bileti, E-PIN harcamaları ve kuyum) alışverişleri kampanya kapsamında değildir. 
+
+Sanal kartla yapılan harcamalar kampanyaya dahildir, nakit çekim, mail order işlemleri, iade ve puan kullanımı işlemleri dahil değildir. 
+
+Her müşteri kampanyadan en fazla bir kez faydalanabilecektir. 
+
+Kampanya müşteri bazında geçerli olup, bir müşteri kampanyadan en fazla Chippin'de geçerli 150 TL Worldpuan kazanabilir. 
+
+Kampanya kapsamında kazanılan Chippin'de geçerli Worldpuan'lar 7 Ocak 2027 tarihinde kredi kartlarına yüklenecektir. Chippin'de geçerli Worldpuan'ların son kullanım tarihi 7 Şubat 2027'dir. Kullanılmayan Chippin'de geçerli Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır. 
+
+World Mobil uygulamasından kampanyaya katılmak için "Hemen Katıl" butonuna tıklanması yeterlidir. 
+
+Müşterilerin World Mobil uygulaması üzerinden katılım yapabilmesi için açık statülü en az 1 adet kartı olması gerekmektedir. Kampanyaya Worldpuan ile yapılan alışverişler dahil değildir. Alışverişin iadesi durumunda kampanya geçersiz olacaktır. Kampanya kazanımları Chippin bakiye harcaması hariç yapılan, uygulamaya eklenen kredi kartı harcama tutarı üzerinden hesaplanacaktır. Chippin ile ödeme yapmak veya ChipPuanlarını harcamak için öncelikle kredi kartını uygulamaya eklemelisin.   
+
+Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi kartı, banka kartı ve sanal kart işlem verileriniz, Kampanya 1-31 Aralık 2026 tarihleri arasında, Bankalara ait sanal POS'lardan toplanacaktır. Kişisel verileriniz, kampanya koşullarını sağlayıp -sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş ("Yapı Kredi") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/haberler/detay/52207. World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz. 
+
+Migros, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 31/76 ---
+BAŞLIK: Abdullah Kiğılı'da 8.000 TL ve üzeri alışverişlerde 400 TL ChipPuan hediye
+MARKA: Abdullah Kiğılı
+SEKTÖR: Giyim
+KAMPANYA ID: T54K7VC5WNRUBY0O5W32N9S2B454Z2Q2
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Kampanya tarihleri arasında Abdullah Kiğılı mağazalarında Chippin ile tek seferde yapılan 8.000 TL ve üzeri alışverişlerde 400 TL ChipPuan hediye edilecektir.
+
+Kampanya yalnızca Abdullah Kiğılı fiziksel mağazalarında geçerli olup, online alışverişler kampanyaya dahil değildir.
+
+ChipPuan tutarı hesaplanırken ChipPuan harcaması hariç, uygulamaya eklenen kredi kartı harcama tutarı üzerinden hesaplanma yapılmaktadır. Bu ChipPuan Opet ve Aygaz Otogaz hariç tüm Chippin noktalarında harcanabilir.
+
+Kampanyadan her kullanıcı 1 defa faydalanabilir ve bir müşteri en fazla 400 TL ChipPuan kazanabilir.
+
+Firmadan kazanılan ChipPuan'lar 15 gün sonunda kullanılabilir. Kullanılmayan ChipPuan'lar 1 ayın sonunda geri alınacaktır.
+
+World'ün 35. yılına özel, 1-31 Aralık 2026 tarihleri arasında Yapı Kredi Worldcard ile yapacağın 8.000 TL ve üzeri Abdullah Kiğılı alışverişlerinde 1.035 TL Worldpuan ve 6 taksit fırsatından da yararlanabilirsin. Worldpuan kampanyasının detaylarına ve katılım koşullarına https://chippin.com/kampanyalar/UCBGMQI5 ulaşabilirsin.
+
+Chippin ve Abdullah Kiğılı kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan ""Ödeme Yap"" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 32/76 ---
+BAŞLIK: World'ün 35. yılına özel Kiğılı'da 635 TL Worldpuan hediye
+MARKA: Kiğılı
+SEKTÖR: Giyim
+KAMPANYA ID: 5L08V6WXQ7V23AOC2AZSW4KCUJQ5OK1J
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+World Mobil kampanyası kapsamında World'ün 35. yılına özel 1-31 Aralık 2026 tarihleri arasında Kiğılı mağazalarından tek seferde yapılacak peşin veya taksitli 5.000 TL ve üzeri alışverişlere 635 TL Worldpuan kazanılmaktadır.
+
+Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz 1-31 Aralık 2026 tarihleri arasında, bankalara ait fiziki ve sanal POS'lardan toplanacaktır.
+
+Kampanyanın geçerli olduğu üye işyerlerimizin bulunduğu şehir/ilçe/mahalle bilgisine ulaşmak için https://worldcard.com.tr/Worldcard/media/Worldcard/KIGILI-UIY.pdf adresini ziyaret edebilirsiniz.
+
+Puan kampanyası yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup, bir müşteri kampanyadan en fazla 1 kez puan kazanabilir.
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır.
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartları sağlanamadığı durumlarda, puan kazanımı olmayacaktır.
+
+Peşin ve taksitli alışverişlerinden kampanyaya uygun olarak ilk yapılan alışveriş üzerinden Worldpuan kazanacaktır.
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır.
+
+Kazanılan Worldpuanlar e-ticaret alışverişlerinde kullanılamayacaktır.
+
+Kampanyaya katılmak için iPhone veya Android cep telefonuna World Mobil uygulaması indirilmelidir. World Mobil uygulamasından kampanyaya katılmak için "Kampanyalar" alanındaki ilgili kampanyanın "Katıl" butonuna tıklanması gerekmektedir.
+
+Kampanya kapsamında kazanılan Worldpuan'lar 7 Ocak 2027 tarihine kadar yüklenecektir. Puanların son kullanım tarihi 8 Şubat 2027'dir. Kullanılmayan puanlar 9 Şubat 2027'de geri alınacaktır.
+
+Business kartlar, Eko Kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir.
+
+Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir. Yapı ve Kredi Bankası A.Ş. ve Kiğılı Giyim Ticaret A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar. Yazım hataları bağlayıcı değildir. Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz Kişisel verileriniz, kampanya koşullarını sağlayıp sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş ("Yapı Kredi") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/kvkk
+
+
+--- CHIPPIN KAMPANYA 33/76 ---
+BAŞLIK: 4.000 TL üzeri alışverişlerde 500 TL'ye varan ChipPuan hediye
+MARKA: Madame Coco
+SEKTÖR: Ev Tekstil
+KAMPANYA ID: D0W3R2RM4DIXPACUU0CUTVMWMTEEA2J4
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir. . 
+
+Kampanya tarihleri arasında Madame Coco mağazalarında Chippin ile tek seferde yapılan 4.000 TL ve üzeri alışverişlerde, her ödemede kazanılan %2 ChipPuan'a ek olarak 500 TL'ye varan, Madame Coco'da geçerli  ChipPuan hediye edilecektir.
+
+Kampanya baremleri aşağıdaki gibidir:
+4.000 TL ve üzerine 300 TL ChipPuan
+7.000 TL ve üzerine 500 TL ChipPuan
+
+Madame Coco'da her alışverişte kazanılan %2 ChipPuan Opet hariç tüm Chippin noktalarında harcanabilecektir. 
+
+Bu kampanya kapsamında kazanılan 500 TL'ye varan ChipPuan ise sadece Madame Coco mağazalarında harcanabilir.
+
+ChipPuan tutarı hesaplanırken ChipPuan harcaması hariç, uygulamaya eklenen kredi kartı harcama tutarı üzerinden hesaplanma yapılmaktadır. 
+
+Alışveriş tutarının uygulamaya ekli kredi/banka kartı ile ödenen kısmının 4.000 TL altında olması durumunda ödeme tutarının %2'si oranında tüm Chippin noktalarında geçerli ChipPuan kazanılacaktır.
+
+500 TL ChipPuan kampanyasından her kullanıcı 1 defa faydalanabilir ve bir müşteri en fazla 500 TL ChipPuan kazanabilir. Her ödemede kazanılan %2 ChipPuan için herhangi bir kısıtlama ya da üst limit bulunmamaktadır.
+
+Firmadan kazanılan ChipPuan'lar 15 gün sonunda kullanılabilir. Kampanyadan kazanılan ek 500 TL'ye varan ChipPuan için kullanım süresi 2 aydır. Kullanılmayan ChipPuan'lar 2 ayın sonunda geri alınacaktır.
+
+NASIL ÖDENİR?
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+Chippin ve Madame Coco kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 34/76 ---
+BAŞLIK: World Pay alışveriş kredisiyle 12 ay vadeye kadar %2,99 faiz imkanı
+MARKA: Setur
+SEKTÖR: Turizm
+KAMPANYA ID: KV32ZUN4EGT50KF0S3HFUNGIDALN25O0
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya, 31 Aralık 2026 tarihine kadar kadar Chippin uygulamasından World Pay Alışveriş Kredisi ile yapılacak işlemlerde geçerlidir.
+
+12 ay vadeye kadar %2,99 faizli Setur alışveriş kredisi kampanyasından her müşteri yalnızca 1 defa yararlanabilir.
+
+Kampanya 500 - 250.000 TL arasında yaptığınız harcamalarda geçerlidir.
+
+Kampanya kapsamında kullanılabilecek en fazla kredi tutarı 250.000 TL ve en fazla vade 12 aydır.
+
+World Pay Alışveriş Kredisi Chippin üzerinden direkt Setur'un hesabına aktarılarak rezervasyonun ödemesi gerçekleştirilecektir.
+
+Ürünün iade edilmesi veya kredinin kapatılması durumunda müşteri kampanyadan bir kez daha yararlanamayacaktır.
+
+Müşterinin kredi işleminden aynı gün içerisinde cayması durumunda kredi iptal edilir ve herhangi bir faiz alınmazken, ertesi gün yapılan iadelerde tutar müşterinin hesabına aktarılır ve müşterinin açık kredisini kapatması beklenir.
+
+Seyahatin iptal ve iadelerinde Setur'un standart prosedürü geçerlidir. Seyahat için iptal / iade alındığında kredi kapanmış sayılmaz.
+
+Alışveriş kredili ödemelerde Chippin kazanımı olmayacaktır.
+
+Belirtilen kampanya, Setur'un başka kampanya, kupon ve/veya indirimleri ile beraber kullanılamaz.
+
+Katılım koşullarını siteden takip etmek kullanıcının sorumluluğundadır.
+
+Kredi başvuruları, bankamız kredi politikaları çerçevesinde değerlendirilmekte olup uygun bulunması durumunda kullandırım yapılır. Kredi başvurularınızı değerlendirirken, KKB skoru, gelir bilgisi, demografik özellikler ve borçluluk durumu gibi kriterler dikkate alınır. Başvurular olumsuz sonuçlanabilir.
+
+Yapı Kredi, Chippin ve Setur kampanyayı dilediği zaman durdurma, süresini uzatma ve/veya kampanya koşullarını değiştirme hakkına sahiptir.
+
+Katılım koşullarını siteden takip etmek kullanıcının sorumluluğundadır.
+
+
+--- CHIPPIN KAMPANYA 35/76 ---
+BAŞLIK: Beko'da Hava Soğutucu alışverişine 1.100 TL'ye varan avantaj
+MARKA: Beko
+SEKTÖR: Beyaz Eşya
+KAMPANYA ID: YCN5HA0D6SINQWYZXSSRYQVCLAQSPF49
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-15T23:59:00
+
+KAMPANYA KOŞULLARI:
+01 - 15 Aralık 2026 tarihleri arasında, Chippin ile Chippin üye iş yeri olan Arçelik mağazalarında tek seferde gerçekleştirilen AC 8030 Hava Serinletici alışverişine 1.100 TL ChipPuan, AC 7030 S Hava Serinletici alışverişine 800 TL ChipPuan, AC 7030 Hava Serinletici alışverişine 800 TL ChipPuan, AC 6030 Hava Serinletici alışverişine 600 TL ChipPuan Hediye. edilecektir.
+
+Kampanya döneminde her müşteri kampanyadan bir kez yararlanabilir. 
+
+Kampanya kapsamında kazanılan ChipPuan'lar işlem sonrası anında yüklenecek olup, yükleme tarihinden 35 gün sonra harcanabilir hale gelecektir. Kazanılan ChipPuan kullanım süresi 1(bir) yıldır. ChipPuan kullanılarak yapılan ödemelerden tekrar ChipPuan kazanılamaz. 
+
+Kullanıcının Arçelik alışverişine ilişkin faturadaki isim ile Chippin hesap sahibinin aynı kişi olması gerekmektedir. Gerekli görülmesi halinde, Chippin üyeliğinin bireysel kullanım amacıyla kullanıldığının teyidi için kullanıcıdan fatura ibrazı talep edilebilir. Kullanıcılar, bir takvim yılı içerisinde Arçelik ve Beko alışverişlerinden toplamda 7.500 TL'ye kadar Chippin kazanabilir. Bu limitin aşılması durumunda, işlem sahibinin doğrulanması amacıyla fatura ibrazı talep edilebilir. Faturanın ibrazı sonrasında, belirlenen limit üzerindeki ChipPuan kazanımına ilişkin değerlendirme Şirket tarafından yapılacaktır. 
+
+Ürünün iade edilmesi veya işlemin iptal edilmesi halinde kazanılan ChipPuan'lar geri alınacaktır. 
+
+Sepette kampanyaya dahil seçili ürünlerin aynı işlem içerisinde satın alınması halinde; AC 8030 Hava Serinletici alışverişine 1.100 TL ChipPuan, AC 7030 S Hava Serinletici alışverişine 800 TL ChipPuan, AC 7030 Hava Serinletici alışverişine 800 TL ChipPuan, AC 6030 Hava Serinletici alışverişine 600 TL ChipPuan kazanımı sağlanacaktır. 
+
+Aynı üründen birden fazla (2 adet ve üzeri) satın alınması durumunda ise yalnızca 1 (bir) adet ürün için ilgili ChipPuan kazanımı sağlanacaktır. 
+
+Farklı ürünlerin birlikte satın alınması halinde ise her bir ürün için ayrı ayrı ChipPuan kazanımı sağlanır. 
+
+Kampanya geçerli zaman dilimi içerisinde ilk satın alımda kullanıcı yalnızca kampanya ödülünden faydalanır, standart %3 ChipPuan kazanımı uygulanmaz.
+
+Kampanya tarihleri arasında ilgili ürünün aynı kişi tarafından ikinci kez satın alınması halinde kampanya kapsamında ek ChipPuan kazanımı sağlanmayacaktır.
+
+Kampanya yalnızca Chippin üye iş yeri olan Arçelik mağazalarında geçerli olup, online alışverişler kampanya kapsamında değildir. 
+
+Arçelik mağazalarında her alışverişte geçerli olan %3 ChipPuan kazanımı bu kampanya kapsamında değildir ve bu kampanya ile birleştirilemez.
+
+Chippin ve Arçelik kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. 
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 36/76 ---
+BAŞLIK: CarrefourSA'da 1.000 TL üzeri alışverişlerde toplam 150 TL Worldpuan hediye
+MARKA: CarrefourSA
+SEKTÖR: Gıda Market
+KAMPANYA ID: GYJUYQMHQONOT7Y8KBT94BFI5QJVVCTF
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+Chippin uygulaması üzerinden CarrefourSA marketlerinden ve carrefoursa.com'dan 3 farklı günde yapacağınız 1.000 TL ve üzeri alışverişinize Chippin'de geçerli 150 TL Worldpuan!kazanılacaktır.
+
+Chippin'de geçerli 150 TL Worldpuan kazanmak için 3 farklı günde 1.000 TL ve üzeri harcama yapılması gerekmektedir, puan hak edişi 3. harcama sonrasında olacaktır. 
+
+Sadece 1 kez ya da 2 kez 1.000 TL ve üzeri alışveriş yapan müşteriler puan kazanamayacak olup müşterilerin 3 farklı günde 1.000 TL ve üzeri alışveriş yapması gerekmektedir. 
+
+Bir müşteri kampanyadan en fazla Chippin'de geçerli 150 TL Worldpuan kazanabilir.
+
+Puan kampanyası yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup, bir müşteri kampanyadan en fazla 1 kez puan kazanabilir.
+
+Kampanyaya sadece peşin (tek çekim) harcamalar dahildir, taksitli işlemler dahil değildir.
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır.
+
+Sanal kartla yapılan harcamalar kampanyaya dahil olup nakit çekim, mail order işlemleri ve iade gibi işlemler kampanyaya dahil değildir. 
+
+World Business kartlar, World Eko kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir.
+
+Yasaklı ürün (Alkollü içecekler, tütün mamulleri, GSM TL yükleme, Milli Piyango bileti, E-PIN harcamaları ve kuyum) alışverişleri kampanya kapsamında değildir.
+
+Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir.
+
+Kampanya kazanımları ChipPuan bakiye harcaması hariç yapılan, uygulamaya eklenen kredi kartı harcama tutarı üzerinden hesaplanacaktır.
+
+Kampanyadan hak kazanılması için ödemenin, World Mobil uygulamasından kampanyaya katılım sağlandıktan sonra Chippin'e ekli World özellikli Yapı Kredi kredi veya banka kartı ile yapılması gerekmektedir.
+
+Kampanyaya World Mobil uygulaması üzerinden katılmak için iPhone veya Android cep telefonuna World Mobil uygulaması indirilmelidir. Uygulama içerisinde yer alan "Hemen Katıl" butonuna basılmalıdır. 
+
+Kampanya kapsamında kazanılan Chippin'de geçerli Worldpuan'lar 7 Ocak 2027 tarihinde kredi kartlarına yüklenecektir. Chippin'de geçerli Worldpuan'ların son kullanım tarihi 7 Şubat 2027'dir.Kullanılmayan Chippin'de geçerli Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır. 
+
+Kazanılan Chippin'de geçerli Worldpuan'lar sadece Chippin üzerinden yapılan alışverişlerde kullanılabilecektir.
+
+Kazanılan ChipPuan'lar Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir.
+
+Yapı ve Kredi Bankası A.Ş. ve CarrefourSA Carrefour Sabancı Ticaret Merkezi A.Ş. tüm kampanyalarda değişiklik yapma ve kampanyayı sona erdirme hakkını saklı tutar.
+
+Detaylı kampanya koşulları World Mobil uygulamasında yer almaktadır.
+
+
+--- CHIPPIN KAMPANYA 37/76 ---
+BAŞLIK: Mudo Concept'te her ödemede %2 ChipPuan hediye
+MARKA: Mudo Concept
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: GTBNQCJUVZYTSNVW2KNTFXPNYXSXEW3E
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Koleksiyonlarında yenilikçi ve cesur izler taşıyan Mudo; modern, rahat, kaliteli ve erişilebilir ürün seçkisiyle Chippin'de.
+
+Üstelik her alışverişte Chippin'le ödemeye %2 ChipPuan hediye.
+
+Mudo alışverişinde %2 ChipPuan kazanmak için tek yapman gereken kasa yetkilisine Chippin ile ödeyeceğini söylemek.
+
+Alışverişe başlamadan önce kredi ya da banka kartını Chippin'e eklediğinden emin ol. Eğer birikmiş ChipPuan'ların varsa ChipPuan bakiyeni Mudo'da harcayabilirsin.
+
+Hediye %2 ChipPuan, uygulamaya ekli kart üzerinden yapılan ödeme tutarı üzerinden hesaplanır. ChipPuan tutarı üzerinden ChipPuan kazanılmaz.
+
+Kazanılan ChipPuan'lar 30 gün sonra kullanılabilir.
+
+ Kampanya boyunca her kullanıcı en fazla 1.000 TL, 1 yıl içerisinde maximum 12.000 TL ChipPuan kazanabilir.
+
+Chippin ve Mudo kampanya koşullarını değiştirme hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 38/76 ---
+BAŞLIK: Vivense'de 25.000 TL ve üzeri alışverişe 1.000 TL Worldpuan
+MARKA: Vivense
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: BDRSF7X8A7GAE78JLW1TZ8DGVUKLJZM0
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 04 - 31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+World'e özel Chippin uygulaması üzerinden Vivense Mobilya'dan tek seferde yapılacak 25.000 TL ve üzeri alışverişe 1.000 TL Chippin' de geçerli Worldpuan kazanılacaktır.
+
+ Kampanya Vivense mağazalarından Chippin Mobil uygulamasına kayıtlı World kart ile yapılacak işlemler için geçerlidir.
+
+1.000 TL Chippin'de geçerli Worldpuan'larınızı Chippin harcamalarınızda kullanabilirsiniz.
+
+Kampanya kapsamındaki işlemler mutlaka World Üye İşyerlerindeki Yapı Kredi Bankası POS Sistemi üzerinden geçmelidir.
+
+ Kampanyaya Yapı Kredi bireysel kredi kartları ve debit kartlar dahildir. Business kartlar, Eko kartlar ve ön ödemeli kartlar kampanyaya dahil değildir.Sanal kartla yapılan harcamalar kampanyaya dahildir, nakit çekim, mail order işlemleri, iade ve puan kullanımı işlemleri dahil değildir.
+
+Kampanya müşteri bazında geçerli olup, bir müşteri kampanyadan en fazla 1.000 TL Chippin'de geçerli Worldpuan kazanabilir. Kampanyadan her müşteri 1 defa faydalanılabilecek ve uygun olan aynı güj yapılan ilk alışverişinden puan kazanabilecektir.
+
+Kampanya kart bazında değil müşteri bazında geçerlidir. Ek kartlar ile yapılacak harcamalardan kampanyaya dahil olup, puan yüklemeleri asıl karta yapılmaktadır.
+
+Chippin ile ödeme yapmak veya puan harcamak için öncelikle kredi kartını uygulamaya eklenmelidir.
+
+Kampanya kazanımları ChipPuan bakiye harcaması hariç yapılan, uygulamaya eklenen kredi kartı harcama tutarı üzerinden hesaplanacaktır.
+
+Chippin ile ödeme yapmak, puanları harcamak için öncelikle kart bilgileri uygulamaya eklenmelidir.
+
+World Mobil uygulamasından kampanyaya katılmak için "Hemen Katıl" butonuna tıklanması yeterlidir.
+
+Müşterilerin World Mobil uygulaması üzerinden katılım yapabilmesi için açık statülü en az 1 adet kartı olması gerekmektedir.
+
+  Kazanılan Chippin'de geçerli Worldpuan' lar Vivense Mobilya fiziki mağazalarında kullanılabilecek olup vivense.com.tr alışverişlerinde kullanılamayacaktır.
+
+Kampanyaya katılım yapılması durumunda, kampanya kapsamında kazanılan Worldpuan' lar 7 Ocak 2027  tarihinde en az 1 adet kullanıma açık kart olması durumunda yüklenecek olup, Worldpuan'ların son kullanma tarihi 7 Şubat 2027'dir. Kullanılmayan Worldpuanlar 8 Şubat 2027 tarihinde geri alınacaktır.
+
+Her ödemede kazanılan %1 ChipPuan, uygulamaya ekli kartı ile yapılan ödeme tutarı üzerinden hesaplanır. Kampanya dahilindeki ChipPuan'lar anında kazanılıp 15 gün sonra harcanabilecektir. ChipPuan harcayarak yaptığın ödemeler üzerinden tekrar ChipPuan kazanılamaz. Kazanılan ChipPuan'lar Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir. Kampanyadan kazanılan ChipPuan'ların kullanım süresi 30 gündür. Kullanılmayan ChipPuan'lar 30 günün sonunda geri alınacaktır.
+
+Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi kartı, banka kartı ve sanal kart işlem verileriniz, Kampanya 4-31 Aralık 2026 tarihleri arasında, Bankalara ait fiziki ve sanal POS'lardan toplanacaktır. Kişisel verileriniz, kampanya koşullarını sağlayıp -sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş ("Yapı Kredi") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/kvkk
+
+Vivense Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. Yazım hataları bağlayıcı
+
+
+--- CHIPPIN KAMPANYA 39/76 ---
+BAŞLIK: Twist'te 4.500 TL ve üzeri alışverişlerde 800 TL Twist Puan
+MARKA: Twist
+SEKTÖR: Giyim
+KAMPANYA ID: W86J8OLJVOU2T9P5LC3T6FZGS03AH07A
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Kampanya Twist mağazalarından ve online mağaza www.twist.com.tr'den tek seferde yapılacak peşin veya taksitli 4.500 TL ve üzeri alışverişlerde 750 TL Twist Puan kazanılmaktadır. Chippin uygulaması üzerinden Twist fiziki mağazalarından yapacağınız alışverişlerde ek 50 TL Twist Puan verilecektir. Bu kazanım Twist mağazalarında her alışverişte kazanılan %2 ChipPuan'a ek verilecektir.
+
+Puan kazanımı online ve fiziki mağazalardan yapılacak olup, kazanılan puanlar Ipekyol, Machka ve Twist fiziki mağazalarında harcanabilecektir.
+
+Puan kampanyasına yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup, bir müşteri kampanyadan en fazla 1 kez puan kazanabilir. Chippin uygulaması ile yapıldığında ek olarak en fazla 1 kez ve en fazla 50 TL puan kazanılacaktır. 
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır.
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartları sağlanamadığı durumlarda, puan kazanımı olmayacaktır. 
+
+Kazanılan puanlar www.twist.com.tr alışverişlerinde kullanılamayacaktır.
+
+Kampanya kapsamında kazanılan Worldpuan'lar gün içerisinde kartınıza yüklenecektir.               
+                                                                           
+Kampanya kapsamında kazanılan puanları 10 Ocak 2027 tarihine kadar kullanılabilecektir ve 11 Ocak 2027'de puanlar silinecektir.
+
+Kampanyadan kazanılan ChipPuan'lar anında yüklenecek olup 15 (on beş) gün sonra harcanabilir olacaktır.
+
+ChipPuan'ların kullanım süresi 1 (bir) aydır. 1 (bir) ayın sonunda kullanılmayan ChipPuanlar silinecektir. 
+
+ChipPuan harcayarak yaptığın ödemeler üzerinden tekrar ChipPuan kazanılamaz. 
+
+ChipPuan Opet, Aygaz ve Otogaz hariç tüm Chippin markalarında harcanabilecektir.
+
+Business kartlar, Eko kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir. 
+
+Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir.
+
+Detaylı bilgi Yapı Kredi World Mobil uygulamasındadır.
+
+Chippin,Yapı ve Kredi Bankası A.Ş. ve Ipekyol Giyim Sanayi Pazarlama Ve Ticaret A.Ş tüm kampanyalarda değişiklik yapma hakkını saklı tutar. Yazım hataları bağlayıcı değildir.
+
+Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/haberler/detay/52207 
+
+NASIL ÖDENİR? 
+Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
+
+
+--- CHIPPIN KAMPANYA 40/76 ---
+BAŞLIK: World'ün 35. yılına özel Abdullah Kiğılı'da 1.035 TL Worldpuan hediye
+MARKA: Abdullah Kiğılı
+SEKTÖR: Giyim
+KAMPANYA ID: UCBGMQI5LIZHS1T2R8RC8G8MB0FDCADB
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 - 31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+World Mobil kampanyası kapsamında World'ün 35. yılına özel 1-31 Aralık 2026 tarihleri arasında Abdullah Kiğılı mağazalarından tek seferde yapılacak peşin veya taksitli 8.000 TL ve üzeri alışverişlerden 1.035 TL Worldpuan kazanılmaktadır.
+
+Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz 1-31 Aralık 2026 tarihleri arasında, Bankalara ait fiziki ve sanal POS'lardan toplanacaktır.
+
+Kampanyanın geçerli olduğu üye işyerlerimizin bulunduğu şehir/ilçe/mahalle bilgisine ulaşmak için https://worldcard.com.tr/Worldcard/media/Worldcard/abdullah-kigili-UIY_1.pdf adresini ziyaret edebilirsiniz.
+
+Puan kampanyası yalnızca bireysel kredi kartı ve debit kart ile yapılan alışverişler için geçerli olup, bir müşteri kampanyadan en fazla 1 kez puan kazanabilir.
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır.
+
+Kampanya döneminde ürün iadesi ve benzeri nedenlerden dolayı kampanya şartları sağlanamadığı durumlarda, puan kazanımı olmayacaktır.
+
+Peşin ve taksitli alışverişlerinden kampanyaya uygun olarak ilk yapılan alışveriş üzerinden Worldpuan kazanacaktır.
+
+Kampanya kapsamında ek kartlar ile yapılacak harcamalardan da puan kazanılmaktadır. Puan yüklemesi asıl karta yapılmaktadır.
+
+Kazanılan Worldpuanlar e-ticaret alışverişlerinde kullanılamayacaktır.
+
+Kampanyaya katılmak için iPhone veya Android cep telefonuna World Mobil uygulaması indirilmelidir. World Mobil uygulamasından kampanyaya katılmak için "Kampanyalar" alanındaki ilgili kampanyanın "Katıl" butonuna tıklanması gerekmektedir.
+
+Kampanya kapsamında kazanılan Worldpuan'lar 7 Ocak 2027 tarihine kadar yüklenecektir. Puanların son kullanım tarihi 8 Şubat 2027'dir. Kullanılmayan puanlar 9 Şubat 2027'de geri alınacaktır.
+
+Business kartlar, Eko Kartlar ve Worldpuan kullanılarak yapılan alışverişler kampanya kapsamında değerlendirilmeyecektir.
+
+Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir. Yapı ve Kredi Bankası A.Ş. ve Kiğılı Giyim Ticaret A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar. Yazım hataları bağlayıcı değildir. Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz Kişisel verileriniz, kampanya koşullarını sağlayıp sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş ("Yapı Kredi") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/kvkk
+
+
+--- CHIPPIN KAMPANYA 41/76 ---
+BAŞLIK: Enza Home, Hayata Enza Dokunuşu
+MARKA: Enza Home
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: EUEU8VMLYHKB4JNA5HSX7O1B1X1LOHIB
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Enza Home mağazalarında mobil ödeme kolaylığını Chippin'le yaşayabilirsin. Üstelik biriken ChipPuan'larını Enza Home mağazalarında dilediğin gibi harcayabilirsin.
+
+Enza Home mağazalarında her alışverişte ödeme tutarı üzerinden %1 ChipPuan hediye edilmektedir. Bu kampanyadaki işlemlerde de yapılacak ödemelerde %1 ChipPuan kazanılacaktır. Kazanılan %1 ChipPuan Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir. 
+
+Enza Home mağazalarında kazanılan ChipPuan anında yüklenecek olup 15 (on beş) gün sonra harcanabilir olacaktır. ChipPuanların harcama süresi  kullanılabilir olduktan sonra 1 aydır. Harcanmayan ChipPuanlar 1 ay sonunda geri alınacaktır.
+
+CHIPPIN İLE KOLAYCA ÖDE!
+
+Yanında cüzdan, kart, nakit para olmasa da sadece telefonunda Chippin olması yeterli. Enza Home mağazalarında mobil ödemek için yapman gereken tek şey kasa yetkilisine Chippin ile ödeyeceğini söylemek! Ödemeye başlamadan önce kredi ya da banka kartını Chippin'e eklediğinden emin ol.
+
+NASIL ÖDEME YAPILIR?
+
+Kasa görevlisine Chippin'le ödeyeceğini söyledikten sonra telefon üzerinden Chippin uygulamasını aç ve ödeme yap butonuna bas. Kasa yetkilisine Chippin numaranı söyle. Ekrana ödeme tutarı geldiğinde ödemeyi onayla.
+
+TÜM PUANLARINI KOLAYCA HARCA!
+
+Ödeme esnasında ekranda birikmiş ChipPuan tutarını ve eğer Yapı Kredi World Kart ile ödüyorsan, Worldpuan'ını da göreceksin. Varsa daha önce kazandığın puanlarını kolayca kullanabilirsin.
+
+
+--- CHIPPIN KAMPANYA 42/76 ---
+BAŞLIK: Yataş'ta her ödemede %1 ChipPuan'a ek, 30.000 TL ve üzeri alışverişlerde Chippin'e özel toplam 1.000 TL Puan hediye
+MARKA: Enza Home
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: D90FJFY9VW2PZISSD9BMAHFJ7OJITE5R
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 04 - 31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+World'e özel Chippin uygulaması üzerinden Yataş Yatak ve Yorgan Sanayi Ticaret Anonim Şirketi'nden (Yatas Bedding, Enza Home, Divanev, Puffy ) tek seferde yapılacak 30.000 TL ve üzeri alışverişe 750 TL Chippin'de geçerli Worldpuan ve 250 TL ChipPuan kazanılacaktır.
+
+Kampanyaya dahil olan üye işyerlerine Chippin uygulamasında geçerli noktalardan ulaşabilirsiniz.Kampanyaya Yataş bayilerine ait Chippin üye işyerleri dahil değildir.
+
+750 TL Chippin'de geçerli puanlarınızı Chippin harcamalarınızda kullanabilirsiniz.
+
+Kampanyadan her müşteri 1 defa faydalanılabilecek ve uygun olan ilk alışverişinden puan kazanabilecektir. Yataş Yatak ve Yorgan Sanayi Ticaret Anonim Şirketi iş yerlerinden Yatas Bedding, Enza Home, Divanev, Puffy markalarının yalnızca birinden yapılan harcamalar üzerinden puan kazanımı olacaktır.
+
+Kampanya müşteri bazında geçerli olup, bir müşteri kampanyadan en fazla 750 TL Chippin Marka Puan ve 250 TL ChipPuan kazanabilir.
+
+Kampanyadan Worldpuan kazanılması için World Mobil uygulaması üzerinden mutlaka katılım yapılması gerekmektedir. World Mobil uygulamasından kampanyaya katılmak için "Hemen Katıl" butonuna tıklanması yeterlidir.
+
+Kampanyaya Yapı Kredi bireysel kredi kartları ve debit kartlar dahildir. Business kartlar, eko kartlar ve ön ödemeli kartlar kampanyaya dahil değildir.
+
+Sanal kartla yapılan harcamalar kampanyaya dahildir, nakit çekim, mail order işlemleri, iade ve puan kullanımı işlemleri dahil değildir. 
+
+Kazanılan Worldpuan'lar  fiziki mağazalarında kullanılabilecek olup online alışverişlerde kullanılamayacaktır.
+
+Kampanyaya katılım yapılması durumunda, kampanya kapsamında kazanılan Chippin'de geçerli Worldpuan'lar 7 Ocak 2027 tarihinde en az 1 adet kullanıma açık kart olması durumunda yüklenecek olup, Chippin'de geçerli Worldpuan'ların son kullanma tarihi 7 Şubat 2027'dır. Kullanılmayan Chippin'de geçerli Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır.
+
+Hediye 250 TL ChipPuan ve her ödemede kazanılan %1 ChipPuan, uygulamaya ekli kartı ile yapılan ödeme tutarı üzerinden hesaplanır. Kampanya dahilindeki ChipPuan'lar anında kazanılıp 15 gün sonra harcanabilecektir. ChipPuan harcayarak yaptığın ödemeler üzerinden tekrar ChipPuan kazanılamaz. Kazanılan ChipPuanlar Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir. Kampanyadan kazanılan 250 TL ChipPuan için kullanım süresi 30 gündür. Kullanılmayan ChipPuan'lar 30 günün sonunda geri alınacaktır.
+
+Kampanya kapsamındaki işlemler mutlaka World Üye İşyerlerindeki Yapı Kredi Bankası POS Sistemi üzerinden geçmelidir. 
+
+Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan dışı/suistimal niteliğinde gerçekleştirilen işlemler kampanya kapsamında dikkate alınmaz; bu tür işlemler tespit edildiğinde kazanım hakkı doğmaz, ilgili işlemler kampanya değerlendirmesine dahil edilmez ve Kullanıcı Sözleşmesinde yer alan ilgili hükümler uygulanacaktır.
+
+YATAŞ YATAK VE YORGAN SANAYİ TİCARET ANONİM ŞİRKETİ, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. Yazım hataları bağlayıcı değildir.
+
+World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
+
+Detaylı bilgi Yapı Kredi World Mobil'de.
+
+
+--- CHIPPIN KAMPANYA 43/76 ---
+BAŞLIK: Mudo Home'da her ödemede %2 ChipPuan hediye
+MARKA: Mudo Home
+SEKTÖR: Ev Tekstil
+KAMPANYA ID: TF19T440N036UXWDILSN9163DWEAUZRU
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Sofradan ev tekstiline özgün tasarımlı, her zevke hitap eden geniş ürün seçkisiyle Mudo Home Chippin'de.
+
+Üstelik her alışverişte Chippin'le ödemeye %2 ChipPuan hediye.
+
+Mudo Home alışverişinde %2 ChipPuan kazanmak için tek yapman gereken kasa yetkilisine Chippin ile ödeyeceğini söylemek.
+
+Alışverişe başlamadan önce kredi ya da banka kartını Chippin'e eklediğinden emin ol. Eğer birikmiş ChipPuan'ların varsa ChipPuan bakiyeni Mudo Home'da harcayabilirsin.
+
+Hediye %2 ChipPuan, uygulamaya ekli kart üzerinden yapılan ödeme tutarı üzerinden hesaplanır. ChipPuan tutarı üzerinden ChipPuan kazanılmaz.
+
+Kazanılan ChipPuan'lar 30 gün sonra kullanılabilir.
+
+Kampanya boyunca her kullanıcı en fazla 1.000 TL, 1 yıl içerisinde maximum 12.000 TL ChipPuan kazanabilir.
+
+Chippin ve Mudo Home kampanya koşullarını değiştirme hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 44/76 ---
+BAŞLIK: Tıkla Gelsin'de 300 TL ve üzeri Gel Al siparişlerine özel 75 TL indirim
+MARKA: Tıkla Gelsin
+SEKTÖR: Belirtilmemiş
+KAMPANYA ID: D84VDDMP1JYISGHONAMM0A6OSDHT2UOF
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 26.10.2026 - 30.11.2026 tarihleri arasında geçerlidir.
+
+Kampanya kapsamında Chippin kullanıcılarına özel, Tıkla Gelsin'den verilecek 300 TL ve üzeri siparişlerde geçerli 75 TL indirim kodu sunulmaktadır.
+
+Kampanya Burger King®, Popeyes®, Arby's®, Sbarro®, Subway®, Usta Dönerci®, Usta Pideci® markalarında geçerlidir.
+
+Kampanya Tıkla Gelsin uygulaması ve web sitesinde, Gel Al üzerinden verilen siparişlerde geçerlidir.
+
+İndirim kodu, Chippin uygulaması içerisinde kişiye özel olarak tanımlanır. Kampanyadan faydalanmak için kodun Tıkla Gelsin'de sipariş sırasında ilgili kupon alanına girilmesi gerekmektedir.
+
+300 TL alt limiti, indirim uygulanmadan önceki sepet tutarı üzerinden hesaplanır.
+
+Her kullanıcı kampanyadan yalnızca 1 (bir) defa faydalanabilir.
+
+Kampanya, ilk 10.000 kullanıcı ile sınırlıdır.
+
+İndirim kodu başka bir kampanya veya indirim kodu ile birleştirilemez. İndirim tutarı parçalı kullanılamaz; nakde çevrilemez, iade edilemez ve devredilemez.
+
+Kupon kullanılarak verilen siparişin iptal veya iade edilmesi durumunda, kullanılan kupon otomatik olarak yeniden aktif hale gelmez. İptal veya iade nedenine bağlı olarak, Tıkla Gelsin müşteri destek kanalları üzerinden iletilen talepler değerlendirilerek yeni bir kupon kodu tanımlanabilir.
+
+Chippin ve Tıkla Gelsin, kampanya şartlarında değişiklik yapma, kampanyayı sonlandırma veya durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 45/76 ---
+BAŞLIK: English Home'da 1.500 TL ve üzeri alışverişlere özel %15 indirim
+MARKA: English Home
+SEKTÖR: Ev Tekstil
+KAMPANYA ID: YH192L7BT3B9APG6TE5X1148MXRPWOFO
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya, 31 Aralık 2026 tarihine kadar geçerlidir.
+
+Kampanya kapsamında Chippin kullanıcılarına özel, English Home'da 1.500 TL ve üzeri alışverişlerde geçerli %15 indirim kodu sunulmaktadır.
+
+Kampanya yalnızca www.englishhome.com web sitesinde geçerlidir.
+
+Kampanya, English Home markalı ürünlerde geçerlidir. Dünya Markaları, Yedek Parça ve Günün Fırsatları kategorilerindeki ürünler kampanya kapsamı dışındadır.
+
+Kampanyadan yararlanabilmek için kullanıcıların Chippin uygulaması üzerinden aldıkları indirim kodunu English Home web sitesinde alışveriş sırasında ilgili indirim kodu alanına girmeleri gerekmektedir.
+
+İndirim kodu tek kullanımlıktır. Kullanıcılar Chippin uygulaması üzerinden yeniden kod alarak kampanyadan tekrar yararlanabilir.
+
+Kullanıcılar kampanya kapsamında toplam en fazla 3 adet indirim kodu alabilir.
+
+Kampanya kapsamında sunulan %15 indirim, mevcut indirimlere ek olarak uygulanır.
+
+Kampanya kapsamında aynı alışverişte birden fazla indirim kodu kullanılamaz.
+
+Kampanyadan yararlanabilmek için alışveriş tutarının en az 1.500 TL olması gerekmektedir.
+
+1.500 TL alışveriş alt limiti, mevcut indirimler uygulandıktan sonra müşterinin ödeyeceği sepet tutarı üzerinden hesaplanır.
+
+Kampanya kapsamında uygulanacak %15 indirim için herhangi bir indirim üst limiti bulunmamaktadır.
+
+Siparişin iptal veya iade edilmesi durumunda kullanılan indirim kodu yeniden aktif hale getirilemez ve tekrar kullanılamaz.
+
+İndirim kodunun kullanımı sırasında teknik bir sorun yaşanması halinde 0850 724 0 346 numaralı English Home Çağrı Merkezi'nden destek alınabilir.
+
+Görseller temsilidir.
+
+Chippin ve English Home, kampanya süresini ve koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 46/76 ---
+BAŞLIK: Digiturk'ten, Chippin'e özel Yıldız Dolu Full Paket 199 TL/Ay
+MARKA: Digiturk
+SEKTÖR: Belirtilmemiş
+KAMPANYA ID: O2LC1BE8UCJBFBUFOVVUA5YJNR49Z90Y
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 05 Haziran - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Chippin'lilere özel üyelik fiyatları aşağıdaki gibidir:
+
+Kutusuz Öğrenci Paketi (Cep & Tablet): Kredi kartıyla 199 TL/ay
+Kutusuz Yıldız Dolu Paket (beIN CONNECT): Kredi kartıyla 589 TL/ay
+Kutulu Yıldız Dolu Paket (Uydu Alıcısı + beIN CONNECT): Kredi kartıyla 669 TL/ay veya faturalı 769 TL/ay
+
+Paket kapsamında Trendyol Süper Lig, Trendyol 1. Lig, İngiltere Premier Lig, Fransa Ligue 1 ve Ligue 2, Portekiz Ligi, Türkiye Basketbol Ligi, WTA ve Formula 1 yayınlarının yanı sıra film, dizi, belgesel, spor ve çocuk kanallarına erişim sağlanabilir.
+
+Kampanya kapsamında kutulu ve kutusuz paket seçeneklerinden yararlanılabilir.
+
+Chippin'lilere özel fiyatlar, kampanya sayfası üzerinden gerçekleştirilen üyelik başvurularında geçerlidir.
+
+Kampanya yalnızca yeni üyeliklerde geçerlidir.
+
+Kampanya kapsamında sunulan fiyatlar, 12 ay abonelik taahhüdü verilmesi durumunda geçerlidir.
+
+beIN CONNECT paketleri web, cep telefonu, tablet ve Smart TV üzerinden izlenebilir. Kutusuz Öğrenci Paketi yalnızca cep telefonu ve tablet üzerinden izlenebilir.
+
+Kampanya kapsamında aktivasyon ücretsizdir.
+
+Aboneliğin taahhüt süresi sona ermeden iptal edilmesi veya kampanya koşullarına aykırı davranılması durumunda, iptal tarihine kadar sunulan ücretsiz veya indirimli hizmetlere ilişkin bedeller BTK düzenlemelerine uygun şekilde Digiturk tarafından faturalandırılır.
+
+Chippin ve Digiturk, kampanya koşullarını değiştirme veya kampanyayı sonlandırma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 47/76 ---
+BAŞLIK: Digiturk'ten Chippin'e özel İnternet Paketi 719 TL/Ay
+MARKA: Digiturk
+SEKTÖR: Belirtilmemiş
+KAMPANYA ID: 5KAZNT31YB10XB6ZJTI2PHXHVPUWVLUK
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 Eylül - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Chippin'lilere özel İnternet + Kutusuz TV paketleri 719 TL/ay'dan, İnternet + Kutulu TV paketleri ise 889 TL/ay'dan başlayan fiyatlarla sunulmaktadır.
+
+Paketlerde 35 Mbps'ten 1000 Mbps'e kadar farklı hız seçenekleri bulunmaktadır. Paket fiyatları tercih edilen internet hızına göre değişiklik göstermektedir.
+
+Kampanya kapsamında 12 ay Taraftar Paketi hediye olarak sunulmaktadır.
+
+Paket kapsamında İngiltere Premier Lig, Fransa Ligue 1 ve Ligue 2, Portekiz Ligi, Türkiye Basketbol Ligi, WTA ve Formula 1 yayınlarının yanı sıra film, dizi, belgesel, spor ve çocuk kanallarına erişim sağlanmaktadır.
+
+Kampanya kapsamında sunulan internet paketlerinde 12 ay taahhüt bulunmaktadır.
+
+Chippin'lilere özel kampanya, kampanya sayfası üzerinden gerçekleştirilen başvurularda geçerlidir.
+
+beIN Connect paketleri web, cep telefonu, tablet ve Smart TV üzerinden izlenebilir.
+
+Kampanya kapsamında aktivasyon ücretsizdir.
+
+Aylık faturalı veya kredi kartına taksitli abonelik seçeneklerinden yararlanılabilir.
+
+Aboneliğin taahhüt süresi dolmadan iptal edilmesi veya kampanya şartlarına aykırı davranılması durumunda, iptale kadar geçen süre boyunca sunulan ücretsiz veya indirimli hizmetler BTK'ya uygun şekilde Digiturk tarafından faturalandırılır.
+
+Digiturk, kanal veya paket içeriğini değiştirme hakkını saklı tutar.
+
+Chippin ve Digiturk, kampanya koşullarını değiştirme ve kampanyayı sonlandırma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 48/76 ---
+BAŞLIK: Divanev, Yaşam Alanına Tarz Katar
+MARKA: Divanev
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: DHHN8RQKKGZAKBEYMCOLCD0DFE1030O4
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Divanev mağazalarında mobil ödeme kolaylığını Chippin'le yaşayabilirsin. Üstelik biriken ChipPuan'larını Divanev mağazalarında dilediğin gibi harcayabilirsin.
+
+Divanev mağazalarında her alışverişte ödeme tutarı üzerinden %1 ChipPuan hediye edilmektedir. Bu kampanyadaki işlemlerde de yapılacak ödemelerde %1 ChipPuan kazanılacaktır. Kazanılan %1 ChipPuan Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir. 
+
+Divanev mağazalarında kazanılan ChipPuan anında yüklenecek olup 15 (on beş) gün sonra harcanabilir olacaktır. ChipPuanların harcama süresi  kullanılabilir olduktan sonra 1 aydır. Harcanmayan ChipPuanlar 1 ay sonunda geri alınacaktır.
+
+CHIPPIN İLE KOLAYCA ÖDE!
+
+Yanında cüzdan, kart, nakit para olmasa da sadece telefonunda Chippin olması yeterli. Divanev mağazalarında mobil ödemek için yapman gereken tek şey kasa yetkilisine Chippin ile ödeyeceğini söylemek! Ödemeye başlamadan önce kredi ya da banka kartını Chippin'e eklediğinden emin ol.
+
+NASIL ÖDEME YAPILIR?
+
+Kasa görevlisine Chippin'le ödeyeceğini söyledikten sonra telefon üzerinden Chippin uygulamasını aç ve ödeme yap butonuna bas. Kasa yetkilisine Chippin numaranı söyle. Ekrana ödeme tutarı geldiğinde ödemeyi onayla.
+
+TÜM PUANLARINI KOLAYCA HARCA!
+
+Ödeme esnasında ekranda birikmiş ChipPuan tutarını ve eğer Yapı Kredi World Kart ile ödüyorsan, Worldpuan'ını da göreceksin. Varsa daha önce kazandığın puanlarını kolayca kullanabilirsin.
+
+
+--- CHIPPIN KAMPANYA 49/76 ---
+BAŞLIK: Aygaz'da ek 2.500 TL indirim
+MARKA: Aygaz
+SEKTÖR: Akaryakıt & LPG
+KAMPANYA ID: 86FLQ31HGJV3Y7PPRIMKYNM7R88KK453
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 31.12.2026 tarihine kadar aygaz.com.tr ve Aygaz Mobil üzerinden gerçekleştirilecek alımlarda geçerlidir. 
+
+Chippin uygulamasından kampanya kodunu alan kullanıcılar, Aygaz uygulamasına üye olduktan sonra 'Kampanyalar' menüsündeki 'Kampanya şifre giriş alanına' Chippin uygulamasından edinilen kodu girerek kampanyaya dahil olabilirler.
+
+İndirim kuponu, Aygaz cihaz kategorilerinde geçerlidir (tüp, su, mobil yaşam, dumansız mangallar, mini setleri, bundle setler ve kamp kartuşları kategorileri dahil değildir.), cihaz kategorisinden sepete ürün eklendiğinde, kampanya kodu alınan ve sepet koşuluna uygun kupon tutarında indirim uygulanacaktır.
+
+Kampanya Chippin uygulaması aracılığıyla kampanya katılımı sağlayan üyelere özeldir.
+
+Kampanya kapsamında 75.000 TL ve üzeri sepette 2.500 TL indirim uygulanır.
+
+Kampanya başka kampanyalar ile birleştirilemez. Birden fazla size özel/kupon kampanya varsa en yüksek tutardaki size özel/kupon kampanyası uygulanır. İki farklı size özel/kupon kampanyası birleştirilemez.
+
+Her kullanıcı kampanyadan bir kez faydalanabilir. 
+
+Aygaz ve Chippin kampanyayı durdurma, sona erdirme ve kampanya kapsamında değişiklik yapma hakkını saklı tutar.
+
+Kampanya süresince verilen siparişlerde herhangi bir değişiklik (sipariş iptali/iade, cayma hakkının kullanılması vb) indirim hakkı kazanma durumunu etkileyebilir.
+
+Kampanya stoklarla sınırlıdır.
+
+
+--- CHIPPIN KAMPANYA 50/76 ---
+BAŞLIK: Çelebi Platinum lounge hizmetinde geçerli %20 indirim
+MARKA: Çelebi Platinum
+SEKTÖR: Belirtilmemiş
+KAMPANYA ID: OL9214VR870H382N6BBHCPZ77E71G7Z4
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Alınan kod 31/12/2026 tarihine kadar geçerlidir.
+
+İndirim kodu, Chippin kullanıcılarına özel Çelebi Platinum lounge hizmetinde geçerli %20 indirim sağlamaktadır.
+
+İndirim kodu, https://www.celebiplatinum.com/tr ve Çelebi Platinum Mobil Uygulaması üzerinden yapılan satın alma işlemlerinde sepetim sayfasında yer alan "Promosyon Kodu" alanına girilerek, kampanyadan fiziki olarak yararlanabilmek için Diyarbakır Havalimanı Çelebi CIP Lounge ve Çukurova Havalimanı İç & Dış Hat Çelebi Platinum Lounge desk noktalarında ödeme aşamasında kasa sorumlusuna verilerek kullanılır.
+
+İndirim kodu, yalnızca Çelebi Platinum lounge hizmetinde geçerlidir.
+
+İndirim kodu tek kullanımlık değildir. Aynı kullanıcı tarafından birden fazla kez kullanılabilir.
+
+Kampanya başka kampanyalarla birleştirilemez.
+
+Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşılması halindecukurova@celebiplatinum.com veya platinum.yonetim@celebiplatinum.com mail adresinden destek alınabilir.
+
+Chippin ve Çelebi Platinum kampanyayı durdurma, sona erdirme, kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 51/76 ---
+BAŞLIK: Chippin kullanıcıları Trafik'te %2, Kasko'da %4 ve Sağlık (TSS-ÖSS) sigortalarında %10 indirim kazanıyor
+MARKA: sigortam.net
+SEKTÖR: Sigortacılık
+KAMPANYA ID: ST6SJT9G2KKXULZQ8M2FIS9GX36LTBH9
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 31 Aralık 2026 tarihine kadar geçerlidir.
+
+Kampanya, daha önce Sigortam.net'ten alınan poliçelerin yenilemelerinde geçerli değildir.
+
+Trafik, Kasko ve Sağlık (TSS-ÖSS) sigortası indiriminden yararlanmak için Chippin uygulamasından kod alınması gerekir.
+
+Kampanya, tamamlayıcı sağlık sigortasında 15.000 TL ve üzeri sepet tutarlarında geçerlidir.
+
+İndirimleri kazanmak için;https://sigortam.net/chippin?SENDER=chippin&utm_source=isbirligi aracılığıyla Sigortam.net'e gelmen gerekmektedir. İlgili link üzerinden Sigortam.net'e geldikten sonra ödeme adımında kupon kodunu girerek kampanyaya katılırsın.
+
+Kampanya kodu ile www.sigortam.net internet sitesi, Mobil uygulaması ve 444 24 00 numaralı Sigorta Destek Hattı'ndan alınan Trafik, Kasko ve Sağlık sigortası poliçelerinde geçerlidir.
+
+Sigortam.net web sitesi veya mobil uygulaması üzerinden satın alınacak poliçenin ödeme aşamasında indirim kodu uygulanmalıdır.
+
+Telesatış kanalı tercih edildiğinde 444 24 00 çağrı merkezi aracılığıyla satın alınacak poliçenin ödeme aşamasında indirim kodu sigorta danışmanına iletilmelidir.
+
+Farklı branşlarda indirimden yararlanmak için aynı kodu kullanılabilirsin.
+
+İndirim tutarı, poliçenin düzenlendiği günden itibaren 7 iş günü içerisinde satın almanın yapıldığı kredi kartına Sigortam.net tarafından iade edilecektir. Kredi kartınızın hesap hareketlerinde ödeme için teşekkürler ve/veya EFT şeklinde görülebilir.
+
+Kampanyadan yararlanılarak alınan poliçelerin 180 gün içinde iptal edilmesi durumunda indirim tutarı Sigortam.net tarafından geri alınır.
+
+Kampanya, Sigortam.net'in internet indirimi ile birleştirilemez.
+
+Kampanya, Sigortam.net'in farklı kampanyaları ile birleştirilemez.
+
+Sigortam.net ve Chippin kampanya koşullarında değişiklik yapma ve kampanyayı sonlandırma hakları saklıdır.
+
+
+--- CHIPPIN KAMPANYA 52/76 ---
+BAŞLIK: Yataş'ta her ödemede %1 ChipPuan'a ek, 30.000 TL ve üzeri alışverişlerde Chippin'e özel toplam 1.000 TL Puan hediye
+MARKA: Divanev
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: M7S0GANQO481VRNTBF7F9APHUDHEYVMR
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 04 - 31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+World'e özel Chippin uygulaması üzerinden Yataş Yatak ve Yorgan Sanayi Ticaret Anonim Şirketi'nden (Yatas Bedding, Enza Home, Divanev, Puffy ) tek seferde yapılacak 30.000 TL ve üzeri alışverişe 750 TL Chippin'de geçerli Worldpuan ve 250 TL ChipPuan kazanılacaktır.
+
+Kampanyaya dahil olan üye işyerlerine Chippin uygulamasında geçerli noktalardan ulaşabilirsiniz.Kampanyaya Yataş bayilerine ait Chippin üye işyerleri dahil değildir.
+
+750 TL Chippin'de geçerli puanlarınızı Chippin harcamalarınızda kullanabilirsiniz.
+
+Kampanyadan her müşteri 1 defa faydalanılabilecek ve uygun olan ilk alışverişinden puan kazanabilecektir. Yataş Yatak ve Yorgan Sanayi Ticaret Anonim Şirketi iş yerlerinden Yatas Bedding, Enza Home, Divanev, Puffy markalarının yalnızca birinden yapılan harcamalar üzerinden puan kazanımı olacaktır.
+
+Kampanya müşteri bazında geçerli olup, bir müşteri kampanyadan en fazla 750 TL Chippin Marka Puan ve 250 TL ChipPuan kazanabilir.
+
+Kampanyadan Worldpuan kazanılması için World Mobil uygulaması üzerinden mutlaka katılım yapılması gerekmektedir. World Mobil uygulamasından kampanyaya katılmak için "Hemen Katıl" butonuna tıklanması yeterlidir.
+
+Kampanyaya Yapı Kredi bireysel kredi kartları ve debit kartlar dahildir. Business kartlar, eko kartlar ve ön ödemeli kartlar kampanyaya dahil değildir.
+
+Sanal kartla yapılan harcamalar kampanyaya dahildir, nakit çekim, mail order işlemleri, iade ve puan kullanımı işlemleri dahil değildir. 
+
+Kazanılan Worldpuan'lar  fiziki mağazalarında kullanılabilecek olup online alışverişlerde kullanılamayacaktır.
+
+Kampanyaya katılım yapılması durumunda, kampanya kapsamında kazanılan Chippin'de geçerli Worldpuan'lar 7 Ocak 2027 tarihinde en az 1 adet kullanıma açık kart olması durumunda yüklenecek olup, Chippin'de geçerli Worldpuan'ların son kullanma tarihi 7 Şubat 2027'dır. Kullanılmayan Chippin'de geçerli Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır.
+
+Hediye 250 TL ChipPuan ve her ödemede kazanılan %1 ChipPuan, uygulamaya ekli kartı ile yapılan ödeme tutarı üzerinden hesaplanır. Kampanya dahilindeki ChipPuan'lar anında kazanılıp 15 gün sonra harcanabilecektir. ChipPuan harcayarak yaptığın ödemeler üzerinden tekrar ChipPuan kazanılamaz. Kazanılan ChipPuanlar Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir. Kampanyadan kazanılan 250 TL ChipPuan için kullanım süresi 30 gündür. Kullanılmayan ChipPuan'lar 30 günün sonunda geri alınacaktır.
+
+Kampanya kapsamındaki işlemler mutlaka World Üye İşyerlerindeki Yapı Kredi Bankası POS Sistemi üzerinden geçmelidir. 
+
+Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan dışı/suistimal niteliğinde gerçekleştirilen işlemler kampanya kapsamında dikkate alınmaz; bu tür işlemler tespit edildiğinde kazanım hakkı doğmaz, ilgili işlemler kampanya değerlendirmesine dahil edilmez ve Kullanıcı Sözleşmesinde yer alan ilgili hükümler uygulanacaktır.
+
+YATAŞ YATAK VE YORGAN SANAYİ TİCARET ANONİM ŞİRKETİ, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. Yazım hataları bağlayıcı değildir.
+
+World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
+
+Detaylı bilgi Yapı Kredi World Mobil'de.
+
+
+--- CHIPPIN KAMPANYA 53/76 ---
+BAŞLIK: Migros Hemen'de 600 TL ve üzeri alışverişe 300 TL indirim
+MARKA: Migros Hemen
+SEKTÖR: Belirtilmemiş
+KAMPANYA ID: 5Q8OJCZMT4HV6ZFGJAGICFTFGVL06VK4
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 19 Ekim 2026 09:00 - 31 Aralık 2026 23:59 tarihleri arasında geçerlidir.
+
+İndirim kodu, Migros Hemen'den ilk yapılacak siparişte 600 TL ve üzeri alışverişlerde 300 TL indirim sağlamaktadır.
+
+Kupon kodu  Migros web sitesinde ve Migros mobil uygulamasında ise, Migros Hemen sekmesinden yapılan alışverişlerde sepet sayfasındaki kupon kodu ekle alanından  girilerek kullanılır.
+
+Kampanyadan sadece Migros Hemen'den ilk kez sipariş verecek kullanıcılar faydalanabilir. 
+
+Her Chippin kullanıcısı, telefon numarası ve cihaz kampanyadan 1 defa yararlanabilir.
+
+Ramazan paketleri, Ayçiçek/zeytin yağı, Nutella ürünleri, toz ve küp şekerler, dökme çay ve enerji içeceği ürünleri hariç olarak hesaplanacaktır, bu ürünler kampanyaya dahil değildir.
+
+Sepet tutarı minimum 600 TL olmalıdır.
+
+Başka kampanyalar ile birleştirilemez.
+
+Money puan, banka puanı, sanal çek, müşteri bonosu ve personel bonosu ile birleştirilip kullanılamaz.
+
+İndirim kodu tek kullanımlıktır, bölünemez, Para ile satılamaz veya paraya çevrilemez. Karşılığında para iadesi yapılamaz.
+
+Kampanya süresi içinde iptal edilen siparişlerde yeniden kampanyadan faydalanılabilecektir. Ancak kampanya süresinin sona ermesi durumunda herhangi bir nedenle kampanyadan faydalanılamayacaktır.
+
+Kampanyadan faydalanılarak verilen siparişin teslimden sonra kısmen veya tamamen iadesi durumunda kampanya süresi devam ediyor olsa dahi tekrardan kampanyadan faydalanılamaz.
+
+Aynı gün bir adrese yalnızca 1 sipariş verilmek üzere sınırlandırılmıştır, aynı adrese aynı gün oluşturulan birden çok sipariş tespit edilmesi durumunda siparişler iptal edilecek ve tekrardan kampanyadan faydalanılamayacaktır.
+
+Migros Hemen (Dijital Platform Gıda Hizmetleri A.Ş.) ve Chippin kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+Detaylı bilgi için Migros uygulaması içerisindeki Canlı Yardım alanından destek alabilirsiniz.
+
+
+--- CHIPPIN KAMPANYA 54/76 ---
+BAŞLIK: FLO mağazalarında geçerli %15 indirim
+MARKA: FLO
+SEKTÖR: Giyim
+KAMPANYA ID: 35BNWJB9081UMG4SB450PMLKJ8PXOABW
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 31 Aralık 2026 tarihine kadar geçerlidir.
+
+İndirim kodu, Flo mağazalarından yapılacak alışverişlerde %15 indirim sağlamaktadır.
+
+İndirim kodu, Flo mağazalarındaki alışverişlerde kasa personeliyle paylaşılarak kullanılır.
+
+İndirim kodu, https://www.flo.com.tr/outlet-magaza linkindeki mağazalarda (outlet mağazalarında) geçerli değildir.
+
+İndirim kodu, sadece FLO mağazalarında kullanılabilir, web sitesinde ve mobil uygulamada kullanılamaz.
+
+İndirim kodu diğer indirim ve kampanyalarla birleştirilebilir.
+
+İndirim kodu kullanıldıktan sonra iade ve değişim durumunda kod tekrar aktif olmaz.
+
+İndirim kodu tek seferde kullanılabilir ve bölünemez.
+
+İndirim kodu Chippin'den kodu alan Chippin kullanıcısı tarafından kullanılabilir. Üçüncü kişiye devir ve temlik edilemez.
+
+İndirim kodu ile satın alınan ürünün iade veya değişiminde FLO üyesi tarafından ödenen tutarı esas alır. 
+
+Kod kullanım esnasında, teknik bir sorun ile karşılaşılması halinde 0850 290 33 56 numaralı FLO Müşteri Hizmetleri'nden yardım alınabilecektir.
+
+Chippin ve FLO kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 55/76 ---
+BAŞLIK: FLO'da 3.000 TL ve üzeri alışverişlerde 500 TL indirim
+MARKA: FLO
+SEKTÖR: Giyim
+KAMPANYA ID: UFD0NPZBQTIAGWLS6BWG525IYIZJ7286
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya, 03 Eylül 2026 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+İndirim kodu, FLO web sitesi ve mobil uygulamasında FLO satıcılı ürünlerde sepet oluşturulduktan sonra sepetim bölümünde yer alan  "Kampanya Kodu" alanına girerek kullanılır.
+
+İndirim kodu, FLO satıcılı ürünlerde geçerli 3.000 TL ve üzeri alışverişlerde ekstra 500 TL indirim sağlamaktadır.
+
+Kampanyanın geçerli olduğu ürünlere https://www.flo.com.tr/kampanya/ozel-indirim üzerinden ulaşabilirsiniz.
+
+Kampanyadan yararlanmak isteyen ve üyeliği olmayan müşterilerimizin üyelik oluşturmaları gerekmektedir. Üyeliği olmayan müşteriler indirimden yararlanamayacaktır.
+
+İndirim kodu diğer kampanyalarla birleştirilemez.
+
+İndirim kodu kullanıldıktan sonra iptal-iade durumunda kod tekrar aktif olmaz.
+
+İndirim kodu tek seferde kullanılabilir ve bölünemez.
+
+İndirim kodu Chippin'den kodu alan Chippin kullanıcısı tarafından kullanılabilir. Üçüncü kişiye devir ve temlik edilemez.
+
+İndirim kodu ile satın alınan ürünün iade veya değişiminde FLO üyesi tarafından ödenen tutarı esas alır. 
+
+Kod kullanım esnasında, teknik bir sorun ile karşılaşılması halinde 0850 290 33 56 numaralı FLO Müşteri Hizmetleri'nden yardım alınabilecektir.
+
+Chippin ve FLO kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 56/76 ---
+BAŞLIK: Hoş geldin Dürümle
+MARKA: Dürümle
+SEKTÖR: Yeme-İçme
+KAMPANYA ID: H8EH32E3NHI5J9OAVS7FS8G40FLRE4PR
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Geleneksel lezzetlere yenilikçi bir dokunuş katan Dürümle Chippin'de!
+
+Çıtır lavaşı, özel sosları, ateş ızgarasında pişen etleri ile yiyenlerin beğenisini kazanıyor. Kebap, et döner ve tavuk şiş gibi favorileriyle öne çıkan, "Türkiye'nin Dürümü" Dürümle yüksek hizmet kalitesi ve hızlı servisiyle sizleri bekliyor.
+
+Dürümle şubeleri mobil ödeme kolaylığını Chippin'le yaşayabilirsin. Üstelik biriken ChipPuan'larını Dürümle şubelerinde dilediğin gibi harcayabilirsin. 
+
+Geçerli Şubeler; Dürümle Hilltown, Dürümle Trump Towers, Dürümle Capitol, Dürümle Özdilekpark İstanbul, Dürümle Vadistanbul, Dürümle Buyaka, Dürümle Watergarden, Dürümle Akasya Avm, Dürümle Akyaka Park Avm, Dürümle Finans Merkezi Avm, Dürümle Emaar
+
+CHIPPIN İLE KOLAYCA ÖDE!
+
+Yanında cüzdan, kart, nakit para olmasa da sadece telefonunda Chippin olması yeterli. Dürümle şubelerinde mobil ödemek için yapman gereken tek şey kasa yetkilisine Chippin ile ödeyeceğini söylemek! Ödemeye başlamadan önce kredi ya da banka kartını Chippin'e eklediğinden emin ol.
+
+NASIL ÖDEME YAPILIR?
+
+Favori dürümünü seç, kasa görevlisine Chippin'le ödeyeceğini söyledikten sonra telefon üzerinden Chippin uygulamasını aç ve ödeme yap butonuna bas. Kasa yetkilisine Chippin numaranı söyle. Ekrana ödeme tutarı geldiğinde ödemeyi onayla.
+
+TÜM PUANLARINI KOLAYCA HARCA!
+
+Ödeme esnasında ekranda birikmiş ChipPuan tutarını ve eğer Yapı Kredi World Kart ile ödüyorsan, Worldpuan'ını da göreceksin. Varsa daha önce kazandığın puanlarını kolayca kullanabilirsin.
+
+
+--- CHIPPIN KAMPANYA 57/76 ---
+BAŞLIK: Aygaz Mobil'de %15 İndirim
+MARKA: Aygaz
+SEKTÖR: Akaryakıt & LPG
+KAMPANYA ID: QITSUII2XE4DTZGNHKGARQ1BI8H3WPQP
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanyadan, Chippin uygulamasından kampanya kodu alan kullanıcılar faydalanabilir.
+
+Chippin uygulamasından kampanya kodunu alan kullanıcılar, Aygaz uygulamasına üye olduktan sonra 'Kampanyalar' menüsündeki 'Kampanya şifre giriş alanına' Chippin uygulamasından edinilen kodu girerek kampanyaya dahil olabilirler.
+
+Kampanya  tüp harici tüm ürünlerde (Barbekü ve Aksesuarları, Isıtıcılar ve Kılıflar, Kamp Ürünleri, Karavan ve Tekne Ürünleri, Oyuncaklar, Dedantörler ve Bağlantı Ekipmanları kategorilerinde) geçerlidir.
+
+%15 indirim, ürünün/ürünlerin sepete eklenmesinden sonra sepet tutarına yansıyacaktır.
+
+ Kampanya 31.12.2026 tarihine kadar geçerlidir.
+
+Kampanya başka indirimler ve başka kampanyalarla birleştirilemez. Aygaz ve Chippin kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+Kampanyadan en fazla 20.000 TL indirim alınabilir.
+
+Kampanyadan aynı üründen en fazla 3, aynı sepette ve toplamda en fazla 10 adet ürün alınabilir.
+
+Aygaz ve Chippin kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 58/76 ---
+BAŞLIK: Türkasistans 10'lu İç-Dış Araç Yıkama Paketi 7.500 TL yerine sadece 3.990 TL
+MARKA: Türkasistans
+SEKTÖR: Belirtilmemiş
+KAMPANYA ID: 42ZYJSTF0Z6UOECROXOXI34WD6RJIBU2
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 31 Aralık 2026 tarihine kadar geçerlidir.
+
+Kampanya kapsamında Chippin kullanıcılarına özel 10'lu İç-Dış Araç Yıkama Paketi, 7.500 TL yerine 3.990 TL'dir.
+
+Kampanyadan yararlanmak için indirim kodunun, kampanya sayfasındaki satın alma işlemi sırasında "Login Kodu" alanına girilmesi gerekmektedir.
+
+Kampanya sayfası: https://tap.turkasistans.com.tr/chippin10avantaj
+
+İndirim kodu tek kullanımlıktır.
+
+Satın alınan 10'lu İç-Dış Araç Yıkama Paketi sözleşme başlangıcından itibaren 1 yıl boyunca geçerlidir.
+
+Araç yıkama hizmeti Türkiye genelinde 500'den fazla hizmet noktasında kullanılabilir. Hizmet noktalarına https://turkasistans.com.tr/hizmet-saglayici-bul/  adresinden ulaşılabilir.
+
+Kampanya yalnızca binek ve SUV araçlar için geçerlidir.
+
+Paket satın alındıktan sonra hizmetten yararlanabilmek için https://tap.turkasistans.com.tr/randevu-olustur  adresinden randevu alınması gerekmektedir.
+
+Kampanya başka kampanyalarla birleştirilemez.
+
+Kod kullanımı veya ödeme işlemi sırasında yaşanabilecek sorunlar için 0850 272 88 75 numaralı Türkasistans Çağrı Merkezi veya info@turkasistans.com.tr adresi üzerinden destek alınabilir.
+
+Chippin ve Türkasistans, kampanyayı durdurma veya sona erdirme, kampanya kapsamı ve koşullarında değişiklik yapma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 59/76 ---
+BAŞLIK: Puma'da %15 indirim
+MARKA: Puma
+SEKTÖR: Giyim
+KAMPANYA ID: XQM9N82W04MZV3CQZWCI8E4AERZE3ZJC
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya, 31 Aralık 2026 tarihine kadar geçerlidir.
+
+İndirim kodu, Puma web sitesinden yapılacak alışverişlerde geçerlidir. 
+
+İndirim kodu, Puma web sitesinde sepet sayfasındaki "İndirim Kodu" alanına girilerek kullanılır.
+
+Chippin kullanıcılarına özel indirim kodu Puma'dan yapılacak alışverişlerde %15 indirim sağlamaktadır.
+
+İndirim kodu sadece indirimsiz ürünlerde geçerlidir.
+
+İndirim kodu diğer kampanyalarla birleştirilemez.
+
+Kampanyaya Fenerbahçe Spor Kulübü, Galatasaray Spor Kulübü, Türkiye Voleybol Federasyonu Milli Takım Formaları, Hatayspor, Fenty ve ASAP Rocky Koleksiyon ürünleri dahil değildir.
+
+İndirim kodu tek kullanımlıktır.  
+
+Chippin ve Puma kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 60/76 ---
+BAŞLIK: Aygaz'da ek 1.000 TL indirim
+MARKA: Aygaz
+SEKTÖR: Akaryakıt & LPG
+KAMPANYA ID: THDL3H3GPH54CE1242BO73HKBTE09CBX
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2028-10-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 31.12.2026 tarihine kadar aygaz.com.tr ve Aygaz Mobil üzerinden gerçekleştirilecek alımlarda geçerlidir. 
+
+Chippin uygulamasından kampanya kodunu alan kullanıcılar, Aygaz uygulamasına üye olduktan sonra 'Kampanyalar' menüsündeki 'Kampanya şifre giriş alanına' Chippin uygulamasından edinilen kodu girerek kampanyaya dahil olabilirler.
+
+İndirim kuponu, Aygaz cihaz kategorilerinde geçerlidir (tüp, su, mobil yaşam, dumansız mangallar, mini setleri, bundle setler ve kamp kartuşları kategorileri dahil değildir.), cihaz kategorisinden sepete ürün eklendiğinde, kampanya kodu alınan ve sepet koşuluna uygun kupon tutarında indirim uygulanacaktır.
+
+Kampanya Chippin uygulaması aracılığıyla kampanya katılımı sağlayan üyelere özeldir.
+
+Kampanya kapsamında 20.000 TL ve üzeri sepette 1.000 TL indirim uygulanır.
+
+Kampanya başka kampanyalar ile birleştirilemez. Birden fazla size özel/kupon kampanya varsa en yüksek tutardaki size özel/kupon kampanyası uygulanır. İki farklı size özel/kupon kampanyası birleştirilemez.
+
+Her kullanıcı kampanyadan bir kez faydalanabilir. 
+
+Aygaz ve Chippin kampanyayı durdurma, sona erdirme ve kampanya kapsamında değişiklik yapma hakkını saklı tutar.
+
+Kampanya süresince verilen siparişlerde herhangi bir değişiklik (sipariş iptali/iade, cayma hakkının kullanılması vb) indirim hakkı kazanma durumunu etkileyebilir.
+
+Kampanya stoklarla sınırlıdır.
+
+
+--- CHIPPIN KAMPANYA 61/76 ---
+BAŞLIK: Türkasistans Periyodik Bakım Paketi 15.000 TL yerine 9.900 TL üstelik 8 Taksitle
+MARKA: Türkasistans
+SEKTÖR: Belirtilmemiş
+KAMPANYA ID: 0LA5XAUP8KFWPA0WG9VWDFALOD9X1S7M
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 31 Aralık 2026 tarihine kadar geçerlidir.
+
+Kampanya kapsamında Chippin kullanıcılarına özel Periyodik Bakım Paketi, 15.000 TL yerine 9.900 TL'dir.
+
+Kampanyadan yararlanmak için indirim kodunun, kampanya sayfasına giriş sırasında "Login Kodu" alanına girilmesi gerekmektedir.
+
+Kampanya sayfası: https://tap.turkasistans.com.tr/bakimpaketi 
+
+İndirim kodu tek kullanımlıktır.
+
+Satın alınan Periyodik Bakım Paketi, satın alma tarihinden itibaren 1 yıl boyunca geçerlidir ve 1 adet periyodik bakım hakkı içerir.
+
+Periyodik bakım hizmeti yalnızca anlaşmalı ALC Servis noktalarında kullanılabilir.
+
+Kampanya yalnızca belirtilen marka ve modellerdeki binek ve SUV araçlar için geçerlidir.
+
+Paket kapsamında motor yağı, yağ filtresi, hava filtresi ve polen filtresi değişimi yapılmaktadır. Hizmete işçilik ve belirtilen bakım parçaları dahildir. Yakıt filtresi değişimi, ek tamir, onarım ve ilave parça değişimleri kampanya kapsamı dışındadır.
+
+Periyodik Bakım Paketi'ne ek olarak 30 km'ye kadar ücretsiz yol yardım, ücretsiz araç ozon temizliği, ücretsiz 26 nokta check-up ve 1 adet ücretsiz iç-dış araç yıkama hizmeti sunulmaktadır.
+
+Paket satın alındıktan sonra hizmetten yararlanabilmek için https://tap.turkasistans.com.tr/randevu-olustur  adresinden randevu alınması gerekmektedir.
+
+Kampanyanın geçerli olduğu marka ve modeller:
+
+Renault: Twingo, Clio, Symbol, Taliant, Captur, Megane, Fluence, Austral, Kadjar, Duster, Scenic, Talisman, Rafale, Koleos
+
+Ford: Ka, Fiesta, Puma, Focus, Kuga, Mondeo, Edge, Capri
+
+Opel: Corsa, Crossland, Mokka, Meriva, Astra, Grandland, Signum, Insignia, Vectra
+
+Fiat: 500, Panda, Linea, 500L, 500X, Punto, Albea, Uno, Egea, Stilo
+
+Citroën: C1, C3, C-Elysée, C3 Aircross, C4, C4 X, C5 Aircross
+
+Peugeot: 107, 206, 207, 208, 2008, 301, 308, 3008, 408, 508, 5008
+
+Volkswagen: Polo, Golf, Jetta, Passat, T-Roc, Taigo, Tiguan
+
+Kampanya başka kampanyalarla birleştirilemez.
+
+Kod kullanımı veya ödeme işlemi sırasında yaşanabilecek sorunlar için 0850 272 88 75 numaralı Türkasistans Çağrı Merkezi veya info@turkasistans.com.tr adresi üzerinden destek alınabilir.
+
+Chippin ve Türkasistans, kampanyayı durdurma veya sona erdirme, kampanya kapsamı ve koşullarında değişiklik yapma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 62/76 ---
+BAŞLIK: Migros Sanal Market'te 1.000 TL ve üzeri alışverişe 300 TL indirim
+MARKA: Migros Sanal Market
+SEKTÖR: Belirtilmemiş
+KAMPANYA ID: QVI7OL7Q680L1V4Y1AC9XPI0XGXGEF0F
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 19 Ekim 2026 09:00 - 31 Aralık 2026 23:59 tarihleri arasında geçerlidir.
+
+İndirim kodu, Migros Sanal Market'ten ilk yapılacak siparişte 1.000 TL ve üzeri alışverişlerde 300 TL indirim sağlamaktadır.
+
+İndirim kodu Migros web sitesinde ve Migros mobil uygulamasında ise, Migros Sanal Market sekmesinden yapılan alışverişlerde kupon kodunu sepet sayfasındaki kupon kodu ekle alanından  girilerek kullanılır.
+
+Kampanyadan sadece Migros Sanal Market'ten ilk kez sipariş verecek kullanıcılar faydalanabilir.
+
+Her Chippin kullanıcısı, telefon numarası ve cihaz kampanyadan 1 defa yararlanabilir.
+
+Elektronik, Altın kategorisi/kategorileri kampanya kapsamında değildir.
+
+Yılbaşı paketleri, ayçiçek/zeytin yağı, Nutella ürünleri, toz ve küp şekerler, dökme çay, taze kırmızı et ürünleri ve enerji içeceği ürünleri hariç olarak hesaplanacaktır, bu ürünler kampanyaya dahil değildir.
+
+Sepet tutarı minimum 1000 TL olmalıdır.
+
+Başka kampanyalar ile birleştirilemez.
+
+Money puan, banka puanı, sanal çek, müşteri bonosu ve personel bonosu ile birleştirilip kullanılamaz.
+
+İndirim kodu tek kullanımlıktır, bölünemez, Para ile satılamaz veya paraya çevrilemez Karşılığında para iadesi yapılamaz.
+
+Kampanya süresi içinde iptaal edilen siparişlerde yeniden kampanyadan faydalanılabilecektir Ancak kampanya süresinin sona ermesi durumunda herhangi bir nedenle kampanyadan faydalanılamayacaktır.
+
+Kampanyadan faydalanılarak verilen siparişin teslimden sonra kısmen veya tamamen iadesi durumunda kampanya süresi devam ediyor olsa dahi tekrardan kampanyadan faydalanılamaz.
+
+Aynı gün bir adrese yalnızca 1 sipariş verilmek üzere sınırlandırılmıştır, aynı adrese aynı gün oluşturulan birden çok sipariş tespit edilmesi durumunda siparişler iptal edilecek ve tekrardan kampanyadan faydalanılamayacaktır.
+
+Migros Sanal Market (Dijital Platform Gıda Hizmetleri AŞ) ve Chippin kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+Detaylı bilgi için Migros uygulaması içerisindeki Canlı Yardım alanından destek alabilirsiniz.
+
+
+--- CHIPPIN KAMPANYA 63/76 ---
+BAŞLIK: Reebok'ta 4.500 TL ve üzeri alışverişlerde 700 TL indirim
+MARKA: Reebok
+SEKTÖR: Giyim
+KAMPANYA ID: 4NHWGIFTJAPG6AI883GYVSRCA9KPPFH5
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya, 03 Eylül - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+İndirim kodu Reebok mobil uygulaması ve https://reebok.com.tr 'de geçerlidir.
+
+İndirim kodu, Reebok web sitesi ve mobil uygulamasında sepet oluşturulduktan sonra sepetim bölümünde yer alan  "Kampanya Kodu" alanına girerek kullanılır.
+
+Kampanyanın geçerli olduğu ürünlere https://www.reebok.com.tr/kampanya/reebok-avantajli-urunler üzerinden ulaşabilirsiniz.
+
+İndirim kodu, sepette birden fazla ürün olması durumunda en düşük ücretli ürüne indirim uygulamaktadır.
+
+İndirim kodu, 4.500 TL ve üzeri alışverişlerde geçerli ekstra 700 TL indirim sağlamaktadır.
+
+İndirim kodu, diğer kampanyalarla birleştirilemez.
+
+İndirim kodu kullanıldıktan sonra iptal-iade durumunda kod tekrar aktif olmaz.
+
+İndirim kodu tek seferde kullanılabilir ve bölünemez. İndirim kodu Chippin'den kodu alan Chippin kullanıcısı tarafından kullanılabilir. Üçüncü kişiye devir ve temlik edilemez.
+
+İndirim kodu ile satın alınan ürünün iade veya değişiminde Reebok üyesi tarafından ödenen tutarı esas alır. 
+
+Kod kullanım esnasında, teknik bir sorun ile karşılaşılması halinde 0850 502 61 42 numaralı Reebok Müşteri Hizmetleri'nden yardım alınabilecektir.
+
+Chippin ve Reebok kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 64/76 ---
+BAŞLIK: Bilet.com'dan 10.000 TL ve üzeri otel rezervasyonunda 2.500 TL indirim
+MARKA: bilet.com
+SEKTÖR: Turizm
+KAMPANYA ID: JYW6KQD1NKW5S4ZDPXPOBN9HFJOLBBDS
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 Ağustos - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+İndirim kodu, Bilet.com mobil uygulamasından yapılacak olan 10.000 TL ve üzeri otel rezervasyonlarında 2.500 TL indirim sağlamaktadır.
+
+İndirim kodu, Bilet.com mobil uygulaması üzerinden yapılan işlemlerde otel arama barında yer alan "İndirim Kodu" alanına girerek kullanılır. 
+
+İndirim kodu yalnızca bir kez kullanılabilir.
+
+Kampanya kapsamında kazanılan indirim kodları satılamaz, başka indirim kodlarıyla birleştirilemez.
+
+Kampanya başka kampanyalarla birleştirilemez.
+
+Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşılması halinde 0 (850) 450 99 88 no'lu Bilet.com Çağrı Merkezi'nden veya bilgi@bilet.com adresinden destek alınabilir.
+
+Chippin ve Bilet.com kampanyayı durdurma, sona erdirme, kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 65/76 ---
+BAŞLIK: Yataş Bedding, Uyku Uzmanı
+MARKA: Yataş Bedding
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: UU7GSN0V1I2IFIVLY8NUR1YYSR1QGKF1
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Yataş Bedding mağazalarında mobil ödeme kolaylığını Chippin'le yaşayabilirsin. Üstelik biriken ChipPuan'larını Yataş Bedding mağazalarında dilediğin gibi harcayabilirsin.
+
+Yataş Bedding mağazalarında her alışverişte ödeme tutarı üzerinden %1 ChipPuan hediye edilmektedir. Bu kampanyadaki işlemlerde de yapılacak ödemelerde %1 ChipPuan kazanılacaktır. Kazanılan %1 ChipPuan Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir. 
+
+Yataş Bedding mağazalarında kazanılan ChipPuan anında yüklenecek olup 15 (on beş) gün sonra harcanabilir olacaktır. ChipPuanların harcama süresi  kullanılabilir olduktan sonra 1 aydır. Harcanmayan ChipPuanlar 1 ay sonunda geri alınacaktır.
+
+CHIPPIN İLE KOLAYCA ÖDE!
+
+Yanında cüzdan, kart, nakit para olmasa da sadece telefonunda Chippin olması yeterli. Yataş Bedding mağazalarında mobil ödemek için yapman gereken tek şey kasa yetkilisine Chippin ile ödeyeceğini söylemek! Ödemeye başlamadan önce kredi ya da banka kartını Chippin'e eklediğinden emin ol.
+
+NASIL ÖDEME YAPILIR?
+
+Kasa görevlisine Chippin'le ödeyeceğini söyledikten sonra telefon üzerinden Chippin uygulamasını aç ve ödeme yap butonuna bas. Kasa yetkilisine Chippin numaranı söyle. Ekrana ödeme tutarı geldiğinde ödemeyi onayla.
+
+TÜM PUANLARINI KOLAYCA HARCA!
+
+Ödeme esnasında ekranda birikmiş ChipPuan tutarını ve eğer Yapı Kredi World Kart ile ödüyorsan, Worldpuan'ını da göreceksin. Varsa daha önce kazandığın puanlarını kolayca kullanabilirsin.
+
+
+--- CHIPPIN KAMPANYA 66/76 ---
+BAŞLIK: Yataş'ta her ödemede %1 ChipPuan'a ek, 30.000 TL ve üzeri alışverişlerde Chippin'e özel toplam 1.000 TL Puan hediye
+MARKA: Yataş Bedding
+SEKTÖR: Ev Dekorasyon
+KAMPANYA ID: 8J3B6EAS2AEBQ2FELYYW7MC9UHVCIKN2
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 04 - 31 Aralık 2026 tarihleri arasında geçerlidir. 
+
+World'e özel Chippin uygulaması üzerinden Yataş Yatak ve Yorgan Sanayi Ticaret Anonim Şirketi'nden (Yatas Bedding, Enza Home, Divanev, Puffy ) tek seferde yapılacak 30.000 TL ve üzeri alışverişe 750 TL Chippin'de geçerli Worldpuan ve 250 TL ChipPuan kazanılacaktır.
+
+Kampanyaya dahil olan üye işyerlerine Chippin uygulamasında geçerli noktalardan ulaşabilirsiniz.Kampanyaya Yataş bayilerine ait Chippin üye işyerleri dahil değildir.
+
+750 TL Chippin'de geçerli puanlarınızı Chippin harcamalarınızda kullanabilirsiniz.
+
+Kampanyadan her müşteri 1 defa faydalanılabilecek ve uygun olan ilk alışverişinden puan kazanabilecektir. Yataş Yatak ve Yorgan Sanayi Ticaret Anonim Şirketi iş yerlerinden Yatas Bedding, Enza Home, Divanev, Puffy markalarının yalnızca birinden yapılan harcamalar üzerinden puan kazanımı olacaktır.
+
+Kampanya müşteri bazında geçerli olup, bir müşteri kampanyadan en fazla 750 TL Chippin Marka Puan ve 250 TL ChipPuan kazanabilir.
+
+Kampanyadan Worldpuan kazanılması için World Mobil uygulaması üzerinden mutlaka katılım yapılması gerekmektedir. World Mobil uygulamasından kampanyaya katılmak için "Hemen Katıl" butonuna tıklanması yeterlidir.
+
+Kampanyaya Yapı Kredi bireysel kredi kartları ve debit kartlar dahildir. Business kartlar, eko kartlar ve ön ödemeli kartlar kampanyaya dahil değildir.
+
+Sanal kartla yapılan harcamalar kampanyaya dahildir, nakit çekim, mail order işlemleri, iade ve puan kullanımı işlemleri dahil değildir. 
+
+Kazanılan Worldpuan'lar  fiziki mağazalarında kullanılabilecek olup online alışverişlerde kullanılamayacaktır.
+
+Kampanyaya katılım yapılması durumunda, kampanya kapsamında kazanılan Chippin'de geçerli Worldpuan'lar 7 Ocak 2027 tarihinde en az 1 adet kullanıma açık kart olması durumunda yüklenecek olup, Chippin'de geçerli Worldpuan'ların son kullanma tarihi 7 Şubat 2027'dır. Kullanılmayan Chippin'de geçerli Worldpuan'lar 8 Şubat 2027 tarihinde geri alınacaktır.
+
+Hediye 250 TL ChipPuan ve her ödemede kazanılan %1 ChipPuan, uygulamaya ekli kartı ile yapılan ödeme tutarı üzerinden hesaplanır. Kampanya dahilindeki ChipPuan'lar anında kazanılıp 15 gün sonra harcanabilecektir. ChipPuan harcayarak yaptığın ödemeler üzerinden tekrar ChipPuan kazanılamaz. Kazanılan ChipPuanlar Opet ve Aygaz Otogaz hariç tüm Chippin markalarında harcanabilecektir. Kampanyadan kazanılan 250 TL ChipPuan için kullanım süresi 30 gündür. Kullanılmayan ChipPuan'lar 30 günün sonunda geri alınacaktır.
+
+Kampanya kapsamındaki işlemler mutlaka World Üye İşyerlerindeki Yapı Kredi Bankası POS Sistemi üzerinden geçmelidir. 
+
+Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan dışı/suistimal niteliğinde gerçekleştirilen işlemler kampanya kapsamında dikkate alınmaz; bu tür işlemler tespit edildiğinde kazanım hakkı doğmaz, ilgili işlemler kampanya değerlendirmesine dahil edilmez ve Kullanıcı Sözleşmesinde yer alan ilgili hükümler uygulanacaktır.
+
+YATAŞ YATAK VE YORGAN SANAYİ TİCARET ANONİM ŞİRKETİ, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. Yazım hataları bağlayıcı değildir.
+
+World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
+
+Detaylı bilgi Yapı Kredi World Mobil'de.
+
+
+--- CHIPPIN KAMPANYA 67/76 ---
+BAŞLIK: Budget araç kiralamalarında geçerli Chippin'lilere özel %30 indirim
+MARKA: Budget
+SEKTÖR: Otomotiv
+KAMPANYA ID: 58CM5FZHH38LCFMLCLHKU9GXZFO829BH
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya kapsamında; Chippin Uygulaması ("App")  üyelerine araç kiralamalarında ön ödemesiz %30 avantaj uygulanacaktır.
+
+Kiralama yapmak isteyen müşteri, Chippin Uygulaması'ndan Budget'ta geçerli olacak kendisine özel kampanya kodunu temin edebilir.
+ 
+Kampanya, 01.01.2026 - 31.12.2026 tarihleri arasında yapılacak rezervasyonlarda ve gerçekleşecek kiralamalarda geçerlidir. Kampanyadan yararlanabilmek için kiralamanın en geç 31.12.2026 tarihine kadar gerçekleştirilmiş olması gerekmektedir.  
+
+Kampanyadan faydalanmak için, temin edilen kodu https://www.budget.com.tr/budget-is-birligi-arac-kiralama-kampanyalari/budget-kiralamalarin-chippinde-yuzde-30-indirimli sayfasında  'Budget İndirim Numarası' alanına yazarak avantajlı fiyatları görüntüleyip rezervasyon oluşturabilir. Rezervasyon için aynı zamanda 444 47 22 no'lu Budget çağrı merkezi aranabilir.
+
+Rezervasyon anında ön ödeme zorunlu değildir, Budget ofisinde araç teslim alırken ödeme yapılabilir.
+
+İndirimli fiyatlar ilgili aracın liste fiyatı* üzerinden hesaplanır.
+
+Kampanya Türkiye'deki Budget Ofislerinde ve günlük binek araç kiralamalarında geçerlidir.
+
+Kampanya Budget'ın devam eden diğer kampanyalarıyla veya diğer kampanya, fırsat, promosyon ve/veya indirimler ile birleştirilemez. Online ödeme özelinde uygulanan farklı kampanya ve fırsatlarla birlikte faydalanılamaz.  
+
+Ödeme şahsa ait kredi kartı ile yapılabilmektedir.
+
+Kredi kartı sahibinin kiralama esnasında şahsen bulunması gerekmektedir. Başkasına ait kredi kartı ile kiralama yapılamaz.
+
+Kira anlaşması kiralama esnasında açılır ve kiralama yapılan ülkenin kanun ve uygulamalarına göre düzenlenir.
+
+Budget Genel Kiralama Koşulları geçerlidir.
+
+Filo imkanlarıyla sınırlıdır. Rezervasyonu yapılan araç grubunda uygunluk olmaması durumunda muadili araç sunulabilir. Uygunluk olmaması halinde sunulacak muadil araç Budget inisiyatifindedir.
+
+Kiralama hakkı bir başkasına devredilemez.
+
+İndirim hakkı, başkasına devredilemez.
+
+Toplam kira bedeli ve depozito, kiralama başlangıcında aracı kiralayan kişiye ait kredi kartı ile tahsil edilir.
+
+Müşteri tarafından ibraz edilen kredi kartından, kiralama bedeline ek olarak, kiralanacak araç marka ve modeline göre belirli oranda depozit tahsilatı yapılmaktadır. Bu sebeple (kira ve depozit toplam bedeli kadar) limit müsaitliğinin olması gerekmektedir.
+
+Depozit olarak tahsil edilen tutar kiralama bitiminde, varsa yukarıda belirtilen ek hizmet, güvenceler, eksik yakıt, hasar, ceza vb. gibi rezervasyonda bulunmayan bedeller düşüldükten sonra, aynı karta iade edilecektir.
+
+HGS, trafik cezası, kaza/hasar durumlarında oluşacak finansal maliyetler için taksitlendirme işlemi yapılamaz.
+
+Kiralamanın sonunda oluşabilecek olan fatura tutarı farkı ise kiralama noktasında tahsil veya iade edilir.
+
+Budget kampanya süre ve koşullarında değişiklik yapma ve/veya kampanyayı sonlandırma hakkını saklı tutar.
+
+Depozito iadeleri banka iç iletişiminden kaynaklı olarak iade işlemi yapıldıktan sonra 3-5 iş günü içerisinde kredi kartınıza yansımaktadır.
+
+Kiralama işlemi sırasında Findeks kredi notunuz sorgulanır ve yapılan değerlendirmeye göre aracın teslimi gerçekleştirilir.
+
+Kampanya; yalnızca kısa dönem günlük kiralamalarda geçerli olup uzun dönem kiralamalarda geçerli değildir.
+
+Kampanya binek araçlar için geçerlidir. Karavan kiralama hizmeti kampanyaya dahil değildir.
+
+Kampanya; yalnızca kısa dönem günlük kiralamalarda geçerli olup uzun dönem kiralamalarda geçerli değildir. 
+
+*Liste Fiyatı: Budget web sitesi ve Budget mobil uygulama içerisinde ana sayfada "ofiste ödeme fiyatı" olarak da ifade edilmektedir.
+
+
+--- CHIPPIN KAMPANYA 68/76 ---
+BAŞLIK: Bilet.com'dan transfer rezervasyonunda %20 indirim
+MARKA: bilet.com
+SEKTÖR: Turizm
+KAMPANYA ID: 1TSF203P4WBWOP3FC6GUJ2SBOPKV3MVY
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 Ağustos - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+İndirim kodu, Bilet.com mobil uygulamasından yapılacak olan transfer rezervasyonlarında %20 indirim sağlamaktadır.
+
+İndirim kodu, Bilet.com mobil uygulaması üzerinden yapılan işlemlerde transfer arama barında yer alan "İndirim Kodu" alanına girerek kullanılır. 
+
+İndirim kodu yalnızca bir kez kullanılabilir.
+
+Kampanya kapsamında kazanılan indirim kodları satılamaz, başka indirim kodlarıyla birleştirilemez.
+
+Kampanya, başka kampanyalarla birleştirilemez.
+
+Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşılması halinde 0 (850) 450 99 88 no'lu Bilet.com Çağrı Merkezi'nden veya bilgi@bilet.com adresinden destek alınabilir.
+
+Chippin ve Bilet.com kampanyayı durdurma, sona erdirme, kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 69/76 ---
+BAŞLIK: DOGO Store'da %20 indirim
+MARKA: dogostore.com
+SEKTÖR: Giyim
+KAMPANYA ID: 1NP2D65NHJ8YVTK1SVKI2Y1ZQS0PADOI
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 Ağustos 2026 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Chippin kullanıcılarına özel indirim kodu, https://www.dogostore.com web sitesi üzerinden yapılacak alışverişlerde %20 indirim sağlamaktadır.
+ 
+İndirim kodu, https://www.dogostore.com web sitesinde ödeme ekranında yer alan "İndirim Kodu" alanına girilerek kullanılır. 
+
+İndirim kodu yalnızca bir kez kullanılabilir.
+
+İndirim kodu, 1 Alana 1 Bedava kategorisindeki ürünler hariç bütün ürünlerde geçerlidir.
+
+Kampanya 1 Alana 1 Bedava kampanyası hariç tüm kampanyalarla birleştirilebilir.
+
+Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşılması halinde info@dogostore.com mail adresi veya 0 850 277 36 46 numaralı Çağrı Merkezi'nden destek alınabilir.
+
+Chippin ve DOGO Store kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 70/76 ---
+BAŞLIK: Sigortam.net'ten vademde hatırlat fırsatı
+MARKA: sigortam.net
+SEKTÖR: Sigortacılık
+KAMPANYA ID: 7EUUMIQ6AQDZ2WDSJPTEDKRRBFOTA2LC
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Vademde Hatırlat ile, henüz vade tarihi gelmemiş Chippin kullanıcıları formu doldurarak belirttiği tarihte SMS ile bilgilendirilecektir.
+
+Formu doldurarak Vademde Hatırlat hizmetinden yararlanmak için ''VADEMDE HATIRLAT'' butonuna tıklayın.
+
+
+--- CHIPPIN KAMPANYA 71/76 ---
+BAŞLIK: Yayla Bakliyat'ta 1.000 TL ve üzeri alışverişlerde 250 TL indirim
+MARKA: Yayla
+SEKTÖR: Gıda Market
+KAMPANYA ID: JX39UXH31AF8UWTWCIQ3YTMF66TY9GR9
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 31 Aralık 2026 tarihine kadar geçerlidir.
+
+Chippin kullanıcılarına özel indirim kodu, yaylabakliyat.com web sitesi üzerinden yapılacak 1.000 TL ve üzeri satın alımlarda 250 TL indirim sağlamaktadır.
+ 
+Minimum sepet tutarı 1.000 TL'dir.
+
+İndirim kodu, yaylabakliyat.com web sitesinde ödeme ekranında yer alan "Kupon Kodu" alanına girilerek kullanılır. 
+
+İndirim kodu yalnızca bir kez kullanılabilir.
+
+İndirim kodu, indirimli ürünlerde geçerli değildir.
+
+Kampanya kapsamında kazanılan indirim kodları satılamaz ve başka indirim kodlarıyla birleştirilemez.
+
+Paket / set ürünlerde geçerli değildir.
+
+Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşılması halinde sanalpazar@yaylaagro.com adresinden destek alınabilir.
+
+Chippin ve Yayla Bakliyat kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 72/76 ---
+BAŞLIK: Bilet.com'dan Yunanistan feribot biletlerinde 300 TL indirim
+MARKA: bilet.com
+SEKTÖR: Turizm
+KAMPANYA ID: NQK8C4V41EY5DOB7DKG1T5C9GJPS9723
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 01 Ağustos - 31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Kampanya Bilet.com Gidiş - Dönüş Yunanistan feribot biletlerinde geçerlidir.
+
+Kampanya, Bilet.com mobil uygulamasına özeldir. 
+
+İndirim kodu, Bilet.com mobil uygulamasından alınacak Türkiye varışlı veya kalkışlı Gidiş - Dönüş Yunanistan feribot biletlerinde 300 TL indirim sağlamaktadır.
+
+İndirim kodu, Bilet.com mobil uygulaması üzerinden yapılan işlemlerde ödeme sayfasında yer alan "İndirim Kodu" alanına girerek kullanılır. 
+
+İndirim kodu yalnızca bir kez kullanılabilir.
+
+Kampanya kapsamında kazanılan indirim kodları satılamaz, başka indirim kodlarıyla birleştirilemez.
+
+Kampanya başka kampanyalarla birleştirilemez.
+
+Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşılması halinde 0 (850) 450 99 88 no'lu Bilet.com Çağrı Merkezi'nden veya bilgi@bilet.com adresinden destek alınabilir.
+
+Chippin ve Bilet.com kampanyayı durdurma, sona erdirme, kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 73/76 ---
+BAŞLIK: Chippin'e özel Europcar araç kiralamalarında %30'a varan indirim fırsatı
+MARKA: Europcar
+SEKTÖR: Otomotiv
+KAMPANYA ID: 8O306SQEVE4ZRBT8TGHEY1ZBE9DOP70L
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 31 Aralık 2026 tarihine kadar geçerlidir.
+
+Kampanyadan, kampanya sayfası linkinden rezervasyon yapılarak yararlanılır. Kampanya sayfası: https://www.europcar.com.tr/kampanyalar/chippin-kampanyasi
+ 
+Kampanya, Europcar web sitesi ve mobil uygulamasında indirim kodu girilerek çalışır, ofisten rezervasyon sırasında kullanıcıların Chippin üyeliğini kullanmak istediğini ofis çalışanlarına ilettiği takdirde Chippin üyeliği gösterilerek rezervasyon oluşturulabilir.
+ 
+İndirim kodu, Europcar mobil uygulaması ve web sitesi üzerinden yapılan işlemlerde araç sorgulama ekranının tarih ve saat kısmındaki "Promosyon Kodu Kullan" alanına girilerek kullanılır.
+ 
+İndirim kodu, Europcar üzerinden yapılacak araç kiralamalarında %30 indirim sağlamaktadır.
+ 
+Kampanya kodları tek kullanımlıktır.
+ 
+Kampanya kapsamında indirimin geçerli olduğu dönem süresince kampanyaya katılım sınırsızdır.
+ 
+Kampanya başka kampanyalar ile birleştirilemez.
+ 
+Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşılması halinde 0850 377 03 77 No'lu Europcar Çağrı Merkezi'nden destek alınabilir.
+ 
+Chippin ve Europcar kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 74/76 ---
+BAŞLIK: TakeASim'de %30 indirim
+MARKA: TakeASim
+SEKTÖR: Belirtilmemiş
+KAMPANYA ID: L2LH8UY05KU928PANKROPR1JJ8NY5AHJ
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya, 31 Aralık 2027 tarihine kadar geçerlidir.
+
+Kampanya kapsamında Chippin kullanıcıları, TakeASim web sitesi ve mobil uygulamasından gerçekleştirecekleri eSIM paketi satın alımlarında %30 indirimden yararlanabilir.
+
+İndirim, TakeASim'de satışa sunulan 165'ten fazla ülkeyi kapsayan tüm eSIM paketlerinde geçerlidir.
+
+Kampanyadan yararlanmak için Chippin uygulamasından alınan indirim kodunun, TakeASim web sitesi veya mobil uygulamasında ödeme adımında yer alan "Referral Code" (Referans Kodu) alanına girilmesi gerekmektedir.
+
+İndirim, kodun ilgili alana girilmesiyle ödeme tutarına anında yansıtılır.
+
+İndirim kodu, kullanıcı başına yalnızca bir kez kullanılabilir.
+
+Kampanya, başka kampanya ve indirim kodlarıyla birleştirilemez.
+
+İndirim kodları devredilemez ve satılamaz.
+
+eSIM paketleri dijital olarak sunulur. Fiziksel SIM kart, kargo veya teslimat bekleme süresi bulunmaz. Satın alınan eSIM, QR kod aracılığıyla dakikalar içerisinde aktif edilebilir.
+
+Satın alma veya ödeme işlemleri sırasında yaşanabilecek teknik sorunlar için support@takeasim.com adresinden 7/24 destek alınabilir.
+
+TakeASim ve Chippin, kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 75/76 ---
+BAŞLIK: Avis araç kiralamalarında %30 indirim
+MARKA: AVIS
+SEKTÖR: Otomotiv
+KAMPANYA ID: O3H2KDPSG4G8BCPG18NY9QLB3GUUZANB
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya kapsamında; Chippin Uygulaması ("App") üyelerine araç kiralamalarında ön ödemesiz %30 avantaj uygulanacaktır.
+
+Kiralama yapmak isteyen müşteri, Chippin Uygulaması'ndan Avis'te geçerli olacak kendisine özel kampanya kodunu temin edebilir. 
+
+Kampanya, 01.01.2026 - 31.12.2026 tarihleri arasında yapılacak rezervasyonlarda ve gerçekleşecek kiralamalarda geçerlidir. Kampanyadan yararlanabilmek için kiralamanın en geç 31.12.2026 tarihine kadar gerçekleştirilmiş olması gerekmektedir. 
+
+Kampanyadan faydalanmak için, temin edilen kodu https://www.avis.com.tr/avis-isbirligi-kampanyalari/chippinin-yeni-firsati-avis-ayricaligi sayfasında 'Avis İndirim Numarası' alanına yazarak avantajlı fiyatları görüntüleyip rezervasyon oluşturabilir. Rezervasyon için aynı zamanda 444 28 47 no'lu Avis çağrı merkezi aranabilir.
+
+İndirimli fiyatlar ilgili aracın liste fiyatı* üzerinden hesaplanır.
+
+Kampanya Türkiye'deki Avis Ofislerinde ve günlük binek araç kiralamalarında geçerlidir.
+
+Kampanya Avis'in devam eden diğer kampanyalarıyla veya diğer kampanya, fırsat, promosyon ve/veya indirimler ile birleştirilemez. Online ödeme özelinde uygulanan farklı kampanya ve fırsatlarla birlikte faydalanılamaz. 
+ 
+Ödeme şahsa ait kredi kartı ile yapılabilmektedir.
+
+Kredi kartı sahibinin kiralama esnasında şahsen bulunması gerekmektedir. Başkasına ait kredi kartı ile kiralama yapılamaz.
+
+Kira anlaşması kiralama esnasında açılır ve kiralama yapılan ülkenin kanun ve uygulamalarına göre düzenlenir.
+
+Avis Genel Kiralama Koşulları geçerlidir.
+
+Filo imkanlarıyla sınırlıdır. Rezervasyonu yapılan araç grubunda uygunluk olmaması durumunda muadili araç sunulabilir. Uygunluk olmaması halinde sunulacak muadil araç Avis inisiyatifindedir.
+
+Kiralama hakkı bir başkasına devredilemez.
+
+İndirim hakkı, başkasına devredilemez.
+
+Toplam kira bedeli ve depozito, kiralama başlangıcında aracı kiralayan kişiye ait kredi kartı ile tahsil edilir.
+
+Müşteri tarafından ibraz edilen kredi kartından, kiralama bedeline ek olarak, kiralanacak araç marka ve modeline göre belirli oranda depozit tahsilatı yapılmaktadır. Bu sebeple (kira ve depozit toplam bedeli kadar) limit müsaitliğinin olması gerekmektedir.
+
+Depozit olarak tahsil edilen tutar kiralama bitiminde, varsa yukarıda belirtilen ek hizmet, güvenceler, eksik yakıt, hasar, ceza vb. gibi rezervasyonda bulunmayan bedeller düşüldükten sonra, aynı karta iade edilecektir.
+
+HGS, trafik cezası, kaza/hasar durumlarında oluşacak finansal maliyetler için taksitlendirme işlemi yapılamaz.
+
+Kiralamanın sonunda oluşabilecek olan fatura tutarı farkı ise kiralama noktasında tahsil veya iade edilir.
+
+Avis kampanya süre ve koşullarında değişiklik yapma ve/veya kampanyayı sonlandırma hakkını saklı tutar.
+
+Depozito iadeleri banka iç iletişiminden kaynaklı olarak iade işlemi yapıldıktan sonra 3-5 iş günü içerisinde kredi kartınıza yansımaktadır.
+
+Kiralama işlemi sırasında Findeks kredi notunuz sorgulanır ve yapılan değerlendirmeye göre aracın teslimi gerçekleştirilir.
+
+Kampanya; yalnızca kısa dönem günlük kiralamalarda geçerli olup uzun dönem kiralamalarda geçerli değildir.
+
+Kampanya binek araçlar için geçerlidir. Karavan kiralama hizmeti kampanyaya dahil değildir.
+
+Kampanya; yalnızca kısa dönem günlük kiralamalarda geçerli olup uzun dönem kiralamalarda geçerli değildir.
+ 
+*Liste Fiyatı: Avis web sitesi ve Avis mobil uygulama içerisinde ana sayfada "ofiste ödeme fiyatı" olarak da ifade edilmektedir.
+
+
+--- CHIPPIN KAMPANYA 76/76 ---
+BAŞLIK: Pocket eSIM'de %25 indirim
+MARKA: Pocket eSİM
+SEKTÖR: Elektronik
+KAMPANYA ID: C4ONJNNNQMIR9DTW48N2GZS13IEXSN5Q
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 31 Aralık 2026 tarihine kadar geçerlidir.
+
+Chippin kullanıcılarına özel indirim kodu, Pocket eSIM web sitesi veya mobil uygulaması üzerinden yapılacak satın alımlarda %25 indirim sağlamaktadır.
+
+İndirim kodu, Pocket eSIM web sitesi veya mobil uygulamasında ödeme ekranında yer alan "İndirim Kodu" alanına girilerek kullanılır. 
+
+İndirim kodu yalnızca bir kez kullanılabilir.
+
+Kampanya kapsamında kazanılan indirim kodları satılamaz ve başka indirim kodlarıyla birleştirilemez.
+
+Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşılması halinde support@pocketesim.com mail adresinden destek alınabilir.
+
+Chippin ve Pocket eSIM kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.

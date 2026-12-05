@@ -1,0 +1,1073 @@
+=== IDEFIX PREMIUM GUNCEL KAMPANYA HAVUZU ===
+KONTROL TARİHİ: 2026-12-05T05:18:40.467020+03:00
+TOPLANAN BENZERSİZ KAMPANYA: 24
+BAŞARIYLA OKUNAN: 24
+OKUNAMAYAN: 0
+IS BIRLIGI: 37
+SSS CEVABI: 14
+KAYNAK: https://www.idefix.com/premium
+
+NOTLAR:
+- Standart Premium ve Premium Ogrenci ayrilmalidir.
+- Siparis, teslimat, kontenjan ve kod sartlari kontrol edilmelidir.
+- Tarihler ve kampanya kosullari birlikte degerlendirilmelidir.
+- Aktif olmayan kayitlar uygun kampanya sayilmamalidir.
+- Is birligi kayitlari ayri kampanya odulu sayilmamalidir.
+- Kisisel kodlar ve hesap bazli haklar bu kaynakta dogrulanmaz.
+
+--- IDEFIX PREMIUM KAMPANYA 1/24 ---
+BAŞLIK: Domino's'ta Geçerli 250 TL Hediye
+KAMPANYA ID: 13374
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.dominos.com.tr/
+ETIKET: Dominos_250k
+BASLANGIC: 2026-11-10T16:34:00+03:00
+SON TARİH: 2026-12-10T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- Kampanya 11 Kasım - 10 Aralık 2026 tarihleri arasında geçerlidir ve idefix Premium Öğrenci kullanıcılarına özeldir.
+- Premium Öğrenciler için sunulan bu faydayı, Öğrencilik belgeleri onaylı ve Premium Öğrenci paketini almış olması gerekmektedir.
+- Bu haktan yararlanabilmesi için son 30 günde teslim edilmiş alışverişi olması gerekmektedir.
+- Kod hakkı sınırlı sayıdadır. Kodlar tükenebilir.
+- Kampanya kapsamında koşulları sağlayan müşteriler idefix uygulamasından kişiye özel üretilen 250 TL değerinde Domino’s cüzdan kodu almaya hak kazanacaktır.
+- Domino’s cüzdan kodları yalnızca dominos.com.tr ve Domino's uygulamasında geçerlidir. Kodlar Domino’s uygulamasındaki “Cüzdan” kısmında “Promosyon Kodu Gir” alanına girilerek hesaba yüklenmelidir.
+- Domino’s Cüzdan’a kampanya kapsamında yüklenen bakiyeler ise yükleme tarihinden itibaren 1 ay içerisinde verilecek siparişlerde kullanılmalıdır. Bu tarih aralığı içerisinde kullanılmayan bakiyeler süre sonunda geri alınacaktır.
+- Kampanya döneminde 1 kişi en fazla 1 kere Cüzdan kodu kazanabilir.
+- Kampanya stoklarla sınırlıdır.
+- idefix ve Pizza Restaurantları A.Ş. kampanya süresini ve kapsamını müştereken değiştirme hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 2/24 ---
+BAŞLIK: Sigortam.net’te 1.550 TL’ye Varan İndirim
+KAMPANYA ID: 12840
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.sigortam.net/idefix?SENDER=idefixpremium&utm_source=isbirligi
+ETIKET: Sigortam.net
+BASLANGIC: 2026-10-01T13:28:00+03:00
+SON TARİH: 2026-12-31T13:28:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- Kampanya 31 Aralık 2026 tarihine kadar geçerlidir.
+- Kampanya idefix Premium kullanıcılarına özeldir.
+- İndirimden yararlanmak için her branş için ayrı kod alınmalıdır.
+- Kampanya kodu ile sigortam.net internet sitesi, Mobil uygulaması ve 444 24 00 numaralı Sigorta Destek Hattı'ndan alınan Trafik, Kasko ve Sağlık (TSS-ÖSS) poliçelerinde geçerlidir.
+- Kampanya kapsamında Trafik sigortası için 350 TL, Kasko sigortası için 450 TL ve Sağlık sigortaları için 750 TL indirim uygulanacaktır.
+- İndirim tutarı, poliçenin düzenlendiği günden itibaren 7 iş günü içerisinde satın almanın yapıldığı kredi kartına Sigortam.net tarafından iade edilecektir. Kredi kartınızın hesap hareketlerinde ödeme için teşekkürler ve/veya EFT şeklinde görülebilir.
+- Kampanyadan yararlanılarak alınan poliçelerin 180 gün içinde iptal edilmesi durumunda indirim tutarı Sigortam.net tarafından geri alınır.
+- Kampanya, Sigortam.net’in internet indirimi ile birleştirilemez.
+- Kampanya, Sigortam.net’in farklı kampanyaları ile birleştirilemez.
+- Sigortam.net ve idefix kampanya koşullarında değişiklik yapma ve kampanyayı sonlandırma hakları saklıdır.
+Kampanyadan Nasıl Yararlanılır?
+- Trafik, Kasko ve Sağlık (TSS-ÖSS) sigortası indirimlerinden yararlanmak için idefix web sitesinde kod alınması gerekir.
+- Sigortam.net web sitesi veya mobil uygulaması üzerinden satın alınacak poliçenin ödeme aşamasında indirim kodu uygulanmalıdır.
+- Kampanya, daha önce Sigortam.net'ten alınan poliçelerin yenilemelerinde geçerli değildir.
+- Telesatış kanalı tercih edildiğinde 444 24 00 çağrı merkezi aracılığıyla satın alınacak poliçenin ödeme aşamasında indirim kodu sigorta danışmanına iletilmelidir.
+- Poliçe almak için hemen tıkla!
+
+
+--- IDEFIX PREMIUM KAMPANYA 3/24 ---
+BAŞLIK: Vitamin Eğitimde %20 İndirim
+KAMPANYA ID: 12760
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.vitaminegitim.com/ortaokul
+ETIKET: Vitamin
+BASLANGIC: 2026-09-25T15:11:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- Kampanya yalnızca idefix Premium kullanıcılarına özeldir.
+- Kodu Vitamin ürünlerinde Türk Telekom ödeme yöntemi ile gerçekleştirilen satın alımlarda %20 indirim sağlar.
+- https://www.vitaminegitim.com/ortaokul/paketler.jsp?&classroom=8&utm_source=idefix&utm_medium=idefix&utm_campaign=yuzde_20_indirim linkinden giriş yapılması gerekmektedir.
+- Kampanyadan yararlanabilmek için Türk Telekom üyeliği doğrulaması gerektiğinden aktivasyon işleminin tamamlanması gerekmektedir.
+- Kampanya detayları, koşulları ve geçerlilik süresi idefix tarafından belirlenmekte olup, kullanıcılar güncel bilgilere idefix kampanya açıklama sayfasından ulaşabilir. Kampanya; stok, katılımcı sayısı ve/veya belirli bir tarih aralığı ile sınırlı olabilir. TURKUVAZ MÜZİK KİTAP MAĞAZACILIK PAZARLAMA A.Ş., kampanya koşullarında önceden bildirimde bulunmaksızın değişiklik yapma, kampanyayı durdurma veya sonlandırma hakkını saklı tutar.
+- Aktivasyon kodu devredilemez ve başka kullanıcılarla paylaşılamaz.
+- Aktivasyon kodu; diğer kampanya, indirim, kupon kodu, promosyon veya avantajlarla birlikte kullanılamaz.
+- Her aktivasyon kodu yalnızca bir kez kullanılabilir.
+- Kampanyadan yararlanabilmek için belirtilen aktivasyon adımlarının eksiksiz olarak tamamlanması gerekmektedir.
+
+
+--- IDEFIX PREMIUM KAMPANYA 4/24 ---
+BAŞLIK: HIZLIGO’da 1 Ay Ücretsiz Üyelik Fırsatı!
+KAMPANYA ID: 12750
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.hizligo.com
+ETIKET: HIZLIGO
+BASLANGIC: 2026-09-25T10:05:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- Kampanya yalnızca idefix Premium kullanıcılarına özeldir.
+- Kampanya kapsamında verilen aktivasyon kodu 1 ay süreyle geçerlidir.
+- Aktivasyon kodu devredilemez ve başka kullanıcılarla paylaşılamaz.
+- Aktivasyon kodları; diğer kampanya, indirim, kupon kodu, promosyon veya avantajlarla birlikte kullanılamaz.
+- Her aktivasyon kodu yalnızca bir kez kullanılabilir.
+- Kampanyadan yararlanmak için aşağıdaki aktivasyon adımlarının tamamlanması gerekmektedir.
+Katılım Aşamaları
+- https://www.hizligo.com/?utm_source=idefix&utm_medium=idefix&utm_campaign=1_ay_ucretsiz adresine giriş yapılır.
+- Açılan ekranda kullanıcı, kendi e-posta adresini ve aktivasyon kodunu girerek ürünü aktive eder.
+- Sonraki ekranda ad-soyad, sınıf seviyesi ve iletişim bilgileri doldurularak bir şifre belirlenir.
+- Aktivasyon işlemi tamamlandıktan sonra ürün kullanılmaya başlanabilir.
+
+
+--- IDEFIX PREMIUM KAMPANYA 5/24 ---
+BAŞLIK: ÜçDörtBeş All Star YKS-LGS Eğitim Paketlerinde 5.000 TL İndirim
+KAMPANYA ID: 12827
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.ucdortbesallstar.com
+ETIKET: allstar
+BASLANGIC: 2026-10-01T10:04:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- Kampanyadan faydalanabilmek için kullanıcıların idefix Premium Üyeliği bulunması zorunludur.
+- Kampanyadan faydalanabilmek için idefix üzerinden alışveriş yapılması zorunludur.
+- Kampanya sadece ÜçDörtBeş All Star YKS-LGS Eğitim Paketlerinde geçerlidir.
+- idefix Premium sayfasında müşteriye özel paylaşılan kodların alınması gerekmektedir.
+- Kampanya kapsamında toplam 1.000 adet indirim kodu sınırlı sayıda sunulmaktadır.
+- Kampanyadan her kullanıcı yalnızca bir kez faydalanabilir.
+- İndirim kodu tek kullanımlıktır ve başka bir kampanya veya indirimle birleştirilemez.
+
+
+--- IDEFIX PREMIUM KAMPANYA 6/24 ---
+BAŞLIK: BinBin Taksi'de %50 İndirim
+KAMPANYA ID: 12507
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.binbin.tech
+ETIKET: binbin
+BASLANGIC: 2026-09-10T19:18:00+03:00
+SON TARİH: 2026-12-30T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Idefix Premium’a özel %50 BinBin Taksi Kampanya Koşulları
+- Kampanya yalnızca idefix Premium kullanıcıları için geçerlidir.
+- Kampanya kodu, BinBin uygulamasında > Kampanyalar > Kampanya Kodu alanına girilerek aktive edilir.
+- Kampanya kodunu tanımlamayan kullanıcılar indirimden faydalanamaz.
+- Kullanıcılar BinBin Taksi yolculuklarında %50 indirim kazanır.
+- İndirim yalnızca taksimetre tutarına uygulanır.
+- İndirim tutarı her yolculuk için en fazla 250 TL ile sınırlıdır.
+- Toplam 2000 adet tekil kampanya kodu oluşturulacaktır.
+- Her kampanya kodu tek kullanımlıktır.
+- Her kullanıcı kampanyadan yalnızca 1 kez yararlanabilir.
+- Kampanya kodu aktive edildikten sonra 30 gün içerisinde kullanılmalıdır.
+- Kampanya kodları 31.12.2026 saat 23:59'a kadar geçerlidir.
+- Kampanya yalnızca İstanbul'da yapılan BinBin Taksi yolculuklarında geçerlidir.
+- BinBin Taksi yolculuklarında hizmet bedeli uygulanmaz.
+- Kampanya yalnızca kart ile yapılan ödemelerde geçerlidir.
+- İndirim yolculuk sonunda otomatik olarak uygulanır.
+- Kampanya başka indirim ve promosyonlarla birleştirilemez.
+- İndirim nakde çevrilemez ve devredilemez.
+- BinBin, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 7/24 ---
+BAŞLIK: Raunt’ta %20 İndirim
+KAMPANYA ID: 12761
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.raunt.com
+ETIKET: Raunt
+BASLANGIC: 2026-09-25T15:13:00+03:00
+SON TARİH: 2026-12-31T15:13:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- Kampanya yalnızca idefix Premium kullanıcılarına özeldir.
+- Raunt ürünlerinde Türk Telekom ödeme yöntemi ile gerçekleştirilen satın alımlarda %20 indirim sağlar. https://www.raunt.com/paketler?&classroom=12&type=yks2027-premium&utm_source=idefix&utm_medium=idefix&utm_campaign=yuzde_20_indirim linkinden giriş yapılmalıdır.
+- Kampanyadan yararlanabilmek için Türk Telekom üyeliği doğrulaması gerektiğinden aktivasyon işleminin tamamlanması gerekmektedir.
+- Kampanya detayları, koşulları ve geçerlilik süresi idefix tarafından belirlenmekte olup, kullanıcılar güncel bilgilere idefix kampanya açıklama sayfasından ulaşabilir. Kampanya; stok, katılımcı sayısı ve/veya belirli bir tarih aralığı ile sınırlı olabilir. TURKUVAZ MÜZİK KİTAP MAĞAZACILIK PAZARLAMA A.Ş., kampanya koşullarında önceden bildirimde bulunmaksızın değişiklik yapma, kampanyayı durdurma veya sonlandırma hakkını saklı tutar.
+- Aktivasyon kodu devredilemez ve başka kullanıcılarla paylaşılamaz.
+- Aktivasyon kodu; diğer kampanya, indirim, kupon kodu, promosyon veya avantajlarla birlikte kullanılamaz.
+- Her aktivasyon kodu yalnızca bir kez kullanılabilir.
+- Kampanyadan yararlanabilmek için belirtilen aktivasyon adımlarının eksiksiz olarak tamamlanması gerekmektedir.
+
+
+--- IDEFIX PREMIUM KAMPANYA 8/24 ---
+BAŞLIK: Jetders ile başarıya bir adım daha yaklaş!
+KAMPANYA ID: 8651
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://jetders.com.tr/
+ETIKET: JETDERS
+BASLANGIC: 2025-12-26T10:41:00+03:00
+SON TARİH: 2027-12-26T10:41:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Katılım Şartları
+idefix Premium sayfasından özel alınan kodların kullanım süresi 1 Ay olarak belirlenmiştir.
+Jetders öğrenci hesabı oluşturma ve aktivasyon süreci, hat sahibi Veli üzerinden yapılmaktadır.
+- https://islemler.jetders.com.tr üzerinden “Kolay Giriş” ile Veli Girişi yapın.
+- Veli paneli üzerinden “Yeni Kod Aktivasyonu ile Ders Seçimi” bölümüne girerek “Aktivasyon Adımları” kısmından ilerleyin. Aktivasyon kodunuzu ve ekranda yazan güvenlik kodu bilgilerini girdikten sonra öğrencinize ders ataması yapabilirsiniz.
+- Açılan menüye ilk girişte “Yeni Öğrenci Hesabı Ekle” seçeneği ile Öğrenci Adı Ve Şifresi oluşturulur. Aynı öğrenciye daha sonra tekrar ders atamak için listeden ilgili öğrenci seçilir.
+- Öğrenci tanımlama/seçme işleminden sonra Öğrenci Sınıf bilgisi girilir. Seçilen sınıfa göre bir sonraki ekranda ilgili sınıfta sunulan dersler görülür. 5 . sınıf için 4 farklı ders sunuyoruz; Türkçe, Matematik, Sosyal Bilimler, Fen Bilimleri dersleri seçilebilir.
+- İlgili sınıf bazındaki ders seçildikten sonra aktivasyon tamamlanır.
+- Farklı öğrenciye veya aynı öğrenciye ders atamak için 2-5 arası adımlar tekrar edilir.
+- Atama işlemi tamamlandıktan sonra https://islemler.jetders.com.tr üzerinden bu kez Öğrenci girişi yapılır. İlk öğrenci tanımlanırken belirlenen Hesap Adı ve Şifre bilgisi girilir.
+- Şifre unutulursa, Veli girişi yapılarak tanımlanan öğrencinin şifresi değiştirilebilir.
+- Kampanya detayları, koşulları ve geçerlilik süreleri idefix tarafından belirlenmekte olup, kullanıcıların en güncel bilgilere idefix kampanya açıklama sayfasından ulaşabilir. Kampanyalar; stok, katılımcı sayısı ve/veya belirli bir tarih aralığı ile sınırlı olabilir. idefix, TURKUVAZ MÜZİK KİTAP MAĞAZACILIK PAZARLAMA A.Ş. kampanya koşullarında önceden bildirimde bulunmaksızın değişiklik yapma, kampanyayı durdurma veya sonlandırma hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 9/24 ---
+BAŞLIK: Wise&Rise Aboneliklerinde Geçerli %25 indirim
+KAMPANYA ID: 11841
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.wisenrise.com
+ETIKET: Wise&Rise
+BASLANGIC: 2026-07-29T15:57:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Katılım Şartları
+idefix Premium sayfasında müşteriye özel paylaşılan kodların alınması gerekmektedir. Wise&Rise aboneliklerinde geçerli %25 indiriminizden faydalanmak için kodunuzu www.wisenrise.com adresinde üyelik oluştururken/ödeme adımında aktive edebilirsiniz.
+Kampanya kapsamında tanımlanan %25 indirim, Wise&Rise yıllık ve aylık abonelik planlarında geçerlidir.
+İndirim kodunuzu aktive edebileceğiniz son tarih 31.12.2026’dır.
+Kampanyadan her kullanıcı yalnızca bir kez faydalanabilir.
+İndirim kodu tek kullanımlıktır ve başka bir kampanya veya indirimle birleştirilemez.
+Wise&Rise hizmetine bilgisayarınız, akıllı cep telefonunuz veya tabletiniz üzerinden (web ve Wise&Rise mobil uygulaması aracılığıyla) erişim sağlayabilirsiniz.
+Kampanya detayları, koşulları ve geçerlilik süreleri idefix ve Wise&Rise tarafından belirlenmekte olup, kullanıcılar en güncel bilgilere idefix kampanya açıklama sayfasından ulaşabilir. Kampanyalar; stok, katılımcı sayısı ve/veya belirli bir tarih aralığı ile sınırlı olabilir. TURKUVAZ MÜZİK KİTAP MAĞAZACILIK PAZARLAMA A.Ş. ve Wise&Rise kampanya koşullarında önceden bildirimde bulunmaksızın değişiklik yapma, kampanyayı durdurma veya sonlandırma hakkını saklı tutar.
+İndirim Kodunun Kullanımı: idefix Premium sayfasında tarafınıza özel olarak iletilen indirim kodunu, www.wisenrise.com adresi üzerinden üyelik oluşturup ödeme adımına geçtiğinizde "Kupon Kodu / İndirim Kodu" alanına girerek indirimden anında yararlanabilirsiniz
+
+
+--- IDEFIX PREMIUM KAMPANYA 10/24 ---
+BAŞLIK: TAHTA Uygulamasında Geçerli %20 İndirim
+KAMPANYA ID: 10960
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.tahtaapp.com/
+ETIKET: TAHTA
+BASLANGIC: 2026-05-15T16:19:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları:
+Kampanya kodu ile tüm Tahta paketlerinde geçerli %20 indirim sağlanır.
+● Kod kişiye özeldir, tek kullanımlıktır ve bir kez kullanıldığında geçerliliğini yitirir.
+● Kampanya 31 Aralık 2026 tarihine kadar geçerlidir.
+● Kod, tahtaapp.com üzerinden ödeme adımında girilerek kullanılır.
+● İndirim tüm paket seçeneklerinde geçerlidir; paket ayrımı yapılmaz.
+● Kod devredilemez, başka kullanıcılarla paylaşılamaz.
+● Diğer indirim ve kampanyalarla birleştirilemez.
+● Tahta, kampanya koşullarında değişiklik yapma ve kampanyayı önceden haber vermeksizin sonlandırma hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 11/24 ---
+BAŞLIK: Payfour ile CarrefourSA’da yapacağınız 1.500 TL ve üzeri alışverişe 200 TL CarrefourSA Puan fırsatı!
+KAMPANYA ID: 10648
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.carrefoursa.com/
+ETIKET: CarrefourSA
+BASLANGIC: 2026-05-04T00:00:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları:
+- 31 Ekim 2026 tarihine kadar idefix Premium üzerinden alınan kod ile Payfour kullanılarak CarrefourSA mağazalarında gerçekleştirilecek 1.500 TL ve üzeri alışverişlerde 200 TL CarrefourSA Puan kazanılacaktır.
+- Payfour hesabı olan kullanıcılar, ana sayfanın sağ üst köşesinde yer alan profil sayfasındaki “Kampanya Kodu” sekmesine girip aldıkları kodu eklemelidir.
+- Payfour hesabı olmayan kullanıcılar https://tura.tel/_MsWVase linkinden veya App Store ya da Google Play üzerinden Payfour uygulamasını indirerek üye olmalıdır.
+- Alışverişin kampanyaya dahil olabilmesi için alışverişlerin Payfour ile ödenmesi gerekmektedir.
+- Kampanya müşteri bazındadır. Bir müşteri kampanya kapsamında en fazla 200 TL puan kazanabilecektir.
+- Kampanya kapsamında kazanılan puanların kullanım süresi, kazanıldığı günden itibaren 30 gündür.
+- Kampanya tüm CarrefourSA mağazalarında geçerlidir. CarrefourSA Online Market mobil uygulaması ve www.carrefoursa.com’dan yapılacak alışverişler kampanyaya dahildir.
+- Kampanyaya dahil alışveriş tutarı hesaplanırken alkollü içecek, tütün mamulleri, şans oyunları, kasa poşeti, hediye kart, kuyum, yılbaşı kolisi, ramazan kolisi, kurban alışverişleri, kurban kolisi, cep telefonu, büyük beyaz eşya, klima (vantilatör hariç), kombi, mekan ısıtma, hava temizleyiciler, ev su ısıtma, mini fırınlar, ocak- ankastre, televizyon, bilgisayar, laptop, yazıcı ve fotokopi kâğıdı alışverişleri ile GSM TL ve E-PİN yüklemeleri dikkate alınmayacaktır.
+- Ödeme sırasında CarrefourSA puan, kurumsal hediye kart, esnek kart, online kod, çek kullanılırsa bu tutarlar kampanya kapsamında değerlendirilmeyecek ve bu şekilde yapılan ödemeler toplam fiş tutarından düşülecektir.
+- Kazanılan puanlar nakde çevrilmemektedir. Kazanılan puanlar alkollü içecekler, tütün mamulleri, şans oyunları, hediye kart, kuyum, kasa poşeti alışverişleri ile GSM TL ve E-PIN yüklemelerinde kullanılamaz.
+- Kampanya başka kampanya ve kupon kodları ile birleştirilemez.
+- İptal ve iade olması durumunda kampanya kapsamında kazanılan puanlar silinecektir.
+- CarrefourSA Carrefour Sabancı Ticaret Merkezi A.Ş. kampanyayı durdurma ve kampanya şartlarında değişiklik yapma hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 12/24 ---
+BAŞLIK: Rent Go Araç Kiralamada Geçerli %40 İndirim
+KAMPANYA ID: 11840
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.rentgo.com
+ETIKET: RentGo
+BASLANGIC: 2026-07-29T15:51:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları:
+- Kampanya 31.12.2026 tarihine kadar geçerlidir.
+- Kampanya kapsamında idefix Premium üyelerine özel indirimli araç kiralayabileceklerdir.
+- Kampanyalı fiyatlar, günlük araç kiralama ofiste öde-liste fiyatları üzerinden %40 indirim uygulanacaktır. İndirim, yalnızca rezervasyon kapsamında oluşturulan ilk kiralama süresi için geçerli olup, açılan sözleşmenin uzatılması halinde uygulanmayacaktır.
+- Kampanya sadece yurtiçi günlük (1-29 Gün) kiralamalarda geçerlidir. Aylık veya uzun dönem kiralamalarda geçerli değildir.
+- Bu kampanya, başka bir kampanya veya indirim kodu ile birleştirilemez.
+- Rent Go Genel Kiralama Koşulları geçerlidir.
+- Araç kiralama ücreti dışında yapılan ödemeler kampanya kapsamı dışındadır (depozito, sigorta, ek ürünler-sigortalar, km aşım bedeli, HGS ve trafik cezası, muadil araç, farklı yerde bırakma ücreti vb).
+- Detaylı bilgi için 444 40 61 Rent Go Rezervasyon Merkezini arayabilir veya rezervasyon@rentgo.com adresine mail atabilirsiniz.
+- Rent Go, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 13/24 ---
+BAŞLIK: Garenta Araç Kiralamada Geçerli %40 İndirim
+KAMPANYA ID: 12109
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.garenta.com/tr/arac-kiralama-kampanyalari/detay/idefixpremium-indirim
+ETIKET: Garenta
+BASLANGIC: 2026-08-11T15:03:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- Kampanya idefix Premium üyelerine özeldir.
+- Garenta ve/veya idefix Premium kampanya koşullarında değişiklik yapma ve/veya kampanyayı durdurma hakkını saklı tutar.
+- Kampanya kodu alanına, almış olduğunuz kampanya kodunu yazarak, size özel tanımlanmış indirimle kiralama işleminizi gerçekleştirebilirsiniz.
+- Kampanya kodu “Ofiste Öde” fiyatı üzerinden indirim sağlamaktadır.
+- Kampanya, 31 Aralık 2026 tarihine kadar, tüm ofislerimizde geçerli olup; Garenta filo imkanları ve stokları ile sınırlıdır.
+- Kampanyada bahsi geçen araçlar ile kiralamaya sunulan araçların donanımları arasında farklılıklar bulunabilir.
+- İlgili araç grubunda günlük kullanım limiti 500 kilometre olup; aylık kullanım limiti ise 4.000 kilometredir. Günlük kilometre kullanımlarınızın toplamının, aylık kilometre limitini geçmesi durumunda, aşılan her kilometre için kilometre aşım ücreti yansıtılır.
+- Araç kira ücreti dışında, ilgili aracın grubuna ait teminat tutarları, kiralama başlangıcında kiracının şahsi kredi kartından tahsil edilmektedir.
+- Kullanılacak kredi kartının, kiralayan kişi adına olması zorunludur.
+- Kiralamayı yapacak kişinin ehliyeti üzerinde T.C. kimlik numarası bulunması zorunludur.
+- Fiyatlara 7/24 Yol Yardım Hizmeti, Zorunlu Trafik Sigortası, Periyodik Bakımları, İkame Araç Hizmeti dâhildir.
+- Fiyatlara KDV dahildir.
+- Kampanya, başka bir kampanya veya indirim kodu ile birleştirilemez.
+- Tüm kiralama sürecinde Garenta Genel Kiralama Koşulları geçerlidir.
+
+
+--- IDEFIX PREMIUM KAMPANYA 14/24 ---
+BAŞLIK: Tivibu GO’ya eriş, dizi ve film keyfini ekstra ücret ödemeden yaşa!
+KAMPANYA ID: 8652
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.tivibu.com.tr/aktivasyon-kodu
+ETIKET: TIVIBU
+BASLANGIC: 2025-12-26T10:47:00+03:00
+SON TARİH: 2027-12-26T10:47:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Katılım Şartları
+idefix Premium sayfasında müşteriye özel paylaşılan kodların alınması gerekmektedir. 1 ay hediye Tivibu GO Süper Paket üyeliğinizin başlaması için kodunuzu www.tivibu.com.tr/aktivasyon-kodu sayfasinda aktive edebilir veya 444 5 375 numaralı Tivibu müşteri hizmetlerini arayabilirsiniz.
+- Tivibu GO hediyeniz aktivasyon tarihi itibarıyla 1 ay ücretsiz olarak verilecektir. 1 ay ücretsiz kullanım süresi sonunda otomatik sonlanacaktır.
+- Kodunuzu aktive edebileceğiniz son tarih 31.01.2027’dir.
+- Tivibu GO hediyesinden sadece Yeni müşteriler faydalanabilir.
+- Kirala-Satın Al kategorisinde yer alan içerikler ayrıca ücretlendirilir.
+- Tivibu GO hizmetine bilgisayarınız, akıllı cep telefonu/tablet ve belirli akıllı televizyonlar içerisinde yer alan Tivibu Smart TV uygulaması üzerinden erişim sağlayabilirsiniz.
+- Tivibu GO hizmeti bağlantı yapılan internetin kotasını kullanır.
+- Kampanya detayları, koşulları ve geçerlilik süreleri idefix tarafından belirlenmekte olup, kullanıcıların en güncel bilgilere idefix kampanya açıklama sayfasından ulaşabilir. Kampanyalar; stok, katılımcı sayısı ve/veya belirli bir tarih aralığı ile sınırlı olabilir. idefix, TURKUVAZ MÜZİK KİTAP MAĞAZACILIK PAZARLAMA A.Ş. kampanya koşullarında önceden bildirimde bulunmaksızın değişiklik yapma, kampanyayı durdurma veya sonlandırma hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 15/24 ---
+BAŞLIK: Muud ile geniş müzik arşivi ve kesintisiz dinleme deneyiminin keyfini çıkar!
+KAMPANYA ID: 8653
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.muud.com.tr/
+ETIKET: MUUD
+BASLANGIC: 2025-12-26T10:54:00+03:00
+SON TARİH: 2027-12-26T10:54:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Katılım Şartları
+1 aylık Muud Premium üyeliğini başlatmak için:
+- Muud uygulamasını telefonunuza indirin ya da bilgisayarınızdan www.muud.com.tr sitesini ziyaret edin.
+- iOS veya Android cihazınızdan Muud’u indirip açın.
+- Bilgisayardaki web tarayıcınızdan www.muud.com.tr sayfasını açın.
+- Hesabınıza giriş yapın / üye olun.
+- Telefonunuza gelecek tek kullanımlık şifreyle hızlıca giriş yapın ya da üye olun.
+- Sağ üstte bulunan “Ayarlar” simgesine tıklayın.
+- Ayarlar menüsünde bulunan “Promosyon Kodu” bölümüne giriş yapın.
+- Promosyon Kodu bölümünde size verilen E-pin kodunu ve altındaki Şifreyi doğru bir şekilde yazın.
+- Promosyon Kodunu Kullan” butonuna tıklayın ve aktivasyonu tamamlayın.
+- Karşınıza çıkacak görselde bulunan “Onayla” butonuna bastığınızda Premium üyeliğiniz anında aktif olur.
+Premium ayrıcalıkları doyasıya yaşayın:
+Reklamsız dinleme,
+Çevrimdışına ekleme,
+Yüksek ses kalitesi,
+TürkTelekom müşterileri için internet kotasından harcamama özelliği ile keyfi yaşayın.
+
+
+--- IDEFIX PREMIUM KAMPANYA 16/24 ---
+BAŞLIK: D&R Cafe'den Kahveniz Hediye
+KAMPANYA ID: 8695
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.dr.com.tr/cafeler
+ETIKET: DRCAFE
+BASLANGIC: 2026-01-01T00:01:00+03:00
+SON TARİH: 2027-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+• Kampanyaya katılım için idefix Premium üyesi olmanız ve sayfadan kodu almanız gerekmektedir.
+• Kampanya kapsamında dağıtılan kodlar D&R Cafe’de kahve siparişlerinde “Haftalık 2 adet, ayda toplamda 8 adet hediye kahve” faydası sağlayacaktır.
+• Kampanya kapsamında dağıtılan kodlar kasalarda belirtilecektir. Kodlar tek kullanımlıktır ve parçalı şekilde kullanılamaz.
+• İlgili indirim kodunun D&R Cafe kasasında ibrazı zorunludur.
+• Kampanya şişelenmiş ürünler, gıda kategorisi, ekstralar, paketlenmiş ürünler, kasa önü ürünlerinde geçerli değildir.
+• Kampanya kapsamında sunulacak fayda çoklu alımlarda fişteki en düşük fiyatlı kahve ürününde indirim sağlayacaktır.
+• Kampanya diğer kampanyalar ile birleştirilemez.
+• D&R Cafe ve idefix kampanyalarda değişiklik yapma hakkını saklı tutar.
+• Kahve stokları sınırlı sayıdadır.
+• Kahve hakkından yararlanabilmek için cep telefon numaranızın size ait ve sistemsel onayının tamamlanmış olması gerekmektedir. Bu onay olmadığı zaman kod alımında hata alınabilir.
+• D&R Cafe lokasyonlarına linkten ulaşabilirsiniz: https://www.dr.com.tr/cafeler.
+Turkuvaz Müzik Kitap Mağ. Paz. A.Ş. kampanya koşullarını değiştirme ve iptal etme hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 17/24 ---
+BAŞLIK: Premium üyelerimize özel kahve hediyesiyle keyifli bir mola
+KAMPANYA ID: 8688
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://espressolab.com/tr
+ETIKET: EslabEkimAralık
+BASLANGIC: 2026-01-01T00:01:00+03:00
+SON TARİH: 2027-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Katılım Şartları
+- Espressolab kahve ikramından faydalanabilmeniz için son 30 gün içinde teslim edilen siparişiniz bulunmalıdır.
+- idefix.com/premium sayfasından alacağınız ayda 1 adet kahve kodunuzu,
+- Espressolab uygulamasını indirip QR kodu okut > Promosyon Kodu Gir > QR Kodu Baristaya Göster > Ödeme Yap yönergesini takip ederek kampanyadan bedelsiz olarak yararlanabilirler.
+- Hediye kahve detayları: Küçük boy (12 oz) aromasız; espresso, espresso macchiato, latte, cappuccino, filtre kahve, americano, flat white, cortado, Türk kahvesi, Karadeniz çayı ve bitki çaylarında geçerlidir (sıcak ve soğuk).
+- Kampanya stoklarla sınırlıdır. Kodların 1 haftalık süre ile geçerlidir.
+- ​​Kahve hakkından yararlanabilmek için cep telefon numaranızın size ait ve sistemsel onayının tamamlanmış olması gerekmektedir. Bu onay olmadığı zaman kod alımında hata alınabilir.
+- Bu kampanya başka kampanyalar ile birleştirilemez.
+- Turkuvaz Müzik Kitap Mağ. Paz. A.Ş. kampanya koşullarını değiştirme ve iptal etme hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 18/24 ---
+BAŞLIK: Praticar Araç Kiralamada Geçerli %40 İndirim
+KAMPANYA ID: 12108
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.praticar.com/arac-kiralama-kampanyalari/detay/idefixpremium-indirim
+ETIKET: Praticar
+BASLANGIC: 2026-08-11T15:01:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- Kampanya, idefix Premium üyelerine özeldir.
+- Praticar ve/veya idefix kampanya koşullarında değişiklik yapma ve/veya kampanyayı durdurma hakkını saklı tutar.
+- Kampanya kodunu idefix Premium içerisindeki Praticar kampanyasını tıklayarak alınması gereklidir.
+- Kampanya kodu alanına, almış olduğunuz kampanya kodunu yazarak, size özel tanımlanmış indirimle kiralama işleminizi gerçekleştirebilirsiniz.
+- Kampanya kodu “Ofiste Öde” fiyatı üzerinden indirim sağlamaktadır.
+- Kampanya, 31 Aralık 2026 tarihine kadar, tüm ofislerimizde geçerli olup; Praticar filo imkanları ve stokları ile sınırlıdır.
+- Kampanyada bahsi geçen araçlar ile kiralamaya sunulan araçların donanımları arasında farklılıklar bulunabilir.
+- İlgili araç grubunda günlük kullanım limiti 500 kilometre olup; aylık kullanım limiti ise 4.000 kilometredir. Günlük kilometre kullanımlarınızın toplamının, aylık kilometre limitini geçmesi durumunda, aşılan her kilometre için kilometre aşım ücreti yansıtılır.
+- Araç kira ücreti dışında, ilgili aracın grubuna ait teminat tutarları, kiralama başlangıcında kiracının şahsi kredi kartından tahsil edilmektedir.
+- Kullanılacak kredi kartının, kiralayan kişi adına olması zorunludur.
+- Kiralamayı yapacak kişinin ehliyeti üzerinde T.C. kimlik numarası bulunması zorunludur.
+- Fiyatlara 7/24 Yol Yardım Hizmeti, Zorunlu Trafik Sigortası, Periyodik Bakımları, İkame Araç Hizmeti dâhildir.
+- Fiyatlara KDV dahildir.
+- Kampanya, başka bir kampanya veya indirim kodu ile birleştirilemez.
+- Tüm kiralama sürecinde Praticar Genel Kiralama Koşulları geçerlidir.
+
+
+--- IDEFIX PREMIUM KAMPANYA 19/24 ---
+BAŞLIK: Yolcu360’tan Araç Kiralamada İndirim!
+KAMPANYA ID: 9224
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://yolcu360.com/kampanya/idefix-premium
+ETIKET: ARACKIRALAMA
+BASLANGIC: 2026-01-19T15:12:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanyadan Nasıl Yararlanabilirsiniz?
+· Kampanya İdefix Premium kullanıcılarına özeldir.
+· Kampanya yurtiçi ve yurtdışı kiralamalarda geçerlidir.
+· Yurtiçi araç kiralama da %10 , yurtdışı araç kiralama da net %15 indirim sağlamaktadır.
+· Kampanyadan faydalanmak için https://yolcu360.com/arac-kiralama internet sitesi veya Yolcu360 mobil uygulamasından ilgili idefix Premium sayfasına tıklayarak, idefix‘ten almış olduğunuz kampanya kodunu girerek indirimli fiyatları listeleyebilir ve kiralama işlemini gerçekleştirebilirsiniz.
+· Kampanya süresi 31.12.2026 tarihine kadar geçerli olup, araç alış bırakış için de son tarih 31.12.2026’dır.
+· Ayrıca 0850 360 5 360 Yolcu360 Misafir Merkezini arayıp Yolcu360 indirimli fiyatlardan kiralama işleminizi yapabilirsiniz.
+· İndirim 1-29 gün arası kiralamalarda geçerlidir. Aylık ve uzun dönem kiralamaları kapsamamaktadır.
+· İndirim fiyatları, günlük net araç kiralama fiyatları üzerinden indirimli olarak hesaplanır.
+· Araç kiralama ücreti dışında yapılan ödemeler Kampanya kapsamı dışındadır (depozito, sigorta, muadil araç, drop, farklı yerde bırakma ücreti vs).
+· İlgili araç grubuna ait teminat tutarları (depozito) kiralama başlangıcında misafirin şahsi kredi kartından tahsil edilmektedir.
+· İndirim, kampanyaya katılım sağlayan araç kiralama firmalarında geçerlidir.
+Diğer Koşullar
+· İndirim dahilinde rezervasyon yapılan aracın tesliminde ilgili firmanın kullanım koşulları geçerli olup, kiralayan kişi bu koşulları sağlamalıdır. Koşulların sağlanmadığı durumda yapılacak değişimlerde İndirimi koşulları geçersiz sayılacaktır.
+· İndirim başka bir kampanya veya indirim kodu ile birleştirilemez.
+· Bahsedilen araç modelleri; ilgili grubun örneği olarak kabul edilmekte olup kiralama anında ilgili araç grubundan başka muadil bir araç ile hizmet verilebilir.
+· Araç gruplarına göre kiralama işlemleri minimum 21 yaş en az 1 yıllık ehliyet gerektirmektedir.
+· Yolcu360 ve İdefix önceden haber vermeksizin kampanya koşullarında değişiklik yapma ve/veya kampanyayı iptal etme hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 20/24 ---
+BAŞLIK: Hızlı Çiçek Siparişlerinde %20 İndirim Fırsatı
+KAMPANYA ID: 11697
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://hizlicicek.com
+ETIKET: HızlıCicek
+BASLANGIC: 2026-07-22T11:17:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- idefix Premium üyelerine özel Hızlı Çiçek web sitesi ve mobil uygulaması üzerinden yapılan alışverişlerde %20 indirim fırsatı sunulacaktır.
+- Tekil kodlar sınırlı adete sahiptir.
+- Her kampanya kodu tek kullanımlıktır.
+- Kampanya kodu, Hızlı Çiçek uygulamasında ve web sayfasındaki ilgili alana girilerek aktive edilir.
+- Kampanya 31.12.2026 tarihine kadar geçerlidir.
+- Kampanya başka indirim ve promosyonlarla birleştirilemez.
+- Kampanyadan 1 kullanıcı yalnızca 1 defa faydalanabilir.
+- Sipariş özelinde yaşanan aksaklıklar için 08503073409 nolu müşteri deneyimi numarasından iletişime geçilebilir.
+- Hızlı Çiçek, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 21/24 ---
+BAŞLIK: Biletinial’da seni bekleyen keyifli etkinlikleri kaçırma
+KAMPANYA ID: 9276
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://biletinial.com/tr-tr/etkinlikleri/idefix-biletinial-indirimli-etkinlikler
+ETIKET: BILETINIAL
+BASLANGIC: 2026-01-26T00:00:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- İndirim kodunun kullanılabilmesi için öncelikle e-posta adresi ile üyelik oluşturulması ve bir defaya mahsus olmak üzere GSM numarasının doğrulanması gerekmektedir.
+- Kampanyadan faydalanabilmek için, bilet satın alma aşamasında iletilen kodun “Kupon Kodu” alanına girilmesi zorunludur.
+- Kupon kodu, tüm kategorilerde sepette %20 indirim sağlar. Her bir kupon kodu yalnızca tek seferde kullanım için geçerlidir. Sepete maksimum 9 adet bilet eklenebilir.
+- İndirim kodunun kullanım süresi 1 (bir) yıl ile sınırlıdır.
+- Kupon kodu, sadece https://biletinial.com/tr-tr/etkinlikleri/idefix-biletinial-indirimli-etkinlikler linkinde gösterilen etkinliklerde geçerlidir.
+- İletilen sayfada bulunan etkinlikler indirim anlaşması bulunmayan farklı organizatörler tarafından sergilenebilir ve kupon kodları bu etkinlikler de geçerli olmayabilir.
+- İletilen kupon kodu, web sitesinde yer alan başka bir indirim veya kampanya ile birleştirilemez.
+- Kupon kodu kullanılarak satın alınan biletlerin iptal ve iade koşullarında, ilgili etkinliğin organizatörü tarafından belirlenen kurallar geçerlidir.
+- Kupon kodunun geçerli olduğu etkinliğin bilet fiyatlarında yapılabilecek değişiklikler, tamamen organizatör firmanın inisiyatifindedir.
+- İzleyici, kupon kodu ile satın aldığı bilet kapsamında etkinlik kurallarına uymakla yükümlüdür.
+- Kampanya stoklarla sınırlıdır.
+- Web sitesinde yer alan etkinlik organizatörleri, kampanyaya katılıp katılmama hakkını saklı tutar.
+- Biletinial, kampanya koşullarında değişiklik yapma hakkını saklı tutar
+
+
+--- IDEFIX PREMIUM KAMPANYA 22/24 ---
+BAŞLIK: Enterprise Araç Kiralamada Geçerli %30 İndirim
+KAMPANYA ID: 11324
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.idefix.com/premium/enterprise
+ETIKET: Enterprise
+BASLANGIC: 2026-06-19T16:39:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları
+- İndirim, Enterprise web sitesi ve mobil uygulaması üzerinden yapılan rezervasyonlarda, web sitesi liste fiyatı üzerinden uygulanacaktır.
+- Kampanyadan yalnızca idefix Premium üyeleri yararlanabilir.
+- Kampanyadan faydalanabilmek için idefix Premium üzerinden temin edilen promosyon kodunun rezervasyon sırasında kullanılması gerekmektedir.
+- https://www.enterprise.com.tr/kampanyalar/idefix-premium linkinden giriş yapılarak indirimli fiyatlandırma gerçekleşecektir.
+- İndirim, Türkiye genelindeki Enterprise ofislerinde geçerlidir.
+- Kampanya, Enterprise filosunda yer alan uygun araçlar için geçerlidir ve filo müsaitliğine bağlı olarak uygulanır.
+- Araç marka ve model garantisi verilmez. Rezervasyonlar araç grubuna göre yapılmaktadır.
+- Kampanya süresince kullanım adedinde herhangi bir sınırlama bulunmamaktadır.
+- Tek bir rezervasyonda en fazla 27 gün süreyle araç kiralanabilir.
+- Kampanya başka kampanya, indirim, promosyon veya kurumsal anlaşmalar ile birleştirilemez.
+- Enterprise, kampanya koşullarında değişiklik yapma veya kampanyayı sonlandırma hakkını saklı tutar.
+- Kampanya kapsamında gerçekleştirilen tüm kiralamalarda Enterprise genel kiralama koşulları geçerlidir.
+
+
+--- IDEFIX PREMIUM KAMPANYA 23/24 ---
+BAŞLIK: Taze Çiçek Uygulamasında Geçerli %15 İndirim
+KAMPANYA ID: 11130
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.tazecicek.com/
+ETIKET: TazeCıcek
+BASLANGIC: 2026-06-03T17:36:00+03:00
+SON TARİH: 2026-12-31T17:36:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+Kampanya Koşulları:
+- Kod kişiye özeldir, tek kullanımlıktır ve bir kez kullanıldığında geçerliliğini yitirir.
+- Kampanya 100 adet sınırla çalışmaktadır.
+- Kod, tazecicek.com üzerinden ödeme adımında girilerek kullanılır.
+- Kampanya tazecicek.com içerisinde 750 TL ve üzeri alışverişlerde geçerlidir.
+- Kod devredilemez, başka kullanıcılarla paylaşılamaz.
+* idefixPremium üyeleri haftada 1 kere ayda 4 adet kere kampanyadan faydalanabilir.
+- Diğer indirim ve kampanyalarla birleştirilemez.
+- Taze Çiçek, kampanya koşullarında değişiklik yapma ve kampanyayı önceden haber vermeksizin sonlandırma hakkını saklı tutar.
+
+
+--- IDEFIX PREMIUM KAMPANYA 24/24 ---
+BAŞLIK: Wired Türkiye Dergisi Aboneliği İlk 2 Ay Ücretsiz
+KAMPANYA ID: 11367
+LINK: https://www.idefix.com/premium
+MARKA LINKI: https://www.wired.com.tr
+ETIKET: WIREDT
+BASLANGIC: 2026-06-25T09:56:00+03:00
+SON TARİH: 2026-12-31T23:59:00+03:00
+AKTIF: True
+WEBDE GIZLI: False
+MOBILDE GIZLI: False
+
+KAMPANYA KOSULLARI:
+WIRED Türkiye – idefix Premium Özel Kampanya Koşulları
+- Bu kampanya yalnızca idefix Premium üyelerine özeldir.
+- Kampanya kapsamında WIRED Türkiye 2+2 sayılık abonelik paketi, kampanyaya özel 999 TL fiyatla sunulmaktadır.
+- Kampanya kodu yalnızca bir (1) kez kullanılabilir.
+- Her kullanıcı kampanyadan yalnızca kendisine tanımlanan geçerli kupon kodu ile yararlanabilir.
+- Kampanya kodu sadece WIRED Türkiye 2+2 sayılık abonelik satın alımında geçerlidir.
+- Kodların kullanımı için; idefixPremium'dan alınan kodlar https://www.turkuvazabone.com/dergi/wired linkine gidilerek, Sepete Eklenerek, Sepet satın alım adımında Kupon Kodu alanına kod girip Uygula denilerek indirim fiyat hesaplama adımına yansıyacaktır.
+- Kampanya kodları başka kampanya, indirim veya promosyonlarla birleştirilemez.
+- Kupon kodları nakde çevrilemez, devredilemez ve iade edilemez.
+- Kampanya kodunun kaybolması, üçüncü kişilerle paylaşılması veya yetkisiz kişiler tarafından kullanılması durumunda sorumluluk kullanıcıya aittir.
+- Kampanya, belirtilen süre boyunca ve kampanya koşullarına uygun olarak geçerlidir.
+- WIRED Türkiye ve idefix, gerekli gördüğü durumlarda kampanya koşullarında değişiklik yapma veya kampanyayı sonlandırma hakkını saklı tutar.
+- Kampanya kodu yalnızca yeni abonelik alımlarında geçerli olup, bir kupon kodu sadece bir abonelik işlemi için kullanılabilir. WIRED Türkiye dışındaki ürün ve hizmetlerde kullanılamaz.
+
+
+=== PREMIUM IS BIRLIKLERI ===
+
+IS BIRLIGI: AutoClub
+ID: 9
+ANAHTAR: AUTOCLUB
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Biletini Al
+ID: 8
+ANAHTAR: BILETINIAL
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Muud
+ID: 1
+ANAHTAR: MUUD
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: TİVİBU
+ID: 2
+ANAHTAR: TIVIBU
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Araç Kiralama
+ID: 6
+ANAHTAR: ARACKIRALAMA
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Jetders
+ID: 3
+ANAHTAR: JETDERS
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Uçak 360
+ID: 7
+ANAHTAR: UCAK360
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Taze Çiçek
+ID: 13
+ANAHTAR: TazeCıcek
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: yearly
+
+IS BIRLIGI: TAHTA App
+ID: 12
+ANAHTAR: TAHTA
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Dominos_250k
+ID: 71
+ANAHTAR: Dominos_250k
+SIPARIS SARTI: True
+OGRENCI SARTI: True
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: D&R Cafe
+ID: 5
+ANAHTAR: DRCAFE
+SIPARIS SARTI: True
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Eslab
+ID: 4
+ANAHTAR: ESLAB
+SIPARIS SARTI: True
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Enterprise Araç Kiralama
+ID: 14
+ANAHTAR: Enterprise
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: WIRED Türkiye Dergi
+ID: 15
+ANAHTAR: WIRED
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: WIRED Türkiye Dergiv2
+ID: 16
+ANAHTAR: WIREDT
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: CarrefourSA
+ID: 10
+ANAHTAR: CarrefourSA
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Binbin Scooter
+ID: 17
+ANAHTAR: Binbin
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Hızlı Çiçek
+ID: 18
+ANAHTAR: HızlıCicek
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Turna_Yurt içi otel
+ID: 19
+ANAHTAR: TurnaYurticiOtel
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Turna_Yurt dışı otel
+ID: 20
+ANAHTAR: TurnaYurtdisiOtel
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Turna_Uçak
+ID: 21
+ANAHTAR: TurnaUcak
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Wise & Rise
+ID: 22
+ANAHTAR: Wise&Rise
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Rent Go
+ID: 23
+ANAHTAR: RentGo
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: FLO ayakkabı & giyim
+ID: 25
+ANAHTAR: FLO
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Turna - Feribot
+ID: 26
+ANAHTAR: Feribot
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Garenta
+ID: 27
+ANAHTAR: Garenta
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Praticar
+ID: 28
+ANAHTAR: Praticar
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Eslab - Aralık sonuna kadar
+ID: 29
+ANAHTAR: Eslab3
+SIPARIS SARTI: True
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: King Elektrikli Ev Aletleri
+ID: 30
+ANAHTAR: King
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Bin Bin Taksi
+ID: 31
+ANAHTAR: binbin
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: HIZLIGO
+ID: 32
+ANAHTAR: HIZLIGO
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Vitamin Eğitim Platformu
+ID: 33
+ANAHTAR: Vitamin
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Raunt Eğitim Platformu
+ID: 34
+ANAHTAR: Raunt
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Eslab - Ekim-Aralık
+ID: 35
+ANAHTAR: EslabEkimAralık
+SIPARIS SARTI: True
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Sigortam.net
+ID: 37
+ANAHTAR: Sigortam.net
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Test için
+ID: 11
+ANAHTAR: Test için
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: ÜçDörtBeş All Star
+ID: 36
+ANAHTAR: allstar
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+=== PREMIUM SIKCA SORULAN SORULAR ===
+
+SORU: idefix Premium nedir ve kimler katılabilir?
+AKTIF: True
+CEVAP:
+idefix premium, idefix üyelerine özel fırsatların ve hizmetlerin sunulduğu bir avantajlar dünyasıdır. idefix'e üyeysen dilediğin paketi seçerek idefix Premium üyeliğini satın alabilirsin.
+
+SORU: Nasıl idefix Premium üyesi olunur?
+AKTIF: True
+CEVAP:
+Ana sayfada yer alan idefix premium logosuna tıklayarak idefix premium sayfasına ulaşabilirsin. Dilediğin üyelik paketini seçip “idefix premium’a Katıl” butonuna tıklayarak ödemeni tamamlayabilir, Premium avantajlarından anında faydalanmaya başlayabilirsin.
+
+SORU: idefix Premium avantajları nelerdir?
+AKTIF: True
+CEVAP:
+idefix premium avantajlarını keşfetmek için idefix premium sayfasını ziyaret edebilirsin.
+
+SORU: idefix Premium üyeliğinin ücretlendirmesi nedir?
+AKTIF: True
+CEVAP:
+idefix Premium aylık üyelik ücreti, ilk ay 1 TL, sonraki aylarda 69,90 TL'dir. Yıllık üyelik ücreti ise 499 TL’dir. Üyelik ücreti ödemelerinde kredi kartı veya banka kartı (debit kart) kullanabilirsin. İlk ay 1 TL ücretlendirmesi Premium'a ilk kez dahil olan, aylık paket satın almış üyelerimiz için geçerlidir.
+
+SORU: idefix Premium üyeliğim ne kadar süre devam edecektir?
+AKTIF: True
+CEVAP:
+idefix premium aylık üyeliği 30 gün boyunca geçerlidir ve üyelik boyunca aylık ücret her ay sisteme kayıtlı kartından otomatik olarak çekilir. Yıllık idefix premium üyeliğin yıl boyunca geçerlidir ve toplam ücret tek seferde kayıtlı kartından tahsil edilir. Aylık üyeliğin, iptal etmediğin sürece otomatik olarak yenilenir.
+
+SORU: Aylık üyeliğimi nasıl iptal edebilirim?
+AKTIF: True
+CEVAP:
+idefix premium'u, üyeliğin sana belirtilen günden itibaren, idefix.com veya idefix mobil uygulamasını ziyaret ederek "Üyeliğini Yönet" alanından veya müşteri hizmetleri aracılığıyla ücretsiz olarak iptal edebilirsin. Aylık üyeliğini iptal ettiğinde, fatura dönemi sonuna kadar idefix premium avantajlarından faydalanmaya devam edebilirsin.
+
+SORU: Yıllık üyeliğimi nasıl iptal edebilirim?
+AKTIF: True
+CEVAP:
+idefix premium yıllık üyelik paketinizi satın aldıktan sonra yılının bitiminde otomatik yenilemesi bulunmamaktadır. Bu sebeple iptal seçeneği bulunmamaktadır. Fatura dönemi sonuna kadar idefix premium faydalarından yararlanabilirsin. Daha fazla bilgi için 0850 266 06 06 numaralı müşteri hizmetlerimizle iletişime geçebilirsin.
+
+SORU: idefix Premium üyeliği özelinde daha fazla bilgi almak istiyorum. Ne yapmalıyım?
+AKTIF: True
+CEVAP:
+Çağrı Merkezimizi (0850) 266 06 06 numaralı telefondan arayarak idefix premium hakkında daha fazla bilgi alabilirsin.
+
+SORU: idefix Premium'lu olduktan sonra ücretsiz Muud üyeliğini nasıl kullanabilirim?
+AKTIF: True
+CEVAP:
+1 aylık Muud Premium üyeliğini başlatmak için:
+1. idefix Premium sayfasında müşterilere özel kodlar alınır.
+2. Muud uygulamasını telefonunuza indirin ya da bilgisayarınızdan www.muud.com.tr sitesini ziyaret edin.
+o iOS veya Android cihazınızdan Muud’u indirip açın.
+o Bilgisayardaki web tarayıcınızdan www.muud.com.tr sayfasını açın.
+3. Hesabınıza giriş yapın / üye olun.
+o Telefonunuza gelecek tek kullanımlık şifreyle hızlıca giriş yapın ya da üye olun.
+4. Sağ üstte bulunan “Ayarlar” simgesine tıklayın.
+5. Ayarlar menüsünde bulunan “Promosyon Kodu” bölümüne giriş yapın.
+6. Promosyon Kodu bölümünde size verilen E-pin kodunu ve altındaki Şifreyi doğru bir şekilde yazın.
+7. “Promosyon Kodunu Kullan” butonuna tıklayın.
+8. Aktivasyonu tamamlayın.
+o Karşınıza çıkacak görselde bulunan “Onayla” butonuna bastığınızda Premium üyeliğiniz anında aktif olur.
+9. Premium ayrıcalıkları doyasıya yaşayın:
+o Reklamsız dinleme,
+o Çevrimdışına ekleme,
+o Yüksek ses kalitesi,
+o TürkTelekom müşterileri için internet kotasından harcamama özelliği ile keyfi yaşayın.
+
+SORU: idefix Premium'lu olduktan sonra ücretsiz Tivibu GO üyeliğini nasıl kullanabilirim?
+AKTIF: True
+CEVAP:
+• idefix Premium sayfasında müşteriye özel payylaşılan kodların alınması gerekmektedir.1 ay hediye Tivibu GO Süper Paket üyeliğinizin başlaması için kodunuzu www.tivibu.com.tr/aktivasyon-kodu sayfasinda aktive edebilir veya 4445375 numaralı Tivibu müşteri hizmetlerini arayabilirsiniz.
+• Tivibu GO hediyeniz aktivasyon tarihi itibarıyla 1 ay ücretsiz olarak verilecektir. 1 ay ücretsiz kullanım süresi sonunda otomatik sonlanacaktır.
+• Kodunuzu aktive edebileceğiniz son tarih 31.01.2027’dir.
+• Tivibu GO hediyesinden sadece Yeni müşteriler faydalanabilir.
+• Kirala-Satın Al kategorisinde yer alan içerikler ayrıca ücretlendirilir.
+• Tivibu GO hizmetine bilgisayarınız, akıllı cep telefonu/tablet ve belirli akıllı televizyonlar içerisinde yer alan Tivibu Smart TV uygulaması üzerinden erişim sağlayabilirsiniz.
+• Tivibu GO hizmeti bağlantı yapılan internetin kotasını kullanır.
+
+SORU: idefix Premium'lu olduktan sonra ücretsiz JetDers üyeliğini nasıl kullanabilirim?
+AKTIF: True
+CEVAP:
+• idefix Premium sayfasından özel alınan kodların kullanım süresi 1 Ay olarak belirlenmiştir.
+Jetders öğrenci hesabı oluşturma ve aktivasyon süreci, hat sahibi Veli üzerinden yapılmaktadır.
+1. https://islemler.jetders.com.tr üzerinden “Kolay Giriş” ile Veli Girişi yapın.
+2. Veli paneli üzerinden “Yeni Kod Aktivasyonu ile Ders Seçimi” bölümüne girerek “Aktivasyon Adımları” kısmından ilerleyin. Aktivasyon kodunuzu ve ekranda yazan güvenlik kodu bilgilerini girdikten sonra öğrencinize ders ataması yapabilirsiniz.
+3. Açılan menüye ilk girişte “Yeni Öğrenci Hesabı Ekle” seçeneği ile Öğrenci Adı Ve Şifresi oluşturulur. Aynı öğrenciye daha sonra tekrar ders atamak için listeden ilgili öğrenci seçilir.
+4. Öğrenci tanımlama/seçme işleminden sonra Öğrenci Sınıf bilgisi girilir. Seçilen sınıfa göre bir sonraki ekranda ilgili sınıfta sunulan dersler görülür.
+Not: 5 . sınıf için 4 farklı ders sunuyoruz; Türkçe, Matematik, Sosyal Bilimler, Fen Bilimleri dersleri seçilebilir.
+5. İlgili sınıf bazındaki ders seçildikten sonra aktivasyon tamamlanır.
+6. Farklı öğrenciye veya aynı öğrenciye ders atamak için 2-5 arası adımlar tekrar edilir.
+7. Atama işlemi tamamlandıktan sonra https://islemler.jetders.com.tr üzerinden bu kez Öğrenci girişi yapılır. İlk öğrenci tanımlanırken belirlenen Hesap Adı ve Şifre bilgisi girilir.
+8. Şifre unutulursa, Veli girişi yapılarak tanımlanan öğrencinin şifresi değiştirilebilir.
+
+SORU: idefix Premium üyelere özel ücretsiz kargo hakkımı nasıl kullanırım?
+AKTIF: True
+CEVAP:
+• idefix Premium kapsamında sunulan ücretsiz kargo haklarınızı, satın alma tarihinden itibaren bir ay içerisinde yapacağınız kargo tutarı olan alışverişlerinizde kullanabilirsiniz.
+• Satıcı, ürün veya kampanya bazlı “Ücretsiz Kargo” hakkından yararlanılan siparişler, Premium kargo paketi hakkınızı etkilememektedir.
+• İdefix Premium satın aldığınızda, ücretsiz kargo haklarınız otomatik olarak tanımlanacaktır.
+• Siparişinizin iptal veya iade edilmesi durumunda, kullandığınız kargo hakkı hesabınıza geri iade edilmeyecektir.
+• Premium üyeliğiniz kapsamında bulunan ücretsiz kargo haklarınız; altın, e-altın, dijital ürün ve ürün koruma paketi alışverişlerinde geçerli değildir.
+• Premium üyeliğinde 10 adet kargo paketi hakkınız mevcuttur.
+• Turkuvaz Müzik Kitap Mağazacılık Pazarlama A.Ş. (idefix), kampanya koşullarında değişiklik yapma veya kampanyayı durdurma hakkını saklı tutar.
+
+SORU: ideal Puan Nedir? Premium 5 Kat Avantajı Nedir?
+AKTIF: True
+CEVAP:
+idealpuan, idefix üzerinden yaptığınız her etkileşimi indirime dönüştüren bir ödül programıdır ve her 1 puan 1 TL değerindedir. Standart üyeler; mobil uygulama kullanımı ve ilgi alanlarını doldurma gibi işlemlerden 10 puan, resimli yorumlardan 10 puan, standart yorumlardan 5 puan ve üyeliksiz alışveriş sonrası üyelik oluşturmaktan 5 puan kazanırlar. Sipariş tutarının %2'si oranında kazanılan puanlar; altın, dijital ve teknoloji kategorilerindeki ürünler hariç tüm alışverişlerde geçerlidir.
+idefix Premium üyeleri için kazanç sistemi 5 kat daha değerlidir. Premium üyeler, yaptıkları yorumlardan ve siparişlerinden standart üyelerin kazandığı puanın 5 katını elde ederler. Puan kazanımı için ürün değerlendirmelerinde hem yıldız hem de yorum girilmesi zorunludur.
+Süre ve Kullanım Koşulları:
+-
+Telefon Onayı: Puanların 5 kat işleyebilmesi için telefon numarası onaylanması gerekmektedir. Onaylanmayan telefon numaları idefix genel üyelik imkanı ile puan kazanabilir.
+-
+Yükleme: Sipariş puanları teslimattan 15 gün sonra, yorum puanları ise onaylandığı an hesabınıza tanımlanır.
+-
+Geçerlilik: Kazanılan puanların 15 gün içinde kupona dönüştürülmesi gerekir. Dönüştürülen kuponlar ise 7 gün içinde kullanılmalıdır.
+-
+Limit: Puan dönüşümü için bir alt limit yoktur; ancak tek seferde oluşturulabilecek maksimum kupon tutarı 200TL’dir.
+
+SORU: idefix Premium'lu olduktan sonra kahve ikramımı nasıl alırım?
+AKTIF: True
+CEVAP:
+Kampanya kapsamında, her ay marka bazlı olacak şekilde Espressolab veya D&R Cafe’den belirlenen adetlerde kahve hakkı tanımlanmaktadır. Kahve ayrıcalığı, her ay belirlenen sınırlı kontenjan dahilinde ve kullanım sırasına göre geçerlidir. Kahve hakkından yararlanabilmek için cep telefon numaranızın size ait ve sistemsel onayının tamamlanmış olması gerekmektedir. Bu onay olmadığı zaman kod alımında hata alınabilir.
+ESPRESSOLAB kodlarının kullanımı için:
+- Espressolab kahve ikramından faydalanabilmeniz için son 30 gün içinde teslim edilen siparişiniz bulunmalıdır.
+- idefix.com/premium sayfasından alacağınız ayda 1 adet kahve kodunuzu,
+- Espressolab uygulamasını indirip QR kodu okut > Promosyon Kodu Gir > QR Kodu Baristaya Göster > Ödeme Yap yönergesini takip ederek kampanyadan bedelsiz olarak yararlanabilirler.
+- Hediye kahve detayları: Küçük boy (12 oz) aromasız; espresso, espresso macchiato, latte, cappuccino, filtre kahve, americano, flat white, cortado, Türk kahvesi, Karadeniz çayı ve bitki çaylarında geçerlidir (sıcak ve soğuk).
+- Kampanya stoklarla sınırlıdır. Kodlar 1 haftalık süre ile geçerlidir.
+- ​​Kahve hakkından yararlanabilmek için cep telefon numaranızın size ait ve sistemsel onayının tamamlanmış olması gerekmektedir. Bu onay olmadığı zaman kod alımında hata alınabilir.
+- Bu kampanya başka kampanyalar ile birleştirilemez.
+- Turkuvaz Müzik Kitap Mağ. Paz. A.Ş. kampanya koşullarını değiştirme ve iptal etme hakkını saklı tutar.
+D&R Cafe kodlarının kullanımı için:
+• Kampanyaya katılım için idefix Premium üyesi olmanız ve sayfadan kodu almanız gerekmektedir.
+• Kampanya kapsamında dağıtılan kodlar D&R Cafe’de kahve siparişlerinde “Haftada 2 adet, ayda toplamda 8 adet hediye kahve” faydası sağlayacaktır.
+• Kampanya kapsamında dağıtılan kodlar kasalarda belirtilecektir. Kodlar tek kullanımlıktır ve parçalı şekilde kullanılamaz.
+• İlgili indirim kodunun D&R Cafe kasasında ibrazı zorunludur.
+• Kampanya şişelenmiş ürünler, gıda kategorisi, ekstralar, paketlenmiş ürünler, kasa önü ürünlerinde geçerli değildir.
+• Kampanya kapsamında sunulacak fayda çoklu alımlarda fişteki en düşük fiyatlı kahve ürününde indirim sağlayacaktır.
+• Kampanya diğer kampanyalar ile birleştirilemez.
+• D&R Cafe ve idefix kampanyalarda değişiklik yapma hakkını saklı tutar.
+• D&R Cafe lokasyonlarına linkten ulaşabilirsiniz: https://www.dr.com.tr/cafeler
+Turkuvaz Müzik Kitap Mağ. Paz. A.Ş. kampanya koşullarını değiştirme ve iptal etme hakkını saklı tutar.
