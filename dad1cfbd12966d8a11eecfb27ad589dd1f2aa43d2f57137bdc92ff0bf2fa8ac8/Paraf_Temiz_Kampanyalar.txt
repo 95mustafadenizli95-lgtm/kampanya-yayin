@@ -1,4 +1,4 @@
-=== TEMİZLENMİŞ HALKBANK PARAF KAMPANYA RAPORU (05/12/2026 04:58) ===
+=== TEMİZLENMİŞ HALKBANK PARAF KAMPANYA RAPORU (06/12/2026 04:56) ===
 
 
 ======================================================================
@@ -66,60 +66,6 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 ======================================================================
 KAMPANYA NO                      : 16
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
-KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/incehesapta-gaming-gecesine-ozel-3000tlye-varan-indirim.html
-KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
-PARAFPARA/ÖDÜL SON KULLANIM      : Belirtilmemiş
-----------------------------------------------------------------------
-Paraflı Değilim
-Paraflıyım
-Parafı Tanıyın
-Paraf Premium'u Keşfedin
-Kart Çeşitleri
-Kampanyalar
-İNTERNET ŞUBESİ
-İNTERNET ŞUBESİNE GİRİŞ
-KREDİ KARTI BAŞVURUSU
-ÜYE İŞYERİ BAŞVURUSU
-Ana Sayfa
-Kampanyalar
-Beyaz Eşya Ve Elektronik
-İncehesap'ta Gaming Gecesi'ne özel 3.000 TL’ye varan indirim
-İncehesap'ta Gaming Gecesi'ne özel 3.000 TL’ye varan indirim
-Paraf ile İncehesap.com’da  Gaming Gecesi'ne özel 4 Aralık saat 22:00 ile 5 Aralık saat 02:00 arasında yapacağınız ilk 20.000 TL üzeri alışverişinize %10 indirim kazanma fırsatı sunulacaktır.Kampanya kapsamında en fazla 3.000 TL indirim kazanılabilecektir.
-Kampanya Paraf POS’larından yapılacak alışverişlerde geçerli olup, indirim tutarı kredi kartı ekstresine yansıtılacaktır.
-Kampanya müşteri bazındadır ve bir müşteri ayda en fazla 3.000 TL indirim kazanabilir.
-Kampanya kapsamında kazanılacak indirimler, ödeme işleminin kredi kartı dönem içi hareketlerinde görünmesi ile birlikte kartınıza yansıtılacaktır.
-Kampanyada indirim kazanan işlemin iptali veya değişikliği nedeniyle kısmi ya da tüm ödemenin iadesi durumunda, kazandırılan indirim iptal edilecektir.
-Kampanya kapsamındaki alışverişlerin iptal/iade edilmesi durumunda verilmiş ödüller de iptal edilecektir.
-Paraf, Parafly, Paraf Genç, Ek kartlar kampanyaya dahildir.
-Ticari kartlar, Business kartlar, Debit kartlar, Halkcard, Sanal kartlar, ParafPara kullanılarak yapılan işlemler, iptal/iade işlemleri kampanyaya dahil değildir.
-TÜRKİYE HALK BANKASI A.Ş. kampanya koşullarının tamamında değişiklik yapma ve/veya kampanyayı durdurma hakkını saklı tutar.
-YAZDIR
-İlginizi Çekebilir
-Paraf ile LastikPark’ta Peşin Fiyatına 6 Taksit!
-Jimmy Key'de 3 taksit!
-Atasun Optik’te 7.500 TL ve üzeri ilk güneş gözlüğü alışverişinize 500 TL ParafPara
-Faiz Oranları ve Ücretler
-Üye İşyeri Hizmetleri
-ATM / Şube Adresleri
-Bize Ulaşın
-SSS
-Bilmem Gerekenler
-Site Haritası
-Logolarımız
-Gizlilik Politikası
-Yasal Uyarılar
-Sözleşmeler ve Bilgi Formları
-Sosyal Sorumluluk
-Parafly
-Paraf Gençİz
-Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır. Detaylar için veri politikamızı inceleyebilirsiniz.
-Çerezleri Reddet
-
-
-======================================================================
-KAMPANYA NO                      : 17
-KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/market/yeni-yila-ozel-market-alisverislerinize-toplam-2000-tlye-varan-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
 PARAFPARA/ÖDÜL SON KULLANIM      : Belirtilmemiş
@@ -183,7 +129,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 18
+KAMPANYA NO                      : 17
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/market/yeni-yila-ozel-market-alisverislerinize-1000tl-parafpara1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -243,7 +189,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 19
+KAMPANYA NO                      : 18
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/yeni-yila-ozel-giyim-optik-ve-saat-alisverislerinize-3000tlye-varan-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -311,7 +257,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 20
+KAMPANYA NO                      : 19
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/yeni-yila-ozel-giyim-ve-kozmetik-alisverislerinize-2500tl-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -374,7 +320,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 21
+KAMPANYA NO                      : 20
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/yeni-yila-ozel-kozmetik-guzellik-salonu-ve-kuafor-harcamalariniza-1250tlye-varan-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -439,7 +385,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 22
+KAMPANYA NO                      : 21
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/yeni-yila-ozel-kitap-kirtasiye-ve-oyuncak-alisverislerinize-1000tl-parafpara-mobil-qr-ile-odemelerinize-1500-tl-ye-varan-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -499,7 +445,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 23
+KAMPANYA NO                      : 22
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/yeni-yila-ozel-beyaz-esya-elektronik-ve-bilgisayar-alisverislerinize-5000tl-tlye-varan-parafpara-mobil-qr-ile-odemelerinize-1500-tl-ye-varan-parafpara1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -557,7 +503,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 24
+KAMPANYA NO                      : 23
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/yeni-yila-ozel-mobilya-dekorasyon-ve-yapi-marketi-alisverislerinize-1500-tlye-varan-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -615,7 +561,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 25
+KAMPANYA NO                      : 24
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/yeni-yila-ozel-mobilya-dekorasyon-ve-yapi-marketi-alisverislerinize-7000-tlye-varan-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -673,7 +619,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 26
+KAMPANYA NO                      : 25
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/secili-eticaret-alisverislerinize-10000tlye-varan-parafpara21.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -725,7 +671,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 27
+KAMPANYA NO                      : 26
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/secili-eticaret-alisverislerinize-8000tlye-varan-parafpara1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -785,7 +731,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 28
+KAMPANYA NO                      : 27
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/secili-eticaret-alisverislerinize-2000tlye-varan-parafpara211.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -842,7 +788,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 29
+KAMPANYA NO                      : 28
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/parafly-kredi-kartiniz-ile-size-ozel-5000tl-parafpara-kampanyasi11.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 1 Aralık 2026 – 31 Aralık 2026
@@ -913,7 +859,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 30
+KAMPANYA NO                      : 29
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/trendyolda-pesin-fiyatina-9-aya-varan-taksit4.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -970,7 +916,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 31
+KAMPANYA NO                      : 30
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/hepsiburadada-pesin-fiyatina-6-aya-varan-taksit21.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1033,7 +979,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 32
+KAMPANYA NO                      : 31
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/amazon-com-trde-pesin-fiyatina-9-aya-varan-taksit-firsati1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1090,7 +1036,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 33
+KAMPANYA NO                      : 32
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/ticari-kampanyalar/paraf-esnaf-ile-market-ve-gida-harcamalariniza-700tl-parafpara1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1152,7 +1098,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 34
+KAMPANYA NO                      : 33
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/monster-notebookta-10000-tl-parafpara21.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1211,7 +1157,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 35
+KAMPANYA NO                      : 34
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/ikeada-taksit-kampanyasi.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1261,7 +1207,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 36
+KAMPANYA NO                      : 35
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/madame-cocoda-400-tl-parafpara1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1322,7 +1268,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 37
+KAMPANYA NO                      : 36
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/gratiste-250tl-parafpara-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1380,7 +1326,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 38
+KAMPANYA NO                      : 37
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/so-chicte-3000tl-ve-uzeri-ilk-alisverisinize-500tl-indirim2.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1433,7 +1379,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 39
+KAMPANYA NO                      : 38
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/saatvesaatte-pesin-fiyatina-5-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1484,7 +1430,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 40
+KAMPANYA NO                      : 39
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-ticari-kredi-karti-sahiplerine-indirimli-sellbox-uyeligi.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1550,7 +1496,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 41
+KAMPANYA NO                      : 40
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/gustoda-1000tl-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1608,7 +1554,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 42
+KAMPANYA NO                      : 41
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/vakkoda-4-taksit-firsati1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1657,7 +1603,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 43
+KAMPANYA NO                      : 42
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/beymende-4-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1707,7 +1653,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 44
+KAMPANYA NO                      : 43
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/atasun-optikte-7500-tl-ve-uzeri-ilk-gunes-gozlugu-alisverisinize-500-tl-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1770,7 +1716,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 45
+KAMPANYA NO                      : 44
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/paraf-ile-fakirde-3000-tlye-varan-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1828,7 +1774,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 46
+KAMPANYA NO                      : 45
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/ucak-bileti-harcamalariniza-2250-tlye-varan-parafpara111.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1886,7 +1832,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 47
+KAMPANYA NO                      : 46
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/seyahat-konaklama-ve-arac-kiralama-harcamalariniza-3500tl-parafpara411.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -1945,7 +1891,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 48
+KAMPANYA NO                      : 47
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/touristica-com-tr-de-8500tlye-varan-parafpara-ve-pesin-fiyatina-9-taksit-agustos111.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2004,7 +1950,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 49
+KAMPANYA NO                      : 48
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/yurt-disi/yurt-disi-alisverislerinize-10000tlye-varan-parafpara1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2063,7 +2009,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 50
+KAMPANYA NO                      : 49
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/yurt-disi/yurt-disi-online-alisverislerinize-750-tl-parafpara11.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2125,7 +2071,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 51
+KAMPANYA NO                      : 50
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/veteriner-ve-pet-shop-harcamalariniza-ozel-600tl-parafpara2.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2183,7 +2129,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 52
+KAMPANYA NO                      : 51
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/yurt-disi/premiuma-ozel-yurt-disi-online-alisverislerinize-3000-tl-parafpara1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2245,7 +2191,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 53
+KAMPANYA NO                      : 52
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/yurt-disi/yurt-disi-online-seyahat-alisverislerinize-1500tl-parafpara11.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2305,7 +2251,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 54
+KAMPANYA NO                      : 53
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/yurt-disi/premiuma-ozel-yurtdisi-online-seyahat-alisverislerinize-6000tlye-varan-parafpara11.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2366,7 +2312,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 55
+KAMPANYA NO                      : 54
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/akaryakit/paraf-premium-troy-ile-yakit-harcamalarinda-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2422,7 +2368,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 56
+KAMPANYA NO                      : 55
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/app-store-harcamalariniza-100-tl-parafpara2211.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2481,7 +2427,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 57
+KAMPANYA NO                      : 56
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/akaryakit/akaryakit-harcamalariniza-450-parafpara1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2538,7 +2484,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 58
+KAMPANYA NO                      : 57
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/porlandda-pesin-fiyatina-3-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2588,7 +2534,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 59
+KAMPANYA NO                      : 58
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/otomotiv/otomotiv-lastik-yedek-parca-ve-arac-bakim-harcamalariniza-1500tlye-varan-parafpara21.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2645,7 +2591,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 60
+KAMPANYA NO                      : 59
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/silver-logolu-paraf-premium-mastercard-sahiplerine-istanbul-havalimaninda-gecerli-ucretsiz-hizli-gecis-ve-buggy-servisi-ayricaligi.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 21.09.2026 – 31.12.2026
@@ -2710,7 +2656,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 61
+KAMPANYA NO                      : 60
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-esnafa-ozel-budgetta-yuzde33-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2770,7 +2716,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 62
+KAMPANYA NO                      : 61
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/otomotiv/parafa-ozel-budgetta-yuzde33-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2830,7 +2776,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 63
+KAMPANYA NO                      : 62
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/paraf-ile-madame-coco-magazalarinda-pesin-fiyatina-3-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2880,7 +2826,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 64
+KAMPANYA NO                      : 63
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/konfor-mobilyada-pesin-fiyatina-9-taksit1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2930,7 +2876,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 65
+KAMPANYA NO                      : 64
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-ile-lastikcim-com-da-pesin-fiyatina-6-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -2980,7 +2926,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 66
+KAMPANYA NO                      : 65
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-ile-goodyearda-pesin-fiyatina-6-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3031,7 +2977,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 67
+KAMPANYA NO                      : 66
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/silver-logolu-paraf-premium-mastercard-sahiplerine-yurt-disi-otel-harcamalarinda-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3094,7 +3040,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 68
+KAMPANYA NO                      : 67
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/metatechtrde-pesin-fiyatina-6-taksit-ve-6000tl-ye-varan-parafpara1111.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3154,7 +3100,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 69
+KAMPANYA NO                      : 68
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/ucretsiz-fast-track-ve-buggy-hizmeti.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3220,7 +3166,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 70
+KAMPANYA NO                      : 69
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/schaferda-1000tl-ye-varan-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3281,7 +3227,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 71
+KAMPANYA NO                      : 70
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/silver-logolu-paraf-premium-mastercardiniza-ozel-istanbul-havalimaninda-ucretsiz-buggy-hizmeti.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 21.09.2026 – 31.12.2026
@@ -3345,7 +3291,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 72
+KAMPANYA NO                      : 71
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/zsa-zsa-zsu-magazalarinda-6-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3394,7 +3340,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 73
+KAMPANYA NO                      : 72
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/pttavmcomda-pesin-fiyatina-3-taksit-firsati11.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3449,7 +3395,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 74
+KAMPANYA NO                      : 73
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/mielede-pesin-fiyatina-6-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3503,7 +3449,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 75
+KAMPANYA NO                      : 74
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/istanbul-resim-ve-heykel-muzesi-girisi-paraftan-hediye.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3555,7 +3501,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 76
+KAMPANYA NO                      : 75
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-premium-ile-nextplusta-yuzde50-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3612,7 +3558,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 77
+KAMPANYA NO                      : 76
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-platinum-ve-parafly-platinumdan-tabii-premium-uyeligi-hediye.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 03.08.2026 – 31.01.2027
@@ -3667,7 +3613,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 78
+KAMPANYA NO                      : 77
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/pazaramada-pesin-fiyatina-6-taksit1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3722,7 +3668,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 79
+KAMPANYA NO                      : 78
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/kipte-5-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3771,7 +3717,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 80
+KAMPANYA NO                      : 79
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/damat-tweende-6-aya-varan-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3820,7 +3766,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 81
+KAMPANYA NO                      : 80
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/ipekyolda-4-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3869,7 +3815,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 82
+KAMPANYA NO                      : 81
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/ds-damatta-6-aya-varan-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3918,7 +3864,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 83
+KAMPANYA NO                      : 82
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/paraf-ile-cacharelde-5-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -3967,7 +3913,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 84
+KAMPANYA NO                      : 83
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/twistte-4-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4016,7 +3962,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 85
+KAMPANYA NO                      : 84
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/us-polo-assn-de-5-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4065,7 +4011,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 86
+KAMPANYA NO                      : 85
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/pierre-cardinde-5-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4114,7 +4060,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 87
+KAMPANYA NO                      : 86
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/beymen-clubda-4-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4164,7 +4110,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 88
+KAMPANYA NO                      : 87
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/networkte-4-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4213,7 +4159,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 89
+KAMPANYA NO                      : 88
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/divaresede-4-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4262,7 +4208,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 90
+KAMPANYA NO                      : 89
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-batis-dukkanda-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4312,7 +4258,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 91
+KAMPANYA NO                      : 90
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-batis-dukkanda-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4362,7 +4308,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 92
+KAMPANYA NO                      : 91
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/paraflytravelcomda-uceti-bileti-alisverisine-2500tl-arac-kiralamaya-5000tl-ve-otobus-biletinde-50tlye-varan-indirim1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4439,7 +4385,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 93
+KAMPANYA NO                      : 92
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/touristicada-paraf-degerlimize-ozel-2000tl-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4496,7 +4442,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 94
+KAMPANYA NO                      : 93
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/market/a101de-pesin-fiyatina-6-aya-varan-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4550,7 +4496,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 95
+KAMPANYA NO                      : 94
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/evideada-4-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4601,7 +4547,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 96
+KAMPANYA NO                      : 95
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/silver-logolu-mastercardiniza-sabiha-gokcen-havalimani-ic-hatlar-terminalinde-hizli-gecis-ucretsiz.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4662,7 +4608,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 97
+KAMPANYA NO                      : 96
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-premiuma-ozel-yolcu360ta-yurt-disi-arac-kiralamalarina-net-yuzde20-indirim-ustelik-pesin-fiyatina-3-taksit-temmuz11.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4718,7 +4664,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 98
+KAMPANYA NO                      : 97
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/otomotiv/parafa-ozel-yolcu360ta-yurt-disi-arac-kiralamalarina-net-yuzde15-indirim-ustelik-pesin-fiyatina-3-taksit-temmuz1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4774,7 +4720,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 99
+KAMPANYA NO                      : 98
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-premiuma-ozel-yolcu360tan-yurt-ici-arac-kiralamalarina-net-yuzde15-indirim-ustelik-pesin-fiyatina-3-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4830,7 +4776,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 100
+KAMPANYA NO                      : 99
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/otomotiv/parafa-ozel-yolcu360ta-yurt-ici-arac-kiralamalarina-net-yuzde10-indirim-ustelik-pesin-fiyatina-3-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4886,7 +4832,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 101
+KAMPANYA NO                      : 100
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/dysonda-pesin-fiyatina-9-aya-varan-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4939,7 +4885,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 102
+KAMPANYA NO                      : 101
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/adv-magazalarinda-6-aya-varan-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -4988,7 +4934,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 103
+KAMPANYA NO                      : 102
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/troy-appleda-vade-farksiz-5-aya-varan-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5040,7 +4986,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 104
+KAMPANYA NO                      : 103
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/vakkoramada-4-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5089,7 +5035,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 105
+KAMPANYA NO                      : 104
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/nocturne-magazalarinda-4-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5139,7 +5085,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 106
+KAMPANYA NO                      : 105
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/paraf-premium-bilfen-okullarinda-pesin-okul-odemelerinizde-8-taksit-firsati1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5188,7 +5134,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 107
+KAMPANYA NO                      : 106
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/yatasta-pesin-fiyatina-8-taksit-.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5239,7 +5185,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 108
+KAMPANYA NO                      : 107
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/masterpasse-kayitli-paraf-mastercard-sahiplerine-pamukkale-turizmde-400-tlye-varan-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 10.08.2026 – 31.12.2026
@@ -5309,7 +5255,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 109
+KAMPANYA NO                      : 108
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/itopyada-vade-farksiz-6-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5362,7 +5308,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 110
+KAMPANYA NO                      : 109
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/paraf-premium-bilnet-okullarinda-pesin-okul-odemelerinizde-8-taksit-firsati1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5411,7 +5357,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 111
+KAMPANYA NO                      : 110
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/yargici-4-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5461,7 +5407,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 112
+KAMPANYA NO                      : 111
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/monster-notebookta-pesin-fiyatina-12-aya-varan-taksit1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5516,7 +5462,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 113
+KAMPANYA NO                      : 112
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/koctasta-10000-tl-uzeri-alisverise-pesin-fiyatina-5-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5567,7 +5513,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 114
+KAMPANYA NO                      : 113
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/gurgenclerde-pesin-fiyatina-6-aya-varan-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5620,7 +5566,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 115
+KAMPANYA NO                      : 114
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-pelitte-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5669,7 +5615,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 116
+KAMPANYA NO                      : 115
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-pelitte-yuzde20-indirim1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5718,7 +5664,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 117
+KAMPANYA NO                      : 116
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/vestelde-7-aya-varan-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5772,7 +5718,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 118
+KAMPANYA NO                      : 117
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/paraflytravelcomda-15000tlye-varan-indirim-kodu-veya-pesin-odemede-yuzde8-indirim21.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 1 Aralık 2026 – 31 Aralık 2026
@@ -5847,7 +5793,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 119
+KAMPANYA NO                      : 118
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/digiturkte-1000tl-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5915,7 +5861,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 120
+KAMPANYA NO                      : 119
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/n11de-pesin-fiyatina-3-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -5969,7 +5915,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 121
+KAMPANYA NO                      : 120
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-troy-kartlara-ozel-secili-sektorlerde-400tlye-varan-indirim-kampanyasi1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6025,7 +5971,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 122
+KAMPANYA NO                      : 121
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/silver-logolu-mastercard-sahiplerine-ozel-galataportta-otopark-1tl.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 13 Kasım 2025 – 31 Aralık 2026
@@ -6084,7 +6030,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 123
+KAMPANYA NO                      : 122
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/akaryakit/elektrikli-arac-sarj-istasyonu-harcamalariniza-450-tl-parafpara11.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6142,7 +6088,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 124
+KAMPANYA NO                      : 123
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/paraf-premiumdan-amazon-prime-uyeligi-hediye.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6196,7 +6142,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 125
+KAMPANYA NO                      : 124
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/silver-logolu-paraf-premium-mastercardiniza-ozel-istanbul-havalimaninda-ucretsiz-otopark-ve-vale-hizmeti.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 21.09.2026 – 31.12.2026
@@ -6262,7 +6208,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 126
+KAMPANYA NO                      : 125
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/damat-tweende-2000-tl-parafpara21.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6320,7 +6266,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 127
+KAMPANYA NO                      : 126
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-premiumdan-tabii-uyeligi-hediye1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 03.08.2026 – 31.01.2027
@@ -6375,7 +6321,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 128
+KAMPANYA NO                      : 127
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/ds-damatta-1000tl-parafpara-agustos111.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6433,7 +6379,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 129
+KAMPANYA NO                      : 128
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/paraf-ostim-ile-ostim-teknik-universitesi-odemelerine-7-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6483,7 +6429,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 130
+KAMPANYA NO                      : 129
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/adv-magazalarinda-1000-tl-parafpara11111.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6540,7 +6486,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 131
+KAMPANYA NO                      : 130
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/alfemoda-pesin-fiyatina-8-taksit-kampanyasi.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6589,7 +6535,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 132
+KAMPANYA NO                      : 131
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/otomatik-fatura-odeme-talimatlariniza-1000-tlye-varan-parafpara11111.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6652,7 +6598,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 133
+KAMPANYA NO                      : 132
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/karacada-pesin-fiyatina-3-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6706,7 +6652,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 134
+KAMPANYA NO                      : 133
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-degerlimiz-kredi-kart-sahibi-emekli-musterilerimize-ozel-otomatik-fatura-odeme-talimatlarina-3500tlye-varan-parafpara1111.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6768,7 +6714,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 135
+KAMPANYA NO                      : 134
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/paraf-ile-ider-mobilyada-yedi-taksite-yuzde-on-bes-indirim1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6820,7 +6766,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 136
+KAMPANYA NO                      : 135
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/demirdokumde-9-aya-varan-taksit-ve-3000tl-parafpara2112.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6880,7 +6826,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 137
+KAMPANYA NO                      : 136
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/ejder-turizmde-10000tl-parafpara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6933,7 +6879,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 138
+KAMPANYA NO                      : 137
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/ozdilek-magazalarinda-6-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -6984,7 +6930,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 139
+KAMPANYA NO                      : 138
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/vaillantta-9aya-varan-taksit-ve-3000-tl-parafpara2.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7040,7 +6986,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 140
+KAMPANYA NO                      : 139
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/akaryakit/aytemizden-paraf-esnaf-kartlara-ozel-yuzde-4-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7097,7 +7043,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 141
+KAMPANYA NO                      : 140
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/paraf-ile-viessmannda-12-taksit-ve-5000tlye-varan-parafpara1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7154,7 +7100,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 142
+KAMPANYA NO                      : 141
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/schaferda-vade-farksiz-9-aya-varan-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7208,7 +7154,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 143
+KAMPANYA NO                      : 142
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/barbour-magazalarinda-3000-tl-parafpara1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7265,7 +7211,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 144
+KAMPANYA NO                      : 143
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/durumlede-150tl-indirim1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7320,7 +7266,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 145
+KAMPANYA NO                      : 144
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/anadolu-lezzetleri-kampanyasi.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7369,7 +7315,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 146
+KAMPANYA NO                      : 145
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/anadolu-lezzetleri-kampanyasi1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7418,7 +7364,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 147
+KAMPANYA NO                      : 146
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-korfez-kredi-kart-sahibi-ilk-10000-musteriye-1-yil-gecerli-tod-kocaelispor-taraftar-paketi-hediye.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7493,7 +7439,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 148
+KAMPANYA NO                      : 147
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/emlak-yonetimin-hizmet-verdigi-sitelerde-aidat-odemelerine-ozel-yuzde-yirmi-iade-kampanyasi.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 3 Kasım 2026 – 31 Ocak 2027
@@ -7564,7 +7510,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 149
+KAMPANYA NO                      : 148
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/pesin-okul-odemelerinize-paraf-poslarinda-ucretsiz-6-ya-varan-taksit-kampanyasi2.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7621,7 +7567,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 150
+KAMPANYA NO                      : 149
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/paraf-ile-incehesapcomda-secili-urunlerde-pesin-fiyatina-6-aya-varan-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7674,7 +7620,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 151
+KAMPANYA NO                      : 150
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/sigorta/vergi-ve-sigorta-odemelerinize-4-aya-varan-faizsiz-sonradan-taksit-kampanyasi2111.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7738,7 +7684,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 152
+KAMPANYA NO                      : 151
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/casper-comtrde-pesin-fiyatina-6-taksit1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7790,7 +7736,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 153
+KAMPANYA NO                      : 152
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/saglik-harcamalariniza-4aya-varan-faizsiz-sonradan-taksit-kampanyasi2111.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7850,7 +7796,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 154
+KAMPANYA NO                      : 153
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/igdas-fatura-odemelerinizde-vade-farksiz-6-taksit-firsati11.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7908,7 +7854,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 155
+KAMPANYA NO                      : 154
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/jimmy-keyde-3-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -7957,7 +7903,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 156
+KAMPANYA NO                      : 155
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-ile-lastikparkta-pesin-fiyatina-6-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8009,7 +7955,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 157
+KAMPANYA NO                      : 156
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/paraf-ile-copada-1500-tl-parafpara-ve-sade-farksiz-12-taksit31.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8069,7 +8015,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 158
+KAMPANYA NO                      : 157
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/oxxoda-4-taksit-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8118,7 +8064,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 159
+KAMPANYA NO                      : 158
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/egitim-sektorunde-arti-bes-taksit09.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8169,7 +8115,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 160
+KAMPANYA NO                      : 159
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/paraf-ile-vatanda-pesin-fiyatina-6-aya-varan-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8222,7 +8168,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 161
+KAMPANYA NO                      : 160
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/nezihde-pesin-fiyatina-2-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8268,7 +8214,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 162
+KAMPANYA NO                      : 161
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/msa-da-arti-5-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8314,7 +8260,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 163
+KAMPANYA NO                      : 162
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/taksidepos-kampanyasi.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8362,7 +8308,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 164
+KAMPANYA NO                      : 163
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/ozel-flavius-polikliniginde-estetik-ve-guzellik-hizmetlerinde-yuzde20-indirim-ve-pesin-fiyatina-3-taksit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8416,7 +8362,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 165
+KAMPANYA NO                      : 164
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-evurla-burgerde-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8465,7 +8411,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 166
+KAMPANYA NO                      : 165
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-kiffte-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8516,7 +8462,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 167
+KAMPANYA NO                      : 166
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-kiffte-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8567,7 +8513,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 168
+KAMPANYA NO                      : 167
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-diecide-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8617,7 +8563,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 169
+KAMPANYA NO                      : 168
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-diecide-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8667,7 +8613,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 170
+KAMPANYA NO                      : 169
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-evurla-burgerde-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8716,7 +8662,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 171
+KAMPANYA NO                      : 170
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-karargah-urlada-yuzde-20-indirim1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8767,7 +8713,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 172
+KAMPANYA NO                      : 171
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-karargah-urlada-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8818,7 +8764,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 173
+KAMPANYA NO                      : 172
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-gumruk-urlada-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8869,7 +8815,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 174
+KAMPANYA NO                      : 173
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-gumruk-urlada-yuzde-20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8920,7 +8866,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 175
+KAMPANYA NO                      : 174
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-takanikte-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -8971,7 +8917,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 176
+KAMPANYA NO                      : 175
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-takanikte-yuzde-20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9022,7 +8968,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 177
+KAMPANYA NO                      : 176
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-villa-bosphorusta-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9073,7 +9019,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 178
+KAMPANYA NO                      : 177
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-villa-bosphorusta-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9124,7 +9070,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 179
+KAMPANYA NO                      : 178
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-soireede-yuzde-20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9175,7 +9121,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 180
+KAMPANYA NO                      : 179
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-soireede-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9226,7 +9172,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 181
+KAMPANYA NO                      : 180
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-Lokanta-Mini-de-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9277,7 +9223,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 182
+KAMPANYA NO                      : 181
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-lokanta-mini-de-yuzde-20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9328,7 +9274,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 183
+KAMPANYA NO                      : 182
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/paraf-premium-ile-okapi-suiteste-yuzde-20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9379,7 +9325,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 184
+KAMPANYA NO                      : 183
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/seyahat/paraf-platinum-ile-okapi-suiteste-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9430,7 +9376,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 185
+KAMPANYA NO                      : 184
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-bigchefste-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9480,7 +9426,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 186
+KAMPANYA NO                      : 185
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-big-chefste-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9530,7 +9476,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 187
+KAMPANYA NO                      : 186
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/platinum-kartlar-ile-remi-de-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9581,7 +9527,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 188
+KAMPANYA NO                      : 187
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-remi-de-yuzde-20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9632,7 +9578,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 189
+KAMPANYA NO                      : 188
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-beyaz-firinda-yuzde-20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9682,7 +9628,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 190
+KAMPANYA NO                      : 189
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-beyaz-firinda-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9732,7 +9678,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 191
+KAMPANYA NO                      : 190
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-cookshop-arka-bahcede-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9785,7 +9731,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 192
+KAMPANYA NO                      : 191
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-cookshop-arka-bahcede-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9838,7 +9784,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 193
+KAMPANYA NO                      : 192
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-magnolia-shopta-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9891,7 +9837,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 194
+KAMPANYA NO                      : 193
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-magnolia-shopta-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9944,7 +9890,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 195
+KAMPANYA NO                      : 194
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-cookshopta-yuzde-10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -9994,7 +9940,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 196
+KAMPANYA NO                      : 195
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-cookshopta-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10044,7 +9990,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 197
+KAMPANYA NO                      : 196
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-nebyan-dogal-magazalarinda-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10096,7 +10042,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 198
+KAMPANYA NO                      : 197
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-nebyan-dogal-magazalarinda-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10148,7 +10094,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 199
+KAMPANYA NO                      : 198
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-sahan-restaurantta-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10197,7 +10143,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 200
+KAMPANYA NO                      : 199
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-sahan-restaurantta-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10246,7 +10192,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 201
+KAMPANYA NO                      : 200
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-tavaci-recep-ustada-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10299,7 +10245,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 202
+KAMPANYA NO                      : 201
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-tavaci-recep-ustada-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10352,7 +10298,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 203
+KAMPANYA NO                      : 202
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-kaen-sushide-yuzde20-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10401,7 +10347,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 204
+KAMPANYA NO                      : 203
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-kaen-sushide-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10450,7 +10396,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 205
+KAMPANYA NO                      : 204
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-bedri-ustada-yuzde20-indirim1.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10506,7 +10452,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 206
+KAMPANYA NO                      : 205
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-bedri-ustada-yuzde10-indirim.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10562,7 +10508,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 207
+KAMPANYA NO                      : 206
 KAMPANYA KAYNAĞI                 : Paraf Kampanyaları
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/silver-logolu-mastercadiniza-ozel-sabiha-gokcen-havalimaninda-always-hizli-gecis-ucretsiz.html
 KAMPANYA GEÇERLİLİK TARİHİ       : 1 Mayıs 2025 - 31 Aralık 2026
@@ -10620,7 +10566,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 208
+KAMPANYA NO                      : 207
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/camlica-kulesi-seyir-terasi-bileti-paraftan-hediye.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10677,7 +10623,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 209
+KAMPANYA NO                      : 208
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/hafta-sonu-restoran-indirimi.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10773,7 +10719,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 210
+KAMPANYA NO                      : 209
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/paraf-ailem-ile-sonradan-taksitlendirme.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10861,7 +10807,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 211
+KAMPANYA NO                      : 210
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/paraf-ailem-ile-kultur-sanat-ve-eglence-harcamalarina-yuzde50-indirim-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -10947,7 +10893,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 212
+KAMPANYA NO                      : 211
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/kitoda-indirim-kampanyasi2.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11028,7 +10974,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 213
+KAMPANYA NO                      : 212
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Paraf-Gunum.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11144,7 +11090,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 214
+KAMPANYA NO                      : 213
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/paraf-ile-semt-pazarlarinda-her-hafta-yuzde-5-indirim-firsati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11229,7 +11175,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 215
+KAMPANYA NO                      : 214
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Paraf-ustu.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11322,7 +11268,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 216
+KAMPANYA NO                      : 215
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/isparkta-ucretsiz-otopark.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11412,7 +11358,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 217
+KAMPANYA NO                      : 216
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/gastroclub.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11496,7 +11442,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 218
+KAMPANYA NO                      : 217
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/medline-saglik-hizmetleri.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11576,7 +11522,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 219
+KAMPANYA NO                      : 218
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Borc-Taksitlendirme.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11690,7 +11636,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 220
+KAMPANYA NO                      : 219
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Yabanci-Para-USD-Ekstre.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11771,7 +11717,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 221
+KAMPANYA NO                      : 220
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/E-Ekstre.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11860,7 +11806,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 222
+KAMPANYA NO                      : 221
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Nakit-Avans.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -11946,7 +11892,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 223
+KAMPANYA NO                      : 222
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Taksitli-Nakit-Avans.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12047,7 +11993,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 224
+KAMPANYA NO                      : 223
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Kira-Egitim-Aidat-Talimati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12139,7 +12085,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 225
+KAMPANYA NO                      : 224
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Fatura-Talimati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12222,7 +12168,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 226
+KAMPANYA NO                      : 225
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Fatura-ve-Kurum-Odemeleri.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12310,7 +12256,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 227
+KAMPANYA NO                      : 226
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/HGS-Otomatik-Yukleme-Talimati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12390,7 +12336,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 228
+KAMPANYA NO                      : 227
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Birikimli-Mevduat-Talimati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12475,7 +12421,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 229
+KAMPANYA NO                      : 228
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Birikimli-Vadesiz-Altin-Mevduati-Talimati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12555,7 +12501,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 230
+KAMPANYA NO                      : 229
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Parafon-Talimati.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12650,7 +12596,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 231
+KAMPANYA NO                      : 230
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/BKM-Express.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12730,7 +12676,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 232
+KAMPANYA NO                      : 231
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/3D-Secure.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12823,7 +12769,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 233
+KAMPANYA NO                      : 232
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Temassiz-Ozellik.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12907,7 +12853,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 234
+KAMPANYA NO                      : 233
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Sifre.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -12985,7 +12931,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 235
+KAMPANYA NO                      : 234
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/ParafPara.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -13061,7 +13007,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 236
+KAMPANYA NO                      : 235
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/content/parafcard/tr/parafi-taniyin/Artan-ParafPara
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
@@ -13103,7 +13049,7 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 
 ======================================================================
-KAMPANYA NO                      : 237
+KAMPANYA NO                      : 236
 KAMPANYA KAYNAĞI                 : Paraf Ailem
 KAMPANYA LINKI                   : https://www.paraf.com.tr/tr/parafi-taniyin/Limit.html
 KAMPANYA GEÇERLİLİK TARİHİ       : Belirtilmemiş
