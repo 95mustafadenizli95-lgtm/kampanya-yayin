@@ -1,4 +1,4 @@
-=== ON GÜNCEL KAMPANYA HAVUZU (07/12/2026 05:06) ===
+=== ON GÜNCEL KAMPANYA HAVUZU (08/12/2026 05:10) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 62
 BAŞARIYLA OKUNAN KAMPANYA: 62
 HATALI KAMPANYA LİNKİ: 0
@@ -86,7 +86,7 @@ Kampanya kapsamında, STARON davet kodunu kullanarak ilk kez yeni ON Dijital mü
 1 kupon kodu 15 yıldıza karşılık gelmektedir.
 Takip eden 4 ay boyunca kampanya kapsamında müşteri olanlara takip eden ayın 2. haftası içerisinde 15 yıldıza karşılık gelen kupon kodu SMS ile gönderilecektir. Müşteri her ay en fazla 1 kupon kodu alabilir.
 Hediye kahve boyutları için müşterinin Starbucks® üyelik durumu koşulları geçerlidir. Green Segment Üyelerde Tall ve Short boy tüm içecek, Gold Segment üyelerde diledikleri boy tüm içecek koşulu geçerlidir.
-Hediye kupon kodu müşteriye gönderilen SMS içerisinden alınabilir. Hediye kupon kodu, Starbucks® Mobil uygulaması ayarlar menüsü altında bulunan “Stars Code” alanına girilmelidir. Akabinde 1 kupon koduna karşılık gelen 15 yıldız müşterinin Starbucks® hesabına yüklenecektir.
+Hediye kupon kodu müşteriye gönderilen SMS içerisinden alınabilir. Hediye kupon kodu, Starbucks® Mobil uygulaması ayarlar menüsü altında bulunan “Stars Code” alanına girilmelidir. Sonrasında 1 kupon koduna karşılık gelen 15 yıldız müşterinin Starbucks® hesabına yüklenecektir.
 Kazanılan yıldızlar 1 ay süreyle geçerlidir.
 Kampanya, Starbucks® mağazalarından verilecek siparişlerde geçerlidir.
 Kampanya kapsamında kazanılan haklar bölünemez, başkasına satılamaz, nakde çevrilemez, iade edilemez ve devredilemez.
@@ -1019,7 +1019,7 @@ Kampanya Detayları
 Doğtaş'ta peşin fiyatına 9 taksit fırsatı!
 ON Maximum Kredi Kartı'nızla kampanyaya dahil Maximum anlaşmalı Doğtaş mağazalarından yapacağınız alışverişlerinizde peşin fiyatına 9 taksit ayrıcalığı!
 Kampanya 31.12.2026 23:59:59 tarihine kadar geçerlidir.
-Bankamızca alışveriş içeriğinin tespit edilememesi ve taksitlendirme kısıtlaması/taksitli işlem alt limitinin firma tarafından yönetilmesi sebebiyle taksit seçeneğinin ödeme adımında seçilerek gerçekleştirilmesi gerekmektedir.
+Alışverişin içeriği bankamız tarafından tespit edilemediğinden ve taksit kısıtlamaları ile taksitli işlem alt limiti üye işyeri tarafından belirlendiğinden, taksitli işlem yapmak için taksit seçeneğinin ödeme adımında seçilmesi gerekmektedir.
 Peşin veya taksitli olarak gerçekleştirilen alışverişlere Bankamızca sonradan faizsiz ilave taksit imkanı verilememektedir.
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 Kelebek'te peşin fiyatına 9 taksit fırsatı!
@@ -1030,7 +1030,7 @@ ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma ha
 Lova Yatak'ta peşin fiyatına 9 taksit fırsatı!
 ON Maximum Kredi Kartı'nızla kampanyaya dahil Maximum anlaşmalı Lova Yatak mağazalarından yapacağınız alışverişlerinizde peşin fiyatına 9 taksit ayrıcalığı!
 Kampanya 31.12.2026 23:59:59 tarihine kadar geçerlidir.
-Bankamızca alışveriş içeriğinin tespit edilememesi ve taksitlendirme kısıtlaması/taksitli işlem alt limitinin firma tarafından yönetilmesi sebebiyle taksit seçeneğinin ödeme adımında seçilerek gerçekleştirilmesi gerekmektedir.
+Alışverişin içeriği bankamız tarafından tespit edilemediğinden ve taksit kısıtlamaları ile taksitli işlem alt limiti üye işyeri tarafından belirlendiğinden, taksitli işlem yapmak için taksit seçeneğinin ödeme adımında seçilmesi gerekmektedir.
 Peşin veya taksitli olarak gerçekleştirilen alışverişlere Bankamızca sonradan faizsiz ilave taksit imkanı verilememektedir.
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
@@ -1052,7 +1052,7 @@ KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
 Kampanya Detayları
 Kampanya 31.12.2026 23:59:59 tarihine kadar geçerlidir.
-Bankamızca alışveriş içeriğinin tespit edilememesi ve taksitlendirme kısıtlaması/taksitli işlem alt limitinin firma tarafından yönetilmesi sebebiyle taksit seçeneğinin ödeme adımında seçilerek gerçekleştirilmesi gerekmektedir.
+Alışverişin içeriği bankamız tarafından tespit edilemediğinden ve taksit kısıtlamaları ile taksitli işlem alt limiti üye işyeri tarafından belirlendiğinden, taksitli işlem yapmak için taksit seçeneğinin ödeme adımında seçilmesi gerekmektedir.
 Peşin veya taksitli olarak gerçekleştirilen alışverişlere Bankamızca sonradan faizsiz ilave taksit imkanı verilememektedir.
 ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 

@@ -1,13 +1,13 @@
-=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (07/12/2026 04:30) ===
-TOPLANAN BENZERSİZ KAMPANYA: 44
-KONTROL TARİHİ: 7 Aralık 2026
+=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (08/12/2026 04:33) ===
+TOPLANAN BENZERSİZ KAMPANYA: 42
+KONTROL TARİHİ: 8 Aralık 2026
 
 
---- MASTERPASS KAMPANYA 1/44 ---
+--- MASTERPASS KAMPANYA 1/42 ---
 BAŞLIK: sürpriz indirim kuponu
 LINK: https://www.masterpassturkiye.com/kampanya/trendyolda-surpriz-indirim-kuponu-c118
 KAYNAK: DETAY SAYFASI
-SON TARİH: 13 Aralık 2026
+SON TARİH: 31 Aralık 2026
 sürpriz indirim kuponu
 Bitiş Tarihi: 13.12.2026
 Trendyol’da 2 farklı siparişte geçerli sürpriz indirim kuponu seni bekliyor!
@@ -44,9 +44,10 @@ Benzer kampanyalar
 20.12.2026
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
-31.12.2026
+!
+Kampanya tükenmiştir
+Bitiş tarihi: 31.12.2026
 FashFed'de 1000 TL indirim
-Kupon al
 31.12.2026
 Google Play harcamalarında %50 indirim
 Keşfet
@@ -57,7 +58,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 2/44 ---
+--- MASTERPASS KAMPANYA 2/42 ---
 BAŞLIK: 150 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yemeksepetinde-150-tl-indirim-c101
 KAYNAK: DETAY SAYFASI
@@ -99,11 +100,11 @@ Hemen katıl
 DESTEK
 
 
---- MASTERPASS KAMPANYA 3/44 ---
+--- MASTERPASS KAMPANYA 3/42 ---
 BAŞLIK: 150 TL CarrefourSA Puan hediye
 LINK: https://www.masterpassturkiye.com/kampanya/carrefoursada-150-tl-carrefoursa-puan-hediye-c119
 KAYNAK: DETAY SAYFASI
-SON TARİH: 20 Aralık 2026
+SON TARİH: 31 Aralık 2026
 150 TL CarrefourSA Puan hediye
 Bitiş Tarihi: 20.12.2026
 CarrefourSA'da 1.000 TL ve üzeri alışverişlerde Mastercard ile 150 TL CarrefourSA Puan hediye!
@@ -128,12 +129,13 @@ Mastercard
 Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
 Detaylı bilgi
 Benzer kampanyalar
-Son 6 gün
+Son 5 gün
 Trendyol’da geçerli sürpriz indirim kuponu
 Kupon al
-31.12.2026
+!
+Kampanya tükenmiştir
+Bitiş tarihi: 31.12.2026
 FashFed'de 1000 TL indirim
-Kupon al
 31.12.2026
 Google Play harcamalarında %50 indirim
 Keşfet
@@ -144,15 +146,15 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 4/44 ---
+--- MASTERPASS KAMPANYA 4/42 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/fashfed-1000-tl-indirim-c93
 KAYNAK: DETAY SAYFASI
 SON TARİH: 31 Aralık 2026
 1000 TL indirim
 Bitiş Tarihi: 31.12.2026
+Kampanya tükenmiştir!
 FashFed Online’da 7000 TL ve üzeri alışverişlerde 1000 TL indirim!
-Kupon al
 Kuponunu kullan
 Kurallar ve koşullar
 16.10.2026 – 31.12.2026 tarihleri arasında Masterpass’e kayıtlı Silver logolu Mastercard sahipleri, kampanya kapsamında FashFed Online’da tek seferde yapacakları 7.000 TL ve üzeri alışverişlerde 1.000 TL indirimden yararlanabilir.
@@ -175,7 +177,7 @@ Mastercard
 Silver logolu Mastercard'ını ekle, ayrıcalıklardan yararlan
 Detaylı bilgi
 Benzer kampanyalar
-Son 6 gün
+Son 5 gün
 Trendyol’da geçerli sürpriz indirim kuponu
 Kupon al
 20.12.2026
@@ -191,7 +193,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 5/44 ---
+--- MASTERPASS KAMPANYA 5/42 ---
 BAŞLIK: %15 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-restoran-harcamalarinda-yuzde-15-indirim-c97
 KAYNAK: DETAY SAYFASI
@@ -241,7 +243,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 6/44 ---
+--- MASTERPASS KAMPANYA 6/42 ---
 BAŞLIK: %15 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-duty-free-harcamalarinda-yuzde-15-indirim-c96
 KAYNAK: DETAY SAYFASI
@@ -291,7 +293,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 7/44 ---
+--- MASTERPASS KAMPANYA 7/42 ---
 BAŞLIK: Kurallar ve koşullar
 LINK: https://www.masterpassturkiye.com/kampanya/galataportta-otopark-1-tl-c2
 KAYNAK: DETAY SAYFASI
@@ -328,7 +330,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 8/44 ---
+--- MASTERPASS KAMPANYA 8/42 ---
 BAŞLIK: 1 içecek hediye
 LINK: https://www.masterpassturkiye.com/kampanya/starbucks-1icecek-c116
 KAYNAK: DETAY SAYFASI
@@ -363,7 +365,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 9/44 ---
+--- MASTERPASS KAMPANYA 9/42 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/gulshada-1000-tl-indirim-c120
 KAYNAK: DETAY SAYFASI
@@ -392,15 +394,16 @@ Mastercard
 Silver logolu Mastercard'ını ekle, ayrıcalıklardan yararlan
 Detaylı bilgi
 Benzer kampanyalar
-Son 6 gün
+Son 5 gün
 Trendyol’da geçerli sürpriz indirim kuponu
 Kupon al
 20.12.2026
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
-31.12.2026
+!
+Kampanya tükenmiştir
+Bitiş tarihi: 31.12.2026
 FashFed'de 1000 TL indirim
-Kupon al
 31.12.2026
 Google Play harcamalarında %50 indirim
 Keşfet
@@ -408,7 +411,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 10/44 ---
+--- MASTERPASS KAMPANYA 10/42 ---
 BAŞLIK: %50 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/google-play-harcamalarinda-yuzde-50-indirim-c1
 KAYNAK: DETAY SAYFASI
@@ -438,15 +441,16 @@ Mastercard
 Bu kampanyada geçerli indirim seni bekliyor.
 Detaylı bilgi
 Benzer kampanyalar
-Son 6 gün
+Son 5 gün
 Trendyol’da geçerli sürpriz indirim kuponu
 Kupon al
 20.12.2026
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
-31.12.2026
+!
+Kampanya tükenmiştir
+Bitiş tarihi: 31.12.2026
 FashFed'de 1000 TL indirim
-Kupon al
 31.12.2026
 Atelier Rebul’de 1000 TL indirim
 Kupon al
@@ -454,7 +458,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 11/44 ---
+--- MASTERPASS KAMPANYA 11/42 ---
 BAŞLIK: %10 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-otel-harcamalarinda-yuzde-10-indirim-c37
 KAYNAK: DETAY SAYFASI
@@ -502,7 +506,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 12/44 ---
+--- MASTERPASS KAMPANYA 12/42 ---
 BAŞLIK: ücretsiz hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-hizli-gecis-c33
 KAYNAK: DETAY SAYFASI
@@ -552,7 +556,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 13/44 ---
+--- MASTERPASS KAMPANYA 13/42 ---
 BAŞLIK: ücretsiz buggy hizmeti
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-buggy-hizmeti-c32
 KAYNAK: DETAY SAYFASI
@@ -602,7 +606,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 14/44 ---
+--- MASTERPASS KAMPANYA 14/42 ---
 BAŞLIK: ücretsiz otopark ve vale hizmeti
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-otopark-ve-vale-hizmeti-c31
 KAYNAK: DETAY SAYFASI
@@ -653,7 +657,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 15/44 ---
+--- MASTERPASS KAMPANYA 15/42 ---
 BAŞLIK: hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/sabiha-gokcen-dis-hatlarda-mastercarda-ozel-hizli-gecis-c16
 KAYNAK: DETAY SAYFASI
@@ -702,7 +706,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 16/44 ---
+--- MASTERPASS KAMPANYA 16/42 ---
 BAŞLIK: ücretsiz hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/sabiha-gokcen-ic-hatlarda-mastercarda-ozel-hizli-gecis-c17
 KAYNAK: DETAY SAYFASI
@@ -751,7 +755,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 17/44 ---
+--- MASTERPASS KAMPANYA 17/42 ---
 BAŞLIK: havalimanı transferi 1500 TL
 LINK: https://www.masterpassturkiye.com/kampanya/progo-ile-havalimani-transferi-1500-tl-c10
 KAYNAK: DETAY SAYFASI
@@ -797,7 +801,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 18/44 ---
+--- MASTERPASS KAMPANYA 18/42 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/enuygunda-ucak-biletlerinde-1000-tlye-varan-indirim-c19
 KAYNAK: DETAY SAYFASI
@@ -840,7 +844,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 19/44 ---
+--- MASTERPASS KAMPANYA 19/42 ---
 BAŞLIK: 200 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/marti-super-uye-paketi-alimlarinda-200-tl-indirim-c5
 KAYNAK: DETAY SAYFASI
@@ -879,7 +883,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 20/44 ---
+--- MASTERPASS KAMPANYA 20/42 ---
 BAŞLIK: %50 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/galataport-istanbul-deniz-dolmuslarinda-yuzde-50-indirim-c15
 KAYNAK: DETAY SAYFASI
@@ -918,7 +922,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 21/44 ---
+--- MASTERPASS KAMPANYA 21/42 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/atelier-rebulde-1000-tl-indirim-c35
 KAYNAK: DETAY SAYFASI
@@ -945,15 +949,16 @@ Mastercard
 Silver logolu Mastercard'ını ekle, ayrıcalıklardan yararlan
 Detaylı bilgi
 Benzer kampanyalar
-Son 6 gün
+Son 5 gün
 Trendyol’da geçerli sürpriz indirim kuponu
 Kupon al
 20.12.2026
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
-31.12.2026
+!
+Kampanya tükenmiştir
+Bitiş tarihi: 31.12.2026
 FashFed'de 1000 TL indirim
-Kupon al
 31.12.2026
 Google Play harcamalarında %50 indirim
 Keşfet
@@ -961,7 +966,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 22/44 ---
+--- MASTERPASS KAMPANYA 22/42 ---
 BAŞLIK: 1 Bilet Alana 2. Bilet hediye
 LINK: https://www.masterpassturkiye.com/kampanya/zorlu-psmde-mastercard-sahiplerine-bir-bilet-alana-ikinci-bilet-hediye-c20
 KAYNAK: DETAY SAYFASI
@@ -994,7 +999,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 23/44 ---
+--- MASTERPASS KAMPANYA 23/42 ---
 BAŞLIK: ücretsiz dijital kimlik koruma
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-sahiplerine-ozel-ucretsiz-dijital-kimlik-koruma-c18
 KAYNAK: DETAY SAYFASI
@@ -1019,15 +1024,16 @@ Mastercard
 Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
 Detaylı bilgi
 Benzer kampanyalar
-Son 6 gün
+Son 5 gün
 Trendyol’da geçerli sürpriz indirim kuponu
 Kupon al
 20.12.2026
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
-31.12.2026
+!
+Kampanya tükenmiştir
+Bitiş tarihi: 31.12.2026
 FashFed'de 1000 TL indirim
-Kupon al
 31.12.2026
 Google Play harcamalarında %50 indirim
 Keşfet
@@ -1035,7 +1041,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 24/44 ---
+--- MASTERPASS KAMPANYA 24/42 ---
 BAŞLIK: %7'ye varan cüzdan kredisi
 LINK: https://www.masterpassturkiye.com/kampanya/bookingcom-rezervasyonlarinda-yuzde-yediye-varan-cuzdan-kredisi-c80
 KAYNAK: DETAY SAYFASI
@@ -1090,7 +1096,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 25/44 ---
+--- MASTERPASS KAMPANYA 25/42 ---
 BAŞLIK: Kurallar ve koşullar
 LINK: https://www.masterpassturkiye.com/kampanya/the-mastercard-collection-ile-tanisin-c79
 KAYNAK: DETAY SAYFASI
@@ -1118,7 +1124,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 26/44 ---
+--- MASTERPASS KAMPANYA 26/42 ---
 BAŞLIK: COMMUNITÉ MEMBERS No. 2 üyelik ayrıcalığı
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ile-communitede-loyalty-statu-yukseltme-c110
 KAYNAK: DETAY SAYFASI
@@ -1150,7 +1156,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 27/44 ---
+--- MASTERPASS KAMPANYA 27/42 ---
 BAŞLIK: ücretsiz hızlı geçiş ayrıcalığı
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-secili-havalimanlarinda-hizli-gecis-ucretsiz-c23
 KAYNAK: DETAY SAYFASI
@@ -1189,7 +1195,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 28/44 ---
+--- MASTERPASS KAMPANYA 28/42 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-secili-havalimanlarinda-lounge-girisi-ucretsiz-c24
 KAYNAK: DETAY SAYFASI
@@ -1230,7 +1236,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 29/44 ---
+--- MASTERPASS KAMPANYA 29/42 ---
 BAŞLIK: sınırsız hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-istanbul-havalimaninda-mastercarda-ozel-hizli-gecis-alanlarinda-sinirsiz-hizli-gecis-hakki-ucretsiz-c26
 KAYNAK: DETAY SAYFASI
@@ -1270,7 +1276,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 30/44 ---
+--- MASTERPASS KAMPANYA 30/42 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-iksv-kirmizi-lale-kart-ucretsiz-c27
 KAYNAK: DETAY SAYFASI
@@ -1304,7 +1310,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 31/44 ---
+--- MASTERPASS KAMPANYA 31/42 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-istanbul-havalimaninda-vale-hizmeti-ucretsiz-c21
 KAYNAK: DETAY SAYFASI
@@ -1339,7 +1345,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 32/44 ---
+--- MASTERPASS KAMPANYA 32/42 ---
 BAŞLIK: %20 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-uber-ile-yurtdisi-seyahatlerde-yuzde-20-indirim-c41
 KAYNAK: DETAY SAYFASI
@@ -1373,79 +1379,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 33/44 ---
-BAŞLIK: ön satış ve ayrıcalıklı koltuklar
-LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-uluslararasi-bilet-platformlarinda-cesitli-ayricaliklar-c42
-KAYNAK: DETAY SAYFASI
-SON TARİH: 31 Aralık 2026
-ön satış ve ayrıcalıklı koltuklar
-Bitiş Tarihi: 31.12.2026
-Mastercard World Legend kartınla en çok ilgili gören etkinliklerde ön satış ve ayrıcalıklı koltuklara erişim sağla.
-Kurallar ve koşullar
-• 01.01.2026 - 31.12.2026 tarihleri arasında Mastercard World Legend kart sahipleri Tickitto ve Live Nation gibi global bilet uygulamalarında özel indirimler, bilet ön satışlarına erken erişim ve kişiselleştirilmiş deneyimlerle birleştirilmiş premium oturma alanı gibi çeşitli ayrıcalıklara sahip olacaktır.
-• Deneyim faydaları gelişmiş bir yemek, eğlence ve seyahat paketi olan Mastercard Collection üzerinden sunulmaktadır. Faydalara priceless.com üzerinden ulaşabilirsiniz.
-• Priceless.com üzerinden Bilet Rezervasyonu yapmak için aşağıdaki adımları izleyiniz.
-• Priceless.com'u ziyaret edin ve Mastercard Koleksiyonu altında Eğlence kategorisini seçin.
-• Özel etkinliklere göz atın ve etkinlik listesine erişmek için Ticketto başlığına tıklayın.
-• Tercih ettiğiniz etkinliği seçin, koltukları seçin, fiyatları ve indirimleri inceleyin, iletişim ve ödeme bilgilerinizi girin ve bilet satın alımınızı onaylayın.
-• priceless™ | Mastercard Koleksiyonu aracılığıyla Bilet Ön Satışları için aşağıdaki adımları izleyiniz.
-• Live Nation ön satışlarını ve tercih edilen erişim etkinliklerini keşfetmek için Priceless.com → Eğlence'ye gidin.
-• Uygunluğu doğrulamak için World Legend kartınızın ilk altı hanesini girin.
-• Konser tarihlerini, bilet miktarını seçin ve satın alma işleminizi tamamlamak için Ticketmaster aracılığıyla ödeme işlemine geçin.
-• Mastercard kart faydası koşullarında ve paket içeriğinde değişiklik yapma hakkını saklı tutar.
-• Bu kart faydası için öncelikle kartın alındığı banka ile iletişime geçilmelidir. Geri bildirimler için mastercard@mplusgroup.com.tr adresine yazabilirsiniz. Dönüşler 14 iş günü içinde sağlanacaktır.
-Geçerli kartlar
-Mastercard
-Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
-Detaylı bilgi
-Benzer kampanyalar
-31.12.2027
-COMMUNITÉ MEMBERS'da Statü Yükseltme Ayrıcalığı
-Keşfet
-31.12.2027
-Ücretsiz Istanbul Modern Aile Üyeliği
-Kupon al
-İhtiyaç duyduğunda yanındayız
-DESTEK
-
-
---- MASTERPASS KAMPANYA 34/44 ---
-BAŞLIK: öncelikli rezervasyon
-LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-rezervasyon-uygulamalarinda-cesitli-ayricaliklar-c43
-KAYNAK: DETAY SAYFASI
-SON TARİH: 31 Aralık 2026
-öncelikli rezervasyon
-Bitiş Tarihi: 31.12.2026
-Mastercard World Legend kartınla seçkin restoranlarda öncelikli rezervasyon ayrıcalığının tadını çıkar.
-Kurallar ve koşullar
-• 01.01.2026 - 31.12.2026 tarihleri arasında Mastercard World Legend kart sahipleri Priceless.com üzerinden özel teklifler ve indirimleri içeren rezervasyon fırsatları, özel menu ve deneyimlere erişim ve yüksek puanlı, zor rezerve edilen restaurantlara öncelikli rezervasyon gibi yemek deneyimi ayrıcalıklarına The Fork ve Asia Gourmet Circle platformları üzerinden sahip olacaktır.
-• Mastercard Paha Biçilemez | Deneyimler hayatı daha anlamlı kılar. üzerinden aşağıdaki adımları izleyerek işlem yapılabilecektir ;
-• Mastercard Paha Biçilemez | Deneyimler hayatı daha anlamlı kılar. adresini ziyaret edin ve Mastercard Koleksiyonu açılış sayfasından başlayın.
-• Mevcut yemek deneyimlerini keşfetmek için Mutfak kategorisini seçin.
-• Mutfak açılış sayfasında restoranlara, menülere ve deneyimlere göz atın, ardından ayrıntıları görüntülemek için istediğiniz deneyime tıklayın.
-• Deneyim Detayı sayfasında fiyatı, mutfağı, restoranı, kartın uygunluğunu ve deneyim bilgilerini inceleyin ve ardından "Şimdi Rezervasyon Yap"a tıklayın.
-• Rezervasyon tarihinizi ve saatinizi seçin. Adınızı, e-posta adresinizi ve cep telefonu numaranızı girin.
-• Kart bilgilerinizi (numara, son kullanma tarihi, CVV) girerek kartın uygunluğunu doğrulamanız istenecektir.
-• Rezervasyonunuzu inceleyin ve rezervasyon talebinizi göndermek için “Onayla”ya tıklayın.
-• Rezervasyonunuz onaylandıktan sonra iş ortağınızdan bir gönderim onayı ve ardından bir rezervasyon onayı e-postası alacaksınız.
-• Mastercard kart faydası koşullarında ve paket içeriğinde değişiklik yapma hakkını saklı tutar.
-• Bu kart faydası için öncelikle kartın alındığı banka ile iletişime geçilmelidir. Geri bildirimler için mastercard@mplusgroup.com.tr adresine yazabilirsiniz. Dönüşler 14 iş günü içinde sağlanacaktır.
-Geçerli kartlar
-Mastercard
-Mastercard World Legend kartını ekle, seçkin ayrıcalıklara eriş.
-Detaylı bilgi
-Benzer kampanyalar
-31.12.2027
-COMMUNITÉ MEMBERS'da Statü Yükseltme Ayrıcalığı
-Keşfet
-31.12.2027
-Ücretsiz Istanbul Modern Aile Üyeliği
-Kupon al
-İhtiyaç duyduğunda yanındayız
-DESTEK
-
-
---- MASTERPASS KAMPANYA 35/44 ---
+--- MASTERPASS KAMPANYA 33/42 ---
 BAŞLIK: %20 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/the-bulumsta-yuzde-20-indirim-c76
 KAYNAK: DETAY SAYFASI
@@ -1471,15 +1405,16 @@ Mastercard
 Silver logolu Mastercard'ını ekle, ayrıcalıklardan yararlan
 Detaylı bilgi
 Benzer kampanyalar
-Son 6 gün
+Son 5 gün
 Trendyol’da geçerli sürpriz indirim kuponu
 Kupon al
 20.12.2026
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
-31.12.2026
+!
+Kampanya tükenmiştir
+Bitiş tarihi: 31.12.2026
 FashFed'de 1000 TL indirim
-Kupon al
 31.12.2026
 Google Play harcamalarında %50 indirim
 Keşfet
@@ -1487,7 +1422,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 36/44 ---
+--- MASTERPASS KAMPANYA 34/42 ---
 BAŞLIK: 30 EUR nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/galeries-lafayette-haussmann-harcamalarinda-30-eur-nakit-iade-c102
 KAYNAK: DETAY SAYFASI
@@ -1532,7 +1467,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 37/44 ---
+--- MASTERPASS KAMPANYA 35/42 ---
 BAŞLIK: 30 USD nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/abdde-bulunan-secili-sunglass-hut-magazalarinda-30-usd-nakit-iade-c103
 KAYNAK: DETAY SAYFASI
@@ -1575,7 +1510,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 38/44 ---
+--- MASTERPASS KAMPANYA 36/42 ---
 BAŞLIK: %4 nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/birlesik-kralliktaki-annouskha-magazalarinda-percent-4-nakit-iade-c104
 KAYNAK: DETAY SAYFASI
@@ -1617,7 +1552,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 39/44 ---
+--- MASTERPASS KAMPANYA 37/42 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/wl-telefon-sigortasi-ucretsiz-c105
 KAYNAK: DETAY SAYFASI
@@ -1659,7 +1594,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 40/44 ---
+--- MASTERPASS KAMPANYA 38/42 ---
 BAŞLIK: İstanbul Havalimanı buggy ayrıcalığı ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-iga-buggy-c107
 KAYNAK: DETAY SAYFASI
@@ -1694,7 +1629,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 41/44 ---
+--- MASTERPASS KAMPANYA 39/42 ---
 BAŞLIK: ücretsiz İstanbul Modern Aile Üyeliği
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ucretsiz-istanbul-modern-aile-uyeligi-c111
 KAYNAK: DETAY SAYFASI
@@ -1725,7 +1660,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 42/44 ---
+--- MASTERPASS KAMPANYA 40/42 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/muzeverse-1000-tl-indirim-c112
 KAYNAK: DETAY SAYFASI
@@ -1755,7 +1690,7 @@ Detaylı bilgi
 DESTEK
 
 
---- MASTERPASS KAMPANYA 43/44 ---
+--- MASTERPASS KAMPANYA 41/42 ---
 BAŞLIK: 600 TL'ye varan indirim
 LINK: https://www.masterpassturkiye.com/kampanya/pamukkale-otobus-biletlerinde-600-tlye-varan-indirim-c117
 KAYNAK: DETAY SAYFASI
@@ -1807,7 +1742,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 44/44 ---
+--- MASTERPASS KAMPANYA 42/42 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/boynerde-5000-tl-uzeri-alisverislerde-1000-tl-indirim-c7
 KAYNAK: DETAY SAYFASI
@@ -1841,15 +1776,16 @@ Mastercard
 Silver logolu Mastercard'ını ekle, ayrıcalıklardan yararlan
 Detaylı bilgi
 Benzer kampanyalar
-Son 6 gün
+Son 5 gün
 Trendyol’da geçerli sürpriz indirim kuponu
 Kupon al
 20.12.2026
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
-31.12.2026
+!
+Kampanya tükenmiştir
+Bitiş tarihi: 31.12.2026
 FashFed'de 1000 TL indirim
-Kupon al
 31.12.2026
 Google Play harcamalarında %50 indirim
 Keşfet
@@ -1858,7 +1794,7 @@ DESTEK
 
 
 === MASTERPASS ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ KAMPANYA: 44
-GÜNCEL VEYA TARİHİ BELİRSİZ: 44
+TOPLAM BENZERSİZ KAMPANYA: 42
+GÜNCEL VEYA TARİHİ BELİRSİZ: 42
 SÜRESİ DOLMUŞ: 0
 HATALI: 0
