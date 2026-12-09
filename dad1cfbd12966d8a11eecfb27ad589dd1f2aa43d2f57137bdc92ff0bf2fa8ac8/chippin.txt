@@ -1,5 +1,5 @@
 === CHIPPIN GÜNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-08T05:32:06.730499+03:00
+KONTROL TARİHİ: 2026-12-09T05:43:14.284054+03:00
 TOPLANAN BENZERSİZ KAMPANYA: 77
 BAŞARIYLA OKUNAN: 77
 OKUNAMAYAN: 0
@@ -1785,7 +1785,7 @@ LINK: https://www.chippin.com/kampanyalar
 SON TARİH: 2026-12-31T23:59:00
 
 KAMPANYA KOŞULLARI:
-Kampanya 26.10.2026 - 30.11.2026 tarihleri arasında geçerlidir.
+Kampanya 26.10.2026 - 31.12.2026 tarihleri arasında geçerlidir.
 
 Kampanya kapsamında Chippin kullanıcılarına özel, Tıkla Gelsin'den verilecek 300 TL ve üzeri siparişlerde geçerli 75 TL indirim kodu sunulmaktadır.
 
