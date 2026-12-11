@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-10T03:07:46.853841+00:00",
-  "generated_at_istanbul": "2026-12-10T06:07:48.597082+03:00",
+  "generated_at_utc": "2026-12-11T02:53:29.698254+00:00",
+  "generated_at_istanbul": "2026-12-11T05:53:31.136114+03:00",
   "source_directory": "/home/ubuntu/kampanya-botlari/botlar",
   "published_file_count": 9,
   "stale_after_hours": 36,
@@ -10,45 +10,45 @@
       "name": "chippin.txt",
       "url": "./chippin.txt",
       "size_bytes": 208463,
-      "modified_at_utc": "2026-12-10T03:05:15.417822+00:00",
-      "age_hours": 0.04,
+      "modified_at_utc": "2026-12-11T02:51:44.709933+00:00",
+      "age_hours": 0.03,
       "stale": false,
-      "sha256": "5c53dd4f3568ac6e299df33dad3bdfc77f4a1a101bab7a89ed8a0b22e509963c"
+      "sha256": "69c9814b382b9d2f4fb255c62c9214632a87bff2e1b553be1e2bad33b6ee4e00"
     },
     {
       "name": "enpara.txt",
       "url": "./enpara.txt",
       "size_bytes": 101189,
-      "modified_at_utc": "2026-12-10T03:07:28.920152+00:00",
+      "modified_at_utc": "2026-12-11T02:53:23.872881+00:00",
       "age_hours": 0.0,
       "stale": false,
-      "sha256": "85ac10701b040b5d75916e8df4d56f4d764f347be1d81472cb0bf5f86b07374b"
+      "sha256": "14a434592aec79a44019e1cec29398506646dbeabf1b06d2a4f52d02ab99bc42"
     },
     {
       "name": "hayhay.txt",
       "url": "./hayhay.txt",
       "size_bytes": 42105,
-      "modified_at_utc": "2026-12-10T03:04:52.354941+00:00",
-      "age_hours": 0.05,
+      "modified_at_utc": "2026-12-11T02:51:38.744875+00:00",
+      "age_hours": 0.03,
       "stale": false,
-      "sha256": "a1cfe4cd9c73aa3f421e5cd65a7bb0eab5fa6e6086f309538a0bbdddc6d637b0"
+      "sha256": "7fcf4c8f10a7f04c0b56320b69a5bac870070efec7ebcb9765f183bcea7dff81"
     },
     {
       "name": "idefix_premium.txt",
       "url": "./idefix_premium.txt",
-      "size_bytes": 59059,
-      "modified_at_utc": "2026-12-10T03:05:30.384746+00:00",
-      "age_hours": 0.04,
+      "size_bytes": 57257,
+      "modified_at_utc": "2026-12-11T02:51:54.091023+00:00",
+      "age_hours": 0.03,
       "stale": false,
-      "sha256": "c37dffa64e1c16674490ff75cc39bacb9a230d099dfafc775eaffb4c1abba486"
+      "sha256": "9de600f02d9a693d671d7d873ba19e6613ea4eb28d6aa3d5e2aeb5614e62d790"
     },
     {
       "name": "on_kredi_karti.txt",
       "url": "./on_kredi_karti.txt",
       "size_bytes": 156806,
       "modified_at_utc": "2026-12-09T02:14:11.109270+00:00",
-      "age_hours": 24.89,
-      "stale": false,
+      "age_hours": 48.66,
+      "stale": true,
       "sha256": "97f1cd9e2be84b7eaf091d7e71fc63ee22d78872033655928c8fd0e2b94f4cf7"
     },
     {
@@ -56,8 +56,8 @@
       "url": "./Paraf_Temiz_Kampanyalar.txt",
       "size_bytes": 695790,
       "modified_at_utc": "2026-12-09T02:03:44.949943+00:00",
-      "age_hours": 25.07,
-      "stale": false,
+      "age_hours": 48.83,
+      "stale": true,
       "sha256": "7218d3f0b29e24dd7735156d266f067838d5f6bd9eec3b602bb201e5e4642b8d"
     },
     {
@@ -65,26 +65,26 @@
       "url": "./troy.txt",
       "size_bytes": 30810,
       "modified_at_utc": "2026-12-09T02:14:28.067362+00:00",
-      "age_hours": 24.89,
-      "stale": false,
+      "age_hours": 48.65,
+      "stale": true,
       "sha256": "0f6a8ce90f8b7a08e39f4a17cf1cca4a9f819bca48aac68902e8db2ee5f87afe"
     },
     {
-      "name": "uption.txt",
-      "url": "./uption.txt",
-      "size_bytes": 26838,
-      "modified_at_utc": "2026-12-09T02:31:40.247110+00:00",
-      "age_hours": 24.6,
+      "name": "turkiyefinans_happycard.txt",
+      "url": "./turkiyefinans_happycard.txt",
+      "size_bytes": 302,
+      "modified_at_utc": "2026-12-11T02:41:09.165092+00:00",
+      "age_hours": 0.21,
       "stale": false,
-      "sha256": "0fa605d7ca52176fa157bd11a86851bcbb22aafd634f802480d24a9504190b01"
+      "sha256": "7c80f8290d91d7684fe07dba1cee7045ba4ce45b771f6fc848be7ba17e43fc0f"
     },
     {
       "name": "Ziraat_Kampanya.txt",
       "url": "./Ziraat_Kampanya.txt",
       "size_bytes": 504360,
       "modified_at_utc": "2026-12-09T02:42:26.556599+00:00",
-      "age_hours": 24.42,
-      "stale": false,
+      "age_hours": 48.18,
+      "stale": true,
       "sha256": "e8e04043757788e8196e259b54cc42349de62ddd69709a049036e02e391e8ca7"
     }
   ],

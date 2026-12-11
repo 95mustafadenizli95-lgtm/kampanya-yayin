@@ -1,9 +1,9 @@
 === IDEFIX PREMIUM GUNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-10T06:05:30.362237+03:00
-TOPLANAN BENZERSİZ KAMPANYA: 24
-BAŞARIYLA OKUNAN: 24
+KONTROL TARİHİ: 2026-12-11T05:51:54.002455+03:00
+TOPLANAN BENZERSİZ KAMPANYA: 23
+BAŞARIYLA OKUNAN: 23
 OKUNAMAYAN: 0
-IS BIRLIGI: 37
+IS BIRLIGI: 36
 SSS CEVABI: 14
 KAYNAK: https://www.idefix.com/premium
 
@@ -15,33 +15,7 @@ NOTLAR:
 - Is birligi kayitlari ayri kampanya odulu sayilmamalidir.
 - Kisisel kodlar ve hesap bazli haklar bu kaynakta dogrulanmaz.
 
---- IDEFIX PREMIUM KAMPANYA 1/24 ---
-BAŞLIK: Domino's'ta Geçerli 250 TL Hediye
-KAMPANYA ID: 13374
-LINK: https://www.idefix.com/premium
-MARKA LINKI: https://www.dominos.com.tr/
-ETIKET: Dominos_250k
-BASLANGIC: 2026-11-10T16:34:00+03:00
-SON TARİH: 2026-12-10T23:59:00+03:00
-AKTIF: True
-WEBDE GIZLI: False
-MOBILDE GIZLI: False
-
-KAMPANYA KOSULLARI:
-Kampanya Koşulları
-- Kampanya 11 Kasım - 10 Aralık 2026 tarihleri arasında geçerlidir ve idefix Premium Öğrenci kullanıcılarına özeldir.
-- Premium Öğrenciler için sunulan bu faydayı, Öğrencilik belgeleri onaylı ve Premium Öğrenci paketini almış olması gerekmektedir.
-- Bu haktan yararlanabilmesi için son 30 günde teslim edilmiş alışverişi olması gerekmektedir.
-- Kod hakkı sınırlı sayıdadır. Kodlar tükenebilir.
-- Kampanya kapsamında koşulları sağlayan müşteriler idefix uygulamasından kişiye özel üretilen 250 TL değerinde Domino’s cüzdan kodu almaya hak kazanacaktır.
-- Domino’s cüzdan kodları yalnızca dominos.com.tr ve Domino's uygulamasında geçerlidir. Kodlar Domino’s uygulamasındaki “Cüzdan” kısmında “Promosyon Kodu Gir” alanına girilerek hesaba yüklenmelidir.
-- Domino’s Cüzdan’a kampanya kapsamında yüklenen bakiyeler ise yükleme tarihinden itibaren 1 ay içerisinde verilecek siparişlerde kullanılmalıdır. Bu tarih aralığı içerisinde kullanılmayan bakiyeler süre sonunda geri alınacaktır.
-- Kampanya döneminde 1 kişi en fazla 1 kere Cüzdan kodu kazanabilir.
-- Kampanya stoklarla sınırlıdır.
-- idefix ve Pizza Restaurantları A.Ş. kampanya süresini ve kapsamını müştereken değiştirme hakkını saklı tutar.
-
-
---- IDEFIX PREMIUM KAMPANYA 2/24 ---
+--- IDEFIX PREMIUM KAMPANYA 1/23 ---
 BAŞLIK: Sigortam.net’te 1.550 TL’ye Varan İndirim
 KAMPANYA ID: 12840
 LINK: https://www.idefix.com/premium
@@ -73,7 +47,7 @@ Kampanyadan Nasıl Yararlanılır?
 - Poliçe almak için hemen tıkla!
 
 
---- IDEFIX PREMIUM KAMPANYA 3/24 ---
+--- IDEFIX PREMIUM KAMPANYA 2/23 ---
 BAŞLIK: Vitamin Eğitimde %20 İndirim
 KAMPANYA ID: 12760
 LINK: https://www.idefix.com/premium
@@ -98,7 +72,7 @@ Kampanya Koşulları
 - Kampanyadan yararlanabilmek için belirtilen aktivasyon adımlarının eksiksiz olarak tamamlanması gerekmektedir.
 
 
---- IDEFIX PREMIUM KAMPANYA 4/24 ---
+--- IDEFIX PREMIUM KAMPANYA 3/23 ---
 BAŞLIK: HIZLIGO’da 1 Ay Ücretsiz Üyelik Fırsatı!
 KAMPANYA ID: 12750
 LINK: https://www.idefix.com/premium
@@ -125,7 +99,7 @@ Katılım Aşamaları
 - Aktivasyon işlemi tamamlandıktan sonra ürün kullanılmaya başlanabilir.
 
 
---- IDEFIX PREMIUM KAMPANYA 5/24 ---
+--- IDEFIX PREMIUM KAMPANYA 4/23 ---
 BAŞLIK: ÜçDörtBeş All Star YKS-LGS Eğitim Paketlerinde 5.000 TL İndirim
 KAMPANYA ID: 12827
 LINK: https://www.idefix.com/premium
@@ -148,7 +122,7 @@ Kampanya Koşulları
 - İndirim kodu tek kullanımlıktır ve başka bir kampanya veya indirimle birleştirilemez.
 
 
---- IDEFIX PREMIUM KAMPANYA 6/24 ---
+--- IDEFIX PREMIUM KAMPANYA 5/23 ---
 BAŞLIK: BinBin Taksi'de %50 İndirim
 KAMPANYA ID: 12507
 LINK: https://www.idefix.com/premium
@@ -182,7 +156,7 @@ Idefix Premium’a özel %50 BinBin Taksi Kampanya Koşulları
 - BinBin, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 7/24 ---
+--- IDEFIX PREMIUM KAMPANYA 6/23 ---
 BAŞLIK: Raunt’ta %20 İndirim
 KAMPANYA ID: 12761
 LINK: https://www.idefix.com/premium
@@ -206,7 +180,7 @@ Kampanya Koşulları
 - Kampanyadan yararlanabilmek için belirtilen aktivasyon adımlarının eksiksiz olarak tamamlanması gerekmektedir.
 
 
---- IDEFIX PREMIUM KAMPANYA 8/24 ---
+--- IDEFIX PREMIUM KAMPANYA 7/23 ---
 BAŞLIK: Jetders ile başarıya bir adım daha yaklaş!
 KAMPANYA ID: 8651
 LINK: https://www.idefix.com/premium
@@ -233,7 +207,7 @@ Jetders öğrenci hesabı oluşturma ve aktivasyon süreci, hat sahibi Veli üze
 - Kampanya detayları, koşulları ve geçerlilik süreleri idefix tarafından belirlenmekte olup, kullanıcıların en güncel bilgilere idefix kampanya açıklama sayfasından ulaşabilir. Kampanyalar; stok, katılımcı sayısı ve/veya belirli bir tarih aralığı ile sınırlı olabilir. idefix, TURKUVAZ MÜZİK KİTAP MAĞAZACILIK PAZARLAMA A.Ş. kampanya koşullarında önceden bildirimde bulunmaksızın değişiklik yapma, kampanyayı durdurma veya sonlandırma hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 9/24 ---
+--- IDEFIX PREMIUM KAMPANYA 8/23 ---
 BAŞLIK: Wise&Rise Aboneliklerinde Geçerli %25 indirim
 KAMPANYA ID: 11841
 LINK: https://www.idefix.com/premium
@@ -257,7 +231,7 @@ Kampanya detayları, koşulları ve geçerlilik süreleri idefix ve Wise&Rise ta
 İndirim Kodunun Kullanımı: idefix Premium sayfasında tarafınıza özel olarak iletilen indirim kodunu, www.wisenrise.com adresi üzerinden üyelik oluşturup ödeme adımına geçtiğinizde "Kupon Kodu / İndirim Kodu" alanına girerek indirimden anında yararlanabilirsiniz
 
 
---- IDEFIX PREMIUM KAMPANYA 10/24 ---
+--- IDEFIX PREMIUM KAMPANYA 9/23 ---
 BAŞLIK: TAHTA Uygulamasında Geçerli %20 İndirim
 KAMPANYA ID: 10960
 LINK: https://www.idefix.com/premium
@@ -281,7 +255,7 @@ Kampanya kodu ile tüm Tahta paketlerinde geçerli %20 indirim sağlanır.
 ● Tahta, kampanya koşullarında değişiklik yapma ve kampanyayı önceden haber vermeksizin sonlandırma hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 11/24 ---
+--- IDEFIX PREMIUM KAMPANYA 10/23 ---
 BAŞLIK: Payfour ile CarrefourSA’da yapacağınız 1.500 TL ve üzeri alışverişe 200 TL CarrefourSA Puan fırsatı!
 KAMPANYA ID: 10648
 LINK: https://www.idefix.com/premium
@@ -310,7 +284,7 @@ Kampanya Koşulları:
 - CarrefourSA Carrefour Sabancı Ticaret Merkezi A.Ş. kampanyayı durdurma ve kampanya şartlarında değişiklik yapma hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 12/24 ---
+--- IDEFIX PREMIUM KAMPANYA 11/23 ---
 BAŞLIK: Rent Go Araç Kiralamada Geçerli %40 İndirim
 KAMPANYA ID: 11840
 LINK: https://www.idefix.com/premium
@@ -335,7 +309,7 @@ Kampanya Koşulları:
 - Rent Go, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 13/24 ---
+--- IDEFIX PREMIUM KAMPANYA 12/23 ---
 BAŞLIK: Garenta Araç Kiralamada Geçerli %40 İndirim
 KAMPANYA ID: 12109
 LINK: https://www.idefix.com/premium
@@ -365,7 +339,7 @@ Kampanya Koşulları
 - Tüm kiralama sürecinde Garenta Genel Kiralama Koşulları geçerlidir.
 
 
---- IDEFIX PREMIUM KAMPANYA 14/24 ---
+--- IDEFIX PREMIUM KAMPANYA 13/23 ---
 BAŞLIK: Tivibu GO’ya eriş, dizi ve film keyfini ekstra ücret ödemeden yaşa!
 KAMPANYA ID: 8652
 LINK: https://www.idefix.com/premium
@@ -389,7 +363,7 @@ idefix Premium sayfasında müşteriye özel paylaşılan kodların alınması g
 - Kampanya detayları, koşulları ve geçerlilik süreleri idefix tarafından belirlenmekte olup, kullanıcıların en güncel bilgilere idefix kampanya açıklama sayfasından ulaşabilir. Kampanyalar; stok, katılımcı sayısı ve/veya belirli bir tarih aralığı ile sınırlı olabilir. idefix, TURKUVAZ MÜZİK KİTAP MAĞAZACILIK PAZARLAMA A.Ş. kampanya koşullarında önceden bildirimde bulunmaksızın değişiklik yapma, kampanyayı durdurma veya sonlandırma hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 15/24 ---
+--- IDEFIX PREMIUM KAMPANYA 14/23 ---
 BAŞLIK: Muud ile geniş müzik arşivi ve kesintisiz dinleme deneyiminin keyfini çıkar!
 KAMPANYA ID: 8653
 LINK: https://www.idefix.com/premium
@@ -421,7 +395,7 @@ Yüksek ses kalitesi,
 TürkTelekom müşterileri için internet kotasından harcamama özelliği ile keyfi yaşayın.
 
 
---- IDEFIX PREMIUM KAMPANYA 16/24 ---
+--- IDEFIX PREMIUM KAMPANYA 15/23 ---
 BAŞLIK: D&R Cafe'den Kahveniz Hediye
 KAMPANYA ID: 8695
 LINK: https://www.idefix.com/premium
@@ -448,7 +422,7 @@ KAMPANYA KOSULLARI:
 Turkuvaz Müzik Kitap Mağ. Paz. A.Ş. kampanya koşullarını değiştirme ve iptal etme hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 17/24 ---
+--- IDEFIX PREMIUM KAMPANYA 16/23 ---
 BAŞLIK: Premium üyelerimize özel kahve hediyesiyle keyifli bir mola
 KAMPANYA ID: 8688
 LINK: https://www.idefix.com/premium
@@ -472,7 +446,7 @@ Katılım Şartları
 - Turkuvaz Müzik Kitap Mağ. Paz. A.Ş. kampanya koşullarını değiştirme ve iptal etme hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 18/24 ---
+--- IDEFIX PREMIUM KAMPANYA 17/23 ---
 BAŞLIK: Praticar Araç Kiralamada Geçerli %40 İndirim
 KAMPANYA ID: 12108
 LINK: https://www.idefix.com/premium
@@ -503,7 +477,7 @@ Kampanya Koşulları
 - Tüm kiralama sürecinde Praticar Genel Kiralama Koşulları geçerlidir.
 
 
---- IDEFIX PREMIUM KAMPANYA 19/24 ---
+--- IDEFIX PREMIUM KAMPANYA 18/23 ---
 BAŞLIK: Yolcu360’tan Araç Kiralamada İndirim!
 KAMPANYA ID: 9224
 LINK: https://www.idefix.com/premium
@@ -536,7 +510,7 @@ Diğer Koşullar
 · Yolcu360 ve İdefix önceden haber vermeksizin kampanya koşullarında değişiklik yapma ve/veya kampanyayı iptal etme hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 20/24 ---
+--- IDEFIX PREMIUM KAMPANYA 19/23 ---
 BAŞLIK: Hızlı Çiçek Siparişlerinde %20 İndirim Fırsatı
 KAMPANYA ID: 11697
 LINK: https://www.idefix.com/premium
@@ -561,7 +535,7 @@ Kampanya Koşulları
 - Hızlı Çiçek, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 21/24 ---
+--- IDEFIX PREMIUM KAMPANYA 20/23 ---
 BAŞLIK: Biletinial’da seni bekleyen keyifli etkinlikleri kaçırma
 KAMPANYA ID: 9276
 LINK: https://www.idefix.com/premium
@@ -590,7 +564,7 @@ Kampanya Koşulları
 - Biletinial, kampanya koşullarında değişiklik yapma hakkını saklı tutar
 
 
---- IDEFIX PREMIUM KAMPANYA 22/24 ---
+--- IDEFIX PREMIUM KAMPANYA 21/23 ---
 BAŞLIK: Enterprise Araç Kiralamada Geçerli %30 İndirim
 KAMPANYA ID: 11324
 LINK: https://www.idefix.com/premium
@@ -618,7 +592,7 @@ Kampanya Koşulları
 - Kampanya kapsamında gerçekleştirilen tüm kiralamalarda Enterprise genel kiralama koşulları geçerlidir.
 
 
---- IDEFIX PREMIUM KAMPANYA 23/24 ---
+--- IDEFIX PREMIUM KAMPANYA 22/23 ---
 BAŞLIK: Taze Çiçek Uygulamasında Geçerli %15 İndirim
 KAMPANYA ID: 11130
 LINK: https://www.idefix.com/premium
@@ -642,7 +616,7 @@ Kampanya Koşulları:
 - Taze Çiçek, kampanya koşullarında değişiklik yapma ve kampanyayı önceden haber vermeksizin sonlandırma hakkını saklı tutar.
 
 
---- IDEFIX PREMIUM KAMPANYA 24/24 ---
+--- IDEFIX PREMIUM KAMPANYA 23/23 ---
 BAŞLIK: Wired Türkiye Dergisi Aboneliği İlk 2 Ay Ücretsiz
 KAMPANYA ID: 11367
 LINK: https://www.idefix.com/premium
@@ -733,13 +707,6 @@ ID: 12
 ANAHTAR: TAHTA
 SIPARIS SARTI: False
 OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Dominos_250k
-ID: 71
-ANAHTAR: Dominos_250k
-SIPARIS SARTI: True
-OGRENCI SARTI: True
 PAKET TIPI: monthly_yearly
 
 IS BIRLIGI: D&R Cafe
