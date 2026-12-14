@@ -1,11 +1,11 @@
 ==========================================================================================
 KAYNAK DOSYA: biöğrenci.txt
-SON GÜNCELLEME (UTC): 2026-12-13T01:18:08.454883+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T01:17:10.421324+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
 
 
-=== BIÖĞRENCİ TAM DETAY KAMPANYA HAVUZU (13/12/2026 03:33) ===
+=== BIÖĞRENCİ TAM DETAY KAMPANYA HAVUZU (14/12/2026 03:32) ===
 TOPLANAN BENZERSİZ KAMPANYA SAYISI: 115
 
 
@@ -14,7 +14,7 @@ BAŞLIK: Teknosa’da MacBook Pro ve iPad Pro Modellerinde Geçerli Öğrenciler
 LINK: https://biogrenci.com/firsat/teknosa-macbook-ogrenci-indirimi
 Teknosa’da MacBook Pro ve iPad Pro Modellerinde Geçerli Öğrencilere Özel 5.000TL İndirim!
 TEKNOLOJİ
-552 öğrenci faydalandı
+798 öğrenci faydalandı
 Teknosa’da MacBook Pro ve iPad Pro Modellerinde Geçerli Öğrencilere Özel 5.000TL İndirim!
 MacBook Pro ve iPad Pro Modellerinde Öğrencilere Özel 5.000TL İndiriminden hemen faydalan.
 Kampanyadan faydalanabilmek için ilgili kodun TKNS boşluk kod yazılarak 7889’a gönderilerek aktifleştirilmesi gerekmektedir.
@@ -22,7 +22,7 @@ Mağazada kampanyadan yararlanmak için kod aktifleştirme işleminin gerçekle�
 Teknosa.com’da kod aktifleştirmenin ardından üye girişi yapılıp, sepet adımında Size Özel Kampanyalar listesinden ilgili kampanyayı seçerek indirimden yararlanabilirsiniz.
 Kampanyadan faydalanmak için TEKNOCLUB üyesi olunması gerekmektedir. TeknoClub üyesi olmak için TEKNOCLUB yazıp 7889’a gönderebilirsiniz.
 FIRSATIN SÜRESİ DOLUYOR!
-2 GÜN 20 SA 26 DK 30 SN
+1 GÜN 20 SA 27 DK 30 SN
 Bu fırsattan yararlanmak için giriş yapmalısınız.
 Kayıt Ol
 Giriş Yap
@@ -62,7 +62,7 @@ BAŞLIK: Fiba Salon İKSV’de %50 Öğrenci İndirimi
 LINK: https://biogrenci.com/firsat/iksv-ogrenci-indirimi
 Fiba Salon İKSV’de %50 Öğrenci İndirimi
 SPOR & SANAT
-990 öğrenci faydalandı
+1.092 öğrenci faydalandı
 Fiba Salon İKSV’de %50 Öğrenci İndirimi
 Fiba Salon İKSV’de Fiba Öğrenci biletleriyle konserden tiyatroya, söyleşiden performanslara merak ettiğin ne varsa %50 indirimle keşfet!
 Fiba Öğrenci kapsamında sunulan indirimden yararlanmak için Passo üyeliği oluşturulmalı ve biletler passo.com.tr veya Passo satış noktalarından satın alınmalıdır. Satın alma sırasında kampanya ekranındaki kod alanına “fibaögrenci” yazılmalıdır.
@@ -96,11 +96,11 @@ BAŞLIK: Gaming Aksesuarlarında %15, Seçili Kulaklık, Hoparlör ve Telekom Ak
 LINK: https://biogrenci.com/firsat/mediamarkt-ogrenciye-ozel-indirim
 Gaming Aksesuarlarında %15, Seçili Kulaklık, Hoparlör ve Telekom Aksesuarlarında %10 Kupon!
 TEKNOLOJİ
-2.862 öğrenci faydalandı
+3.288 öğrenci faydalandı
 Gaming Aksesuarlarında %15, Seçili Kulaklık, Hoparlör ve Telekom Aksesuarlarında %10 Kupon!
 Gaming oyuncu aksesuarları için %15 ve seçili hoparlör, kulaklık ve telekom aksesuarlarında geçerli %10 kuponu kaçırma.
 FIRSATIN SÜRESİ DOLUYOR!
-4 GÜN 20 SA 25 DK 44 SN
+3 GÜN 20 SA 26 DK 46 SN
 Bu fırsattan yararlanmak için giriş yapmalısınız.
 Kayıt Ol
 Giriş Yap
@@ -133,7 +133,7 @@ BAŞLIK: MUBI tüm öğrencilere 90 gün ücretsiz
 LINK: https://biogrenci.com/firsat/mubi-ogrenci-uyeligi-hediye
 MUBI tüm öğrencilere 90 gün ücretsiz
 SPOR & SANAT
-9.246 öğrenci faydalandı
+9.552 öğrenci faydalandı
 MUBI tüm öğrencilere 90 gün ücretsiz
 Gelmiş geçmiş en büyük sinemacılardan günümüzün heyecan verici yönetmenlerine, kült klasiklerden yeni keşiflere. MUBI Öğrencileri Harika Filmler İzler. Sen de 90 gün ücretsiz izleyerek başla.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -167,7 +167,7 @@ BAŞLIK: Yves Rocher'de Öğrencilere Özel Ekstra 100TL veya 250TL İNDİRİM!
 LINK: https://biogrenci.com/firsat/yves-rocher-ogrenci-indirimi
 Yves Rocher'de Öğrencilere Özel Ekstra 100TL veya 250TL İNDİRİM!
 MODA & KOZMETİK
-85.140 öğrenci faydalandı
+85.776 öğrenci faydalandı
 Yves Rocher'de Öğrencilere Özel Ekstra 100TL veya 250TL İNDİRİM!
 İndirimlere ek 100TL & 250TL indirim kuponları mağaza ve onlineda seni bekliyor. Üstelik kargo bedava!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -200,7 +200,7 @@ BAŞLIK: Giyim & Aksesuarda 1.000 TL’ye 300 TL İndirim Fırsatı!
 LINK: https://biogrenci.com/firsat/n11-ogrenci-indirimi-giyim-aksesuar
 Giyim & Aksesuarda 1.000 TL’ye 300 TL İndirim Fırsatı!
 MODA & KOZMETİK
-50.256 öğrenci faydalandı
+50.694 öğrenci faydalandı
 Giyim & Aksesuarda 1.000 TL’ye 300 TL İndirim Fırsatı!
 n11 mobil uygulaması ve n11.com’da seçili Giyim & Aksesuar ürünlerinde 1.000 TL ve üzeri alışverişlerde 300 TL indirim fırsatını kaçırma! Üstelik seçili ürünlerde peşin fiyatına 6 taksit avantajı seni bekliyor.
 Ekranda yer alan indirim kodunu kopyala.
@@ -247,7 +247,7 @@ BAŞLIK: Trendyol'da Samsung Ürünlerinde Ekstra %5 Öğrenci İndirimi
 LINK: https://biogrenci.com/firsat/trendyol-ogrenci-indirimi
 Trendyol'da Samsung Ürünlerinde Ekstra %5 Öğrenci İndirimi
 TEKNOLOJİ
-70.236 öğrenci faydalandı
+70.422 öğrenci faydalandı
 Trendyol'da Samsung Ürünlerinde Ekstra %5 Öğrenci İndirimi
 Trendyol'da seçili Samsung ürünlerinde geçerli %5 öğrenci indirim kodun seni bekliyor!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -281,7 +281,7 @@ BAŞLIK: Flormar'dan Öğrencilere Özel 399 TL üzerine %60 İndirim
 LINK: https://biogrenci.com/firsat/flormar-ogrenci-indirimi
 Flormar'dan Öğrencilere Özel 399 TL üzerine %60 İndirim
 MODA & KOZMETİK
-43.014 öğrenci faydalandı
+43.872 öğrenci faydalandı
 Flormar'dan Öğrencilere Özel 399 TL üzerine %60 İndirim
 Sadece öğrencilere özel 399 TL üzerine %60 indirim kampanyasından sen de yararlanan!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -313,7 +313,7 @@ BAŞLIK: İstanbulkart Öğrenci Abonman harcamalarının %50’si iade!
 LINK: https://biogrenci.com/firsat/istanbulkart-ogrenci-indirimi
 İstanbulkart Öğrenci Abonman harcamalarının %50’si iade!
 ULAŞIM
-19.314 öğrenci faydalandı
+19.464 öğrenci faydalandı
 İstanbulkart Öğrenci Abonman harcamalarının %50’si iade!
 Ayda 1 kez İstanbulkart mobil uygulamasından UPTION Kart ile yapacağın İstanbulkart Öğrenci Abonman harcamalarının %50’si iade.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -351,7 +351,7 @@ BAŞLIK: Muscent ‘ten Öğrencilere Özel %20 İndirim!
 LINK: https://biogrenci.com/firsat/muscent-ogrenci-indirimi
 Muscent ‘ten Öğrencilere Özel %20 İndirim!
 MODA & KOZMETİK
-99.696 öğrenci faydalandı
+100.380 öğrenci faydalandı
 Muscent ‘ten Öğrencilere Özel %20 İndirim!
 50’ye yakın mağazamızda ve web sitemizde, sen neredeysen Muscent Parfümleri seninle!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -387,7 +387,7 @@ BAŞLIK: Ayakkabı & Çantada 3.500 TL’ye 600 TL İndirim Fırsatı!
 LINK: https://biogrenci.com/firsat/n11-ogrenci-indirimi-ayakkabi-canta
 Ayakkabı & Çantada 3.500 TL’ye 600 TL İndirim Fırsatı!
 MODA & KOZMETİK
-10.278 öğrenci faydalandı
+10.374 öğrenci faydalandı
 Ayakkabı & Çantada 3.500 TL’ye 600 TL İndirim Fırsatı!
 n11 mobil uygulaması ve n11.com’da seçili Ayakkabı & Çanta ürünlerinde 3.500 TL ve üzeri alışverişlerde 600 TL indirim fırsatını kaçırma! Üstelik seçili ürünlerde peşin fiyatına 6 taksit avantajı seni bekliyor.
 Ekranda yer alan indirim kodunu kopyala.
@@ -430,50 +430,11 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 
 
 --- BIÖĞRENCİ KAMPANYA 12/115 ---
-BAŞLIK: Farmasi'de Öğrencilere Özel 150 TL veya 250 TL İNDİRİM!
-LINK: https://biogrenci.com/firsat/farmasi-ogrenci-indirimi
-Farmasi'de Öğrencilere Özel 150 TL veya 250 TL İNDİRİM!
-MODA & KOZMETİK
-1.998 öğrenci faydalandı
-Farmasi'de Öğrencilere Özel 150 TL veya 250 TL İNDİRİM!
-Makyaj, cilt bakımı, kişisel bakım ve gıda takviyesi alışverişlerinde 150 TL veya 250 TL ekstra indirim fırsatı seni bekliyor!
-FIRSATIN SÜRESİ DOLUYOR!
-20 SA 22 DK 21 SN
-Bu fırsattan yararlanmak için giriş yapmalısınız.
-Kayıt Ol
-Giriş Yap
-Paylaş
-FIRSAT REHBERİ
-Fırsat detayları
-Güzelliğine, bakımına ve günlük rutinine öğrenci dostu bir dokunuş!
-Farmasi'de makyajdan cilt bakımına, kişisel bakımdan gıda takviyelerine kadar aradığın pek çok ürün avantajlı alışveriş fırsatlarıyla seni bekliyor!
-Bi’öğrenci kullanıcılarına özel kampanya kapsamında 1.500 TL üzeri alışverişlerde 150 TL, 2.500 TL üzeri alışverişlerde ise 250 TL ekstra indirim kazanabilirsin.
-Bi’öğrenci üzerinden kupon kodunu al, Farmasi'de favorilerini seç ve alışverişini daha avantajlı hale getir!
-KULLANMADAN ÖNCE
-Kampanya koşulları
-Kampanya, 13 Kasım – 13 Aralık 2026 tarihleri arasında Bi’öğrenci kullanıcılarına özel olarak geçerlidir.
-150 TL ekstra indirim kuponu, 1.500 TL üzeri alışverişlerde geçerlidir.
-250 TL ekstra indirim kuponu, 2.500 TL üzeri alışverişlerde geçerlidir.
-Kampanya; makyaj, cilt bakımı, kişisel bakım ve gıda takviyesi kategorilerindeki ürünlerde geçerlidir.
-Kampanyadan yararlanabilmek için Bi’öğrenci üzerinden alınan kupon kodunun alışveriş sırasında ilgili indirim kuponu alanına girilmesi gerekmektedir.
-Her kullanıcı, aynı kupon kodundan yalnızca 1 kez yararlanabilir.
-Kupon kodları tek kullanımlıktır ve nakde çevrilemez.
-Kupon kodları 13 Aralık 2026 saat 23:59'a kadar geçerlidir. Bu tarih ve saatten sonra kullanılmayan kuponlar geçerliliğini yitirecek olup herhangi bir alışverişte kullanılamayacaktır.
-Farmasi, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
-HIZLI YANITLAR
-FARMASİ öğrenci fırsatı kısa özeti
-BİR SORUN MU VAR?
-Yardıma ihtiyacın olursa buradayız.
-Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
-İletişime geç
-
-
---- BIÖĞRENCİ KAMPANYA 13/115 ---
 BAŞLIK: Seçili Elektronik Ürünlerinde %3 İndirim Fırsatı!
 LINK: https://biogrenci.com/firsat/n11-ogrenci-indirimi-elektronik
 Seçili Elektronik Ürünlerinde %3 İndirim Fırsatı!
 TEKNOLOJİ
-22.686 öğrenci faydalandı
+22.812 öğrenci faydalandı
 Seçili Elektronik Ürünlerinde %3 İndirim Fırsatı!
 n11 mobil uygulaması ve n11.com’da seçili elektronik ürünlerinde %3 indirim fırsatını kaçırma! Üstelik seçili ürünlerde peşin fiyatına 6 taksit avantajı seni bekliyor.
 Ekranda yer alan indirim kodunu kopyala.
@@ -515,12 +476,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 14/115 ---
+--- BIÖĞRENCİ KAMPANYA 13/115 ---
 BAŞLIK: Öğrencilere ve Eğitim Çalışanlarına Özel Seçili ASUS Dizüstü Bilgisayarlarda %5 İndirim!
 LINK: https://biogrenci.com/firsat/asus-ogrenci-indirimi
 Öğrencilere ve Eğitim Çalışanlarına Özel Seçili ASUS Dizüstü Bilgisayarlarda %5 İndirim!
 TEKNOLOJİ
-5.460 öğrenci faydalandı
+5.508 öğrenci faydalandı
 Öğrencilere ve Eğitim Çalışanlarına Özel Seçili ASUS Dizüstü Bilgisayarlarda %5 İndirim!
 ASUS dizüstü bilgisayarlarda %5 indirim fırsatını kaçırma.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -551,12 +512,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 15/115 ---
+--- BIÖĞRENCİ KAMPANYA 14/115 ---
 BAŞLIK: Yemeksepeti'nden Tüm Öğrencilere 270 TL Öğrenci İndirimi!
 LINK: https://biogrenci.com/firsat/yemeksepeti-ogrenci-indirimi
 Yemeksepeti'nden Tüm Öğrencilere 270 TL Öğrenci İndirimi!
 YEME & İÇME
-514.470 öğrenci faydalandı
+518.496 öğrenci faydalandı
 Yemeksepeti'nden Tüm Öğrencilere 270 TL Öğrenci İndirimi!
 Yemeksepeti’nden son bir yılda vereceğin ilk yemek siparişinde 360TL'lik sepette 270 TL indirimin tadını çıkar!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -588,12 +549,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 16/115 ---
+--- BIÖĞRENCİ KAMPANYA 15/115 ---
 BAŞLIK: Digiturk Yıldız Dolu Paket Öğrencilere Sadece 199 TL/Ay!
 LINK: https://biogrenci.com/firsat/digiturk-ogrenci-indirimi
 Digiturk Yıldız Dolu Paket Öğrencilere Sadece 199 TL/Ay!
 SPOR & SANAT
-39.972 öğrenci faydalandı
+40.164 öğrenci faydalandı
 Digiturk Yıldız Dolu Paket Öğrencilere Sadece 199 TL/Ay!
 Süper Lig maçları, Premier Lig, Ligue 1, Formula 1 ve çok daha fazlası bu pakette!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -626,12 +587,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 17/115 ---
+--- BIÖĞRENCİ KAMPANYA 16/115 ---
 BAŞLIK: Arby's®'ten Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/arbys-ogrenci-indirimi
 Arby's®'ten Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-90.984 öğrenci faydalandı
+91.530 öğrenci faydalandı
 Arby's®'ten Tüm Öğrencilere İndirimli Menü!
 Arby's® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Roast Beef Deluxe menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -665,12 +626,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 18/115 ---
+--- BIÖĞRENCİ KAMPANYA 17/115 ---
 BAŞLIK: S Sport Plus Öğrencilere Yıllık Sadece 1.999TL!
 LINK: https://biogrenci.com/firsat/ssport-plus-ogrenci-indirimi
 S Sport Plus Öğrencilere Yıllık Sadece 1.999TL!
 SPOR & SANAT
-10.704 öğrenci faydalandı
+10.740 öğrenci faydalandı
 S Sport Plus Öğrencilere Yıllık Sadece 1.999TL!
 EuroLeague, LaLiga, Bundesliga, Serie A, NBA, UFC, ATP Masters 1000, MotoGP ve dünyanın önde gelen birçok spor organizasyonunu S Sport Plus ayrıcalığıyla ister Smart TV’den ister webten ister cepten 2.799 TL yerine 1.999 TL’ye 1 yıl izleyebilirsiniz.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -702,12 +663,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 19/115 ---
+--- BIÖĞRENCİ KAMPANYA 18/115 ---
 BAŞLIK: Burger King®'den Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/burger-king-ogrenci-indirimi
 Burger King®'den Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-231.738 öğrenci faydalandı
+232.770 öğrenci faydalandı
 Burger King®'den Tüm Öğrencilere İndirimli Menü!
 Burger King® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Double King Chicken® menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -742,12 +703,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 20/115 ---
+--- BIÖĞRENCİ KAMPANYA 19/115 ---
 BAŞLIK: Üniversiteli Akbanklı’ya özel Ücretsiz ISIC Sanal Öğrenci Kartı
 LINK: https://biogrenci.com/firsat/universiteli-akbankli-ucretsiz-isic-sanal-ogrenci-karti
 Üniversiteli Akbanklı’ya özel Ücretsiz ISIC Sanal Öğrenci Kartı
 KARİYER & EĞİTİM
-14.190 öğrenci faydalandı
+14.208 öğrenci faydalandı
 Üniversiteli Akbanklı’ya özel Ücretsiz ISIC Sanal Öğrenci Kartı
 Üniversiteli Akbank'lı programına katıl, Akbank Mobil’den aldığın kampanya koduyla UNESCO tarafından onaylanan, uluslararası alanda kabul edilen ISIC kartına hemen sahip ol!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -777,12 +738,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 21/115 ---
+--- BIÖĞRENCİ KAMPANYA 20/115 ---
 BAŞLIK: Öğrencilere 1 GB Değerinde Hediye, Ücretsiz Dil Eğitimi ve Burs Avantajları!
 LINK: https://biogrenci.com/firsat/ogrencilere-1-gb-degerinde-hediye-ucretsiz-dil-egitimi-ve-burs-avantajlari
 Öğrencilere 1 GB Değerinde Hediye, Ücretsiz Dil Eğitimi ve Burs Avantajları!
 KARİYER & EĞİTİM
-32.700 öğrenci faydalandı
+32.730 öğrenci faydalandı
 Öğrencilere 1 GB Değerinde Hediye, Ücretsiz Dil Eğitimi ve Burs Avantajları!
 Bi'öğrenci ve British Centre' iş birliğiyle İstanbul’daki üniversite öğrencilerine özel bu kampanyada, herkese 1 GB değerinde hediye, ücretsiz dil eğitimi, ücretsiz Speaking Club ve burs imkanları.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -816,12 +777,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 22/115 ---
+--- BIÖĞRENCİ KAMPANYA 21/115 ---
 BAŞLIK: Popeyes®'tan Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/popeyes-ogrenci-indirimi
 Popeyes®'tan Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-220.104 öğrenci faydalandı
+221.424 öğrenci faydalandı
 Popeyes®'tan Tüm Öğrencilere İndirimli Menü!
 Popeyes® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Popchicken menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -855,12 +816,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 23/115 ---
+--- BIÖĞRENCİ KAMPANYA 22/115 ---
 BAŞLIK: Geleceğin Çocuk Uzmanlarına Dev Destek: %100 Burslu Eğitim Programları Başlıyor!
 LINK: https://biogrenci.com/firsat/gelecegin-cocuk-uzmanlarina-dev-destek-100-burslu-egitim-programlari-basliyor
 Geleceğin Çocuk Uzmanlarına Dev Destek: %100 Burslu Eğitim Programları Başlıyor!
 KARİYER & EĞİTİM
-6.444 öğrenci faydalandı
+6.474 öğrenci faydalandı
 Geleceğin Çocuk Uzmanlarına Dev Destek: %100 Burslu Eğitim Programları Başlıyor!
 Çocuk Bilimleri Enstitüsü’nden seçili bölümlerdeki lisans öğrencilerine özel, mesleki gelişimi destekleyen sertifika programları şimdi Bi’öğrenci’de tamamen ücretsiz.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -886,12 +847,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 24/115 ---
+--- BIÖĞRENCİ KAMPANYA 23/115 ---
 BAŞLIK: Usta Pideci®'den Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/usta-pideciden-tum-ogrencilere-indirimli-menu
 Usta Pideci®'den Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-29.826 öğrenci faydalandı
+29.976 öğrenci faydalandı
 Usta Pideci®'den Tüm Öğrencilere İndirimli Menü!
 Usta Pideci® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Kıymalı Patatesli Pide menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -924,12 +885,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 25/115 ---
+--- BIÖĞRENCİ KAMPANYA 24/115 ---
 BAŞLIK: Usta Dönerci®'den Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/usta-donerciden-tum-ogrencilere-indirimli-menu
 Usta Dönerci®'den Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-42.354 öğrenci faydalandı
+42.504 öğrenci faydalandı
 Usta Dönerci®'den Tüm Öğrencilere İndirimli Menü!
 Usta Dönerci® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Ekmek Arası Tavuk Döner menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -963,12 +924,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 26/115 ---
+--- BIÖĞRENCİ KAMPANYA 25/115 ---
 BAŞLIK: SBARRO®'dan Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/sbarro-ogrenci-indirimi
 SBARRO®'dan Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-28.644 öğrenci faydalandı
+28.764 öğrenci faydalandı
 SBARRO®'dan Tüm Öğrencilere İndirimli Menü!
 SBARRO® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Küçük Boy Eko Sucuklu Pizza siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -1002,12 +963,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 27/115 ---
+--- BIÖĞRENCİ KAMPANYA 26/115 ---
 BAŞLIK: SUBWAY®'den Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/subway-ogrenci-indirimi
 SUBWAY®'den Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-32.610 öğrenci faydalandı
+32.784 öğrenci faydalandı
 SUBWAY®'den Tüm Öğrencilere İndirimli Menü!
 SUBWAY® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Teriyaki Tavuk Sandviç (15 cm.) menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -1041,12 +1002,12 @@ Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
 İletişime geç
 
 
---- BIÖĞRENCİ KAMPANYA 28/115 ---
+--- BIÖĞRENCİ KAMPANYA 27/115 ---
 BAŞLIK: lifebox 100GB Saklama Alanı Tüm Öğrencilere 2 Ay ÜCRETSİZ!
 LINK: https://biogrenci.com/firsat/lifebox-100gb-saklama-alani-tum-ogrencilere-2-ay-ucretsiz
 lifebox 100GB Saklama Alanı Tüm Öğrencilere 2 Ay ÜCRETSİZ!
 TEKNOLOJİ
-13.782 öğrenci faydalandı
+13.794 öğrenci faydalandı
 lifebox 100GB Saklama Alanı Tüm Öğrencilere 2 Ay ÜCRETSİZ!
 Fotoğraf, video ve rehberini yedekle, telefonunda yeni anılara yer aç. Tüm cihazlarından bulut depolama ile verilerine dilediğin zaman dilediğin yerden ulaş!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -1069,6 +1030,42 @@ Her bir müşteri kampanyadan yalnızca 1 kez yararlanabilir.
 Lifecell Bulut Çözümleri A.Ş, kampanya süresi boyunca değişiklik yapma hakkını saklı tutar.
 HIZLI YANITLAR
 lifebox öğrenci fırsatı kısa özeti
+BİR SORUN MU VAR?
+Yardıma ihtiyacın olursa buradayız.
+Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
+İletişime geç
+
+
+--- BIÖĞRENCİ KAMPANYA 28/115 ---
+BAŞLIK: Farmasi'de Öğrencilere Özel 150 TL veya 250 TL İNDİRİM!
+LINK: https://biogrenci.com/firsat/farmasi-ogrenci-indirimi
+Farmasi'de Öğrencilere Özel 150 TL veya 250 TL İNDİRİM!
+SONA ERDİ
+MODA & KOZMETİK
+2.004 öğrenci faydalandı
+Farmasi'de Öğrencilere Özel 150 TL veya 250 TL İNDİRİM!
+Makyaj, cilt bakımı, kişisel bakım ve gıda takviyesi alışverişlerinde 150 TL veya 250 TL ekstra indirim fırsatı seni bekliyor!
+Bu fırsatın süresi dolmuş. Bitiş tarihi: 14.12.2026 00:00
+Paylaş
+FIRSAT REHBERİ
+Fırsat detayları
+Güzelliğine, bakımına ve günlük rutinine öğrenci dostu bir dokunuş!
+Farmasi'de makyajdan cilt bakımına, kişisel bakımdan gıda takviyelerine kadar aradığın pek çok ürün avantajlı alışveriş fırsatlarıyla seni bekliyor!
+Bi’öğrenci kullanıcılarına özel kampanya kapsamında 1.500 TL üzeri alışverişlerde 150 TL, 2.500 TL üzeri alışverişlerde ise 250 TL ekstra indirim kazanabilirsin.
+Bi’öğrenci üzerinden kupon kodunu al, Farmasi'de favorilerini seç ve alışverişini daha avantajlı hale getir!
+KULLANMADAN ÖNCE
+Kampanya koşulları
+Kampanya, 13 Kasım – 13 Aralık 2026 tarihleri arasında Bi’öğrenci kullanıcılarına özel olarak geçerlidir.
+150 TL ekstra indirim kuponu, 1.500 TL üzeri alışverişlerde geçerlidir.
+250 TL ekstra indirim kuponu, 2.500 TL üzeri alışverişlerde geçerlidir.
+Kampanya; makyaj, cilt bakımı, kişisel bakım ve gıda takviyesi kategorilerindeki ürünlerde geçerlidir.
+Kampanyadan yararlanabilmek için Bi’öğrenci üzerinden alınan kupon kodunun alışveriş sırasında ilgili indirim kuponu alanına girilmesi gerekmektedir.
+Her kullanıcı, aynı kupon kodundan yalnızca 1 kez yararlanabilir.
+Kupon kodları tek kullanımlıktır ve nakde çevrilemez.
+Kupon kodları 13 Aralık 2026 saat 23:59'a kadar geçerlidir. Bu tarih ve saatten sonra kullanılmayan kuponlar geçerliliğini yitirecek olup herhangi bir alışverişte kullanılamayacaktır.
+Farmasi, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+HIZLI YANITLAR
+FARMASİ öğrenci fırsatı kısa özeti
 BİR SORUN MU VAR?
 Yardıma ihtiyacın olursa buradayız.
 Fırsat kullanımıyla ilgili sorunu bize iletebilirsin.
@@ -4149,11 +4146,11 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: chippin.txt
-SON GÜNCELLEME (UTC): 2026-12-13T04:12:36.998446+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T05:00:40.191022+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
 === CHIPPIN GÜNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-13T07:12:36.996467+03:00
+KONTROL TARİHİ: 2026-12-14T08:00:40.185651+03:00
 TOPLANAN BENZERSİZ KAMPANYA: 77
 BAŞARIYLA OKUNAN: 77
 OKUNAMAYAN: 0
@@ -7068,11 +7065,11 @@ Chippin ve Pocket eSIM kampanya koşullarını değiştirme ve kampanyayı durdu
 
 ==========================================================================================
 KAYNAK DOSYA: enpara.txt
-SON GÜNCELLEME (UTC): 2026-12-13T04:13:50.480712+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T05:01:56.803818+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
 === ENPARA KAMPANYALARI ===
-KONTROL TARİHİ: 2026-12-13T07:12:38.793295+03:00
+KONTROL TARİHİ: 2026-12-14T08:00:41.951102+03:00
 TOPLAM KAMPANYA: 27
 BAŞARIYLA OKUNAN: 27
 OKUNAMAYAN: 0
@@ -7911,15 +7908,15 @@ Nelere dikkat etmelisiniz?
 
 ==========================================================================================
 KAYNAK DOSYA: garanti.txt
-SON GÜNCELLEME (UTC): 2026-12-13T03:00:13.592512+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T04:02:08.451669+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== GARANTİ BONUS GÜNCEL KAMPANYA HAVUZU (13/12/2026 05:26) ===
-TOPLANAN BENZERSİZ DETAY LİNKİ: 237
-KONTROL TARİHİ: 13 Aralık 2026
+=== GARANTİ BONUS GÜNCEL KAMPANYA HAVUZU (14/12/2026 06:25) ===
+TOPLANAN BENZERSİZ DETAY LİNKİ: 236
+KONTROL TARİHİ: 14 Aralık 2026
 
 
---- GARANTİ KAMPANYA 1/237 ---
+--- GARANTİ KAMPANYA 1/236 ---
 BAŞLIK: OTOMATIK FATURA ÖDEME TALIMATINIZA 800 TL'YE VARAN BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/ofo-1126
 SON TARİH: 2 Mayıs 2027
@@ -7956,7 +7953,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Aralık 2026 - 1 Mayıs 2027
 
 
---- GARANTİ KAMPANYA 2/237 ---
+--- GARANTİ KAMPANYA 2/236 ---
 BAŞLIK: MARKET ALIŞVERIŞINIZE 1.250 TL, BONUSFLAŞ ILE ÖDEMEYE 1.300 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -8008,7 +8005,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 3/237 ---
+--- GARANTİ KAMPANYA 3/236 ---
 BAŞLIK: MARKET ALIŞVERIŞLERINIZE 1.200 TL, BONUSFLAŞ ILE ÖDEMELERE 1.500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanyasi
 SON TARİH: 4 Şubat 2027
@@ -8062,7 +8059,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 4/237 ---
+--- GARANTİ KAMPANYA 4/236 ---
 BAŞLIK: BONUS'A ÖZEL BEYAZ EŞYA VE ELEKTRONIK ALIŞVERIŞLERINIZE 1.750 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-beyaz-esya-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -8099,7 +8096,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 5/237 ---
+--- GARANTİ KAMPANYA 5/236 ---
 BAŞLIK: SEÇILI OKULLARDA YAPACAĞINIZ PEŞIN OKUL ÖDEMELERINIZE ÜCRETSIZ 3 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-secili-okullar-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -8135,7 +8132,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 6/237 ---
+--- GARANTİ KAMPANYA 6/236 ---
 BAŞLIK: GIYIM, AYAKKABI VE ÇANTA ALIŞVERIŞLERINIZE TOPLAM 1.500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-giyim-canta-kampanya
 SON TARİH: 4 Şubat 2027
@@ -8176,7 +8173,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 7/237 ---
+--- GARANTİ KAMPANYA 7/236 ---
 BAŞLIK: 2.000 TL - 1.000.000 TL ARASI DIJITAL.GIB.GOV.TR'DEN YAPILAN GELIR VERGISI ÖDEMELERINIZE 3 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-vergi-taksit-kampanyasi
 SON TARİH: 15 Aralık 2026
@@ -8218,7 +8215,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 15 Aralık 2026
 
 
---- GARANTİ KAMPANYA 8/237 ---
+--- GARANTİ KAMPANYA 8/236 ---
 BAŞLIK: 1.000.000 TL - 5.000.000 TL ARASI DIJITAL.GIB.GOV.TR'DEN YAPILAN GELIR VERGISI ÖDEMELERINIZE ÜCRETSIZ 2 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-gelir-vergisi-kampanyasi
 SON TARİH: 15 Aralık 2026
@@ -8261,7 +8258,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 15 Aralık 2026
 
 
---- GARANTİ KAMPANYA 9/237 ---
+--- GARANTİ KAMPANYA 9/236 ---
 BAŞLIK: MOBILYA ALIŞVERIŞINIZE 2.000 TL, MOBIL TEMASSIZ VEYA QR ILE ÖDEMEYE 2.050 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-mobilya-alisveris-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -8317,7 +8314,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 10/237 ---
+--- GARANTİ KAMPANYA 10/236 ---
 BAŞLIK: GARANTI BBVA POS'U OLAN OKULLARDA PEŞIN ÖDEMELERINIZE FAIZSIZ 3 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/garanti-bbva-egitim-kampanyalari
 SON TARİH: 15 Aralık 2026
@@ -8353,7 +8350,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 15 Aralık 2026
 
 
---- GARANTİ KAMPANYA 11/237 ---
+--- GARANTİ KAMPANYA 11/236 ---
 BAŞLIK: E-TICARET ALIŞVERIŞLERINE 1.050 TL, GARANTIPAY ILE 1.200 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-eticaret-gp-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -8408,7 +8405,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 12/237 ---
+--- GARANTİ KAMPANYA 12/236 ---
 BAŞLIK: E-TICARET ALIŞVERIŞLERINE 1.250 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-alisveris-eticaret-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -8466,7 +8463,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 13/237 ---
+--- GARANTİ KAMPANYA 13/236 ---
 BAŞLIK: DOĞALGAZ FATURASI ÖDEMELERINE 3 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-dogalgaz-taksit-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -8495,7 +8492,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 14/237 ---
+--- GARANTİ KAMPANYA 14/236 ---
 BAŞLIK: RESTORAN HARCAMALARINIZA 500 TL, MOBIL TEMASSIZ VEYA QR ILE ÖDEMEYE 600 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-restoran-bf-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -8546,7 +8543,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 15/237 ---
+--- GARANTİ KAMPANYA 15/236 ---
 BAŞLIK: HASTANE VE ECZANE ÖDEMELERINIZE ÜCRETSIZ TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-hastane-eczane-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -8586,7 +8583,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 16/237 ---
+--- GARANTİ KAMPANYA 16/236 ---
 BAŞLIK: YAPI MARKET VE ISITMA-SOĞUTMADA 1.500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-yapi-market-kampanyasi
 SON TARİH: 4 Şubat 2027
@@ -8626,7 +8623,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 17/237 ---
+--- GARANTİ KAMPANYA 17/236 ---
 BAŞLIK: BONUS PARKORMAN'DA %10 BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-parkorman-eglence-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -8663,7 +8660,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak 2027 - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 18/237 ---
+--- GARANTİ KAMPANYA 18/236 ---
 BAŞLIK: BONUS ILE YURT DIŞI ALIŞVERIŞLERINIZE 1.250 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-yurt-disi-kampanyasi
 SON TARİH: 9 Şubat 2027
@@ -8699,7 +8696,7 @@ BONUS GEÇERLİLİK TARİHİ
 8 Ocak - 8 Şubat 2027
 
 
---- GARANTİ KAMPANYA 19/237 ---
+--- GARANTİ KAMPANYA 19/236 ---
 BAŞLIK: BONUS ILE YURT DIŞI INTERNET ALIŞVERIŞINIZE 250 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-alisveris-internet-kampanyalari
 SON TARİH: 9 Şubat 2027
@@ -8733,7 +8730,7 @@ BONUS GEÇERLİLİK TARİHİ
 8 Ocak - 8 Şubat 2027
 
 
---- GARANTİ KAMPANYA 20/237 ---
+--- GARANTİ KAMPANYA 20/236 ---
 BAŞLIK: BONUS ILE YURT DIŞI ALIŞVERIŞINIZE 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-alisveris-bf-kampanyalari
 SON TARİH: 9 Şubat 2027
@@ -8770,7 +8767,7 @@ BONUS GEÇERLİLİK TARİHİ
 8 Ocak - 8 Şubat 2027
 
 
---- GARANTİ KAMPANYA 21/237 ---
+--- GARANTİ KAMPANYA 21/236 ---
 BAŞLIK: YURT IÇI VE YURT DIŞI DUTY FREE ALIŞVERIŞINIZE 400 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-duty-free-kampanyasi
 SON TARİH: 9 Şubat 2027
@@ -8806,7 +8803,7 @@ BONUS GEÇERLİLİK TARİHİ
 8 Ocak - 8 Şubat 2027
 
 
---- GARANTİ KAMPANYA 22/237 ---
+--- GARANTİ KAMPANYA 22/236 ---
 BAŞLIK: BONUS PLATINUM'LA ILK INTERNET ALIŞVERIŞINIZE 150 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-platinum-eticaret-kampanyasi
 SON TARİH: 4 Şubat 2027
@@ -8842,7 +8839,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak 2027 - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 23/237 ---
+--- GARANTİ KAMPANYA 23/236 ---
 BAŞLIK: BONUS PLATINUM'LA RESTORAN HARCAMALARINIZA 300 TL, MOBIL TEMASSIZ VEYA QR ILE ÖDEMEYE 350 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-platinum-restoran-kampanya
 SON TARİH: 4 Şubat 2027
@@ -8890,7 +8887,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 24/237 ---
+--- GARANTİ KAMPANYA 24/236 ---
 BAŞLIK: BONUS'TAN GENÇLERE ÖZEL OPEN ENGLISH'TE 1.000 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-open-english-kampanya
 SON TARİH: 31 Aralık 2026
@@ -8929,7 +8926,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 25/237 ---
+--- GARANTİ KAMPANYA 25/236 ---
 BAŞLIK: BONUS'TAN GENÇLERE ÖZEL MIGROS HEMEN'DE 400 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/migros-hemen-gp-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -8980,7 +8977,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 26/237 ---
+--- GARANTİ KAMPANYA 26/236 ---
 BAŞLIK: BONUS'TAN GENÇLERE ÖZEL STARBUCKS'TA 300 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-starbucks-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -9018,7 +9015,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 27/237 ---
+--- GARANTİ KAMPANYA 27/236 ---
 BAŞLIK: BONUS'TAN GENÇLERE ÖZEL DOMINO'S'TA 400 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-dominos-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -9054,7 +9051,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 28/237 ---
+--- GARANTİ KAMPANYA 28/236 ---
 BAŞLIK: BONUS'TAN GENÇLERE ÖZEL COFFY'DE 300 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-coffy-kampanyasi
 SON TARİH: 4 Şubat 2027
@@ -9091,7 +9088,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 29/237 ---
+--- GARANTİ KAMPANYA 29/236 ---
 BAŞLIK: BONUS GENÇ'LE GIYIM ALIŞVERIŞINE 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-giyim-kampanyasi
 SON TARİH: 4 Şubat 2027
@@ -9128,7 +9125,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 30/237 ---
+--- GARANTİ KAMPANYA 30/236 ---
 BAŞLIK: BONUS GENÇ'LE KIRTASIYE HARCAMALARINA TOPLAM 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-kirtasiye-kampanya
 SON TARİH: 4 Şubat 2027
@@ -9164,7 +9161,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 31/237 ---
+--- GARANTİ KAMPANYA 31/236 ---
 BAŞLIK: BONUS GENÇ'LE MARKET ALIŞVERIŞLERINE 400 TL, MOBIL TEMASSIZ VEYA QR ILE ÖDEMENE 550 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-market-kampanya
 SON TARİH: 4 Şubat 2027
@@ -9213,7 +9210,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 32/237 ---
+--- GARANTİ KAMPANYA 32/236 ---
 BAŞLIK: BONUS GENÇ'LE RESTORAN, FAST FOOD VE KAHVE ZINCIRLERINDE 400 TL, MOBIL TEMASSIZ VEYA QR ILE ÖDEMENE 550 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-restoran-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -9260,7 +9257,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 33/237 ---
+--- GARANTİ KAMPANYA 33/236 ---
 BAŞLIK: BONUS GENÇ'LE, ZORLU PSM'NIN DÜZENLEDIĞI ETKINLIKLERDE %50'YE VARAN INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-indirim-kampanyasi
 SON TARİH: 1 Ekim 2027
@@ -9292,7 +9289,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 4 Ekim 2025 - 1 Ekim 2027
 
 
---- GARANTİ KAMPANYA 34/237 ---
+--- GARANTİ KAMPANYA 34/236 ---
 BAŞLIK: İLK BONUS KARTIN BJK BONUS OLSUN 1.000 TL BONUS KAZAN!
 LINK: https://www.bonus.com.tr/kampanyalar/bjk-bonus-basvuru-kampanya
 SON TARİH: 20 Ocak 2027
@@ -9327,7 +9324,7 @@ BONUS GEÇERLİLİK TARİHİ
 23 Ocak - 23 Şubat 2027
 
 
---- GARANTİ KAMPANYA 35/237 ---
+--- GARANTİ KAMPANYA 35/236 ---
 BAŞLIK: İLK BONUS KARTIN FENERBAHÇE BONUS OLSUN 1.000 TL BONUS KAZAN!
 LINK: https://www.bonus.com.tr/kampanyalar/fenerbahce-bonus-basvuru-kampanyalari
 SON TARİH: 20 Ocak 2027
@@ -9363,7 +9360,7 @@ BONUS GEÇERLİLİK TARİHİ
 23 Ocak - 23 Şubat 2027
 
 
---- GARANTİ KAMPANYA 36/237 ---
+--- GARANTİ KAMPANYA 36/236 ---
 BAŞLIK: İLK BONUS KARTIN TRABZONSPOR BONUS OLSUN 1.000 TL BONUS KAZAN!
 LINK: https://www.bonus.com.tr/kampanyalar/trabzonspor-bonus-basvuru-kampanya
 SON TARİH: 20 Ocak 2027
@@ -9398,7 +9395,7 @@ BONUS GEÇERLİLİK TARİHİ
 23 Ocak - 23 Şubat 2027
 
 
---- GARANTİ KAMPANYA 37/237 ---
+--- GARANTİ KAMPANYA 37/236 ---
 BAŞLIK: FENERBAHÇE SK SPOR OKULLARI'NDA %10 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/fenerbahce-sk-indirim-kampanya
 SON TARİH: 31 Aralık 2026
@@ -9428,7 +9425,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 16 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 38/237 ---
+--- GARANTİ KAMPANYA 38/236 ---
 BAŞLIK: FENERBAHÇE BONUS'LA FENERBAHÇE FUTBOL MAÇLARINDA ÖNCELIKLI BILET HAKKI!
 LINK: https://www.bonus.com.tr/kampanyalar/fenerbahce-bonus-bilet-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -9460,7 +9457,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 14 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 39/237 ---
+--- GARANTİ KAMPANYA 39/236 ---
 BAŞLIK: FENERIUM MAĞAZALARINDA VE FENERIUM.COM'DA %10 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/fenerium-spor-indirim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -9493,7 +9490,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 14 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 40/237 ---
+--- GARANTİ KAMPANYA 40/236 ---
 BAŞLIK: FENERBAHÇE SK SERKAN ACAR RESORT & SPORTS TOPUK YAYLASI'NDA %10 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/fenerbahce-sk-indirim-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -9523,7 +9520,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 14 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 41/237 ---
+--- GARANTİ KAMPANYA 41/236 ---
 BAŞLIK: YURT DIŞINDAKI OTELLERDE %5 NAKIT IADE!
 LINK: https://www.bonus.com.tr/kampanyalar/my-visa-otel-kampanyasi
 SON TARİH: 28 Şubat 2027
@@ -9577,7 +9574,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ekim 2026 - 28 Şubat 2027
 
 
---- GARANTİ KAMPANYA 42/237 ---
+--- GARANTİ KAMPANYA 42/236 ---
 BAŞLIK: YURT DIŞI RESTORANLARDA %10 NAKIT IADE!
 LINK: https://www.bonus.com.tr/kampanyalar/my-visa-restoran-kampanyalari
 SON TARİH: 28 Şubat 2027
@@ -9630,7 +9627,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ekim 2026 - 28 Şubat 2027
 
 
---- GARANTİ KAMPANYA 43/237 ---
+--- GARANTİ KAMPANYA 43/236 ---
 BAŞLIK: YURT DIŞI TAKSI VE ÖZEL ARAÇ YOLCULUKLARINDA %50 NAKIT IADE!
 LINK: https://www.bonus.com.tr/kampanyalar/my-visa-taksi-kampanya
 SON TARİH: 28 Şubat 2027
@@ -9685,7 +9682,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ekim 2026 - 28 Şubat 2027
 
 
---- GARANTİ KAMPANYA 44/237 ---
+--- GARANTİ KAMPANYA 44/236 ---
 BAŞLIK: TURKCELL PASAJ'DA PEŞIN FIYATINA 3 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/turkcell-pasaj-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -9725,7 +9722,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 45/237 ---
+--- GARANTİ KAMPANYA 45/236 ---
 BAŞLIK: AMAZON.COM.TR'DE PEŞIN FIYATINA 9 TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/amazon-eticaret-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -9760,7 +9757,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Temmuz - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 46/237 ---
+--- GARANTİ KAMPANYA 46/236 ---
 BAŞLIK: BONUSUNUZU TRENDYOL'DA HARCAMA IMKANI!
 LINK: https://www.bonus.com.tr/kampanyalar/trendyol-eticaret-bonus-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -9794,7 +9791,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Kasım 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 47/237 ---
+--- GARANTİ KAMPANYA 47/236 ---
 BAŞLIK: HEPSIBURADA'DA PEŞIN FIYATINA 6'YA VARAN TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/hepsiburada-eticaret-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -9832,7 +9829,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 48/237 ---
+--- GARANTİ KAMPANYA 48/236 ---
 BAŞLIK: SILVER LOGOLU MASTERCARD'INIZ ILE İSTANBUL HAVALIMANI'NDA ÜCRETSIZ BUGGY HIZMETI!
 LINK: https://www.bonus.com.tr/kampanyalar/istanbul-havalimani-buggy-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -9876,7 +9873,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 21 Eylül - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 49/237 ---
+--- GARANTİ KAMPANYA 49/236 ---
 BAŞLIK: SILVER LOGOLU MASTERCARD'INIZ ILE İSTANBUL HAVALIMANI'NDA ÜCRETSIZ HIZLI GEÇIŞ!
 LINK: https://www.bonus.com.tr/kampanyalar/mastercard-hizli-gecis-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -9920,7 +9917,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 21 Eylül - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 50/237 ---
+--- GARANTİ KAMPANYA 50/236 ---
 BAŞLIK: SILVER LOGOLU MASTERCARD'INIZ İSTANBUL HAVALIMANI'NDA ÜCRETSIZ GÜN OTOPARK HIZMETI!
 LINK: https://www.bonus.com.tr/kampanyalar/istanbul-havalimani-otopark-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -9965,7 +9962,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 21 Eylül - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 51/237 ---
+--- GARANTİ KAMPANYA 51/236 ---
 BAŞLIK: SILVER LOGOLU MASTERCARD SAHIPLERINE YURT DIŞI DUTY FREE HARCAMALARINDA %15 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/mastercard-duty-free-kampanyasi
 SON TARİH: 28 Mayıs 2027
@@ -10006,7 +10003,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Kasım 2026 - 28 Mayıs 2027
 
 
---- GARANTİ KAMPANYA 52/237 ---
+--- GARANTİ KAMPANYA 52/236 ---
 BAŞLIK: SILVER LOGOLU MASTERCARD SAHIPLERINE YURT DIŞI RESTORAN VE KAFE HARCAMALARINDA %15 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/mastercard-restoran-indirim-kampanyasi
 SON TARİH: 28 Mayıs 2027
@@ -10047,7 +10044,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Kasım 2026 - 28 Mayıs 2027
 
 
---- GARANTİ KAMPANYA 53/237 ---
+--- GARANTİ KAMPANYA 53/236 ---
 BAŞLIK: YURT DIŞINDAKI OTELLERDE %10 NAKIT IADE!
 LINK: https://www.bonus.com.tr/kampanyalar/mastercard-nakit-iade-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -10084,7 +10081,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 5 Ekim - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 54/237 ---
+--- GARANTİ KAMPANYA 54/236 ---
 BAŞLIK: BONUSLARINIZI ONLINE ALIŞVERIŞLERINIZDE DE KULLANIN!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-online-alisveris-listesi
 SON TARİH BELİRTİLMEMİŞ
@@ -10143,7 +10140,7 @@ GarantiPay ile yapacağınız işlemlerde de bonuslarınızı kullanabileceğini
 ︎︎⠀
 
 
---- GARANTİ KAMPANYA 55/237 ---
+--- GARANTİ KAMPANYA 55/236 ---
 BAŞLIK: SEÇILI OKULLARDA +TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/secili-okullarda-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -10177,7 +10174,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 56/237 ---
+--- GARANTİ KAMPANYA 56/236 ---
 BAŞLIK: BEYMEN'DE 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/beymen-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -10206,7 +10203,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 24 Eylül 2024 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 57/237 ---
+--- GARANTİ KAMPANYA 57/236 ---
 BAŞLIK: PIERRE CARDIN'DE 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/pierrecardin-taksit-giyim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -10232,7 +10229,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 3 Eylül 2021 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 58/237 ---
+--- GARANTİ KAMPANYA 58/236 ---
 BAŞLIK: U.S. POLO ASSN.'DE 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/uspoloassn-taksit-giyim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -10258,7 +10255,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 3 Eylül 2021 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 59/237 ---
+--- GARANTİ KAMPANYA 59/236 ---
 BAŞLIK: CACHAREL'DE 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/cacharel-taksit-giyim-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -10284,43 +10281,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 3 Eylül 2021 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 60/237 ---
-BAŞLIK: TEKNOSA'DA 17.500 TL VE ÜZERI ALIŞVERIŞLERDE 1.500 TL BONUS!
-LINK: https://www.bonus.com.tr/kampanyalar/teknosa-elektronik-bonus-kampanyasi
-SON TARİH: 3 Şubat 2027
-TEKNOSA'DA 17.500 TL VE ÜZERİ ALIŞVERİŞLERDE 1.500 TL BONUS!
-Anasayfa
-Kredi Kartı Kampanyaları
-Teknosa'da 17.500 TL ve üzeri alışverişlerde 1.500 TL bonus!
-Sektör: Elektronik / Marka: Teknosa
-KATILMAK İÇİN
-Kampanyadan yararlanabilmek için harcama işleminden önce kart sahibinin BonusFlaş mobil uygulamasını akıllı telefonuna indirmiş olması ve kampanyalar alanından ilgili kampanya için "Hemen Katıl" butonunu tuşlayarak katılmış olması gerekmektedir.
-BonusFlaş katılımı haricindeki alışverişler kampanyaya dahil olmayacaktır. Harcama işleminden sonra yapılan kampanya katılımları bonus kampanyasına dahil edilmeyecek ve geçmişe yönelik yararlandırma olmayacaktır.
-Sadece şahıs şirketi sahibi müşteriler ticari kartları ile BonusFlaş'tan kampanyaya katılım sağlayabilmektedir. Tüzel müşteriler kampanyaya dahil değildir.
-NASIL KAZANIRIM?
-Teknosa mağazaları ve www.teknosa.com'dan tek seferde yapılacak 17.500 TL ve üzeri peşin veya taksitli ödemelerde 1.500 TL bonus verilecektir.
-Kampanya dahilindeki işlemlerin mutlaka Garanti BBVA POS'u kullanılarak gerçekleştirilmiş olması gerekmektedir.
-DİĞER BİLGİLER:
-Kampanyaya Dahil Kartlar:
-Kampanyaya sadece Garanti Bonus kredi kartları, Flexi, Paracard, Bonus Genç, Money Bonus, sanal Bonus ve ek kartlar dahildir.
-Miles&Smiles Garanti BBVA kredi kartları, Miles&Smiles Garanti BBVA Business kredi kartları, Bonus Flexi, Shop&Fly kredi kartları, Shop&Fly Business kredi kartları ve mail order işlemleri kampanyaya dahil değildir.
-Diğer Bilgiler:
-Kampanya müşteri bazındadır. Bir müşteri kampanyadan en fazla 1.500 TL bonus kazanabilir.
-Kullanılmayan bonuslar 3 Şubat 2027 tarihinde geri alınacaktır.
-Kampanyaya peşin veya taksitli işlemler dahildir.
-Ödül kullanımları dahil değildir.
-Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.
-Yurt içi işlemler dahildir.
-Kampanya, Mail Order / Telephone Order (MO/TO) işlemleri için geçerli değildir. MO/TO işlemler, kartın fiziken kullanılmadığı; kart bilgilerinin telefon, e-posta veya benzeri uzaktan iletişim yöntemleriyle iş yeri/satıcı ile paylaşılarak gerçekleştirildiği işlemlerdir.
-Garanti BBVA ve Teknosa kampanya koşullarını değiştirme hakkını saklı tutar.
-ALIŞVERİŞE BAŞLA
-KAMPANYA BAŞLANGIÇ VE BİTİŞ
-12 - 13 Aralık 2026
-BONUS GEÇERLİLİK TARİHİ
-2 Ocak - 2 Şubat 2027
-
-
---- GARANTİ KAMPANYA 61/237 ---
+--- GARANTİ KAMPANYA 60/236 ---
 BAŞLIK: TROY LOGOLU GARANTI BBVA KREDI KARTLARINA ÖZEL AKARYAKIT HARCAMALARINIZA 250 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-troy-akaryakit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -10358,7 +10319,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 62/237 ---
+--- GARANTİ KAMPANYA 61/236 ---
 BAŞLIK: BOYNER'DE 7.500 TL VE ÜZERI ALIŞVERIŞE 1.000 TL BOYNER BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/boyner-giyim-bf-kampanyalari
 SON TARİH: 15 Ocak 2027
@@ -10394,7 +10355,7 @@ BONUS GEÇERLİLİK TARİHİ
 9 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 63/237 ---
+--- GARANTİ KAMPANYA 62/236 ---
 BAŞLIK: BEYMEN BEAUTY STUDIO'DA 5.000 TL VE ÜZERI ALIŞVERIŞE 750 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/beymen-beauty-studio-kampanyasi
 SON TARİH: 24 Şubat 2027
@@ -10431,7 +10392,7 @@ BONUS GEÇERLİLİK TARİHİ
 23 Ocak - 23 Şubat 2027
 
 
---- GARANTİ KAMPANYA 64/237 ---
+--- GARANTİ KAMPANYA 63/236 ---
 BAŞLIK: BEYMEN.COM'DA 50.000 TL VE ÜZERI ALIŞVERIŞLERINIZDE 1.000 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/beymen-gp-giyim-kampanyasi
 SON TARİH: 16 Şubat 2027
@@ -10470,7 +10431,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 65/237 ---
+--- GARANTİ KAMPANYA 64/236 ---
 BAŞLIK: BEYMEN'DE 75.000 TL VE ÜZERI ALIŞVERIŞE 5.000 TL BEYMEN BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/beymen-bf-giyim-kampanya
 SON TARİH: 1 Şubat 2027
@@ -10506,7 +10467,7 @@ BONUS GEÇERLİLİK TARİHİ
 9 Aralık - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 66/237 ---
+--- GARANTİ KAMPANYA 65/236 ---
 BAŞLIK: LAZZONI MOBILYA'DA PEŞIN FIYATINA 6 TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/lazzoni-mobilya-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -10535,7 +10496,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 8 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 67/237 ---
+--- GARANTİ KAMPANYA 66/236 ---
 BAŞLIK: PTTAVM'DE GARANTI BBVA TROY 1.000 TL'YE VARAN INDIRIM FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/troy-pttavm-indirim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -10575,7 +10536,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 7 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 68/237 ---
+--- GARANTİ KAMPANYA 67/236 ---
 BAŞLIK: EFOR GIYIM'DE 12.500 TL'YE 1.000 TL EFOR BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/efor-giyim-bonus-kampanyasi
 SON TARİH: 15 Şubat 2027
@@ -10617,7 +10578,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 6 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 69/237 ---
+--- GARANTİ KAMPANYA 68/236 ---
 BAŞLIK: CONVERSE'TE 5.000 TL VE ÜZERI ALIŞVERIŞE 500 TL CONVERSE BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/converse-bf-giyim-kampanyalari
 SON TARİH: 16 Ocak 2027
@@ -10652,7 +10613,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 70/237 ---
+--- GARANTİ KAMPANYA 69/236 ---
 BAŞLIK: FASHFED'DE 6.000 TL VE ÜZERI ALIŞVERIŞE 500 TL FASHFED BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/fashfed-bf-giyim-kampanyasi
 SON TARİH: 15 Ocak 2027
@@ -10688,7 +10649,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 71/237 ---
+--- GARANTİ KAMPANYA 70/236 ---
 BAŞLIK: GANT'TE 8.000 TL VE ÜZERI ALIŞVERIŞE 600 TL GANT BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/gant-bf-giyim-kampanyasi
 SON TARİH: 16 Ocak 2027
@@ -10723,7 +10684,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 72/237 ---
+--- GARANTİ KAMPANYA 71/236 ---
 BAŞLIK: HOUSE OF SUPERSTEP'TE 8.000 TL VE ÜZERI ALIŞVERIŞE 800 TL HOUSE OF SUPERSTEP BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/houseofsuperstep-bf-giyim-kampanyalari
 SON TARİH: 16 Ocak 2027
@@ -10759,7 +10720,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 73/237 ---
+--- GARANTİ KAMPANYA 72/236 ---
 BAŞLIK: INTERSPORT'TA 6.000 TL VE ÜZERI ALIŞVERIŞE 500 TL INTERSPORT BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/intersport-bf-giyim-kampanyasi
 SON TARİH: 16 Ocak 2027
@@ -10795,7 +10756,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 74/237 ---
+--- GARANTİ KAMPANYA 73/236 ---
 BAŞLIK: LACOSTE'TA 15.000 TL VE ÜZERI ALIŞVERIŞE 1.000 TL LACOSTE BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/lacoste-bf-giyim-kampanyasi
 SON TARİH: 16 Ocak 2027
@@ -10830,7 +10791,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 75/237 ---
+--- GARANTİ KAMPANYA 74/236 ---
 BAŞLIK: NAUTICA'DA 5.000 TL VE ÜZERI ALIŞVERIŞE 400 TL NAUTICA BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/nautica-bf-giyim-kampanyasi
 SON TARİH: 16 Ocak 2027
@@ -10866,7 +10827,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 76/237 ---
+--- GARANTİ KAMPANYA 75/236 ---
 BAŞLIK: SUPERSTEP'TE 8.000 TL VE ÜZERI ALIŞVERIŞE 800 TL SUPERSTEP BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/superstep-bf-giyim-kampanyasi
 SON TARİH: 16 Ocak 2027
@@ -10902,7 +10863,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 77/237 ---
+--- GARANTİ KAMPANYA 76/236 ---
 BAŞLIK: BONUS'TAN GENÇLERE ÖZEL BONUS ÇARŞI PAZARAMA'DA 250 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-pazarama-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -10953,7 +10914,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Ocak - 5 Şubat 2027
 
 
---- GARANTİ KAMPANYA 78/237 ---
+--- GARANTİ KAMPANYA 77/236 ---
 BAŞLIK: CONVERSE'TE 5.000 TL VE ÜZERI ALIŞVERIŞE 600 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/converse-gp-giyim-kampanyasi
 SON TARİH: 16 Şubat 2027
@@ -10990,7 +10951,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 79/237 ---
+--- GARANTİ KAMPANYA 78/236 ---
 BAŞLIK: FASHFED'DE 5.000 TL VE ÜZERI ALIŞVERIŞE 600 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/fashfed-giyim-gp-kampanya
 SON TARİH: 16 Şubat 2027
@@ -11027,7 +10988,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 80/237 ---
+--- GARANTİ KAMPANYA 79/236 ---
 BAŞLIK: GANT'TE 7.000 TL VE ÜZERI ALIŞVERIŞE 800 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/gant-gp-giyim-kampanya
 SON TARİH: 16 Şubat 2027
@@ -11064,7 +11025,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 81/237 ---
+--- GARANTİ KAMPANYA 80/236 ---
 BAŞLIK: INTERSPORT'TA 5.000 TL VE ÜZERI ALIŞVERIŞE 400 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/intersport-gp-giyim-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -11101,7 +11062,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 82/237 ---
+--- GARANTİ KAMPANYA 81/236 ---
 BAŞLIK: LACOSTE'TA 10.000 TL VE ÜZERI ALIŞVERIŞE 1.200 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/lacoste-gp-giyim-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -11138,7 +11099,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 83/237 ---
+--- GARANTİ KAMPANYA 82/236 ---
 BAŞLIK: NAUTICA'DA GARANTIPAY’LE 4.000 TL VE ÜZERI ALIŞVERIŞE 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/nautica-gp-giyim-kampanya
 SON TARİH: 16 Şubat 2027
@@ -11175,7 +11136,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 84/237 ---
+--- GARANTİ KAMPANYA 83/236 ---
 BAŞLIK: SUPERSTEP'TE 8.000 TL VE ÜZERI ALIŞVERIŞE 1.000 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/superstep-gp-giyim-kampanya
 SON TARİH: 16 Şubat 2027
@@ -11212,7 +11173,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 85/237 ---
+--- GARANTİ KAMPANYA 84/236 ---
 BAŞLIK: KAYSERI GYMBOREE'DE +2 DERS HEDIYE!
 LINK: https://www.bonus.com.tr/kampanyalar/kayseri-gymboree-taksit-kampanyasi
 SON TARİH: 31 Ocak 2027
@@ -11244,7 +11205,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 4 Aralık 2026 - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 86/237 ---
+--- GARANTİ KAMPANYA 85/236 ---
 BAŞLIK: KARACA GRUP'TA 500 TL KARACA GRUP BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/karaca-grup-bonus-kampanya
 SON TARİH: 1 Şubat 2027
@@ -11290,7 +11251,7 @@ BONUS GEÇERLİLİK TARİHİ
 4 Aralık - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 87/237 ---
+--- GARANTİ KAMPANYA 86/236 ---
 BAŞLIK: SIXT RENT A CAR'DA %30 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/sixt-arac-kiralama-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -11326,7 +11287,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 4 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 88/237 ---
+--- GARANTİ KAMPANYA 87/236 ---
 BAŞLIK: JUMBO'DA 500 TL JUMBO BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/jumbo-ev-tekstili-kampanyalari
 SON TARİH: 1 Şubat 2027
@@ -11366,7 +11327,7 @@ BONUS GEÇERLİLİK TARİHİ
 4 Aralık 2026 - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 89/237 ---
+--- GARANTİ KAMPANYA 88/236 ---
 BAŞLIK: BONUSFLAŞ'IN YENI YIL ÇEKILIŞIYLE TOGG, VESPA VEYA iPHONE 18 PRO MAX KAZANMA ŞANSINI YAKALAYABILIRSINIZ!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-bf-cekilis-kampanyasi
 SON TARİH: 19 Mart 2027
@@ -11412,7 +11373,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 90/237 ---
+--- GARANTİ KAMPANYA 89/236 ---
 BAŞLIK: PUMA'DA 5.000 TL VE ÜZERI ALIŞVERIŞE 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/puma-giyim-bf-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -11449,7 +11410,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 91/237 ---
+--- GARANTİ KAMPANYA 90/236 ---
 BAŞLIK: DERIMOD'DA 7.500 TL VE ÜZERI ALIŞVERIŞE 750 TL DERIMOD BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/derimod-giyim-bf-kampanyalari
 SON TARİH: 1 Şubat 2027
@@ -11486,7 +11447,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 Aralık 2026 - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 92/237 ---
+--- GARANTİ KAMPANYA 91/236 ---
 BAŞLIK: TED BAKER'DA 15.000 TL VE ÜZERI ALIŞVERIŞE 1.500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/ted-baker-bonus-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -11522,7 +11483,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 93/237 ---
+--- GARANTİ KAMPANYA 92/236 ---
 BAŞLIK: AVVA'DA 10.000 TL VE ÜZERI ALIŞVERIŞE 800 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/avva-bf-giyim-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -11560,7 +11521,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 94/237 ---
+--- GARANTİ KAMPANYA 93/236 ---
 BAŞLIK: WWW.AVVA.COM.TR'DE 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/avva-gp-giyim-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -11598,7 +11559,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 95/237 ---
+--- GARANTİ KAMPANYA 94/236 ---
 BAŞLIK: TED BAKER'DA 20.000 TL VE ÜZERINE TÜM INDIRIMLERE EK +%10 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/ted-baker-indirim-kampanya
 SON TARİH: 31 Aralık 2026
@@ -11629,7 +11590,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 96/237 ---
+--- GARANTİ KAMPANYA 95/236 ---
 BAŞLIK: SEÇILI NIKE MAĞAZALARINDA 10.000 TL VE ÜZERI ALIŞVERIŞE 1.000 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/secili-nike-magazalari-kampanyasi
 SON TARİH: 16 Şubat 2027
@@ -11666,7 +11627,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 97/237 ---
+--- GARANTİ KAMPANYA 96/236 ---
 BAŞLIK: BROOKS BROTHERS'TA 15.000 TL VE ÜZERI ALIŞVERIŞE 1.500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/brooks-brothers-bf-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -11702,7 +11663,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 98/237 ---
+--- GARANTİ KAMPANYA 97/236 ---
 BAŞLIK: METRO MAĞAZALARINDA 300 TL METRO BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/metro-magazalarinda-bonus-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -11738,7 +11699,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 99/237 ---
+--- GARANTİ KAMPANYA 98/236 ---
 BAŞLIK: BROOKS BROTHERS'TA 20.000 TL VE ÜZERINE TÜM INDIRIMLERE EK +%10 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/brooks-brothers-indirim-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -11770,7 +11731,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 100/237 ---
+--- GARANTİ KAMPANYA 99/236 ---
 BAŞLIK: VETERINER VE PETSHOP ALIŞVERIŞLERINIZE ÖZEL 200 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-veteriner-petshop-kampanyasi
 SON TARİH: 4 Şubat 2027
@@ -11807,7 +11768,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 101/237 ---
+--- GARANTİ KAMPANYA 100/236 ---
 BAŞLIK: BONUS GENÇ'LE, OYUN HARCAMALARINDAN TOPLAM 500 TL BONUS KAZAN!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari
 SON TARİH: 4 Şubat 2027
@@ -11840,7 +11801,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 102/237 ---
+--- GARANTİ KAMPANYA 101/236 ---
 BAŞLIK: KIP'TE 6.500 TL VE ÜZERI ALIŞVERIŞLERDE 650 TL KIP BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/kip-giyim-bf-kampanya
 SON TARİH: 1 Şubat 2027
@@ -11878,7 +11839,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 Aralık 2026 - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 103/237 ---
+--- GARANTİ KAMPANYA 102/236 ---
 BAŞLIK: RAMSEY'DE 8.500 TL VE ÜZERI ALIŞVERIŞLERDE 850 TL RAMSEY BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/ramsey-bf-giyim-kampanyalari
 SON TARİH: 1 Şubat 2027
@@ -11916,7 +11877,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 Aralık 2026 - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 104/237 ---
+--- GARANTİ KAMPANYA 103/236 ---
 BAŞLIK: JOLLY'DE %8'E VARAN EK INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/jolly-tur-indirim-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -11959,7 +11920,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 105/237 ---
+--- GARANTİ KAMPANYA 104/236 ---
 BAŞLIK: KAĞAN PARFÜMERI'DE 5.000 TL'YE 250 TL BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/kagan-parfumeri-bonus-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -12002,7 +11963,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 106/237 ---
+--- GARANTİ KAMPANYA 105/236 ---
 BAŞLIK: JOLLY'DE 7.500 TL'YE VARAN BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/jolly-tur-bf-kampanyalari
 SON TARİH: 31 Aralık 2027
@@ -12064,7 +12025,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 - 28 Şubat 2027
 
 
---- GARANTİ KAMPANYA 107/237 ---
+--- GARANTİ KAMPANYA 106/236 ---
 BAŞLIK: BONVENO MARKETLERDE 500 TL VE ÜZERI ALIŞVERIŞE 50 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonveno-market-bonus-kampanyasi
 SON TARİH: 16 Şubat 2027
@@ -12099,7 +12060,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 108/237 ---
+--- GARANTİ KAMPANYA 107/236 ---
 BAŞLIK: COMMUNITÉ'DE 20.000 TL VE ÜZERI ALIŞVERIŞE 2.000 TL COMMUNITÉ BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/communite-giyim-bonus-kampanya
 SON TARİH: 16 Ocak 2027
@@ -12138,7 +12099,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 109/237 ---
+--- GARANTİ KAMPANYA 108/236 ---
 BAŞLIK: OVOLT'TA 350 TL VE ÜZERI ALIŞVERIŞE 75 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/ovolt-akaryakit-bonus-kampanyasi
 SON TARİH: 6 Şubat 2027
@@ -12174,7 +12135,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Ocak - 5 Şubat 2027
 
 
---- GARANTİ KAMPANYA 110/237 ---
+--- GARANTİ KAMPANYA 109/236 ---
 BAŞLIK: BATH&BODY WORKS'TE 3.000 TL VE ÜZERI ALIŞVERIŞE 300 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bathandbodyworks-bf-kozmetik-kampanyasi
 SON TARİH: 16 Şubat 2027
@@ -12211,7 +12172,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 111/237 ---
+--- GARANTİ KAMPANYA 110/236 ---
 BAŞLIK: BOYNER'DE 5.000 TL VE ÜZERI ALIŞVERIŞLERDE 600 TL INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/boyner-giyim-indirim-kampanya
 SON TARİH: 31 Aralık 2026
@@ -12245,7 +12206,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 112/237 ---
+--- GARANTİ KAMPANYA 111/236 ---
 BAŞLIK: MARKET ALIŞVERIŞLERINIZE 1.000 TL, BONUSFLAŞ ILE ÖDEMELERINIZE 1.100 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-alisveris-market-kampanya
 SON TARİH: 4 Şubat 2027
@@ -12298,7 +12259,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 113/237 ---
+--- GARANTİ KAMPANYA 112/236 ---
 BAŞLIK: CACHAREL'DE 10.000 TL VE ÜZERI ALIŞVERIŞE 900 TL CACHAREL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/cacharel-bf-bonus-kampanya
 SON TARİH: 1 Şubat 2027
@@ -12338,7 +12299,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 Aralık 2026 - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 114/237 ---
+--- GARANTİ KAMPANYA 113/236 ---
 BAŞLIK: PIERRE CARDIN'DE 8.000 TL VE ÜZERI ALIŞVERIŞE 800 TL PIERRE CARDIN BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/pierre-cardin-bf-kampanyasi
 SON TARİH: 1 Şubat 2027
@@ -12375,7 +12336,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 Aralık 2026 - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 115/237 ---
+--- GARANTİ KAMPANYA 114/236 ---
 BAŞLIK: U.S. POLO ASSN.'DE 7.000 TL VE ÜZERI ALIŞVERIŞE 600 TL U.S. POLO ASSN. BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/uspoloassn-bf-giyim-kampanyalari
 SON TARİH: 31 Ocak 2027
@@ -12414,7 +12375,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 Aralık 2026 - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 116/237 ---
+--- GARANTİ KAMPANYA 115/236 ---
 BAŞLIK: BONUS AMERICAN EXPRESS ILE YURT DIŞI ALIŞVERIŞINIZE 2.000 TL'YE VARAN BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-american-express-kampanyasi
 SON TARİH: 10 Şubat 2027
@@ -12453,7 +12414,7 @@ BONUS GEÇERLİLİK TARİHİ
 9 Ocak - 9 Şubat 2027
 
 
---- GARANTİ KAMPANYA 117/237 ---
+--- GARANTİ KAMPANYA 116/236 ---
 BAŞLIK: YARGICI'DA 15.000 TL VE ÜZERI ALIŞVERIŞLERDE 1.000 TL YARGICI BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/yargici-giyim-bf-kampanyalari
 SON TARİH: 1 Şubat 2027
@@ -12489,7 +12450,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 Aralık 2026 - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 118/237 ---
+--- GARANTİ KAMPANYA 117/236 ---
 BAŞLIK: DEFACTO'DA 4.500 TL VE ÜZERI ALIŞVERIŞE 450 TL DEFACTO BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/defacto-bf-giyim-kampanya
 SON TARİH: 1 Şubat 2027
@@ -12526,7 +12487,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 Aralık - 31 Ocak 2027
 
 
---- GARANTİ KAMPANYA 119/237 ---
+--- GARANTİ KAMPANYA 118/236 ---
 BAŞLIK: DEFACTO.COM'DA GARANTIPAY'LE 3.000 TL'YE 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/defacto-com-tr-kampanyasi
 SON TARİH: 16 Şubat 2027
@@ -12559,7 +12520,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 120/237 ---
+--- GARANTİ KAMPANYA 119/236 ---
 BAŞLIK: U.S. POLO ASSN.'DE MOBIL TEMASSIZ & QR ILE YAPILAN ALIŞVERIŞINIZE 150 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/uspoloassn-giyim-alisveris-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -12607,7 +12568,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 121/237 ---
+--- GARANTİ KAMPANYA 120/236 ---
 BAŞLIK: WWW.PIERRECARDIN.COM.TR'DE GARANTIPAY'LE 600 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/pierrecardin-com-tr-kampanya
 SON TARİH: 16 Şubat 2027
@@ -12643,7 +12604,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 122/237 ---
+--- GARANTİ KAMPANYA 121/236 ---
 BAŞLIK: USPOLOASSN.COM'DA GARANTIPAY'LE 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/uspoloassn-gp-giyim-kampanya
 SON TARİH: 16 Şubat 2027
@@ -12679,7 +12640,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 123/237 ---
+--- GARANTİ KAMPANYA 122/236 ---
 BAŞLIK: UBER EATS TRENDYOL GO VE GETIRYEMEK BY UBER EATS YEMEK SIPARIŞLERINIZDE %15 BONUS AYRICALIĞI!
 LINK: https://www.bonus.com.tr/kampanyalar/trendyol-go-bonus-kampanyalari
 SON TARİH: 6 Şubat 2027
@@ -12715,7 +12676,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 124/237 ---
+--- GARANTİ KAMPANYA 123/236 ---
 BAŞLIK: MOBIL TEMASSIZ VEYA QR ILE ÖDEMELERINIZE 600 TL'YE VARAN BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-mobil-odeme-kampanyalari
 SON TARİH: 8 Şubat 2027
@@ -12763,7 +12724,7 @@ BONUS GEÇERLİLİK TARİHİ
 7 Ocak - 7 Şubat 2027
 
 
---- GARANTİ KAMPANYA 125/237 ---
+--- GARANTİ KAMPANYA 124/236 ---
 BAŞLIK: ALTINYILDIZ CLASSICS'TE 10.000 TL VE ÜZERI ALIŞVERIŞE 1.000 TL ALTINYILDIZ BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/altinyildiz-classics-bf-kampanya
 SON TARİH: 16 Ocak 2027
@@ -12801,7 +12762,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 Aralık 2026 - 15 Ocak 2027
 
 
---- GARANTİ KAMPANYA 126/237 ---
+--- GARANTİ KAMPANYA 125/236 ---
 BAŞLIK: ALTINYILDIZCLASSICS.COM'DA 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/altinyildizclassics-com-giyim-kampanya
 SON TARİH: 16 Şubat 2027
@@ -12837,7 +12798,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 127/237 ---
+--- GARANTİ KAMPANYA 126/236 ---
 BAŞLIK: DEFACTO'DA 5.000 TL VE ÜZERI MOBIL TEMASSIZ & QR ILE YAPILAN ALIŞVERIŞINIZE 150 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/defacto-bonus-odeme-kampanya
 SON TARİH: 16 Şubat 2027
@@ -12885,7 +12846,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 128/237 ---
+--- GARANTİ KAMPANYA 127/236 ---
 BAŞLIK: BONUS ÇARŞI DEFACTO'DA 2.500 TL'YE 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-carsi-defacto-kampanyasi
 SON TARİH: 16 Şubat 2027
@@ -12921,7 +12882,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 129/237 ---
+--- GARANTİ KAMPANYA 128/236 ---
 BAŞLIK: WWW.BOYNER.COM.TR'DE GARANTIPAY'LE 750 TL BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/boyner-giyim-gp-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -12956,7 +12917,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 130/237 ---
+--- GARANTİ KAMPANYA 129/236 ---
 BAŞLIK: TRENDYOL'DA 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/trendyol-eticaret-taksit-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -12991,7 +12952,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 131/237 ---
+--- GARANTİ KAMPANYA 130/236 ---
 BAŞLIK: BONUS ÇARŞI PAZARAMA'DA YAPACAĞINIZ TEK SEFERDE 4.000 TL VE ÜZERI HARCAMANIZA 300 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-carsi-pazarama-kampanyalari
 SON TARİH: 6 Mart 2027
@@ -13026,7 +12987,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Şubat - 5 Mart 2027
 
 
---- GARANTİ KAMPANYA 132/237 ---
+--- GARANTİ KAMPANYA 131/236 ---
 BAŞLIK: EVIDEA'DA TEK SEFERDE YAPILACAK 3.000 TL VE ÜZERI ALIŞVERIŞLERE 200 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/evidea-zuccaciye-bonus-kampanyasi
 SON TARİH: 16 Şubat 2027
@@ -13063,7 +13024,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 133/237 ---
+--- GARANTİ KAMPANYA 132/236 ---
 BAŞLIK: GARANTI BBVA TROY ILE GETIR'DE 250 TL, GETIRBÜYÜK'TE 500 TL INDIRIM FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/troy-getir-indirim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -13106,7 +13067,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 134/237 ---
+--- GARANTİ KAMPANYA 133/236 ---
 BAŞLIK: IDEFIX'TE GARANTI BBVA TROY ILE 2.000 TL'YE VARAN INDIRIM FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/troy-idefix-indirim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -13144,7 +13105,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 135/237 ---
+--- GARANTİ KAMPANYA 134/236 ---
 BAŞLIK: VICTORIA'S SECRET'TA 7.000 TL VE ÜZERI ALIŞVERIŞE 600 TL, GARANTIPAY'LE 700 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/victorias-secret-bf-kampanyasi
 SON TARİH: 16 Şubat 2027
@@ -13182,7 +13143,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 136/237 ---
+--- GARANTİ KAMPANYA 135/236 ---
 BAŞLIK: ADORE OYUNCAK'TA 4.000 TL VE ÜZERI ALIŞVERIŞE 400 TL, GARANTIPAY'LE 450 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/adore-oyuncak-bonus-kampanyasi
 SON TARİH: 16 Şubat 2027
@@ -13219,7 +13180,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 137/237 ---
+--- GARANTİ KAMPANYA 136/236 ---
 BAŞLIK: ENTERPRISE'DA PEUGEOT 2008 OTOMATIK 1.990 TL'DEN KIRALAMA!
 LINK: https://www.bonus.com.tr/kampanyalar/enterprise-peugeot-kiralama-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -13249,7 +13210,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 138/237 ---
+--- GARANTİ KAMPANYA 137/236 ---
 BAŞLIK: ZUBER.COM'DA 1.500 TL VE ÜZERI ALIŞVERIŞLERDE 300 TL INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/zuber-gida-indirim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -13282,7 +13243,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 139/237 ---
+--- GARANTİ KAMPANYA 138/236 ---
 BAŞLIK: DEFACTO'DA GIYIM ALIŞVERIŞLERINIZDE GEÇERLI, 2.500 TL VE ÜZERI ALIŞVERIŞLERDE 500 TL INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-defacto-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -13321,7 +13282,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 140/237 ---
+--- GARANTİ KAMPANYA 139/236 ---
 BAŞLIK: TURKCELL PASAJ'DA 2.000 TL'YE VARAN INDIRIM FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/troy-turkcell-indirim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -13365,7 +13326,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 141/237 ---
+--- GARANTİ KAMPANYA 140/236 ---
 BAŞLIK: OTOMOTIV, LASTIK, BAKIM VE YEDEK PARÇA ALIŞVERIŞINIZE 600 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-otomotiv-lastik-kampanya
 SON TARİH: 4 Şubat 2027
@@ -13406,7 +13367,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 142/237 ---
+--- GARANTİ KAMPANYA 141/236 ---
 BAŞLIK: BONUS IŞYERI GIYIM SEKTÖRÜNDE 1.000 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-is-yeri-kampanyasi
 SON TARİH: 4 Şubat 2027
@@ -13440,7 +13401,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 143/237 ---
+--- GARANTİ KAMPANYA 142/236 ---
 BAŞLIK: SMILE İZMIR DENTAL'DE 1.000 TL BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/smile-izmir-dental-kampanyasi
 SON TARİH: 4 Şubat 2027
@@ -13478,7 +13439,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 144/237 ---
+--- GARANTİ KAMPANYA 143/236 ---
 BAŞLIK: MOBIL TEMASSIZ VEYA QR ILE ÖDEMELERINIZE 250 TL'YE VARAN BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-genc-odeme-kampanyasi
 SON TARİH: 4 Şubat 2027
@@ -13526,7 +13487,7 @@ BONUS GEÇERLİLİK TARİHİ
 3 Ocak - 3 Şubat 2027
 
 
---- GARANTİ KAMPANYA 145/237 ---
+--- GARANTİ KAMPANYA 144/236 ---
 BAŞLIK: GARANTI BBVA KIRALA'DA 2. EL ARAÇ ALIMINA 20.000 TL BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/garanti-bbva-kirala-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -13570,7 +13531,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 146/237 ---
+--- GARANTİ KAMPANYA 145/236 ---
 BAŞLIK: DOĞUŞ D EKSPERTIZ'DE %20 INDIRIM VE 2.000 TL BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/dogus-d-ekspertiz-kampanya
 SON TARİH: 31 Aralık 2026
@@ -13606,7 +13567,7 @@ BONUS GEÇERLİLİK TARİHİ
 8 Ocak - 8 Şubat 2027
 
 
---- GARANTİ KAMPANYA 147/237 ---
+--- GARANTİ KAMPANYA 146/236 ---
 BAŞLIK: SHELL RECHARGE'DA 500 TL VE ÜZERI ALIŞVERIŞE %50 BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyasi
 SON TARİH: 6 Şubat 2027
@@ -13644,7 +13605,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Ocak - 5 Şubat 2027
 
 
---- GARANTİ KAMPANYA 148/237 ---
+--- GARANTİ KAMPANYA 147/236 ---
 BAŞLIK: ÖZDILEKTEYIM'DE 400 TL, GARANTIPAY ILE 425 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/ozdilekteyim-market-bonus-kampanyalari
 SON TARİH: 16 Şubat 2027
@@ -13685,7 +13646,7 @@ BONUS GEÇERLİLİK TARİHİ
 15 Ocak - 15 Şubat 2027
 
 
---- GARANTİ KAMPANYA 149/237 ---
+--- GARANTİ KAMPANYA 148/236 ---
 BAŞLIK: BONUS ÇARŞI HIPICON'DA 5.000 TL VE ÜZERI ALIŞVERIŞE 1.000 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-carsi-hipicon-kampanyalari
 SON TARİH: 1 Mart 2027
@@ -13721,7 +13682,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 - 28 Şubat 2027
 
 
---- GARANTİ KAMPANYA 150/237 ---
+--- GARANTİ KAMPANYA 149/236 ---
 BAŞLIK: BEYKOZ ÜNIVERSITESI KANTINLERDE %20 ORANINDA BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/beykoz-universitesi-bonus-kampanyasi
 SON TARİH: 6 Şubat 2027
@@ -13756,7 +13717,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Ocak - 5 Şubat 2027
 
 
---- GARANTİ KAMPANYA 151/237 ---
+--- GARANTİ KAMPANYA 150/236 ---
 BAŞLIK: ALLDAYESIM.COM'DA %40 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/alldayesim-turizm-indirim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -13791,7 +13752,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 152/237 ---
+--- GARANTİ KAMPANYA 151/236 ---
 BAŞLIK: AMAZON'DA 6.000 TL VE ÜZERI ALIŞVERIŞLERDE 500 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/amazon-eticaret-bonus-kampanya
 SON TARİH: 21 Şubat 2027
@@ -13832,7 +13793,7 @@ BONUS GEÇERLİLİK TARİHİ
 20 Ocak - 20 Şubat 2027
 
 
---- GARANTİ KAMPANYA 153/237 ---
+--- GARANTİ KAMPANYA 152/236 ---
 BAŞLIK: ALTINYILDIZ CLASSICS'TE 7.500 TL VE ÜZERI ALIŞVERIŞLERDE +%10 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/altinyildiz-classics-giyim-kampanyalari
 SON TARİH: 15 Aralık 2026
@@ -13867,7 +13828,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 - 15 Aralık 2026
 
 
---- GARANTİ KAMPANYA 154/237 ---
+--- GARANTİ KAMPANYA 153/236 ---
 BAŞLIK: D&R'DA 1.000 TL VE ÜZERINE 200 TL, TOPLAMDA 1.000 TL INDIRIM FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/troy-dr-indirim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -13911,7 +13872,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 25 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 155/237 ---
+--- GARANTİ KAMPANYA 154/236 ---
 BAŞLIK: TOTALENERGIES'DE 450 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/totalenergies-akaryakit-bonus-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -13961,7 +13922,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Ocak - 5 Şubat 2027
 
 
---- GARANTİ KAMPANYA 156/237 ---
+--- GARANTİ KAMPANYA 155/236 ---
 BAŞLIK: TOTALENERGIES'DE MOBIL VEYA QR ILE ÖDEMEYE EKSTRA 50 TL BONUS!
 LINK: https://www.bonus.com.tr/kampanyalar/totalenergies-mobil-qr-kampanyasi
 SON TARİH: 6 Şubat 2027
@@ -14015,7 +13976,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Ocak - 5 Şubat 2027
 
 
---- GARANTİ KAMPANYA 157/237 ---
+--- GARANTİ KAMPANYA 156/236 ---
 BAŞLIK: BOSCH EV ALETLERINDE TAKSIT FIRSATLARI!
 LINK: https://www.bonus.com.tr/kampanyalar/bosch-ev-aletleri-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14044,7 +14005,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 12 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 158/237 ---
+--- GARANTİ KAMPANYA 157/236 ---
 BAŞLIK: PROFILO EV ALETLERINDE TAKSIT FIRSATLARI!
 LINK: https://www.bonus.com.tr/kampanyalar/profilo-ev-aletleri-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14073,7 +14034,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 12 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 159/237 ---
+--- GARANTİ KAMPANYA 158/236 ---
 BAŞLIK: SIEMENS EV ALETLERINDE TAKSIT FIRSATLARI!
 LINK: https://www.bonus.com.tr/kampanyalar/siemens-ev-aletleri-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14102,7 +14063,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 12 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 160/237 ---
+--- GARANTİ KAMPANYA 159/236 ---
 BAŞLIK: KONUŞARAK ÖĞREN'DE PAKET ALIMLARINDA 2 AYA VARAN PAKET FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/konusarak-ogren-egitim-kampanya
 SON TARİH: 31 Aralık 2026
@@ -14134,7 +14095,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 11 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 161/237 ---
+--- GARANTİ KAMPANYA 160/236 ---
 BAŞLIK: PORLAND'DA PEŞIN FIYATINA 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/porland-ev-tekstili-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14166,7 +14127,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 6 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 162/237 ---
+--- GARANTİ KAMPANYA 161/236 ---
 BAŞLIK: ÖZDILEK'TE 6 AYA VARAN TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/ozdilek-magazalarinda-taksit-kampanyasi
 SON TARİH: 3 Ocak 2027
@@ -14198,7 +14159,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 5 Kasım 2026 - 3 Ocak 2027
 
 
---- GARANTİ KAMPANYA 163/237 ---
+--- GARANTİ KAMPANYA 162/236 ---
 BAŞLIK: N11'DE PEŞIN FIYATINA 6 AYA VARAN TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/n11-eticaret-taksit-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -14232,7 +14193,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 4 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 164/237 ---
+--- GARANTİ KAMPANYA 163/236 ---
 BAŞLIK: ULAŞIM KARTI BAKIYE YÜKLEMELERINIZE TOPLAMDA 1.250 TL'YE VARAN BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-ulasim-karti-kampanyasi
 SON TARİH: 16 Ocak 2027
@@ -14268,7 +14229,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 - 31 Aralık tarihlerinde ödül kazanan müşterilerin bonus yüklemeleri 16 Ocak'a kadar yapılacaktır.
 
 
---- GARANTİ KAMPANYA 165/237 ---
+--- GARANTİ KAMPANYA 164/236 ---
 BAŞLIK: SEÇILI YEMEK PLATFORMLARINDA 300 TL BONUS KAZANMA FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-yemek-platformu-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -14302,7 +14263,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 - 31 Aralık tarihlerinde ödül kazanan müşterilerin bonus yüklemeleri 16 Ocak 2027'ye kadar yapılacaktır.
 
 
---- GARANTİ KAMPANYA 166/237 ---
+--- GARANTİ KAMPANYA 165/236 ---
 BAŞLIK: SEÇILI E-TICARET PLATFORMLARINDA TOPLAMDA 500 TL BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-secili-eticaret-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14336,7 +14297,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 - 31 Aralık tarihlerinde ödül kazanan müşterilerin bonus yüklemeleri 16 Ocak'a kadar yapılacaktır.
 
 
---- GARANTİ KAMPANYA 167/237 ---
+--- GARANTİ KAMPANYA 166/236 ---
 BAŞLIK: GIYIM HARCAMALARINIZA 500 TL BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-giyim-harcama-kampanya
 SON TARİH: 31 Aralık 2026
@@ -14370,7 +14331,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 - 31 Aralık tarihlerinde ödül kazanan müşterilerin bonus yüklemeleri 16 Ocak'a kadar yapılacaktır.
 
 
---- GARANTİ KAMPANYA 168/237 ---
+--- GARANTİ KAMPANYA 167/236 ---
 BAŞLIK: CEP TELEFONU OTOMATIK FATURA TALIMATINA ÖZEL 1.250 TL BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-fatura-talimati-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14407,7 +14368,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 - 31 Aralık tarihlerinde ödül kazanan müşterilerin bonus yüklemeleri 16 Ocak'a kadar yapılacaktır.
 
 
---- GARANTİ KAMPANYA 169/237 ---
+--- GARANTİ KAMPANYA 168/236 ---
 BAŞLIK: WWW.MELISSA.COM.TR'DE PEŞIN FIYATINA 3 TAKSIT VE 1.500 TL'YE VARAN BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/melissa-giyim-bonus-kampanyasi
 SON TARİH: 6 Şubat 2027
@@ -14443,7 +14404,7 @@ BONUS GEÇERLİLİK TARİHİ
 5 Ocak - 5 Şubat 2027
 
 
---- GARANTİ KAMPANYA 170/237 ---
+--- GARANTİ KAMPANYA 169/236 ---
 BAŞLIK: AILEM'E ÇOCUĞUNU EKLEYENLERE 1.000 TL BONUS FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/garanti-bbva-ailem-kampanya
 SON TARİH: 31 Aralık 2026
@@ -14486,7 +14447,7 @@ BONUS GEÇERLİLİK TARİHİ
 1 - 31 Aralık tarihlerinde ödül kazanan müşterilerin bonus yüklemeleri 16 Ocak 2027'de kadar yapılacaktır.
 
 
---- GARANTİ KAMPANYA 171/237 ---
+--- GARANTİ KAMPANYA 170/236 ---
 BAŞLIK: WWW.KOSOVALISAAT.COM'DA VADE FARKSIZ 4 TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/kosovalisaat-com-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14517,7 +14478,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 172/237 ---
+--- GARANTİ KAMPANYA 171/236 ---
 BAŞLIK: VILINZE HOME'DA 6 TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/vilinze-home-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14552,7 +14513,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 15 Ekim - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 173/237 ---
+--- GARANTİ KAMPANYA 172/236 ---
 BAŞLIK: OTHELLO'DA TEK SEFERDE YAPILACAK 10.000 TL VE ÜZERI ALIŞVERIŞLERDE PEŞIN FIYATINA 8 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/othello-ev-tekstili-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14585,7 +14546,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ekim - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 174/237 ---
+--- GARANTİ KAMPANYA 173/236 ---
 BAŞLIK: PENELOPE'DE TEK SEFERDE YAPILACAK 10.000 TL VE ÜZERI ALIŞVERIŞLERDE PEŞIN FIYATINA 8 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/penelope-ev-tekstili-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14624,7 +14585,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ekim - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 175/237 ---
+--- GARANTİ KAMPANYA 174/236 ---
 BAŞLIK: İSTANBUL MODERN'DE %25 INDIRIM AYRICALIĞI!
 LINK: https://www.bonus.com.tr/kampanyalar/istanbul-modern-indirim-kampanyasi
 SON TARİH: 31 Ağustos 2027
@@ -14655,7 +14616,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 14 Eylül - 31 Ağustos 2027
 
 
---- GARANTİ KAMPANYA 176/237 ---
+--- GARANTİ KAMPANYA 175/236 ---
 BAŞLIK: DEMIRDÖKÜM'DE 12 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/demirdokum-isitma-sogutma-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14681,7 +14642,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 8 Eylül - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 177/237 ---
+--- GARANTİ KAMPANYA 176/236 ---
 BAŞLIK: VAILLANT'TA 12 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/vaillant-isitma-sogutma-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14707,7 +14668,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 8 Eylül - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 178/237 ---
+--- GARANTİ KAMPANYA 177/236 ---
 BAŞLIK: GOODYEAR'DA PEŞIN FIYATINA 6 AYA VARAN TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/goodyear-otomotiv-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14738,7 +14699,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 5 Kasım - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 179/237 ---
+--- GARANTİ KAMPANYA 178/236 ---
 BAŞLIK: PANÇO'DA 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/panco-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14765,7 +14726,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 4 Eylül - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 180/237 ---
+--- GARANTİ KAMPANYA 179/236 ---
 BAŞLIK: EVIDEA'DA PEŞIN FIYATINA 6 AYA VARAN TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/evidea-taksit-firsati-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14796,7 +14757,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 2 Eylül - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 181/237 ---
+--- GARANTİ KAMPANYA 180/236 ---
 BAŞLIK: MIGROS'TA PEŞIN FIYATINA 6 AYA VARAN TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/migros-elektronik-taksit-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -14833,7 +14794,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Eylül - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 182/237 ---
+--- GARANTİ KAMPANYA 181/236 ---
 BAŞLIK: 18 YAŞINDAN KÜÇÜK ÇOCUĞUNU ILK KEZ AILEM ALANINA EKLEYENLERE ÖZEL, THEATRE CLIX PLATFORMUNDA 1 AYLIK ABONELIK HEDIYE!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-theatre-clix-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14871,7 +14832,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 26 Ağustos - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 183/237 ---
+--- GARANTİ KAMPANYA 182/236 ---
 BAŞLIK: CARREFOURSA'DA PEŞIN FIYATINA 4 AYA VARAN TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/carrefoursa-market-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14906,7 +14867,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ağustos - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 184/237 ---
+--- GARANTİ KAMPANYA 183/236 ---
 BAŞLIK: A101'DE PEŞIN FIYATINA 6 AYA VARAN TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/a101-market-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14941,7 +14902,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ağustos - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 185/237 ---
+--- GARANTİ KAMPANYA 184/236 ---
 BAŞLIK: JUMBO'DA PEŞIN FIYATINA 6 AYA VARAN TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/jumbo-ev-tekstili-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -14971,7 +14932,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Mart - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 186/237 ---
+--- GARANTİ KAMPANYA 185/236 ---
 BAŞLIK: TED BAKER'DA 6 TAKSIT AYRICALIĞI!
 LINK: https://www.bonus.com.tr/kampanyalar/ted-baker-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15001,7 +14962,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Haziran - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 187/237 ---
+--- GARANTİ KAMPANYA 186/236 ---
 BAŞLIK: COMMUNITÉ'DE 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/communite-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15028,7 +14989,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 3 Haziran - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 188/237 ---
+--- GARANTİ KAMPANYA 187/236 ---
 BAŞLIK: DAIKIN'DE PEŞIN FIYATINA 12 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/daikin-isitma-sogutma-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15058,7 +15019,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 12 Mayıs - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 189/237 ---
+--- GARANTİ KAMPANYA 188/236 ---
 BAŞLIK: PAZARAMA'DA PEŞIN FIYATINA 6 AYA VARAN TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/pazarama-eticaret-taksit-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -15098,7 +15059,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 3 Nisan - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 190/237 ---
+--- GARANTİ KAMPANYA 189/236 ---
 BAŞLIK: QCAR MOBILITE'DE ARAÇ KIRALAMALARDA %40 INDIRIM VE 5 TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/qcar-mobilite-taksit-kampanyasi
 SON TARİH: 31 Aralık 2027
@@ -15143,7 +15104,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Nisan 2026 - 31 Aralık 2027
 
 
---- GARANTİ KAMPANYA 191/237 ---
+--- GARANTİ KAMPANYA 190/236 ---
 BAŞLIK: ATELIER REBUL'DE %10 INDIRIM AYRICALIĞI!
 LINK: https://www.bonus.com.tr/kampanyalar/atelier-rebul-indirim-kampanyasi
 SON TARİH: 15 Aralık 2026
@@ -15178,7 +15139,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 24 Mart - 15 Aralık 2026
 
 
---- GARANTİ KAMPANYA 192/237 ---
+--- GARANTİ KAMPANYA 191/236 ---
 BAŞLIK: DAILYDRIVE RENT A CAR'DA %30 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/dailydrive-arac-kiralama-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15211,7 +15172,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 18 Mart - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 193/237 ---
+--- GARANTİ KAMPANYA 192/236 ---
 BAŞLIK: YOLCU360'TAN GARANTI BBVA'LILARA ÖZEL YURT DIŞINDA %15 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/yolcu360-yurt-disi-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15256,7 +15217,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 27 Şubat - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 194/237 ---
+--- GARANTİ KAMPANYA 193/236 ---
 BAŞLIK: YOLCU360'TAN GARANTI BBVA'LILARA ÖZEL YURT IÇINDE %10 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/yolcu360-yurt-ici-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15298,7 +15259,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 27 Şubat - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 195/237 ---
+--- GARANTİ KAMPANYA 194/236 ---
 BAŞLIK: ALARKO CARRIER'DA PEŞIN FIYATINA 9 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/alarko-carrier-taksit-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -15328,7 +15289,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 16 Şubat - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 196/237 ---
+--- GARANTİ KAMPANYA 195/236 ---
 BAŞLIK: WINDYCAR ARAÇ KIRALAMALARINDA %30 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/windycar-arac-kiralama-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15361,7 +15322,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 3 Mart - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 197/237 ---
+--- GARANTİ KAMPANYA 196/236 ---
 BAŞLIK: BURBERRY'DE VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/burberry-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15391,7 +15352,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 198/237 ---
+--- GARANTİ KAMPANYA 197/236 ---
 BAŞLIK: CONVERSE'TE VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/converse-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15421,7 +15382,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 199/237 ---
+--- GARANTİ KAMPANYA 198/236 ---
 BAŞLIK: FASHFED'DE VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/fashfed-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15451,7 +15412,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 200/237 ---
+--- GARANTİ KAMPANYA 199/236 ---
 BAŞLIK: GANT'TE VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/gant-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15481,7 +15442,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 201/237 ---
+--- GARANTİ KAMPANYA 200/236 ---
 BAŞLIK: HEARTBEAT'TE VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/heartbeat-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15511,7 +15472,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 202/237 ---
+--- GARANTİ KAMPANYA 201/236 ---
 BAŞLIK: HOUSE OF SUPERSTEP'TE VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/house-of-superstep-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15541,7 +15502,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 203/237 ---
+--- GARANTİ KAMPANYA 202/236 ---
 BAŞLIK: INTERSPORT'TA VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/intersport-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15571,7 +15532,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 204/237 ---
+--- GARANTİ KAMPANYA 203/236 ---
 BAŞLIK: LACOSTE'TA VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/lacoste-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15601,7 +15562,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 205/237 ---
+--- GARANTİ KAMPANYA 204/236 ---
 BAŞLIK: NAUTICA'DA VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/nautica-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15631,7 +15592,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 206/237 ---
+--- GARANTİ KAMPANYA 205/236 ---
 BAŞLIK: OCCASION'DA VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/occasion-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15661,7 +15622,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 207/237 ---
+--- GARANTİ KAMPANYA 206/236 ---
 BAŞLIK: SUPERSTEP'TE VADE FARKSIZ 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/superstep-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15691,7 +15652,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 208/237 ---
+--- GARANTİ KAMPANYA 207/236 ---
 BAŞLIK: KIP'TE 5 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/kip-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15717,7 +15678,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 6 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 209/237 ---
+--- GARANTİ KAMPANYA 208/236 ---
 BAŞLIK: RAMSEY'DE 5 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/ramsey-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15743,7 +15704,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 6 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 210/237 ---
+--- GARANTİ KAMPANYA 209/236 ---
 BAŞLIK: AVVA'DA 5 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/avva-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15771,7 +15732,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 6 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 211/237 ---
+--- GARANTİ KAMPANYA 210/236 ---
 BAŞLIK: DERIMOD'DA 5 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/derimod-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15799,7 +15760,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 6 Ocak - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 212/237 ---
+--- GARANTİ KAMPANYA 211/236 ---
 BAŞLIK: DIVANEV'DE PEŞIN FIYATINA 9 AYA VARAN TAKSIT FIRSATLARI!
 LINK: https://www.bonus.com.tr/kampanyalar/divanev-mobilya-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15828,7 +15789,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Aralık 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 213/237 ---
+--- GARANTİ KAMPANYA 212/236 ---
 BAŞLIK: PUFFY'DE PEŞIN FIYATINA 9 AYA VARAN TAKSIT FIRSATLARI!
 LINK: https://www.bonus.com.tr/kampanyalar/puffy-mobilya-taksit-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -15857,7 +15818,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Aralık 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 214/237 ---
+--- GARANTİ KAMPANYA 213/236 ---
 BAŞLIK: ENZA HOME'DA PEŞIN FIYATINA 9 AYA VARAN TAKSIT FIRSATLARI!
 LINK: https://www.bonus.com.tr/kampanyalar/enza-home-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15887,7 +15848,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Aralık 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 215/237 ---
+--- GARANTİ KAMPANYA 214/236 ---
 BAŞLIK: YATAŞ BEDDING'DE PEŞIN FIYATINA 9 AYA VARAN TAKSIT FIRSATLARI!
 LINK: https://www.bonus.com.tr/kampanyalar/yatas-bedding-taksit-kampanya
 SON TARİH: 31 Aralık 2026
@@ -15917,7 +15878,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Aralık 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 216/237 ---
+--- GARANTİ KAMPANYA 215/236 ---
 BAŞLIK: BAYMAK'TA 12 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/baymak-isitma-sogutma-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -15945,7 +15906,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Kasım 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 217/237 ---
+--- GARANTİ KAMPANYA 216/236 ---
 BAŞLIK: PUMA'DA 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/puma-giyim-taksit-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -15973,7 +15934,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 17 Ekim 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 218/237 ---
+--- GARANTİ KAMPANYA 217/236 ---
 BAŞLIK: SEÇILI NIKE MAĞAZALARINDA 4 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/barcin-spor-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16005,7 +15966,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 9 Eylül 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 219/237 ---
+--- GARANTİ KAMPANYA 218/236 ---
 BAŞLIK: KALE'DE 9 TAKSIT KOLAYLIĞI!
 LINK: https://www.bonus.com.tr/kampanyalar/kale-seramik-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16036,7 +15997,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Eylül 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 220/237 ---
+--- GARANTİ KAMPANYA 219/236 ---
 BAŞLIK: HOTEL ANATOLIA'DA KONAKLAMADA PEŞIN FIYATINA %10 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/hotel-anatolia-indirim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16072,7 +16033,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Eylül - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 221/237 ---
+--- GARANTİ KAMPANYA 220/236 ---
 BAŞLIK: YARGICI'DA 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/yargici-giyim-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16103,7 +16064,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Temmuz 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 222/237 ---
+--- GARANTİ KAMPANYA 221/236 ---
 BAŞLIK: ALMIRA HOTEL RESTORANLARINDA ANINDA INDIRIM AYRICALIĞI!
 LINK: https://www.bonus.com.tr/kampanyalar/almira-hotel-indirim-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16135,7 +16096,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 7 Mart 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 223/237 ---
+--- GARANTİ KAMPANYA 222/236 ---
 BAŞLIK: İSTANBUL HAVALIMANI'NDA ÜCRETSIZ BUGGY AYRICALIĞI!
 LINK: https://www.bonus.com.tr/kampanyalar/bonus-platinum-iga-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -16171,7 +16132,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 10 Şubat 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 224/237 ---
+--- GARANTİ KAMPANYA 223/236 ---
 BAŞLIK: İSTANBUL HAVALIMANI'NDA ÜCRETSIZ HIZLI GEÇIŞ AYRICALIĞI!
 LINK: https://www.bonus.com.tr/kampanyalar/iga-fast-track-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16207,7 +16168,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 13 Ocak 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 225/237 ---
+--- GARANTİ KAMPANYA 224/236 ---
 BAŞLIK: SABIHA GÖKÇEN HAVALIMANI'NDA ÜCRETSIZ HIZLI GEÇIŞ AYRICALIĞI!
 LINK: https://www.bonus.com.tr/kampanyalar/iga-hizli-gecis-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16250,7 +16211,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 13 Ocak 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 226/237 ---
+--- GARANTİ KAMPANYA 225/236 ---
 BAŞLIK: BROOKS BROTHERS'TA PEŞIN FIYATINA 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/brooks-brothers-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16280,7 +16241,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 3 Ocak 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 227/237 ---
+--- GARANTİ KAMPANYA 226/236 ---
 BAŞLIK: ALTINYILDIZ CLASSICS'TE PEŞIN FIYATINA 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/altinyildiz-classics-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16310,7 +16271,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 2 Ocak 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 228/237 ---
+--- GARANTİ KAMPANYA 227/236 ---
 BAŞLIK: BEYMEN BUSINESS'TA PEŞIN FIYATINA 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/beymen-business-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16340,7 +16301,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 2 Ocak 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 229/237 ---
+--- GARANTİ KAMPANYA 228/236 ---
 BAŞLIK: ENTERPRISE'DA %30 INDIRIM!
 LINK: https://www.bonus.com.tr/kampanyalar/enterprise-arac-kiralama-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16372,7 +16333,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ocak 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 230/237 ---
+--- GARANTİ KAMPANYA 229/236 ---
 BAŞLIK: BOYNER'DE PEŞIN FIYATINA 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/boyner-giyim-taksit-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -16402,7 +16363,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ocak 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 231/237 ---
+--- GARANTİ KAMPANYA 230/236 ---
 BAŞLIK: LEE VE WRANGLER'DA PEŞIN FIYATINA 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/lee-wrangler-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16432,7 +16393,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ocak 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 232/237 ---
+--- GARANTİ KAMPANYA 231/236 ---
 BAŞLIK: TEKNOSA'DA PEŞIN FIYATINA 6 AYA VARAN TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/teknosa-taksit-elektronik-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -16461,7 +16422,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ocak 2025 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 233/237 ---
+--- GARANTİ KAMPANYA 232/236 ---
 BAŞLIK: TÜRK HAVA YOLLARI'NDA 6'YA VARAN TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/turk-hava-yollari-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16499,7 +16460,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 8 Ekim 2024 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 234/237 ---
+--- GARANTİ KAMPANYA 233/236 ---
 BAŞLIK: BAUHAUS'TA VADE FARKSIZ 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/bauhaus-yapi-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16529,7 +16490,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 4 Haziran 2024 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 235/237 ---
+--- GARANTİ KAMPANYA 234/236 ---
 BAŞLIK: JOLLY'DE VADE FARKSIZ 9 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/jolly-turizm-taksit-kampanyasi
 SON TARİH: 31 Aralık 2026
@@ -16564,7 +16525,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Ocak 2024 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 236/237 ---
+--- GARANTİ KAMPANYA 235/236 ---
 BAŞLIK: DEFACTO'DA PEŞIN FIYATINA 6 TAKSIT!
 LINK: https://www.bonus.com.tr/kampanyalar/defacto-taksit-giyim-kampanyalari
 SON TARİH: 31 Aralık 2026
@@ -16594,7 +16555,7 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 1 Eylül 2023 - 31 Aralık 2026
 
 
---- GARANTİ KAMPANYA 237/237 ---
+--- GARANTİ KAMPANYA 236/236 ---
 BAŞLIK: IKEA AILE ILE 9 TAKSIT FIRSATI!
 LINK: https://www.bonus.com.tr/kampanyalar/ikea-aile-taksit-kampanyasi
 SON TARİH: 4 Ocak 2027
@@ -16625,19 +16586,19 @@ KAMPANYA BAŞLANGIÇ VE BİTİŞ
 
 
 === GARANTİ BONUS ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ LİNK: 237
-GÜNCEL VEYA TARİHİ BELİRTİLMEMİŞ: 237
+TOPLAM BENZERSİZ LİNK: 236
+GÜNCEL VEYA TARİHİ BELİRTİLMEMİŞ: 236
 SÜRESİ DOLMUŞ: 0
 HATALI: 0
 
 
 ==========================================================================================
 KAYNAK DOSYA: hayhay.txt
-SON GÜNCELLEME (UTC): 2026-12-13T04:12:32.238429+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T05:00:37.040989+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
 === HAYHAY GÜNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-13T07:12:32.232377+03:00
+KONTROL TARİHİ: 2026-12-14T08:00:37.015541+03:00
 TOPLANAN BENZERSİZ KAMPANYA: 31
 BAŞARIYLA OKUNAN: 31
 OKUNAMAYAN: 0
@@ -17273,11 +17234,11 @@ Bu hizmet Hayhay Elektronik Para ve Ödeme Hizmetleri A.Ş. tarafından verilmek
 
 ==========================================================================================
 KAYNAK DOSYA: idefix_premium.txt
-SON GÜNCELLEME (UTC): 2026-12-13T04:12:38.513451+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T05:00:41.510036+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
 === IDEFIX PREMIUM GUNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-13T07:12:38.511346+03:00
+KONTROL TARİHİ: 2026-12-14T08:00:41.508481+03:00
 TOPLANAN BENZERSİZ KAMPANYA: 23
 BAŞARIYLA OKUNAN: 23
 OKUNAMAYAN: 0
@@ -18319,12 +18280,12 @@ Turkuvaz Müzik Kitap Mağ. Paz. A.Ş. kampanya koşullarını değiştirme ve i
 
 ==========================================================================================
 KAYNAK DOSYA: iyzico.txt
-SON GÜNCELLEME (UTC): 2026-12-13T03:00:59.322611+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T04:02:46.074636+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== IYZICO GÜNCEL KAMPANYA HAVUZU (13/12/2026 06:00) ===
+=== IYZICO GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:02) ===
 TOPLANAN BENZERSİZ DETAY LİNKİ: 3
-KONTROL TARİHİ: 13 Aralık 2026
+KONTROL TARİHİ: 14 Aralık 2026
 
 
 --- IYZICO KAMPANYA 1/3 ---
@@ -18408,15 +18369,15 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: masterpass.txt
-SON GÜNCELLEME (UTC): 2026-12-13T03:07:20.439681+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T04:07:46.884443+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (13/12/2026 06:01) ===
-TOPLANAN BENZERSİZ KAMPANYA: 47
-KONTROL TARİHİ: 13 Aralık 2026
+=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:03) ===
+TOPLANAN BENZERSİZ KAMPANYA: 46
+KONTROL TARİHİ: 14 Aralık 2026
 
 
---- MASTERPASS KAMPANYA 1/47 ---
+--- MASTERPASS KAMPANYA 1/46 ---
 BAŞLIK: devlerle sahaya çıkma şansı
 LINK: https://www.masterpassturkiye.com/kampanya/uefa-champions-league-kosullar-c125
 KAYNAK: DETAY SAYFASI
@@ -18472,7 +18433,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 2/47 ---
+--- MASTERPASS KAMPANYA 2/46 ---
 BAŞLIK: 500 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/lc-waikikida-500-tl-indirim-c121
 KAYNAK: DETAY SAYFASI
@@ -18502,10 +18463,7 @@ Mastercard
 Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
 Detaylı bilgi
 Benzer kampanyalar
-17:56:18
-Trendyol’da geçerli sürpriz indirim kuponu
-Kupon al
-Son 7 gün
+Son 6 gün
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
 31.12.2026
@@ -18514,65 +18472,14 @@ Kupon al
 31.12.2026
 Google Play harcamalarında %50 indirim
 Keşfet
+31.12.2026
+Atelier Rebul’de 1000 TL indirim
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 3/47 ---
-BAŞLIK: sürpriz indirim kuponu
-LINK: https://www.masterpassturkiye.com/kampanya/trendyolda-surpriz-indirim-kuponu-c118
-KAYNAK: DETAY SAYFASI
-SON TARİH: 13 Aralık 2026
-sürpriz indirim kuponu
-Bitiş Tarihi: 13.12.2026
-Trendyol’da 2 farklı siparişte geçerli sürpriz indirim kuponu seni bekliyor!
-Kupon al
-Kuponunu kullan
-Kurallar ve koşullar
-Mastercard logolu kart sahipleri, 26 Kasım 2026 – 13 Aralık 2026 tarihleri arasında kampanya kapsamında Trendyol’da yapacakları alışverişlerde geçerli indirim kuponu kazanabilecektir.
-Kampanyadan yararlanmak için Masterpass mobil uygulaması üzerinden ilgili kampanya sayfasından kupon alınması ardından Trendyol’da ödeme adımında kart numarası girildikten sonra kupon kodunun “Yeni İndirim Kodu” alanına yazılması gerekmektedir.
-Masterpass’e kayıtlı Mastercard logolu kartı olmayanlar; kupon kodunu alabilmek için ilk olarak Masterpass mobil uygulaması veya web sitesi üzerinden Mastercard logolu kartını Masterpass’e kaydederek kampanyadan yararlanabilir.
-Masterpass mobil uygulaması veya web sitesi üzerinden kampanya sayfasındaki “Kupon al” butonuna tıkladıktan sonra, sürpriz hediyesine ait detayları ve kupon kodunu görebilecektir.
-Kampanya kapsamında sunulan kuponların indirim tutarı, minimum harcama koşulu ve diğer avantajları kullanıcılar arasında farklılık gösterebilir. Kuponlar, kullanıcıların segmentlerine göre atanacaktır. Segmentler arasında en düşük harcama koşulu 2.000 TL’dir.
-Kampanya kapsamında sunulan kuponların indirim tutarı, minimum harcama koşulu ve diğer avantajları kullanıcılar arasında farklılık gösterebilir. Kuponlar, kullanıcıların segmentlerine göre atanacaktır.
-Kampanya, yalnızca Trendyol mobil uygulamasında geçerlidir.
-Kampanya Mastercard logolu bireysel banka kartı, kredi kartı ve ön ödemeli kartlarda geçerlidir.
-Kampanya süresince her kullanıcının yalnızca bir kupon alma hakkı bulunmaktadır. Alınan kupon kodu Trendyol uygulamasında 2 farklı siparişte kullanılabilir.
-Kullanıcıya ilk kupon alma işlemi sırasında atanan indirim kupon kodu, kampanya sayfasına sonraki ziyaretlerinde değişmez. Kampanya sayfasına tekrar erişilmesi veya “Kupon al” butonuna yeniden tıklanması yeni bir kupon hakkı oluşturmaz.
-Kullanıcı, daha önce kendisine tanımlanan kupon kodunu ve ilgili kullanım koşullarını kampanya süresince Masterpass mobil uygulaması veya Masterpass Türkiye web sitesindeki ilgili kampanya sayfasından “Kodu göster" butonundan tekrar görüntüleyebilir.
-Kullanıcıların indirimden yararlanabilmesi için ilgili minimum harcama koşulunu sağlaması gerekmektedir.
-Kupon kapsamında sağlanacak indirim tutarı en fazla 3.000 TL'dir. Kupon bölünemez, devredilemez ve nakde çevrilemez.
-Kuponlar başka indirim kuponları, promosyonlar veya kampanyalarla birleştirilemez; aksi ilgili kampanya detaylarında açıkça belirtilmedikçe tek siparişte kullanılabilir.
-Sarrafiye ve dijital ürün kategorisindeki ürünler kampanya kapsamı dışındadır.
-Kampanyaya ve kupon kullanımına ilişkin güncel bilgilendirmeler trendyol.com web sitesi veya mobil uygulaması üzerinden yapılacaktır.
-Kuponlar 13 Aralık saat 23:59’a kadar kullanılabilir. Bu tarihe kadar kullanılmayan kuponlar geçerliliğini yitirecektir.
-Siparişin iptal veya iadesi durumunda indirim kodunun tekrar kullanılması mümkün olmayacaktır.
-Kampanya kapsamında dağıtılacak kupon sayısı günlük kota ile sınırlıdır. Kampanya kotasının dolması halinde kampanya belirtilen tarihten önce sona erebilir.
-Mastercard ve Trendyol her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
-Kampanyaya katılan herkes kampanya koşullarını kabul etmiş sayılır. Katılım koşullarını takip etmek kullanıcının sorumluluğundadır.
-Kampanya ile ilgili soru ve geri bildirimler için mastercard@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
-Geçerli kartlar
-Mastercard
-Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
-Detaylı bilgi
-Benzer kampanyalar
-31.12.2026
-LC Waikiki'de 500 TL indirim
-Kupon al
-Son 7 gün
-CarrefourSA'da 150 TL CarrefourSA Puan hediye
-Kupon al
-31.12.2026
-FashFed'de 1000 TL indirim
-Kupon al
-31.12.2026
-Google Play harcamalarında %50 indirim
-Keşfet
-İhtiyaç duyduğunda yanındayız
-DESTEK
-
-
---- MASTERPASS KAMPANYA 4/47 ---
+--- MASTERPASS KAMPANYA 3/46 ---
 BAŞLIK: 150 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yemeksepetinde-150-tl-indirim-c101
 KAYNAK: DETAY SAYFASI
@@ -18614,7 +18521,7 @@ Hemen katıl
 DESTEK
 
 
---- MASTERPASS KAMPANYA 5/47 ---
+--- MASTERPASS KAMPANYA 4/46 ---
 BAŞLIK: 150 TL CarrefourSA Puan hediye
 LINK: https://www.masterpassturkiye.com/kampanya/carrefoursada-150-tl-carrefoursa-puan-hediye-c119
 KAYNAK: DETAY SAYFASI
@@ -18646,20 +18553,20 @@ Benzer kampanyalar
 31.12.2026
 LC Waikiki'de 500 TL indirim
 Kupon al
-17:56:01
-Trendyol’da geçerli sürpriz indirim kuponu
-Kupon al
 31.12.2026
 FashFed'de 1000 TL indirim
 Kupon al
 31.12.2026
 Google Play harcamalarında %50 indirim
 Keşfet
+31.12.2026
+Atelier Rebul’de 1000 TL indirim
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 6/47 ---
+--- MASTERPASS KAMPANYA 5/46 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/fashfed-1000-tl-indirim-c93
 KAYNAK: DETAY SAYFASI
@@ -18693,20 +18600,20 @@ Benzer kampanyalar
 31.12.2026
 LC Waikiki'de 500 TL indirim
 Kupon al
-17:55:48
-Trendyol’da geçerli sürpriz indirim kuponu
-Kupon al
-Son 7 gün
+Son 6 gün
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
 31.12.2026
 Google Play harcamalarında %50 indirim
 Keşfet
+31.12.2026
+Atelier Rebul’de 1000 TL indirim
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 7/47 ---
+--- MASTERPASS KAMPANYA 6/46 ---
 BAŞLIK: %15 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-restoran-harcamalarinda-yuzde-15-indirim-c97
 KAYNAK: DETAY SAYFASI
@@ -18756,7 +18663,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 8/47 ---
+--- MASTERPASS KAMPANYA 7/46 ---
 BAŞLIK: %15 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-duty-free-harcamalarinda-yuzde-15-indirim-c96
 KAYNAK: DETAY SAYFASI
@@ -18806,7 +18713,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 9/47 ---
+--- MASTERPASS KAMPANYA 8/46 ---
 BAŞLIK: Kurallar ve koşullar
 LINK: https://www.masterpassturkiye.com/kampanya/galataportta-otopark-1-tl-c2
 KAYNAK: DETAY SAYFASI
@@ -18843,7 +18750,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 10/47 ---
+--- MASTERPASS KAMPANYA 9/46 ---
 BAŞLIK: 1 içecek hediye
 LINK: https://www.masterpassturkiye.com/kampanya/starbucks-1icecek-c116
 KAYNAK: DETAY SAYFASI
@@ -18878,7 +18785,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 11/47 ---
+--- MASTERPASS KAMPANYA 10/46 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/gulshada-1000-tl-indirim-c120
 KAYNAK: DETAY SAYFASI
@@ -18910,20 +18817,20 @@ Benzer kampanyalar
 31.12.2026
 LC Waikiki'de 500 TL indirim
 Kupon al
-17:55:10
-Trendyol’da geçerli sürpriz indirim kuponu
-Kupon al
-Son 7 gün
+Son 6 gün
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
 31.12.2026
 FashFed'de 1000 TL indirim
 Kupon al
+31.12.2026
+Google Play harcamalarında %50 indirim
+Keşfet
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 12/47 ---
+--- MASTERPASS KAMPANYA 11/46 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/enuygunda-ucak-biletlerinde-1000-tlye-varan-indirim-c19
 KAYNAK: DETAY SAYFASI
@@ -18966,7 +18873,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 13/47 ---
+--- MASTERPASS KAMPANYA 12/46 ---
 BAŞLIK: %50 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/google-play-harcamalarinda-yuzde-50-indirim-c1
 KAYNAK: DETAY SAYFASI
@@ -18999,20 +18906,20 @@ Benzer kampanyalar
 31.12.2026
 LC Waikiki'de 500 TL indirim
 Kupon al
-17:54:57
-Trendyol’da geçerli sürpriz indirim kuponu
-Kupon al
-Son 7 gün
+Son 6 gün
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
 31.12.2026
 FashFed'de 1000 TL indirim
 Kupon al
+31.12.2026
+Atelier Rebul’de 1000 TL indirim
+Kupon al
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 14/47 ---
+--- MASTERPASS KAMPANYA 13/46 ---
 BAŞLIK: %10 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-otel-harcamalarinda-yuzde-10-indirim-c37
 KAYNAK: DETAY SAYFASI
@@ -19060,7 +18967,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 15/47 ---
+--- MASTERPASS KAMPANYA 14/46 ---
 BAŞLIK: ücretsiz hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-hizli-gecis-c33
 KAYNAK: DETAY SAYFASI
@@ -19110,7 +19017,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 16/47 ---
+--- MASTERPASS KAMPANYA 15/46 ---
 BAŞLIK: ücretsiz buggy hizmeti
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-buggy-hizmeti-c32
 KAYNAK: DETAY SAYFASI
@@ -19160,7 +19067,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 17/47 ---
+--- MASTERPASS KAMPANYA 16/46 ---
 BAŞLIK: ücretsiz otopark ve vale hizmeti
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-otopark-ve-vale-hizmeti-c31
 KAYNAK: DETAY SAYFASI
@@ -19211,7 +19118,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 18/47 ---
+--- MASTERPASS KAMPANYA 17/46 ---
 BAŞLIK: hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/sabiha-gokcen-dis-hatlarda-mastercarda-ozel-hizli-gecis-c16
 KAYNAK: DETAY SAYFASI
@@ -19260,7 +19167,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 19/47 ---
+--- MASTERPASS KAMPANYA 18/46 ---
 BAŞLIK: ücretsiz hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/sabiha-gokcen-ic-hatlarda-mastercarda-ozel-hizli-gecis-c17
 KAYNAK: DETAY SAYFASI
@@ -19309,7 +19216,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 20/47 ---
+--- MASTERPASS KAMPANYA 19/46 ---
 BAŞLIK: havalimanı transferi 1500 TL
 LINK: https://www.masterpassturkiye.com/kampanya/progo-ile-havalimani-transferi-1500-tl-c10
 KAYNAK: DETAY SAYFASI
@@ -19355,7 +19262,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 21/47 ---
+--- MASTERPASS KAMPANYA 20/46 ---
 BAŞLIK: 200 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/marti-super-uye-paketi-alimlarinda-200-tl-indirim-c5
 KAYNAK: DETAY SAYFASI
@@ -19394,7 +19301,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 22/47 ---
+--- MASTERPASS KAMPANYA 21/46 ---
 BAŞLIK: %50 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/galataport-istanbul-deniz-dolmuslarinda-yuzde-50-indirim-c15
 KAYNAK: DETAY SAYFASI
@@ -19433,7 +19340,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 23/47 ---
+--- MASTERPASS KAMPANYA 22/46 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/atelier-rebulde-1000-tl-indirim-c35
 KAYNAK: DETAY SAYFASI
@@ -19463,20 +19370,20 @@ Benzer kampanyalar
 31.12.2026
 LC Waikiki'de 500 TL indirim
 Kupon al
-17:53:38
-Trendyol’da geçerli sürpriz indirim kuponu
-Kupon al
-Son 7 gün
+Son 6 gün
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
 31.12.2026
 FashFed'de 1000 TL indirim
 Kupon al
+31.12.2026
+Google Play harcamalarında %50 indirim
+Keşfet
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 24/47 ---
+--- MASTERPASS KAMPANYA 23/46 ---
 BAŞLIK: 1 Bilet Alana 2. Bilet hediye
 LINK: https://www.masterpassturkiye.com/kampanya/zorlu-psmde-mastercard-sahiplerine-bir-bilet-alana-ikinci-bilet-hediye-c20
 KAYNAK: DETAY SAYFASI
@@ -19512,7 +19419,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 25/47 ---
+--- MASTERPASS KAMPANYA 24/46 ---
 BAŞLIK: ücretsiz dijital kimlik koruma
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-sahiplerine-ozel-ucretsiz-dijital-kimlik-koruma-c18
 KAYNAK: DETAY SAYFASI
@@ -19540,20 +19447,20 @@ Benzer kampanyalar
 31.12.2026
 LC Waikiki'de 500 TL indirim
 Kupon al
-17:53:22
-Trendyol’da geçerli sürpriz indirim kuponu
-Kupon al
-Son 7 gün
+Son 6 gün
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
 31.12.2026
 FashFed'de 1000 TL indirim
 Kupon al
+31.12.2026
+Google Play harcamalarında %50 indirim
+Keşfet
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 26/47 ---
+--- MASTERPASS KAMPANYA 25/46 ---
 BAŞLIK: %7'ye varan cüzdan kredisi
 LINK: https://www.masterpassturkiye.com/kampanya/bookingcom-rezervasyonlarinda-yuzde-yediye-varan-cuzdan-kredisi-c80
 KAYNAK: DETAY SAYFASI
@@ -19608,7 +19515,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 27/47 ---
+--- MASTERPASS KAMPANYA 26/46 ---
 BAŞLIK: Kurallar ve koşullar
 LINK: https://www.masterpassturkiye.com/kampanya/the-mastercard-collection-ile-tanisin-c79
 KAYNAK: DETAY SAYFASI
@@ -19639,7 +19546,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 28/47 ---
+--- MASTERPASS KAMPANYA 27/46 ---
 BAŞLIK: COMMUNITÉ MEMBERS No. 2 üyelik ayrıcalığı
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ile-communitede-loyalty-statu-yukseltme-c110
 KAYNAK: DETAY SAYFASI
@@ -19674,7 +19581,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 29/47 ---
+--- MASTERPASS KAMPANYA 28/46 ---
 BAŞLIK: ücretsiz hızlı geçiş ayrıcalığı
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-secili-havalimanlarinda-hizli-gecis-ucretsiz-c23
 KAYNAK: DETAY SAYFASI
@@ -19716,7 +19623,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 30/47 ---
+--- MASTERPASS KAMPANYA 29/46 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-secili-havalimanlarinda-lounge-girisi-ucretsiz-c24
 KAYNAK: DETAY SAYFASI
@@ -19760,7 +19667,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 31/47 ---
+--- MASTERPASS KAMPANYA 30/46 ---
 BAŞLIK: sınırsız hızlı geçiş
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-istanbul-havalimaninda-mastercarda-ozel-hizli-gecis-alanlarinda-sinirsiz-hizli-gecis-hakki-ucretsiz-c26
 KAYNAK: DETAY SAYFASI
@@ -19803,7 +19710,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 32/47 ---
+--- MASTERPASS KAMPANYA 31/46 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-iksv-kirmizi-lale-kart-ucretsiz-c27
 KAYNAK: DETAY SAYFASI
@@ -19840,7 +19747,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 33/47 ---
+--- MASTERPASS KAMPANYA 32/46 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-istanbul-havalimaninda-vale-hizmeti-ucretsiz-c21
 KAYNAK: DETAY SAYFASI
@@ -19878,7 +19785,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 34/47 ---
+--- MASTERPASS KAMPANYA 33/46 ---
 BAŞLIK: %20 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-uber-ile-yurtdisi-seyahatlerde-yuzde-20-indirim-c41
 KAYNAK: DETAY SAYFASI
@@ -19915,7 +19822,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 35/47 ---
+--- MASTERPASS KAMPANYA 34/46 ---
 BAŞLIK: ön satış ve ayrıcalıklı koltuklar
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-uluslararasi-bilet-platformlarinda-cesitli-ayricaliklar-c42
 KAYNAK: DETAY SAYFASI
@@ -19954,7 +19861,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 36/47 ---
+--- MASTERPASS KAMPANYA 35/46 ---
 BAŞLIK: öncelikli rezervasyon
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-rezervasyon-uygulamalarinda-cesitli-ayricaliklar-c43
 KAYNAK: DETAY SAYFASI
@@ -19993,7 +19900,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 37/47 ---
+--- MASTERPASS KAMPANYA 36/46 ---
 BAŞLIK: %20 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/the-bulumsta-yuzde-20-indirim-c76
 KAYNAK: DETAY SAYFASI
@@ -20022,20 +19929,20 @@ Benzer kampanyalar
 31.12.2026
 LC Waikiki'de 500 TL indirim
 Kupon al
-17:51:52
-Trendyol’da geçerli sürpriz indirim kuponu
-Kupon al
-Son 7 gün
+Son 6 gün
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
 31.12.2026
 FashFed'de 1000 TL indirim
 Kupon al
+31.12.2026
+Google Play harcamalarında %50 indirim
+Keşfet
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
---- MASTERPASS KAMPANYA 38/47 ---
+--- MASTERPASS KAMPANYA 37/46 ---
 BAŞLIK: 4000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ile-passoda-biletlerde-4000-tl-indirim-c99
 KAYNAK: DETAY SAYFASI
@@ -20071,7 +19978,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 39/47 ---
+--- MASTERPASS KAMPANYA 38/46 ---
 BAŞLIK: 30 EUR nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/galeries-lafayette-haussmann-harcamalarinda-30-eur-nakit-iade-c102
 KAYNAK: DETAY SAYFASI
@@ -20116,7 +20023,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 40/47 ---
+--- MASTERPASS KAMPANYA 39/46 ---
 BAŞLIK: 30 USD nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/abdde-bulunan-secili-sunglass-hut-magazalarinda-30-usd-nakit-iade-c103
 KAYNAK: DETAY SAYFASI
@@ -20159,7 +20066,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 41/47 ---
+--- MASTERPASS KAMPANYA 40/46 ---
 BAŞLIK: %4 nakit iade
 LINK: https://www.masterpassturkiye.com/kampanya/birlesik-kralliktaki-annouskha-magazalarinda-percent-4-nakit-iade-c104
 KAYNAK: DETAY SAYFASI
@@ -20201,7 +20108,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 42/47 ---
+--- MASTERPASS KAMPANYA 41/46 ---
 BAŞLIK: ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/wl-telefon-sigortasi-ucretsiz-c105
 KAYNAK: DETAY SAYFASI
@@ -20246,7 +20153,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 43/47 ---
+--- MASTERPASS KAMPANYA 42/46 ---
 BAŞLIK: İstanbul Havalimanı buggy ayrıcalığı ücretsiz
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-iga-buggy-c107
 KAYNAK: DETAY SAYFASI
@@ -20284,7 +20191,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 44/47 ---
+--- MASTERPASS KAMPANYA 43/46 ---
 BAŞLIK: ücretsiz İstanbul Modern Aile Üyeliği
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ucretsiz-istanbul-modern-aile-uyeligi-c111
 KAYNAK: DETAY SAYFASI
@@ -20318,7 +20225,7 @@ Kupon al
 DESTEK
 
 
---- MASTERPASS KAMPANYA 45/47 ---
+--- MASTERPASS KAMPANYA 44/46 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/muzeverse-1000-tl-indirim-c112
 KAYNAK: DETAY SAYFASI
@@ -20352,7 +20259,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 46/47 ---
+--- MASTERPASS KAMPANYA 45/46 ---
 BAŞLIK: 600 TL'ye varan indirim
 LINK: https://www.masterpassturkiye.com/kampanya/pamukkale-otobus-biletlerinde-600-tlye-varan-indirim-c117
 KAYNAK: DETAY SAYFASI
@@ -20404,7 +20311,7 @@ Keşfet
 DESTEK
 
 
---- MASTERPASS KAMPANYA 47/47 ---
+--- MASTERPASS KAMPANYA 46/46 ---
 BAŞLIK: 1000 TL indirim
 LINK: https://www.masterpassturkiye.com/kampanya/boynerde-5000-tl-uzeri-alisverislerde-1000-tl-indirim-c7
 KAYNAK: DETAY SAYFASI
@@ -20441,34 +20348,34 @@ Benzer kampanyalar
 31.12.2026
 LC Waikiki'de 500 TL indirim
 Kupon al
-17:50:41
-Trendyol’da geçerli sürpriz indirim kuponu
-Kupon al
-Son 7 gün
+Son 6 gün
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
 31.12.2026
 FashFed'de 1000 TL indirim
 Kupon al
+31.12.2026
+Google Play harcamalarında %50 indirim
+Keşfet
 İhtiyaç duyduğunda yanındayız
 DESTEK
 
 
 === MASTERPASS ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ KAMPANYA: 47
-GÜNCEL VEYA TARİHİ BELİRSİZ: 47
+TOPLAM BENZERSİZ KAMPANYA: 46
+GÜNCEL VEYA TARİHİ BELİRSİZ: 46
 SÜRESİ DOLMUŞ: 0
 HATALI: 0
 
 
 ==========================================================================================
 KAYNAK DOSYA: milesandsmiles.txt
-SON GÜNCELLEME (UTC): 2026-12-13T03:24:20.257145+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T04:20:19.229271+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== MILES&SMILES GÜNCEL KAMPANYA HAVUZU (13/12/2026 06:09) ===
+=== MILES&SMILES GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:08) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 141
-KONTROL TARİHİ: 13 Aralık 2026
+KONTROL TARİHİ: 14 Aralık 2026
 
 
 --- MILES&SMILES KAMPANYA 1/141 ---
@@ -39491,12 +39398,12 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 ==========================================================================================
 KAYNAK DOSYA: paycell.txt
-SON GÜNCELLEME (UTC): 2026-12-13T03:33:56.699133+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T04:29:32.981248+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== PAYCELL GÜNCEL KAMPANYA HAVUZU (13/12/2026 06:28) ===
+=== PAYCELL GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:24) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 61
-KONTROL TARİHİ: 13 Aralık 2026
+KONTROL TARİHİ: 14 Aralık 2026
 
 
 --- PAYCELL KAMPANYA 1/61 ---
@@ -42285,14 +42192,14 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: qnb_gspara.txt
-SON GÜNCELLEME (UTC): 2026-12-13T03:36:35.699209+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T04:32:06.522248+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (13/12/2026 06:34) ===
+=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:30) ===
 QNB'DEN TOPLANAN: 3
 GSPARA'DAN TOPLANAN: 21
 BİRLEŞİK BENZERSİZ: 24
-KONTROL TARİHİ: 13 Aralık 2026
+KONTROL TARİHİ: 14 Aralık 2026
 
 
 --- QNB_GSPARA KAMPANYA 1/24 ---
@@ -42407,28 +42314,10 @@ BAŞLIK: Geçmiş Ayrıcalıklar
 LINK: https://www.gspara.com.tr/ayricaliklar/gecmis-ayricaliklar
 KAYNAK: GSPARA
 SON TARİH BELİRTİLMEMİŞ
-Geçmiş Ayrıcalıklar
-Güncel Ayrıcalıklar
-GSPara Kredi Kartına başvuranlara özel TOD Süper Lig Paketi kampanyası!
-GSPara kredi kartından ilk kez tek seferde 100 TL ve üzeri harcama yapan müşterilerimize özel 1 aylik TOD Super Lig Paketi ile takımının maçları bizden!
-İncele
-Özel Oran Kredisi aylık %2.99’dan başlayan faiz oranlarıyla GSPara’da!
-Krediyle tanışmak hiç bu kadar kolay olmadı. Daha önce kredi kullanmamış müşterilere özel krediyle tanışma fırsatımızı kaçırma!
-İncele
-Yeni GSParalılara özel %0 faizli 60.000 TL!
-GSPara uygulamasını indir, GSParalı ol, 30 gün içerisinde uygulamadan yapacağın başvurunun onaylanması durumunda aylık %0 faiz oranlı 60.000 TL'ye varan 3 ay taksitli kredi fırsatını kaçırma!
-İncele
-GSParalılara özel altın alımına gümüş hediye!
-Hepsipay Kıymetli Madenler üzerinden GSPara Kredi Kartı ve GSPara Banka Kartınla alacağın altın alımına karşılık gümüş hediye!
-İncele
-Yeni GSParalılara Özel Hoş Geldin Kredisi Fırsatları Seni Bekliyor!
-Yeni GSParalılara özel avantajlı faiz oranlarıyla 200.000 TL’ye varan Hoş Geldin Kredisi GSPara’da!
-İncele
-GSPara ile GSStore online alışverişlerinizde şampiyonluğa özel %15 indirim!
-İncele
-1
-2
-3
+GSPara Hakkında
+Ürün ve Hizmet Ücretleri
+Kişisel Verilerin Korunması
+QNB ATM’leri
 
 
 --- QNB_GSPARA KAMPANYA 5/24 ---
@@ -42849,12 +42738,12 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: troy.txt
-SON GÜNCELLEME (UTC): 2026-12-13T04:04:09.548101+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T04:34:26.787248+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== TROY GÜNCEL KAMPANYA HAVUZU (13/12/2026 07:03) ===
+=== TROY GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:34) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 8
-KONTROL TARİHİ: 13 Aralık 2026
+KONTROL TARİHİ: 14 Aralık 2026
 
 
 --- TROY KAMPANYA 1/8 ---
@@ -43148,29 +43037,553 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: turkiyefinans_happycard.txt
-SON GÜNCELLEME (UTC): 2026-12-13T04:04:18.599149+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T04:51:47.811082+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== TÜRKİYE FİNANS HAPPY CARD GÜNCEL KAMPANYA HAVUZU (13/12/2026 07:04) ===
-TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 0
-KONTROL TARİHİ: 13 Aralık 2026
+=== TÜRKİYE FİNANS HAPPY CARD GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:35) ===
+TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 17
+KONTROL TARİHİ: 14 Aralık 2026
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 3/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/yolcu360.aspx
+TARİH BİLGİSİ: 04 Mart - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/Yolcu360'da Happy Kart'la Araç Kiralamak Daha Avantajlı
+Yolcu360'da Happy Kart'la Araç Kiralamak Daha Avantajlı
+Facebook
+Twitter
+LinkedIn
+04 Mart - 31 Aralık Turizm/Seyahat 17 Gün kaldı
+Happy Kart ile Yolcu 360'dan yapılacak araç kiralama harcamalarında:
+5.000 TL ve üzeri harcamaya 250 TL Bonus,
+TF360 kodu ile
+Yurt içi araç kiralamada net %10 indirim,
+Yurt dışı araç kiramalada net %15 indirim
+Kampanya detayları:
+Bonus:
+Happy Bonus Kart ile Yolcu360'da tek seferde yapılacak 5.000 TL ve üzeri işleme 250 TL Bonus kazanabilirsiniz.
+Kampanya kapsamında bir müşteri kampanyanın olduğu ay en fazla 250 TL Bonus kazanabilir.
+Bonuslar, kampanyayı takip eden ayın 8'inde kartlara yansıyacaktır. Bonus'ların kullanım süresi 15 gündür. 15 gün sonunda kullanılmayan Bonus'lar geri alınır.
+Kampanyaya, Bireysel Âlâ, Happy Kart Silver, Gold, Platinum, Happy Zero kart ve ek kartlar dahildir.
+Happy Bonus Business, Türkiye Finans Siftah Kart, On Numara, On Numara Plus ve Ticari Kartlar kampanyaya dahil değildir.
+Kampanyaya katılacak ve Bonus kazanan müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibariyla kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
+Araç Kiralama:
+Kampanya Türkiye Finans müşterilerine özeldir.
+Kampanya yurtiçi ve yurtdışı kiralamalarda geçerlidir.
+Yurtiçi araç kiralama da %10, yurtdışı araç kiralama da net %15 indirim sağlamaktadır.
+Kampanyadan faydalanmak için https://yolcu360.com/arac-kiralama internet sitesi veya Yolcu360 mobil uygulamasından ilgili Türkiye Finans kampanya sayfasına tıklayarak, TF360 kodunu girerek indirimli fiyatları listeleyebilir ve kiralama işlemini gerçekleştirebilirsiniz. ( https://yolcu360.com/kampanya/turkiye-finans )
+Ayrıca 0850 360 5 360 Yolcu360 Misafir Merkezini arayıp Yolcu360 indirimli fiyatlardan kiralama işleminizi yapabilirsiniz.
+İndirim 1-29 gün arası kiralamalarda geçerlidir. Aylık ve uzun dönem kiralamaları kapsamamaktadır.
+İndirim fiyatları, günlük net araç kiralama fiyatları üzerinden indirimli olarak hesaplanır.
+Araç kiralama ücreti dışında yapılan ödemeler Kampanya kapsamı dışındadır (depozito, sigorta, muadil araç, drop, farklı yerde bırakma ücreti vs).
+İlgili araç grubuna ait teminat tutarları (depozito) kiralama başlangıcında misafirin şahsi kredi kartından tahsil edilmektedir.
+İndirim, kampanyaya katılım sağlayan araç kiralama firmalarında geçerlidir.
+Diğer:
+İndirim dahilinde rezervasyon yapılan aracın tesliminde ilgili firmanın kullanım koşulları geçerli olup, kiralayan kişi bu koşulları sağlamalıdır.
+Koşulların sağlanmadığı durumda yapılacak değişimlerde İndirimi koşulları geçersiz sayılacaktır.
+İndirim başka bir kampanya veya indirim kodu ile birleştirilemez.
+Bahsedilen araç modelleri; ilgili grubun örneği olarak kabul edilmekte olup kiralama anında ilgili araç grubundan başka muadil bir araç ile hizmet verilebilir.
+Araç gruplarına göre kiralama işlemleri minimum 21 yaş en az 1 yıllık ehliyet gerektirmektedir.
+Yolcu360 ve Türkiye Finans önceden haber vermeksizin kampanya koşullarında değişiklik yapma ve/veya kampanyayı iptal etme hakkını saklı tutar.
+Harcamanın gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin hatalı ya da kampanya dahilinde olmaması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
+Web sayfaları, e-posta ya da SMS'lerdeki yazım hataları bağlayıcı değildir.
+Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
+Başvuru Kanalları
+Mobil
+HappyCard - SameCampaigns
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 4/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/petidi_.aspx
+TARİH BİLGİSİ: 01 Mart - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/Sevimli Dostlarınız için Petidi.com’da 250 TL İndirim Fırsatı!
+Sevimli Dostlarınız için Petidi.com’da 250 TL İndirim Fırsatı!
+Facebook
+Twitter
+LinkedIn
+01 Mart - 31 Aralık Bonus Kampanyaları 17 Gün kaldı
+Kampanya, Türkiye Finans müşterilerine özeldir.
+31 Aralık 2026 tarihine kadar kampanya devam etmektedir.
+Petidi.com üzerinden TF32026 kodu ile 2.000 TL ve üzeri yapılan alışverişlerde anında 250 TL indirim uygulanır.
+İndirim kodu sadece Petidi.com'da, e-ticaret işleminde geçerlidir.
+Kampanyaya, Bireysel Âlâ, Happy Kart Silver, Gold, Platinum, Happy Zero kart ve ek kartlar dahildir.
+Happy Bonus Business, Türkiye Finans Siftah Kart, On Numara, On Numara Plus ve Ticari Kartlar kampanyaya dahil değildir.
+Kampanyaya katılacak kartının açık durumda olması ve kampanya tarihi itibariyle kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
+Harcamanın gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin hatalı ya da kampanya dahilinde olmaması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
+Türkiye Finans Katılım Bankası A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
+Web sayfaları, e-posta ya da SMS'lerdeki yazım hataları bağlayıcı değildir.
+Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 5/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/Halalbooking.aspx
+TARİH BİLGİSİ: 01 Ocak - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/Happy Bonus Kartınıza Halalbooking Ayrıcalığı
+Happy Bonus Kartınıza Halalbooking Ayrıcalığı
+Facebook
+Twitter
+LinkedIn
+01 Ocak - 31 Aralık Turizm/Seyahat 17 Gün kaldı
+Halalbooking'den Happy Karta özel %15'e varan indirim! İster Umre, ister Erken Rezervasyon, ister Sömestr tatili; aradığınız tüm konaklamalarda Platinum fırsatları sizi bekliyor.
+Happy Bonus kartı ile %15'ye varan indirimlerden yararlanın. Halalbooking Loyalty Club (HBLC) statünüzü bir yıllığına ücretsiz yükseltin.
+Happy Bonus kredi kartı sahipleri, Halalbooking'e özel açılan (https://halalbooking.com/tr/partners/turkiyefinans) sayfadan giriş yapmalıdır.
+İndirim kampanyası Halalbooking'e ilk defa kayıt olan müşteriler için geçerlidir.
+Kart numarası ve e-posta ile yapılan kayıt sonrası, müşteriye kredi kartı seviyesine uygun HB statüsü tanımlanır.
+Tüm Happy Kart sahipleri Platinium statü kazanır.
+Kullanım Şartları:
+HB Loyalty Club'a kayıt olmanız ve Kartınızın ön yüzünde yazan ilk 8 haneli numarayı girmeniz gerekmektedir.
+Teklif sadece TÜRKİYE FİNANS HAPPY GOLD, SILVER,PLATINIUM kredi kartı sahipleri için geçerlidir.
+PLATINUM avantajlarından yararlanabilmek için Halalbooking platformunda HBLC hesabınızda oturum açmış durumdayken rezervasyon yapmanız gerekmektedir.
+HB Loyalty Club'ın son şart ve koşulları geçerlidir.
+Bu işbirliği teklifinin ''Arkadaşını Davet Et'' Programımız da dahil olmak üzere başka herhangi bir işbirliği veya teklifle birleştirilemeyeceğini lütfen unutmayın.
+Halalbooking'in genel Şart ve Koşullar tüm konaklama rezervasyonları için geçerlidir.
+İndirim Halalbooking tarafından yapılacaktır.
+Türkiye Finans Katılım Bankası A.Ş oluşacak hatadan sorumlu değildir.
+Türkiye Finans Katılım Bankası A.Ş teklifin şart ve koşullarını kendi takdirine bağlı olarak değiştirme hakkını saklı tutar.
+Kampanyaya katılacak müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibari ile kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
+Henüz kredi kartı sahibi değilseniz Mobil > Başvurular > Kredi Kartı Başvurusu adımını takip ederek başvurunuzu yapabilirsiniz.
+Türkiye Finans Katılım Bankası A.Ş kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 6/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/ofot.aspx
+TARİH BİLGİSİ: 01 Aralık - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/Otomatik Ödeme Talimatınıza 500 TL'ye Varan Bonus!
+Otomatik Ödeme Talimatınıza 500 TL'ye Varan Bonus!
+Facebook
+Twitter
+LinkedIn
+01 Aralık - 31 Aralık Bonus Kampanyaları 17 Gün kaldı
+Kampanya ayın ilk ve son günleri arasında geçerlidir.
+Happy Bonus kartınızdan her fatura için 100 TL toplam 500 TL Bonus kazanılacaktır.
+Her müşteri kampanyadan sadece 1 kez yararlanabilir.
+Otomatik fatura ödeme Kampanyadan Bonus kazanılabilmesi için; talimatın tanımlandığı ayı takip eden ay içinde faturaların otomatik olarak ödenmesi gerekir.
+Hak edilen Bonus'lar ödeme yapıldıktan sonraki ayın 15'inde kredi kartına yüklenir.
+Bonusların kullanım süresi, yüklendiği tarihten sonraki 15 gündür.
+Kullanılmayan bonuslar son kullanım tarihinin ertesi günü silinir.
+Bireysel Happy Kart Silver, Happy Kart Gold, Happy Kart Platinum ve Happy Zero kart kampanyaya dahildir.
+Âlâ,Türkiye Finans Siftah Kart, Happy Bonus Business Kart, On Numara, On Numara Plus ve Ticari Kart kampanyaya dahil değildir.
+Faturaların sistemde bilgilerinin hatalı olması veya kampanya kapsamı dışında kalması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
+Bu kampanya ilgili üye işyerinde devam etmekte olan bir başka Türkiye Finans Katılım Bankası A.Ş. kampanyası ile birleştirilemez.
+Kampanyaya katılacak ve Bonus kazanan müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibari ile kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
+Harcamanın gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin hatalı ya da kampanya dahilinde olmaması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
+Hakkında haciz işlemi başlatılmış, bir dönemden fazla borç gecikmesi olan kredi kartı hesapları, bu ve benzeri durumlardan doğan idari ve kanuni takipteki hesaplar, kart sahibinin vefat bildirimi yapılmış hesaplar ve aynı tarihte tüm kartlarında iptal kart blokesi bulunan kişiler kampanyaya katılamaz.
+Web sayfaları, e-posta ya da SMSlerdeki yazım hataları bağlayıcı değildir.
+Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
+Türkiye Finans Katılım Bankası A.Ş kampanya koşullarını dilediği zaman durdurma ve değiştirme hakkına sahiptir.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 7/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/yenikart.aspx
+SON TARİH: 31 Aralık 2026
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/Happy ile 2.500 TL Bonus kazanın!
+Happy ile 2.500 TL Bonus kazanın!
+Facebook
+Twitter
+LinkedIn
+01 Aralık - 31 Aralık Bonus Kampanyaları 17 Gün kaldı
+Şimdi Kredi kartına başvurun, hemen kullanmaya başlayın, ay sonuna kadar toplam 5.000 TL ve üzeri harcama yaparak 2.500 TL'ye varan Bonus fırsatını yakalayın!
+Kampanya 1-31 Aralık 2026 tarihleri arasında geçerlidir.
+Kampanya bankamızda kredi kartı olmayan ve yeni kredi kartı başvurusu yapacak müşterilere özeldir.
+Mevcut kredi kartı iptal edilerek yapılacak olan başvurular kapsam dışındadır.
+Mevcut kredi kartına ilave olarak yapılan yeni kart başvuruları kapsam dışındadır.
+Bonus kampanyayı takip eden ayın 8.01.2027 tarihinde kartlara yüklenecektir.
+Happy Kartların bonusların kullanım süresi 15 gündür. Kullanılmayan puanlar ayın 23.01.2027 tarihinde geri alınacaktır.
+POS üzerinden fiziki veya temassız/QR ile yapılan harcamalar ile internet harcamaları kampanya kapsamındadır.
+Nakit avans çekimleri kampanya kapsamında değildir.
+Kısmen veya tamamen Bonus kullanımı ile yapılan harcamalar kampanyaya dahil değildir.
+Yurtdışı harcamalar kampanyaya dahil değildir.
+Kampanya müşteri bazındadır ve bir müşteri, yalnızca 1 kez, en fazla 2.500 TL Bonus kazanabilir.
+Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
+Bireysel Happy Kart Silver, Happy Kart Gold, Happy Kart Platinum ve Happy Zero kart kampanyaya dahildir.
+Business Kart, Siftah Kart, On Numara Kart ve Ticari Kartlar kampanyaya dahil değildir.
+Bu kampanya ilgili üye işyerinde devam etmekte olan bir başka Türkiye Finans Katılım Bankası A.Ş. kampanyası ile birleştirilemez.
+Kampanyaya katılacak ve Bonus kazanan müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibari ile kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
+Harcamanın gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin hatalı ya da kampanya dahilinde olmaması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
+Türkiye Finans Katılım Bankası A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
+Web sayfaları, e-posta ya da SMSlerdeki yazım hataları bağlayıcı değildir.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 8/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/dijital-ekstre.aspx
+TARİH BİLGİSİ: 01 Ekim - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/Dijital Ekstreniz Hep Elinizin Altında!
+Dijital Ekstreniz Hep Elinizin Altında!
+Facebook
+Twitter
+LinkedIn
+01 Ekim - 31 Aralık Alışveriş/Eğlence 17 Gün kaldı
+Kredi kartı ekstrelerinize kesildiği anda, dilediğiniz yerden ulaşmanın kolaylığını keşfedin! Posta beklemeden ekstrelerinizi görüntüleyin, geçmiş harcamalarınızı kolayca takip edin. Üstelik kağıt tüketimini azaltarak doğaya katkıda bulunun.
+Dijital ekstrenize ekstreniz kesildiği anda bulunduğunuz her yerden ulaşabilirsiniz.
+Mobilde hesap kart -Kredi Kartları -Kart Ayarları- Ekstre Gönderim Yöntemi alanından değiştirebilirsiniz.
+Hesap/Kart > Kredi Kartları > Ekstre ve Hareketler sayfasından kolayca görüntüleyebilirsiniz.
+Ekstre tutarınızı öğrenmek için posta sürecini beklemenize gerek kalmaz.
+Ekstreleriniz kolaylıkla arşivlenmiş olur. Böylece daha sonra ihtiyacınız olduğunda ekstrenizi aramak zorunda kalmazsınız.
+Dijital ekstreye geçtiğinizde kağıt tüketiminizi azaltarak doğayı korumuş olursunuz.
+Türkiye Finans Katılım Bankası A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
+Web sayfaları, e-posta ya da SMSlerdeki yazım hataları bağlayıcı değildir.
+Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 9/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/TROYDR.aspx
+SON TARİH: 31 Aralık 2026
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/TROY Kartınızla D&R Fırsatını kaçırmayın!
+TROY Kartınızla D&R Fırsatını kaçırmayın!
+Facebook
+Twitter
+LinkedIn
+25 Kasım - 31 Aralık BKM Express Kampanyaları 17 Gün kaldı
+TROY kartla D&R'da 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın!
+Nasıl Kullanırım?
+D&R mağazalarında 200 TL indirimden faydalanmak için ödeme esnasında TROY kartının kasa personeline gösterilmesi ve ödemenin POS cihazına fiziki olarak takılarak ve manuel kart şifresi girilerek TROY logolu kart ile yapılması gerekmektedir.
+D&R internet sitesi ve mobil uygulamasından 200 TL indirimden faydalanmak için:
+D&R internet sitesi veya mobil uygulamasına üye olunması gereklidir. “Üye Olmadan Devam Et" seçeneğinde indirim geçerli değildir.
+TROY indirimine hak kazanmak için; üyelik girişi yapılarak kargo bedeli hariç sepet tutarı tek seferde 1.000 TL ve üzeri olmalıdır.
+TROY200 kodu, D&R internet sitesi veya mobil uygulamasında sipariş aşaması tamamlanmadan önce sepette "İndirim Kodu" alanına manuel olarak girilmelidir.
+Kampanya Koşulları
+Kampanya 13 Kasım 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 arasında geçerlidir. Kampanya döneminde D&R mağazalarında, www.dr.com.tr ve D&R mobil uygulamasında TROY kart ile tek seferde yapılacak 1.000 TL ve üzeri alışverişlerde anında 200 TL indirim sağlanır. Her bir TROY kart sahibi için maksimum beş (5) kez indirim sağlanabilir.
+Kampanya bireysel ve ticari tüm TROY logolu banka kartı, kredi kartı ve ön ödemeli kartlar için geçerlidir.
+Mağazalardan yapılacak alışverişlerde sanal kartlar kampanyaya dahil değildir ancak www.dr.com.tr ve D&R mobil uygulama üzerinden yapılacak alışverişlerde sanal kartlar kampanyaya dahildir.
+D&R mağazalarında indirimden yararlanmak için ödeme esnasında TROY kartın kasa personeline gösterilmesi ve ödemenin POS cihazına fiziki olarak takılarak manuel kart şifresi girilerek TROY logolu kart ile yapılması gerekmektedir.
+D&R mağazalarında temassız kart ile yapılan temassız işlemler kampanyaya dahil değildir.
+D&R internet sitesi veya mobil uygulamasından yapılacak alışverişlerde üye olunması gereklidir. “Üye Olmadan Devam Et" seçeneğinde indirim geçerli değildir.
+www.dr.com.tr veya D&R mobil uygulama üzerinden yapılan alışverişlerde 200 TL indirime hak kazanabilmek için, kargo bedeli hariç sepet tutarının tek seferde 1.000 TL ve üzeri olması gerekmektedir.
+TROY200 kodu, D&R internet sitesi veya mobil uygulamasında sipariş aşaması tamamlanmadan önce sepette "İndirim Kodu" alanına manuel olarak girilmelidir.
+TROY'a özel 200 TL kupon kodu ile kampanya süresi boyunca bir müşteri kampanyadan maksimum 5 kez faydalanabilir.
+İndirimin uygulanabilmesi için ödemenin TROY logolu kart ile yapılması zorunludur. Ödeme aşamasında TROY logolu kart numarası girilmemesi/ibraz edilmemesi durumunda indirim uygulanmaz.
+Temassız yapılan işlemler ve/veya QR kod okutularak yapılan işlemlerde kampanya geçerli değildir.
+Kampanya, D&R mağazalarında, D&R mobil uygulamasında ve www.dr.com.tr internet sitesinde yapılacak alışverişlerde geçerlidir.
+Kampanya başka kampanyalarla birleştirilebilir; ancak TROY'a özel kupon başka kuponlar ile birlikte kullanılamaz.
+Kampanya kapsamında tek seferde farklı ödeme tipleri kullanılamaz. Alışveriş tutarının tamamı tek seferde TROY kart ile yapılmalıdır.
+Kupon kodu bölünemez, devredilemez ve paraya çevrilemez.
+Garanti Pay, World Pay vb. dijital cüzdanlar üzerinden kullanılan TROY kart ile yapılan ödemeler kampanya kapsamının dışındadır.
+Kampanya D&R Cafelerinde, D&R Dış Hatlar Havalimanı Mağazalarında, Outlet ve Fuar Mağazalarında geçerli olmayacaktır.
+Kampanyaya katılan herkes kampanya koşullarını kabul etmiş sayılır.
+Kampanya ile ilgili bilgilendirme, www.dr.com.tr web sitesi veya mobil uygulaması üzerinden yapılacaktır.
+Katılım koşullarını www.dr.com.tr web sitesi ve/veya mobil uygulamasından takip etmek kullanıcının sorumluluğundadır.
+Müşterinin satın aldığı ürün veya ürünlerin tamamının iptal veya iade edilmesi durumunda kullanıcının ödediği tutar iade edilir; müşteri kampanyadan faydalanmamış sayılır.
+Kampanya kapsamında birden fazla ürünün satın alınması halinde, 200 TL tutarındaki indirim kuponu, satın alınan ürünlere eşit tutarlarda dağıtılarak uygulanır. Satın alınan ürünlerden bir veya birkaçının iptal veya iade edilmesi söz konusu olduğunda (kısmi iade), indirim tutarının ürünler arasında paylaştırılmış olması nedeniyle, müşterinin kampanya kapsamında kazanmış olduğu indirim hakkı tamamen iptal edilemez.
+Türkiye'nin Ödeme Yöntemi TROY hakkında daha fazla bilgi almak için https://www.troyodeme.com ziyaret edebilirsiniz.
+Bankalararası Kart Merkezi (BKM) ve D&R her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
+Hizmetin verilmesi ve/veya indirimlerin yansıtılması ile ilgili yaşanabilecek teknik ya da operasyonel sorun ve aksaklıklardan BKM, TROY ve iştirakleri sorumlu değildir.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 10/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/TROYGETIR.aspx
+SON TARİH: 31 Aralık 2026
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/TROY Kartınızla Getir Market fırsatını kaçırmayın!!
+TROY Kartınızla Getir Market fırsatını kaçırmayın!!
+Facebook
+Twitter
+LinkedIn
+01 Aralık - 31 Aralık BKM Express Kampanyaları 17 Gün kaldı
+TROY kart sahipleri Getir market alışverişinde 250 TL, GetirBüyük market alışverişinde 500 TL indirim kazanıyor!
+TROY kart ile Getir market alışverişinde 750 TL'ye 250 TL indirim, GetirBüyük market alışverişinde 2.000 TL'ye 500 TL indirim fırsatı!
+Nasıl Kullanırım?
+Getir mobil uygulamasında ve web sitesinde sipariş aşamasını tamamlamadan önce ödeme ekranında “Kampanyalar -> Kampanya Seç -> Koşulları Sağlayıp Uygula" butonuna tıklayarak ilgili alana ekleyin.
+İndirimden yararlanmak için ödemeniz Getir mobil uygulanmasından ve web sitesinden TROY logolu kart ile yapılmalı ve sipariş tutarınız teslimat ücreti hariç tek seferde ilgili kampanyaya göre Getir market alışverişinde 750 TL, GetirBüyük market alışverişinde 2.000 TL üzerinde olmalıdır.
+Kampanya Koşulları
+Kampanya, 01 Aralık 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 tarihleri arasında geçerlidir.
+Kampanya döneminde, TROY logolu kart ile Getir market alışverişinde tek seferde yapılacak 750 TL ve üzeri alışverişte 250 TL indirim kuponu ve GetirBüyük market alışverişinde tek seferde yapılacak 2.000 TL ve üzeri alışverişte 500 TL indirim kuponu kullanılabilir.
+Her kullanıcı, bir tekliften sadece bir (1) kez olmak üzere, kampanya süresince toplamda iki n(2) tekliften yararlanabilir.
+Kampanyadan yararlanabilmek için kampanya koşullarında belirtilen şartlara uygun sepet oluşturulması ve sipariş aşaması tamamlanmadan önce ödeme ekranında “Kampanyalar -> Kampanya Seç -> Koşulları Sağlayıp Uygula" butonuna tıklanarak TROY indirim kuponunun seçilerek uygulanması zorunludur.
+Kampanya bireysel ve ticari tüm TROY logolu banka kartı, kredi kartı ve ön ödemeli kartlar için geçerlidir. Kampanyaya sanal kartlar da dahildir.
+Kampanya toplamda 120.000 adet kupon ile sınırlıdır. Kullanım sınırına ulaşıldığı takdirde kampanya ilan edilmiş bitiş tarihinden önce sona erdirilecektir.
+Getir mobil uygulamasında yer alan “Getir Yemek by Uber Eats", “Getir Çarşı", “Getir Finans", “Getir Su" ve “Getir Bitaksi" siparişleri kampanyaya dahil değildir.
+Kampanyaya “İstanbul Kart ile Öde" ödeme yöntemi ile yapılan alışverişler dâhil değildir.
+Kampanya www.getir.com üzerinden verilecek siparişlerde de geçerlidir.
+Kuponun kullanılabilmesi için gerekli minimum sipariş tutarına teslimat ücreti dâhil değildir. Kampanyaya dâhil üye işyerlerinden sipariş verebilmek için karşılanması gereken minimum sepet tutarı, kampanya için karşılanması gereken minimum sipariş tutarından farklılık gösterebilir.
+Kampanyadan faydalanabilmek için Getir uygulamasının güncel sürümü kullanılmalıdır.
+Siparişin iptal olması durumunda, yalnızca kullanıcının ödediği tutarın iadesi yapılacak ve kullanıcı kampanyadan faydalanmamış sayılacaktır.
+Kampanyaya katılan herkes kampanya koşullarını kabul etmiş sayılır.
+Kampanya ile ilgili bilgilendirme, www.getir.com web sitesi veya Getir mobil uygulaması üzerinden yapılacaktır.
+Katılım koşullarını www.getir.com web sitesi ve/veya Getir mobil uygulamasından takip etmek kullanıcının sorumluluğundadır.
+İndirim kampanyası, Getir kupon indirimleri ve/veya kullanıcının hesabında tanımlı diğer farklı kampanyalar ile birleştirilemez.
+Türkiye'nin Ödeme Yöntemi TROY hakkında daha fazla bilgi almak için https://www.troyodeme.com 'uziyaret edebilirsiniz.
+Bankalararası Kart Merkezi (BKM) ve Getir her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
+Getir hesabındaki bilgiler kişiye özeldir, Getir güvenlik şüphesi doğuran kullanıcı işlemlerinden dolayı ilgili kullanıcıların kampanyadan yararlanmasını önleyebilir, durdurabilir, geçici süreli önlemler alabilir.
+Kampanya kapsamında çıkabilecek her türlü uyuşmazlıkta Getir'in kayıtları esas alınacaktır.
+Katılımcıların kampanya koşullarına uyup uymadıklarının denetim ve değerlendirmesi, katılımcıların beyanları çerçevesinde, münhasıran Getir tarafından yapılacaktır.
+Hizmetin verilmesi ve/veya indirimlerin yansıtılması ile ilgili yaşanabilecek teknik ya da operasyonel sorun ve aksaklıklardan BKM sorumlu değildir.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 11/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/taksit2026.aspx
+SON TARİH: 31 Aralık 2026
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/Türkiye Finans Katılım Bankası Happy Kart ile Harcamalarınıza Kâr Paysız Taksit Fırsatı!
+Türkiye Finans Katılım Bankası Happy Kart ile Harcamalarınıza Kâr Paysız Taksit Fırsatı!
+Facebook
+Twitter
+LinkedIn
+01 Aralık - 31 Aralık Taksit Kampanyaları 17 Gün kaldı
+Happy Kart ile kampanya kapsamındaki eğitim, sağlık, vergi ve fatura ödemelerinize kâr paysız taksit fırsatı!
+Kampanyadan Nasıl Yararlanırım?
+Harcamanızı gerçekleştirdikten sonra Türkiye Finans Mobil veya İnternet Şubesi üzerinden Kredi Kartları > Taksitle/Ötele > Taksitle adımlarını izleyerek ya da Müşteri İletişim Merkezimizi arayarak taksitlendirme talebinde bulunabilirsiniz.
+Kampanya Detayı:
+1‑31 Aralık 2026 tarihleri arasında geçerlidir.
+Harcamalar otomatik olarak taksite bölünmez; her müşteri harcamasını kampanya koşullarında belirtilen kanallardan biri aracılığıyla kendisi bölmelidir.
+“Taksitle / Ötele" adımında görünmeyen işlemler taksitlendirilebilecek işlemler kapsamında değildir.
+Eğitim harcamaları: 1.000 TL – 500.000 TL tutar aralığındaki işlemler 2 taksite kadar kâr paysız taksitlendirilebilir. MCC grupları: 8211, 8220, 8241, 8244, 8249, 8299'dir.
+Sağlık harcamaları: 1.000 TL – 500.000 TL tutar aralığındaki işlemler 2 taksite kadar kâr paysız taksitlendirilebilir. MCC kodları: 0742, 4119, 5912, 5975, 5976, 8011, 8021, 8031, 8041, 8042, 8043, 8049, 8050, 8062, 8071, 8099 'dir.
+Vergi harcamaları: 1.000 TL – 500.000 TL tutar aralığındaki uygun işlemler 2 taksite kadar kâr paysız taksitlendirilebilir.
+Fatura ödemeleri: 1.000 TL – 10.000 TL tutar aralığındaki uygun işlemler 3 taksite kadar kâr paysız taksitlendirilebilir. MCC kodları: 4900
+Sigorta ödemeleri: 1.000 TL – 15.000 TL tutar aralığındaki işlemler 3 taksite taksite kadar kâr paysız taksitlendirilebilir. MCC kodları: 6363, 6300, 5960
+Bir kampanya döneminde tüm sektörlerde en fazla 3 işlem yapılabilir.
+Bireysel Happy Kart Silver, Gold, Platinum kartları dahildir.
+Happy Zero, Happy Bonus Business, Siftah Kart, On Numara/On Numara Plus ve ticari kartlar kampanya dışındadır.
+Telefon faturaları sonradan taksitlendirme kapsamına dahil değildir.
+Ecza depoları üzerinden yapılan harcamalar kampanya kapsamında değildir.
+Kırtasiye harcamaları kampanya kapsamında değildir.
+Her işlem için kart sahibinin ayrıca taksitlendirme talebinde bulunması gerekir; otomatik taksitlendirme yapılmaz.
+Mobil/İnternet Şube üzerinden Kredi Kartları > Taksitle/Ötele > Taksitle adımları veya 0850 222 22 44 Müşteri İletişim Merkezi aracılığıyla gerçekleştirilebilir.
+Harcamalar ekstre kesim tarihinden önce ve kampanya tarihleri içinde taksitlendirilebilir; ekstre kesildikten sonra talep yapılamaz.
+Kredi kartı limitini aşan işlemler sonradan taksitlendirilemez.
+Yurt dışı harcamaları kampanya kapsamına dahil değildir.
+Bu kampanya diğer Türkiye Finans Katılım Bankası A.Ş. kampanyalarıyla birleştirilemez.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 12/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/eticaretaralik.aspx
+SON TARİH: 31 Aralık 2026
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/E-Ticaret Harcamalarınıza 1.000 TL’ye Varan Bonus!
+E-Ticaret Harcamalarınıza 1.000 TL’ye Varan Bonus!
+Facebook
+Twitter
+LinkedIn
+Happy Bonus kredi kartınızla internet üzerinden farklı günlerde, tek seferde yapacağınız 3.500 TL ve üzeri her harcamanıza 100 TL Bonus, toplamda 1.000 TL'ye varan Bonus kazanma fırsatından yararlanın!
+Kampanya 7-31 Aralık 2026 tarihleri arasında geçerlidir bitecektir.
+Kampanyaya katılmak için müşterilerimizin harcamadan önce Mobilden katılmaları gerekmektedir.
+Kampanyadan kazanılacak olan Bonuslar 3.01.2027 kartlara yüklenecektir.
+Bonusların kullanım süresi 15 gündür. Kullanılmayan Bonuslar ayın 18.01.2027 geri alınacaktır.
+Kampanyaya Happy Bonus sanal kartlar, internetten yapılan harcamalar, MoTo (Mail order, Telephone order), işlemler dahildir.
+Fiziki POS'tan yapılan harcamalar kampanyaya dahil değildir.
+Kısmen veya tamamen Bonus kullanılarak yapılan harcamalar kampanyaya dahil değildir.
+Yurtdışı harcamalar kampanyaya dahil değildir.
+Kampanya müşteri bazındadır ve bir müşteri en fazla 1.000 TL Bonus kazanabilir.
+Kampanyaya peşin veya taksitli yapılan harcamalar dahildir.
+Aynı gün yapılan harcamaların sadece ilki kampanyaya dahil edilecektir.
+Nakit çekim işlemleri, seyahat, araba kiralama, konaklama, akaryakıt harcamaları, EFT/havale, fon alım/satım, BES İşlemleri, düzenli ödeme talimatı, otomatik ödemeler, Bonus kullanımları, vergi ödemeleri, fatura ödemeleri ve limit aşım işlemler kampanyaya dâhil değildir.
+Tüm kartlar için SMS ile katılım yapıldığında Bankadan katılımın yapıldığında dair SMS dönüşü alındıktan sonra, Türkiye Finans Mobil/İnternet Şube katılımlarında ise “Kampanyaya Katıl" butonuna tıklandıktan sonraki işlemler dikkate alınır.
+Ek kartlarla yapılan harcamalar kampanyaya dahildir.
+Âla Kart, Business Kart, Siftah Kart, On Numara Kart ve Ticari Kartlar kampanyaya dahil değildir.
+Bireysel Happy Kart Silver, Happy Kart Gold, Happy Kart Platinum ve Happy Zero kart kampanyaya dahildir.
+Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
+Kampanyaya sadece yurtiçinde yapılan harcamalar dahildir.
+Bu kampanya ilgili üye işyerinde devam etmekte olan bir başka Türkiye Finans Katılım Bankası A.Ş. kampanyası ile birleştirilemez.
+Kampanyaya katılacak ve Bonus kazanan müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibari ile kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
+Harcamanın gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin hatalı ya da kampanya dahilinde olmaması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
+Hakkında haciz işlemi başlatılmış, bir dönemden fazla borç gecikmesi olan kredi kartı hesapları, bu ve benzeri durumlardan doğan idari ve kanuni takipteki hesaplar, kart sahibinin vefat bildirimi yapılmış hesaplar ve aynı tarihte tüm kartlarında iptal kart blokesi bulunan kişiler kampanyaya katılamaz.
+Türkiye Finans Katılım Bankası A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
+Web sayfaları, e-posta ya da SMS'lerdeki yazım hataları bağlayıcı değildir.
+Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 13/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/pttavm.aspx
+SON TARİH: 31 Aralık 2026
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/TROY Kartınızla PttAVM fırsatını kaçırmayın!
+TROY Kartınızla PttAVM fırsatını kaçırmayın!
+Facebook
+Twitter
+LinkedIn
+07 Aralık - 31 Aralık BKM Express Kampanyaları 17 Gün kaldı
+TROY kartla PttAVM'de 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanabilirsiniz.
+Nasıl Kullanırım?
+PttAVM internet sitesi ve mobil uygulamasından 200 TL indirimden faydalanmak için:
+PttAVM internet sitesi veya mobil uygulamasına üye olunması gereklidir. “Üyeliksiz Alışverişe Devam Et" seçeneğinde indirim geçerli değildir.
+TROY indirimine hak kazanmak için; üyelik girişi yapılarak kargo bedeli hariç sepet tutarı tek seferde 1.000 TL ve üzeri olmalıdır.
+TROY200 kodu, PttAVM internet sitesi veya mobil uygulamasında sipariş aşaması tamamlanmadan önce sepette "Hediye Çeki / Kupon Kodu" alanına manuel olarak girilmelidir.
+Kampanya Koşulları
+Kampanya 7 Aralık 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 arasında geçerlidir. Kampanya döneminde www.pttavm.com ve PttAVM mobil uygulamasında TROY kart ile tek seferde yapılacak 1.000 TL ve üzeri alışverişlerde anında 200 TL indirim sağlanır. Her bir TROY kart sahibi için maksimum beş (5) kez indirim sağlanabilir.
+Kampanya bireysel ve ticari tüm TROY logolu banka kartı, kredi kartı ve ön ödemeli kartlar için geçerlidir.
+PttAVM internet sitesi veya mobil uygulamasından yapılacak alışverişlerde üye olunması gereklidir. “Üyeliksiz Alışverişe Devam Et" seçeneğinde indirim geçerli değildir.İndirim kuponunun ilk kez kullanımında, ürün sayfasında yer alan indirim kuponu seçilerek sepette uygulanabilir veya alternatif olarak sepette 'Hediye Çeki/Kupon Kodu' alanına TROY200 kodu girilerek kullanılabilir.
+İndirim kuponunun sonraki kullanımlarında ise sepette 'Hediye Çeki/Kupon Kodu' alanına TROY200 kodu girilmesi gereklidir.
+Bir kullanıcının kampanya kapsamında elde edebileceği toplam indirim tutarı 1.000 TL ile sınırlıdır.
+200 TL indirime hak kazanabilmek için, kargo bedeli hariç sepet tutarının tek seferde 1.000 TL ve üzeri olması gerekmektedir.
+Kampanyadan yararlanabilmek için, PttAVM'nin web sitesi veya mobil uygulaması üzerinden alışveriş yapılırken sepet sayfasında yer alan kupon alanından TROY'a özel kuponun seçilmesi gerekmektedir.
+İndirimin uygulanabilmesi için ödemenin TROY logolu kart ile yapılması zorunludur. Ödeme aşamasında TROY logolu kart seçilmemesi durumunda indirim uygulanmaz.
+Kampanya, PttAVM mobil uygulaması, mobil web sitesi ve www.pttavm.com web sitesi üzerinden yapılan çevrim içi alışverişlerde geçerlidir.
+İndirim kodu bölünemez, devredilemez ve paraya çevrilemez.
+Havale / EFT, Alışveriş Kredisi, Garanti Pay ile Öde, Link ile Ödeme ile yapılan ödemeler kampanya kapsamının dışındadır.
+Kampanya, altın (külçe ve ziynet altın) ile dijital ürün alışverişlerinde geçerli değildir.
+Kampanya başka kampanyalarla birleştirilebilir; ancak TROY'a özel kupon başka kuponlar ile birlikte kullanılamaz.
+İptal veya iade edilen siparişler kampanya kapsamına dâhil değildir. Siparişin iptal edilmesi durumunda yalnızca kullanıcının ödediği tutar iade edilir; kullanıcı kampanyadan faydalanmamış sayılır.
+Kampanya, seçili ürün ve markalarda geçerli olup stoklarla sınırlıdır.
+Kampanyaya katılan herkes bu kampanya koşullarını kabul etmiş sayılır.
+Pttem A.Ş. ve Bankalararası Kart Merkezi A.Ş. (BKM), kampanyayı değiştirme ve/veya iptal etme hakkını saklı tutar.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 14/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/turkcelpasaj.aspx
+TARİH BİLGİSİ: 01 Aralık - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/TROY Kartınızla Tukcell Pasaj fırsatını kaçırmayın!
+TROY Kartınızla Tukcell Pasaj fırsatını kaçırmayın!
+Facebook
+Twitter
+LinkedIn
+01 Aralık - 31 Aralık BKM Express Kampanyaları 17 Gün kaldı
+TROY kartla Turkcell Pasaj'da 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kartla 50.000 TL ve üzeri alışverişe 2.000 TL indirim!
+TROY kart sahiplerine özel, Turkcell Pasaj'da 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kart sahiplerine özel ise 50.000 TL ve üzeri alışverişe 2.000 TL indirim fırsatından yararlanın. Kuponunuzu sepetinize uygulayın, indirimi yakalayın.
+Kampanya Koşulları
+Kampanya 1 Aralık 2026 saat 09:00 – 31 Aralık 2026 saat 23:59 arasında geçerlidir.
+Kampanya kapsamında, TROY logolu kart ile Turkcell Pasaj'da tek seferde yapılacak 5.000 TL ve üzeri alışverişte 500 TL indirim, TROY logolu ticari kart ile Turkcell Pasaj'da tek seferde yapılacak 50.000 TL ve üzeri alışverişte 2.000 TL indirim uygulanacaktır.
+Kampanyadan yararlanabilmek için kampanya koşullarında belirtilen şartlara uygun sepet oluşturulması ve sipariş aşaması tamamlanmadan önce "Kampanya Kodu Ekle" alanına TROY logolu tüm kartlarınız için TROY500, TROY logolu ticari kartınızla yapacağınız 50.000 TL ve üzeri alışveriş için TROY2000 kupon kodunun manuel olarak eklenip uygulanması zorunludur.
+500 TL indirime hak kazanabilmek için kargo bedeli hariç ve diğer indirimler düşüldükten sonra ödenecek sepet tutarının tek seferde 5.000 TL veya üzeri, 2.000 TL indirime hak kazanabilmek için ise kargo bedeli hariç ve diğer indirimler düşüldükten sonra ödenecek sepet tutarının tek seferde 50.000 TL veya üzeri olması gerekmektedir.
+İndirimin uygulanabilmesi için ödemenin TROY logolu banka kartı, kredi kartı veya ön ödemeli kart ile yapılması zorunludur. Kampanyaya sanal kartlar da dâhildir.
+Kampanyadan her bireysel kart kullanıcısı bir kez faydalanarak maksimum 500 TL indirim kazanabilir. Her ticari kart kullanıcısı ise hem 500 TL hem 2.000 TL indirim kampanyasından faydalanabilir.
+Kampanya, toplamda 5.000 adet kupon ile sınırlıdır.
+Kampanyaya “Turkcell Faturanıza Ek" ve “Peşine Kontratlı" ödeme yöntemi ile yapılan alışverişler dâhil değildir.
+İndirim kuponu bölünemez, devredilemez ve paraya çevrilemez.
+Kampanya, dijital kod ve serviscell kategorilerinde geçerli değildir.
+Kampanya yalnızca seçili ürün ve markalarda geçerlidir ve stoklarla sınırlıdır.
+Kampanya, Turkcell Pasaj kod indirimleri ve/veya kullanıcının hesabında tanımlı diğer farklı kampanyalar ile birleştirilemez.
+Kampanya başka kampanyalarda geçerli değildir. TROY'a özel kuponlar (TROY500 ve TROY2000) aynı siparişte birbiriyle veya diğer ödeme kuponları ile birlikte kullanılamaz.
+İptal veya iade edilen siparişler kampanya kapsamına dâhil değildir. Siparişin iptal edilmesi durumunda yalnızca kullanıcının ödediği tutar iade edilir; kullanıcı kampanyadan faydalanmamış sayılır. Kısmi iade sonucunda kalan sepet tutarının kampanya alt limitinin altına düşmesi halinde, sağlanan indirim tutarı iade edilecek tutardan mahsup edilir.
+Kampanyaya katılan herkes bu kampanya koşullarını kabul etmiş sayılır.
+Kodun kullanılabilmesi için gerekli minimum sipariş tutarına teslimat ücreti dâhil değildir. Kampanyaya dâhil üye işyerlerinden sipariş verebilmek için karşılanması gereken minimum sepet tutarı, kampanya için karşılanması gereken minimum sipariş tutarından farklılık gösterebilir.
+Siparişin iptal olması durumunda, yalnızca kullanıcının ödediği tutarın iadesi yapılacak ve kullanıcı kampanyadan faydalanmamış sayılacaktır.
+Kampanya ile ilgili bilgilendirme, www.turkcell.com.tr/pasaj web sitesi, Turkcell mobil uygulaması üzerinden yapılacaktır.
+Katılım koşullarını www.turkcell.com.tr/pasaj web sitesi, Turkcell mobil uygulamasından takip etmek kullanıcının sorumluluğundadır.
+Türkiye'nin Ödeme Yöntemi TROY hakkında daha fazla bilgi almak için https://www.troyodeme.com ziyaret edebilirsiniz.
+Turkcell Satış A.Ş., kampanya süresi boyunca ürünlerle ilgili değişiklik yapma hakkını saklı tutar.
+Bankalararası Kart Merkezi A.Ş. (BKM) ve Turkcell Pasaj her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
+Hizmetin verilmesi ve/veya indirimlerin yansıtılması ile ilgili yaşanabilecek teknik ya da operasyonel sorun ve aksaklıklardan BKM sorumlu değildir.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 15/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/idefix.aspx
+SON TARİH: 31 Aralık 2026
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/TROY Kartınızla İdefix Fırsatını kaçırmayın!
+TROY Kartınızla İdefix Fırsatını kaçırmayın!
+Facebook
+Twitter
+LinkedIn
+01 Aralık - 31 Aralık BKM Express Kampanyaları 17 Gün kaldı
+TROY kartla idefix'te 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kartla 50.000 TL ve üzeri alışverişe 2.000 TL indirim!
+TROY kart sahiplerine özel, idefix'te 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kart sahiplerine özel ise 50.000 TL ve üzeri alışverişe 2.000 TL indirim fırsatından yararlanın. Kuponunuzu sepetinize uygulayın, indirimi yakalayın.
+Kampanya Koşulları
+Kampanya, 1 Aralık 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 tarihleri arasında geçerlidir.
+Kampanya kapsamında, TROY logolu kart ile idefix'te tek seferde yapılacak 5.000 TL ve üzeri alışverişte 500 TL indirim, TROY logolu ticari kart ile idefix'te tek seferde yapılacak 50.000 TL ve üzeri alışverişte 2.000 TL indirim uygulanacaktır.
+Kampanyadan yararlanabilmek için ürün sayfasındaki kampanya kuponunun seçilmesi veya sepet sayfasında yer alan "İndirim Kodum Var" alanına TROY logolu tüm kartlarınız için TROY500TL, TROY logolu ticari kartınızla yapacağınız 50.000 TL ve üzeri alışveriş için TROY2000TL kupon kodunun girilmesi gerekmektedir.
+500 TL indirime hak kazanabilmek için kargo bedeli hariç ve diğer indirimler düşüldükten sonra ödenecek sepet tutarının tek seferde 5.000 TL veya üzeri, 2.000 TL indirime hak kazanabilmek için ise kargo bedeli hariç ve diğer indirimler düşüldükten sonra ödenecek sepet tutarının tek seferde 50.000 TL veya üzeri olması gerekmektedir
+İndirimin uygulanabilmesi için ödemenin TROY logolu banka kartı, kredi kartı veya ön ödemeli kart ile yapılması zorunludur. Kampanyaya sanal kartlar da dâhildir.
+Kampanyadan her bireysel kart kullanıcısı bir kez faydalanarak maksimum 500 TL indirim kazanabilir. Her ticari kart kullanıcısı ise hem 500 TL hem 2.000 TL indirim kampanyasından faydalanabilir.
+Kampanya, toplamda 12.000 adet kupon ile sınırlıdır.
+Kampanya, idefix mobil uygulaması, mobil web sitesi ve web sitesi üzerinden yapılan çevrim içi alışverişlerde geçerlidir
+Worldpay ve Garantipay dijital ödeme yöntemleri kullanılarak yapılan alışverişler bu kampanya kapsamında değerlendirilmemektedir.
+İndirim kuponu bölünemez, devredilemez ve paraya çevrilemez.
+Kampanya, altın (külçe ve ziynet altın) ile dijital ürün alışverişlerinde geçerli değildir.
+Kampanya yalnızca seçili ürün ve markalarda geçerlidir ve stoklarla sınırlıdır.
+Kampanya başka kampanyalarla birleştirilebilir; ancak TROY'a özel kuponlar (TROY500TL ve TROY2000TL) aynı siparişte birbiriyle veya diğer ödeme kuponları ile birlikte kullanılamaz.
+İptal veya iade edilen siparişler kampanya kapsamına dâhil değildir. Siparişin iptal edilmesi durumunda yalnızca kullanıcının ödediği tutar iade edilir; kullanıcı kampanyadan faydalanmamış sayılır. Kısmi iade sonucunda kalan sepet tutarının kampanya alt limitinin altına düşmesi halinde, sağlanan indirim tutarı iade edilecek tutardan mahsup edilir.
+Kampanyaya katılan herkes bu kampanya koşullarını kabul etmiş sayılır.
+Turkuvaz Müzik Kitap Mağazacılık Pazarlama A.Ş. ve Bankalararası Kart Merkezi (BKM), kampanyayı değiştirme ve/veya iptal etme hakkını saklı tutar.
+
+
+--- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 17/17 ---
+BAŞLIK: Kampanyalar
+LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/chippin.aspx
+TARİH BİLGİSİ: 01 Aralık - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
+Kampanyalar
+Skip Navigation Links
+Anasayfa/Kampanyalar/TROY Kartınızla Chippin fırsatını kaçırmayın!!
+TROY Kartınızla Chippin fırsatını kaçırmayın!!
+Facebook
+Twitter
+LinkedIn
+01 Aralık - 31 Aralık BKM Express Kampanyaları 17 Gün kaldı
+TROY kartla Chippin üye işyerlerinden Chippin üzerinden yapılan alışverişlerde 1.500 TL'ye varan ChipPuan kazanma fırsatı!
+1. Kampanya Teklifi: 1.000 - 5.000 TL arasına 250 TL ChipPuan
+2. Kampanya Teklifi: 5.000 - 15.000 TL arasına 750 TL ChipPuan
+3. Kampanya Teklifi: 15.000 - 30.000 TL arasına 1.500 TL ChipPuan
+Nasıl Kullanırım?
+Chippin ücretsiz bir mobil uygulamadır. Chippin uygulaması Google Play, AppStore veya Huawei Store'dan indirilmelidir.
+Kampanyadan yararlanmak için Chippin uygulamasına TROY logolu kart eklenmesi gerekmektedir.
+Kampanya kapsamında kazanılan ChipPuanların harcamaya açılma süresi, puan kazanılan markanın belirlediği süreye bağlı olarak değişkenlik gösterebilir.
+Chippin anlaşmalı üye işyeri fiziksel mağaza ödemelerinde:
+Chippin anlaşmalı üye işyeri fiziksel mağazalarından yapılacak ödeme için kasa görevlisine ödemenin Chippin ile gerçekleştirileceği belirtilmelidir.
+Chippin uygulamasının ana sayfasında yer alan “Ödeme Yap" butonuna basılarak açılan ekrandaki Chippin numarası kasa görevlisi ile paylaşılmalıdır.
+Kasa görevlisinin Chippin numarasını ilgili alana girmesinin ardından, uygulamada görüntülenen ödeme onay ekranından işlem onaylanarak ödeme başarılı şekilde tamamlanmalıdır.
+Chippin anlaşmalı üye işyeri online mağaza ödemelerinde:
+Chippin anlaşmalı üye işyeri online mağazalarından yapılacak ödeme sırasında ödeme yöntemi olarak Chippin ile ödemenin gerçekleştirilmesi gereklidir.
+Chippin uygulamasının ana sayfasında yer alan “Ödeme Yap" butonuna basılarak açılan ekrandaki Chippin numarası ödeme ekranına girilmelidir.
+Chippin numarasını ilgili alana girmesinin ardından, uygulamada görüntülenen ödeme onay ekranından işlem onaylanarak ödeme başarılı şekilde tamamlanmalıdır.
+Kampanya Koşulları
+Kampanya 1 Aralık 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 arasında geçerlidir.
+Kampanyadan yararlanmak için Chippin uygulamasına TROY logolu kart eklenmesi gerekmektedir.
+Chippin üye iş yerlerinde Chippin uygulamasına ekli TROY logolu kart ile tek seferde yapılacak ödemelerde 1.000 TL ve 5.000 TL arasına 250 ChipPuan, 5.000 TL ve 15.000 TL arasına 750 ChipPuan, 15.000 TL ve 30.000 TL arasına 1.500 ChipPuan kazanımı sağlanacaktır.
+Kampanya bireysel ve ticari tüm TROY logolu banka kartı, kredi kartı ve ön ödemeli kartlar için geçerlidir. Kampanyaya sanal kartlar da dâhildir.
+Her kullanıcı, kampanya süresince tekliflerin her birinden sadece bir (1) kez olmak üzere, kampanyadan toplamda üç (3) kez yararlanabilir.
+Kampanyaya katılan herkes kampanya koşullarını kabul etmiş sayılır.
+ChipPuan harcayarak yapılan ödemeler üzerinden tekrar ChipPuan kazanılamaz.
+Kampanya kapsamında kazanılan ChipPuanlar anında yüklenecek olup, kazanılan ChipPuanlarıın harcamaya açılma süresi, puan kazanılan markanın belirlediği süreye bağlı olarak değişkenlik gösterebilir.
+Kazanılan ChipPuanların kullanım süresi, harcamaya açıldığı tarihten itibaren 1 (bir) aydır. Bu süre içerisinde kullanılmayan ChipPuanlar, sürenin sonunda silinecektir.
+Kampanya kapsamında kazanılan ChipPuanların kullanılabilmesi için, ChipPuan ile yapılan ödemelerde kalan tutarın kredi kartıyla tamamlanması durumunda, ödemenin TROY logolu kredi kartı ile gerçekleştirilmesi gerekmektedir.
+Kampanyaya Opet,Aygaz ve Otogaz'dan yapılan harcamalar dahil değildir.
+Alışverişin iptal veya iade edilmesi durumunda yüklenen puanlar geri alınacaktır.
+Kampanya ile ilgili bilgilendirme, www.chippin.com web sitesi veya Chippin mobil uygulaması üzerinden yapılacaktır.
+Katılım koşullarını www.chippin.com web sitesi ve/veya Chippin mobil uygulamasından takip etmek kullanıcının sorumluluğundadır.
+Türkiye'nin Ödeme Yöntemi TROY hakkında daha fazla bilgi almak için https://www.troyodeme.com 'u ziyaret edebilirsiniz.
+Chippin anlaşmalı üye işyeri mağazalarından yapılacak ödeme sırasında kasa görevlisine ödemenin Chippin ile gerçekleştirileceği belirtilmelidir. Ardından, Chippin uygulamasının ana sayfasında yer alan “Ödeme Yap" butonuna basılarak açılan ekrandaki Chippin numarası kasa görevlisiyle paylaşılmalıdır. Kasa görevlisinin Chippin numarasını ilgili alana girmesinin ardından, uygulamada görüntülenen ödeme onay ekranından işlemin onaylanmasıyla ödeme tamamlanacaktır.
+Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan dışı/suistimal niteliğinde gerçekleştirilen işlemler kampanya kapsamında dikkate alınmaz; bu tür işlemler tespit edildiğinde kazanım hakkı doğmaz, ilgili işlemler kampanya değerlendirmesine dahil edilmez.
+Bankalararası Kart Merkezi A.Ş. (BKM) ve Chippin her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
 
 
 === TÜRKİYE FİNANS HAPPY CARD ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ LİNK: 0
-GÜNCEL VEYA TARİHİ BELİRSİZ: 0
-SÜRESİ DOLMUŞ: 0
-HATALI: 0
+TOPLAM BENZERSİZ LİNK: 17
+GÜNCEL VEYA TARİHİ BELİRSİZ: 14
+SÜRESİ DOLMUŞ: 1
+HATALI: 2
 
 
 ==========================================================================================
 KAYNAK DOSYA: uption.txt
-SON GÜNCELLEME (UTC): 2026-12-13T04:05:53.343652+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T04:54:13.586310+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== UPTION GÜNCEL KAMPANYA HAVUZU (13/12/2026 07:04) ===
+=== UPTION GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:52) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 19
-KONTROL TARİHİ: 13 Aralık 2026
+KONTROL TARİHİ: 14 Aralık 2026
 
 
 --- UPTION KAMPANYA 1/19 ---
@@ -43191,36 +43604,6 @@ UPTION Kart sahiplerine özel LC Waikiki mobil uygulaması ve www.lcw.com'da 3.0
 • Kampanya, LC Waikiki'deki mevcut kampanya ve promosyonlarla birleştirilebilir.
 • Kampanya stoklarla sınırlıdır. Kota dolduğunda kampanya belirtilen bitiş tarihinden önce otomatik olarak sona erebilir.
 • LC Waikiki ve Mastercard, kampanya tarihleri ve koşullarında değişiklik yapma hakkını saklı tutar.
-• Kampanya ile ilgili soru ve geri bildirimler için mastercard@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
-‍
-
-
---- UPTION KAMPANYA 2/19 ---
-BAŞLIK: uption-kampanyalar
-LINK: https://www.uption.com.tr/en-son-kampanyalar/trendyolda-gecerli-surpriz-indirim-kuponu
-SON TARİH: 13 Aralık 2026
-‍Kampanya Koşulları:
-• UPTION Kart sahipleri, 26 Kasım 2026 – 13 Aralık 2026 tarihleri arasında kampanya kapsamında Trendyol’da yapacakları alışverişlerde geçerli indirim kuponu kazanabilecektir.
-• Kampanyadan yararlanmak için Masterpass mobil uygulaması üzerinden ilgili kampanya sayfasından kupon alınması ardından Trendyol’da ödeme adımında kart numarası girildikten sonra kupon kodunun “Yeni İndirim Kodu” alanına yazılması gerekmektedir.
-• Masterpass’e kayıtlı UPTION Kartı olmayanlar; kupon kodunu alabilmek için ilk olarak Masterpassmobil uygulaması veya web sitesi üzerinden UPTION Kart’ını Masterpass’e kaydederek kampanyadan yararlanabilir.
-• Masterpass mobil uygulaması veya web sitesi üzerinden kampanya sayfasındaki “Kupon al” butonuna tıkladıktan sonra, sürpriz hediyesine ait detayları ve kupon kodunu görebilecektir.
-• Kampanya kapsamında sunulan kuponların indirim tutarı, minimum harcama koşulu ve diğer avantajları kullanıcılar arasında farklılık gösterebilir. Kuponlar, kullanıcıların segmentlerine göre atanacaktır. Segmentler arasında en düşük harcama koşulu 2.000 TL’dir.
-• Kampanya kapsamında sunulan kuponların indirim tutarı, minimum harcama koşulu ve diğer avantajları kullanıcılar arasında farklılık gösterebilir. Kuponlar, kullanıcıların segmentlerine göre atanacaktır.
-• Kampanya, yalnızca Trendyol mobil uygulamasında geçerlidir.
-• Kampanya Mastercard logolu bireysel banka kartı, kredi kartı ve ön ödemeli kartlarda geçerlidir.
-• Kampanya süresince her kullanıcının yalnızca bir kupon alma hakkı bulunmaktadır. Alınan kupon kodu Trendyol uygulamasında 2 farklı siparişte kullanılabilir.
-• Kullanıcıya ilk kupon alma işlemi sırasında atanan indirim kupon kodu, kampanya sayfasına sonraki ziyaretlerinde değişmez. Kampanya sayfasına tekrar erişilmesi veya “Kupon al” butonuna yeniden tıklanması yeni bir kupon hakkı oluşturmaz.
-• Kullanıcı, daha önce kendisine tanımlanan kupon kodunu ve ilgili kullanım koşullarını kampanya süresince Masterpass mobil uygulaması veya Masterpass Türkiye web sitesindeki ilgili kampanya sayfasından “Kodu göster" butonundan tekrar görüntüleyebilir.
-• Kullanıcıların indirimden yararlanabilmesi için ilgili minimum harcama koşulunu sağlaması gerekmektedir.
-• Kupon kapsamında sağlanacak indirim tutarı en fazla 3.000 TL'dir. Kupon bölünemez, devredilemez ve nakde çevrilemez.
-• Kuponlar başka indirim kuponları, promosyonlar veya kampanyalarla birleştirilemez; aksi ilgili kampanya detaylarında açıkça belirtilmedikçe tek siparişte kullanılabilir.
-• Sarrafiye ve dijital ürün kategorisindeki ürünler kampanya kapsamı dışındadır.
-• Kampanyaya ve kupon kullanımına ilişkin güncel bilgilendirmeler trendyol.com web sitesi veya mobil uygulaması üzerinden yapılacaktır.
-• Kuponlar 13 Aralık saat 23:59’a kadar kullanılabilir. Bu tarihe kadar kullanılmayan kuponlar geçerliliğini yitirecektir.
-• Siparişin iptal veya iadesi durumunda indirim kodunun tekrar kullanılması mümkün olmayacaktır.
-• Kampanya kapsamında dağıtılacak kupon sayısı günlük kota ile sınırlıdır. Kampanya kotasının dolması halinde kampanya belirtilen tarihten önce sona erebilir.
-• Mastercard ve Trendyol her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
-• Kampanyaya katılan herkes kampanya koşullarını kabul etmiş sayılır. Katılım koşullarını takip etmek kullanıcının sorumluluğundadır.
 • Kampanya ile ilgili soru ve geri bildirimler için mastercard@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.
 ‍
 
@@ -43535,20 +43918,20 @@ Arkadaşına Öner Kampanyası ile ilgili tüm sorularınızı uption@upt.com.tr
 
 === UPTION ÇEKİM ÖZETİ ===
 TOPLAM BENZERSİZ LİNK: 19
-GÜNCEL VEYA TARİHİ BELİRSİZ: 19
-SÜRESİ DOLMUŞ: 0
+GÜNCEL VEYA TARİHİ BELİRSİZ: 18
+SÜRESİ DOLMUŞ: 1
 HATALI: 0
 
 
 ==========================================================================================
 KAYNAK DOSYA: yapikredi_play.txt
-SON GÜNCELLEME (UTC): 2026-12-13T04:09:32.593807+00:00
+SON GÜNCELLEME (UTC): 2026-12-14T04:57:34.592932+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== YAPI KREDİ PLAY GÜNCEL KAMPANYA HAVUZU (13/12/2026 07:07) ===
+=== YAPI KREDİ PLAY GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:55) ===
 HEDEF SİTE: https://www.yapikrediplay.com.tr/kampanyalar
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 16
-KONTROL TARİHİ: 13 Aralık 2026
+KONTROL TARİHİ: 14 Aralık 2026
 
 
 --- YAPI KREDİ PLAY KAMPANYA 1/16 ---

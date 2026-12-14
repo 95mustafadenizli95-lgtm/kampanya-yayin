@@ -1,8 +1,8 @@
-=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (13/12/2026 06:34) ===
+=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:30) ===
 QNB'DEN TOPLANAN: 3
 GSPARA'DAN TOPLANAN: 21
 BİRLEŞİK BENZERSİZ: 24
-KONTROL TARİHİ: 13 Aralık 2026
+KONTROL TARİHİ: 14 Aralık 2026
 
 
 --- QNB_GSPARA KAMPANYA 1/24 ---
@@ -117,28 +117,10 @@ BAŞLIK: Geçmiş Ayrıcalıklar
 LINK: https://www.gspara.com.tr/ayricaliklar/gecmis-ayricaliklar
 KAYNAK: GSPARA
 SON TARİH BELİRTİLMEMİŞ
-Geçmiş Ayrıcalıklar
-Güncel Ayrıcalıklar
-GSPara Kredi Kartına başvuranlara özel TOD Süper Lig Paketi kampanyası!
-GSPara kredi kartından ilk kez tek seferde 100 TL ve üzeri harcama yapan müşterilerimize özel 1 aylik TOD Super Lig Paketi ile takımının maçları bizden!
-İncele
-Özel Oran Kredisi aylık %2.99’dan başlayan faiz oranlarıyla GSPara’da!
-Krediyle tanışmak hiç bu kadar kolay olmadı. Daha önce kredi kullanmamış müşterilere özel krediyle tanışma fırsatımızı kaçırma!
-İncele
-Yeni GSParalılara özel %0 faizli 60.000 TL!
-GSPara uygulamasını indir, GSParalı ol, 30 gün içerisinde uygulamadan yapacağın başvurunun onaylanması durumunda aylık %0 faiz oranlı 60.000 TL'ye varan 3 ay taksitli kredi fırsatını kaçırma!
-İncele
-GSParalılara özel altın alımına gümüş hediye!
-Hepsipay Kıymetli Madenler üzerinden GSPara Kredi Kartı ve GSPara Banka Kartınla alacağın altın alımına karşılık gümüş hediye!
-İncele
-Yeni GSParalılara Özel Hoş Geldin Kredisi Fırsatları Seni Bekliyor!
-Yeni GSParalılara özel avantajlı faiz oranlarıyla 200.000 TL’ye varan Hoş Geldin Kredisi GSPara’da!
-İncele
-GSPara ile GSStore online alışverişlerinizde şampiyonluğa özel %15 indirim!
-İncele
-1
-2
-3
+GSPara Hakkında
+Ürün ve Hizmet Ücretleri
+Kişisel Verilerin Korunması
+QNB ATM’leri
 
 
 --- QNB_GSPARA KAMPANYA 5/24 ---
