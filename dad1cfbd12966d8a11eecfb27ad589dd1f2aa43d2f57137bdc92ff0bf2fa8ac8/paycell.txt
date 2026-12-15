@@ -1,12 +1,12 @@
-=== PAYCELL GÜNCEL KAMPANYA HAVUZU (14/12/2026 07:24) ===
-TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 61
-KONTROL TARİHİ: 14 Aralık 2026
+=== PAYCELL GÜNCEL KAMPANYA HAVUZU (15/12/2026 06:06) ===
+TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 62
+KONTROL TARİHİ: 15 Aralık 2026
 
 
---- PAYCELL KAMPANYA 1/61 ---
+--- PAYCELL KAMPANYA 1/62 ---
 BAŞLIK: Sticker Kart’ını aktive edene kart ücreti iade!
 LINK: https://paycell.com.tr/kampanyalar/sticker-kart-ini-aktive-edene-kart-ucreti-iade
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Sticker Kart’ını aktive edene kart ücreti iade!
 Kampanyadan Kimler Yararlanabilir?
 Kampanyadan Paycell Sticker Kart sahibi müşteriler yararlanabilir.
@@ -34,20 +34,20 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
+Detaylı İncele
 TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
 Son Katılım Tarihi: 31 Aralık 2026
 TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
 Detaylı İncele
-İlk Harcamana Özel Anında 300 TL Nakit İade !
-Son Katılım Tarihi: 31 Aralık 2026
-Faturana Yansıtarak tek seferde yapacağınız 500 TL ve üzeri TR Karekod harcamasına anında 300 TL nakit iade!
-Detaylı İncele
 
 
---- PAYCELL KAMPANYA 2/61 ---
+--- PAYCELL KAMPANYA 2/62 ---
 BAŞLIK: Fatura Talimatlarına 300 TL’ye varan nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/fatura-talimatlarina-nakit-iade-kampanyasi
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -86,20 +86,61 @@ Sticker Kart’ını aktive edene kart ücreti iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
 Detaylı İncele
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
+Detaylı İncele
 TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
 Son Katılım Tarihi: 31 Aralık 2026
 TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
 Detaylı İncele
-İlk Harcamana Özel Anında 300 TL Nakit İade !
+
+
+--- PAYCELL KAMPANYA 3/62 ---
+BAŞLIK: Odi Yemek Harcamalarında %50 Nakit İade
+LINK: https://paycell.com.tr/kampanyalar/odi-yemek-harcamalarinda-yuzde-50-nakit-iade
+SON TARİH: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
+Kampanyaya Kimler Katılabilir?
+Kampanya tüm Paycell müşterileri için geçerlidir. Katılım şartı yoktur. Kampanyadan yararlanmak için Odi platformuna doğrulanmış öğrenci e-posta adresi ile üye olunması gerekmektedir.
+Kampanya Geçerlilik Tarihi Nedir?
+Kampanya 14.12.2026 - 14.01.2027 tarihleri arasında geçerlidir.
+Kampanyaya Dahil Harcamalar Nelerdir?
+Kampanya, Paycell Kart ile Odi üzerinden yapılacak yemek siparişlerinde geçerlidir. Sanal Kart,Fiziksel Kart ayrımı yoktur. Paycell’e yeni üye olduğunuz anda adınıza otomatik Sanal Kart oluşur ve alışverişlerinizi hızlıca yapabilirsiniz.
+Kampanya Faydası Nedir?
+Odi üzerinden doğrulanmış öğrenci e-posta adresi ile üye olan kullanıcılar, Paycell Kart ile verecekleri 250 TL ve üzeri yemek siparişlerinde anında 125 TL nakit iade kazanır.
+Diğer Koşullar
+Kampanyadan yararlanmak için Odi üzerinde öğrenci e-posta adresinin doğrulanmış olması ve ödemenin Paycell Kart ile yapılması şarttır.
+250 TL ve üzeri yemek siparişlerinde kazanılan 125 TL nakit iade, harcama sonrasında anında Paycell Kart’a yatırılır.
+Kampanya tek kullanımlıktır ve müşteri bazındadır. Bir müşteri, sahip olduğu kart sayısından bağımsız olarak kampanyadan en fazla 1 kez yararlanabilir ve maksimum 125 TL nakit iade kazanabilir.
+İptal ve iade edilen siparişler kampanya kapsamında dikkate alınır; iade durumunda kazanılan ödül geri alınır.
+Bu kampanya, başka bir Paycell kampanyası ile birleştirilemez. Bir harcama ile yalnızca tek bir kampanyadan ödül kazanılabilir.
+Kazanılan nakit iadeler, kart ve TR Karekod işlemlerinde harcanabilir. 2 Haziran 2026 tarihi itibarıyla nakit iade tutarları ATM'den çekilememekte ve başka bir hesaba ya da karta aktarılamamaktadır.
+Paycell Kart ile yapılacak altın alım-satım işlemleri, diğer kurumlara yapılacak EFT/Havale transferleri ve diğer kartlara veya dijital cüzdan uygulamalarına yapılacak bakiye yükleme işlemleri kampanyaya dahil değildir.
+Kazanılan ödül ve nakit iadelerin kullanılabilmesi için Paycell hesabının aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.
+Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. ve Odi, kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
+Geçerlilik Tarihi
+14 Ocak 2027
+Paycell Müşterileri
+İlginizi Çekebilecek Diğer Kampanyalar
+Sticker Kart’ını aktive edene kart ücreti iade!
 Son Katılım Tarihi: 31 Aralık 2026
-Faturana Yansıtarak tek seferde yapacağınız 500 TL ve üzeri TR Karekod harcamasına anında 300 TL nakit iade!
+Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
+Detaylı İncele
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Detaylı İncele
+TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Son Katılım Tarihi: 31 Aralık 2026
+TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 3/61 ---
+--- PAYCELL KAMPANYA 4/62 ---
 BAŞLIK: TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/troy-kartla-chippin-de-1-500-tl-ye-varan-chippuan-firsati
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -143,16 +184,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-İlk Harcamana Özel Anında 300 TL Nakit İade !
-Son Katılım Tarihi: 31 Aralık 2026
-Faturana Yansıtarak tek seferde yapacağınız 500 TL ve üzeri TR Karekod harcamasına anında 300 TL nakit iade!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 4/61 ---
+--- PAYCELL KAMPANYA 5/62 ---
 BAŞLIK: İlk Harcamana Özel Anında 300 TL Nakit İade !
 LINK: https://paycell.com.tr/kampanyalar/ilk-harcamana-ozel-aninda-300tl-nakit-iade
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 İlk Harcamana Özel Anında 300 TL Nakit İade !
 Kampanyaya Kimler Katılabilir?
 Kampanya kişiye özeldir. Turkcell’li müşteriler yararlanabilir.
@@ -195,16 +236,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 5/61 ---
+--- PAYCELL KAMPANYA 6/62 ---
 BAŞLIK: Haftalık 5 GB Hediye
 LINK: https://paycell.com.tr/kampanyalar/haftalik-5-gb-hediye
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Haftalık 5 GB Hediye
 Kampanyaya Kimler Katılabilir?
 Kampanya kişiye özeldir.
@@ -235,16 +276,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 6/61 ---
+--- PAYCELL KAMPANYA 7/62 ---
 BAŞLIK: Paycell uygulamasından kartını sipariş ver, cüzdana ekle, kart ücreti iade olsun!
 LINK: https://paycell.com.tr/kampanyalar/paycell-uygulamasindan-kartini-siparis-ver-cuzdana-ekle-kart-ucreti-iade-olsun
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Paycell uygulamasından kartını sipariş ver, cüzdana ekle, kart ücreti iade olsun!
 Kampanyadan Kimler Yararlanabilir?
 Kampanyadan Paycell Uygulamasından Gri Kart, Mavi Kart ya da Lacivert Kart satın alan müşteriler yararlanabilir.
@@ -277,16 +318,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 7/61 ---
+--- PAYCELL KAMPANYA 8/62 ---
 BAŞLIK: TROY Kartla Getir’de 500 TL indirim!
 LINK: https://paycell.com.tr/kampanyalar/troy-kartla-getir-de-500-tl-indirim
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 TROY Kartla Getir’de 500 TL indirim!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -329,16 +370,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 8/61 ---
+--- PAYCELL KAMPANYA 9/62 ---
 BAŞLIK: Paycell Kart’la store harcamana 100 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/paycell-kartla-store-harcamana-100-tl-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Paycell Kart’la store harcamana 100 TL nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -373,16 +414,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 9/61 ---
+--- PAYCELL KAMPANYA 10/62 ---
 BAŞLIK: Okulyo Kart’ını aktive et, 100 TL kazan!
 LINK: https://paycell.com.tr/kampanyalar/okulyo-kartini-aktive-et-100-tl-kazan
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Okulyo Kart’ını aktive et, 100 TL kazan!
 Kampanyadan Kimler Yararlanabilir?
 Kampanyadan Paycell Okulyo Kart sahibi müşteriler yararlanabilir.
@@ -419,16 +460,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 10/61 ---
+--- PAYCELL KAMPANYA 11/62 ---
 BAŞLIK: TROY Kartla D&R’da 1.000 TL indirim!
 LINK: https://paycell.com.tr/kampanyalar/troy-kartla-dr-da-bin-tl-indirim
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 TROY Kartla D&R’da 1.000 TL indirim!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -473,16 +514,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 11/61 ---
+--- PAYCELL KAMPANYA 12/62 ---
 BAŞLIK: Harcadıkça Puan Kazan!
 LINK: https://paycell.com.tr/kampanyalar/harcadikca-puan-kazan
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Harcadıkça Puan Kazan!
 Paycell Puan Nasıl Kazanılır?
 Paycell Kart
@@ -514,16 +555,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 12/61 ---
+--- PAYCELL KAMPANYA 13/62 ---
 BAŞLIK: Tüm Aboneliklerin Tek Ekranda!
 LINK: https://paycell.com.tr/kampanyalar/tum-aboneliklerin-tek-ekranda
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Tüm Aboneliklerin Tek Ekranda!
 Dijital platform aboneliklerinden, otomatik ödeme talimatlarına tüm düzenli harcamalarına kadar tüm aboneliklerini Paycell ile tek yerden kolayca takip et, bütçeni her zaman kontrol altında tut.
 Çeşitli Ödeme Kaynakları Tek Yerde: Dijital platform abonelikler, otomatik ödeme talimatların ve manuel eklediğin tüm harcamalar tek bir merkezde.
@@ -552,16 +593,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 13/61 ---
+--- PAYCELL KAMPANYA 14/62 ---
 BAŞLIK: Sticker Kart ile 300 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/sticker-kart-ile300-tl-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Sticker Kart ile 300 TL nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya Paycell Sticker Kart sahibi müşteriler katılabilir.
@@ -594,16 +635,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 14/61 ---
+--- PAYCELL KAMPANYA 15/62 ---
 BAŞLIK: Okulyo Kart ile 150 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/okulyo-kart-ile-150-tl-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Okulyo Kart ile 150 TL nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya Paycell Okulyo Kart sahibi müşteriler katılabilir.
@@ -636,16 +677,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 15/61 ---
+--- PAYCELL KAMPANYA 16/62 ---
 BAŞLIK: Ubisoft+ keyfini Paycell’le katla!
 LINK: https://paycell.com.tr/kampanyalar/ubisoft-keyfini-paycell-ile-katla
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Ubisoft+ keyfini Paycell’le katla!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya Turkcell müşterileri katılabilir.
@@ -676,16 +717,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 16/61 ---
+--- PAYCELL KAMPANYA 17/62 ---
 BAŞLIK: DeFactoFIT'te 1 aylık UP aboneliğine 2 ay hediye!
 LINK: https://paycell.com.tr/kampanyalar/defactofit-te-1-aylik-up-aboneligine-2-ay-hediye
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 DeFactoFIT'te 1 aylık UP aboneliğine 2 ay hediye!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -717,16 +758,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 17/61 ---
+--- PAYCELL KAMPANYA 18/62 ---
 BAŞLIK: Frink üyeliğine 190 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/frink-uyeligine-190-tl-nakit-iade
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Frink üyeliğine 190 TL nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -765,16 +806,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 18/61 ---
+--- PAYCELL KAMPANYA 19/62 ---
 BAŞLIK: PUBG Mobile’da Yıldız Harekatçı Seti fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/pubg-mobile-da-yildiz-harekatci-seti
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 PUBG Mobile’da Yıldız Harekatçı Seti fırsatı!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Turkcell müşterileri katılabilir.
@@ -807,16 +848,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 19/61 ---
+--- PAYCELL KAMPANYA 20/62 ---
 BAŞLIK: Instagram Plus’ın bizden!
 LINK: https://paycell.com.tr/kampanyalar/instagram-plus-bizden-app
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Instagram Plus’ın bizden!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Turkcell müşterileri katılabilir.
@@ -850,16 +891,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 20/61 ---
+--- PAYCELL KAMPANYA 21/62 ---
 BAŞLIK: Instagram Plus’ın bizden!
 LINK: https://paycell.com.tr/kampanyalar/instagram-plus-bizden-google
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Instagram Plus’ın bizden!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Turkcell müşterileri katılabilir.
@@ -893,13 +934,13 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 21/61 ---
+--- PAYCELL KAMPANYA 22/62 ---
 BAŞLIK: Exvega’da 1.000 TL değerinde indirim kodu!
 LINK: https://paycell.com.tr/kampanyalar/exvegada-1000-tl-degerinde-indirim-kodu
 SON TARİH: 31 Ocak 2027
@@ -930,16 +971,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 22/61 ---
+--- PAYCELL KAMPANYA 23/62 ---
 BAŞLIK: Spotify Premium Aboneliğinin Yarısı Bizden!
 LINK: https://paycell.com.tr/kampanyalar/spotify-premium-aboneliginin-yarisi-bizden
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Spotify Premium Aboneliğinin Yarısı Bizden!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -977,16 +1018,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 23/61 ---
+--- PAYCELL KAMPANYA 24/62 ---
 BAŞLIK: Google Play’de 250 TL Hediye Para!
 LINK: https://paycell.com.tr/kampanyalar/google-play-de-250tl-hediye-para
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Google Play’de 250 TL Hediye Para!
 Kampanyaya Kimler Katılabilir?
 Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyen kullanıcılar katılabilir.
@@ -1020,16 +1061,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 24/61 ---
+--- PAYCELL KAMPANYA 25/62 ---
 BAŞLIK: Amazon Prime Üyeliğinin Yarısı Bizden!
 LINK: https://paycell.com.tr/kampanyalar/amazon-prime-uyeliginin-yarisi-bizden
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Amazon Prime Üyeliğinin Yarısı Bizden!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -1066,16 +1107,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 25/61 ---
+--- PAYCELL KAMPANYA 26/62 ---
 BAŞLIK: Youtube Premium Aboneliğinin Yarısı Bizden!
 LINK: https://paycell.com.tr/kampanyalar/youtube-premium-aboneliginin-yarisi-bizden
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Youtube Premium Aboneliğinin Yarısı Bizden!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -1113,16 +1154,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 26/61 ---
+--- PAYCELL KAMPANYA 27/62 ---
 BAŞLIK: App Store’da 250 TL Hediye Para!
 LINK: https://paycell.com.tr/kampanyalar/app-store-da-250-tl-hediye-para
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 App Store’da 250 TL Hediye Para!
 Kampanyaya Kimler Katılabilir?
 Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyen kullanıcılar katılabilir.
@@ -1156,16 +1197,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 27/61 ---
+--- PAYCELL KAMPANYA 28/62 ---
 BAŞLIK: Instagram ve X’te anında %20 nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/instagram-ve-x-te-aninda-yuzde-20-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Instagram ve X’te anında %20 nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -1201,13 +1242,13 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 28/61 ---
+--- PAYCELL KAMPANYA 29/62 ---
 BAŞLIK: Sigortamnet’te İndirim!
 LINK: https://paycell.com.tr/kampanyalar/sigortamnet-indirim-kodlari
 SON TARİH: 31 Ocak 2027
@@ -1255,16 +1296,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 29/61 ---
+--- PAYCELL KAMPANYA 30/62 ---
 BAŞLIK: Yapay zeka ve tasarım uygulamalarında anında %20 nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/yapay-zeka-ve-tasarim-uygulamalarinda-aninda-yuzde20-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Yapay zeka ve tasarım uygulamalarında anında %20 nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -1301,16 +1342,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 30/61 ---
+--- PAYCELL KAMPANYA 31/62 ---
 BAŞLIK: PlayStation Network’te anında %20 nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/playstation-networkte-yuzde-20-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 PlayStation Network’te anında %20 nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -1346,16 +1387,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 31/61 ---
+--- PAYCELL KAMPANYA 32/62 ---
 BAŞLIK: Spotify’ın 3 ay boyunca bizden!
 LINK: https://paycell.com.tr/kampanyalar/spotifyin-3-ay-boyunca-bizden
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Spotify’ın 3 ay boyunca bizden!
 Kampanyaya Kimler Katılabilir?
 Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyenler katılabilir. Ekim ayında Turkcell faturasına yansıtarak Spotify işlemi yapmamış olan kullanıcılar Paycell uygulamasında görüntüleyebilir.
@@ -1392,16 +1433,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 32/61 ---
+--- PAYCELL KAMPANYA 33/62 ---
 BAŞLIK: Paycell ile internetin bitmez!
 LINK: https://paycell.com.tr/kampanyalar/paycell-ile-internetin-bitmez
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Paycell ile internetin bitmez!
 Limit Turkcell İnternet Paketi
 30 günde 3 12 Saatlik Her Yöne
@@ -1433,16 +1474,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 33/61 ---
+--- PAYCELL KAMPANYA 34/62 ---
 BAŞLIK: Paycell’den her ihtiyaca 250 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/paycell-den-her-ihtiyaca-250-tl-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Paycell’den her ihtiyaca 250 TL Nakit İade!
 Kampanyaya Kimler Katılabilir?
 Kampanya kişiye özeldir. Turkcell’li müşteriler yararlanabilir.
@@ -1489,16 +1530,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 34/61 ---
+--- PAYCELL KAMPANYA 35/62 ---
 BAŞLIK: PUBG Mobile’da 50 TL hediye para!
 LINK: https://paycell.com.tr/kampanyalar/pubg-mobile-da-50-tl-hediye-para
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 PUBG Mobile’da 50 TL hediye para!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Turkcell müşterileri katılabilir.
@@ -1532,16 +1573,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 35/61 ---
+--- PAYCELL KAMPANYA 36/62 ---
 BAŞLIK: PUBG Mobile UC alımına %20 nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/pubg-mobile-uc-alimina-yuzde-20-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 PUBG Mobile UC alımına %20 nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -1575,16 +1616,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 36/61 ---
+--- PAYCELL KAMPANYA 37/62 ---
 BAŞLIK: Dijital Oyun Mağazalarında Anında 200 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/dijital-oyun-magazalarinda-aninda-200-tl-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Dijital Oyun Mağazalarında Anında 200 TL Nakit İade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -1617,16 +1658,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 37/61 ---
+--- PAYCELL KAMPANYA 38/62 ---
 BAŞLIK: XBOX Game Pass Aboneliğinin 225 TL’ si Paycell’den!
 LINK: https://paycell.com.tr/kampanyalar/xbox-game-pass-aboneliginizin-225-tl-si-paycellden
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 XBOX Game Pass Aboneliğinin 225 TL’ si Paycell’den!
 Kampanyaya Kimler Katılabilir?
 Kampanya kişiye özeldir.
@@ -1657,16 +1698,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 38/61 ---
+--- PAYCELL KAMPANYA 39/62 ---
 BAŞLIK: Davet Et, 50.000 Puan Kazan!
 LINK: https://paycell.com.tr/kampanyalar/davet-et-kampanyasi
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Davet Et, 50.000 Puan Kazan!
 Kampanyaya Kimler Katılabilir?
 Tüm Paycell müşterileri katılabilir. Herhangi bir harcama veya ek katılım şartı yoktur.
@@ -1697,16 +1738,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 39/61 ---
+--- PAYCELL KAMPANYA 40/62 ---
 BAŞLIK: Fatura Ödemeleri Ücretsiz!
 LINK: https://paycell.com.tr/kampanyalar/fatura-odemeleri-ucretsiz
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Fatura Ödemeleri Ücretsiz!
 Kampanyaya Kimler Katılabilir?
 Tüm Paycell Müşterileri
@@ -1733,16 +1774,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 40/61 ---
+--- PAYCELL KAMPANYA 41/62 ---
 BAŞLIK: Kıymetli Maden İşlemlerin Artık Ücretsiz!
 LINK: https://paycell.com.tr/kampanyalar/kiymetli-maden-islemlerin-artik-ucretsiz
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Kıymetli Maden İşlemlerin Artık Ücretsiz!
 Kampanyaya Kimler Katılabilir?
 Tüm Paycell Müşterileri
@@ -1769,16 +1810,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 41/61 ---
+--- PAYCELL KAMPANYA 42/62 ---
 BAŞLIK: Pasaj'da anında 150 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/turkcell-pasajda-aninda-150-tl-nakit-iade
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Pasaj'da anında 150 TL nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -1812,16 +1853,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 42/61 ---
+--- PAYCELL KAMPANYA 43/62 ---
 BAŞLIK: Yola Yolcu360 Fırsatlarıyla Çık!
 LINK: https://paycell.com.tr/kampanyalar/yola-yolcu360-firsatlariyla-cik
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Yola Yolcu360 Fırsatlarıyla Çık!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -1860,16 +1901,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 43/61 ---
+--- PAYCELL KAMPANYA 44/62 ---
 BAŞLIK: Market ve Akaryakıt Harcamana Anında 125 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/market-ve-akaryakit-harcamana-aninda-125-tl-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Market ve Akaryakıt Harcamana Anında 125 TL Nakit İade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -1907,16 +1948,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 44/61 ---
+--- PAYCELL KAMPANYA 45/62 ---
 BAŞLIK: Simit Sarayı’nda 50 TL Nakit İade Hediye!
 LINK: https://paycell.com.tr/kampanyalar/simit-sarayinda-50-tl-nakit-iade-hediye
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Simit Sarayı’nda 50 TL Nakit İade Hediye!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Turkcell müşterileri katılabilir.
@@ -1956,13 +1997,13 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 45/61 ---
+--- PAYCELL KAMPANYA 46/62 ---
 BAŞLIK: CarrefourSA TR Karekod Harcamanıza Toplamda 100 TL’ye Varan %15 İade ve 100 TL Payfour Puan!
 LINK: https://paycell.com.tr/kampanyalar/carrefoursa-tr-karekod-kampanyasi
 SON TARİH: 15 Şubat 2027
@@ -2013,16 +2054,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 46/61 ---
+--- PAYCELL KAMPANYA 47/62 ---
 BAŞLIK: Etstur Rezervasyonlarında 12 Ay Vade Fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/etstur-rezervasyonlarinda-12-ay-vade-firsati
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Etstur Rezervasyonlarında 12 Ay Vade Fırsatı!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya Paycell müşterileri katılabilir.
@@ -2059,16 +2100,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 47/61 ---
+--- PAYCELL KAMPANYA 48/62 ---
 BAŞLIK: Paycell’liler Şimdi YouTube Premium’da!
 LINK: https://paycell.com.tr/kampanyalar/paycellliler-simdi-youtube-premiumda
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Paycell’liler Şimdi YouTube Premium’da!
 Detaylı Bilgi
 Kampanyaya Kimler Katılabilir?
@@ -2111,16 +2152,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 48/61 ---
+--- PAYCELL KAMPANYA 49/62 ---
 BAŞLIK: 2 Ay Ücretsiz YouTube Üyeliği!
 LINK: https://paycell.com.tr/kampanyalar/paycell-ile-youtube-premium-uyeligi-kazan
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 2 Ay Ücretsiz YouTube Üyeliği!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Turkcell müşterileri katılabilir.
@@ -2156,16 +2197,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 49/61 ---
+--- PAYCELL KAMPANYA 50/62 ---
 BAŞLIK: Superonline Otomatik Ödeme Talimatınıza Hediye!
 LINK: https://paycell.com.tr/kampanyalar/superonline-otomatik-odeme-talimatiniza-ekstra-hiz-ve-1-000-puan-kazanin
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Superonline Otomatik Ödeme Talimatınıza Hediye!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Turkcell Superonline Fiber internet aboneleri yararlanabilir. Kampanyadan 100 mbps, 200 mbps ve 1000 mbps paketleri dışındaki paketlerde olan ve hali hazırda turbo indir faydasından ve Kullandığın kadar öde kampanyasından yararlanmayan bireysel Turkcell Superonline Fiber İnternet aboneleri yararlanabilir.
@@ -2200,16 +2241,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 50/61 ---
+--- PAYCELL KAMPANYA 51/62 ---
 BAŞLIK: Turkcell Mağazalarında Aksesuar Alımına 36 Aya Kadar Taksit Fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/paycell-alisveris-limiti-ile-turkcell-magazalarindaki-aksesuar-harcamalarinizda-50-000-tlye-kadar-taksit-firsati
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Turkcell Mağazalarında Aksesuar Alımına 36 Aya Kadar Taksit Fırsatı!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya Paycell müşterileri katılabilir.
@@ -2248,16 +2289,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 51/61 ---
+--- PAYCELL KAMPANYA 52/62 ---
 BAŞLIK: STEAM’de 200 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/steamde-200-tlye-varan-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 STEAM’de 200 TL Nakit İade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -2293,16 +2334,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 52/61 ---
+--- PAYCELL KAMPANYA 53/62 ---
 BAŞLIK: Pasaj’da 36 Aya Varan Taksitle Alışveriş İmkanı!
 LINK: https://paycell.com.tr/kampanyalar/paycell-alisveris-limiti-ile-pasajda-0-faizle-taksitli-alisveris-imkani
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Pasaj’da 36 Aya Varan Taksitle Alışveriş İmkanı!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya Paycell müşterileri katılabilir.
@@ -2340,16 +2381,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 53/61 ---
+--- PAYCELL KAMPANYA 54/62 ---
 BAŞLIK: Paycell Kart'la Trendyol'da 250 TL nakit iade!
 LINK: https://paycell.com.tr/kampanyalar/paycell-kartla-trendyolda-250-tl-nakit-iade
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Paycell Kart'la Trendyol'da 250 TL nakit iade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -2384,61 +2425,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 54/61 ---
-BAŞLIK: Epic Games Store’da 200 TL Nakit İade!
-LINK: https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler
-SON TARİH: 3 Ocak 2027
-Epic Games Store’da 200 TL Nakit İade!
-Kampanyaya Kimler Katılabilir?
-Kampanyaya tüm Paycell müşterileri katılabilir.
-Kampanya Geçerlilik Tarihi Nedir?
-Kampanya 01.12.2026 - 3.01.2027 tarihleri arasında geçerlidir.
-Kampanyaya Dahil Harcamalar Nelerdir?
-Kampanya sanal ya da fiziksel Paycell Kart’lar ile Epic Games Store’da tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.
-Kampanya Faydası Nedir?
-Paycell Kart ile Epic Games Store’da tek seferde 500 TL ve üzeri harcama yapılması durumunda nakit iade kazanılacaktır. Kampanya dahilinde 500 TL ile 999 TL arası işlem yapanlar 100 TL, 1000 TL ve üzeri işlem yapanlar 200 TL nakit iade kazanacaktır.
-Kampanyadan Nasıl Kazanırım?
-Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.
-Diğer Koşullar
-Kampanya kişiye özeldir.
-Hediyeler Paycell Kart’a işlem sonrası yüklenecektir.
-Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.
-Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.
-Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.
-Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
-Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.
-Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.
-Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT/Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.
-Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.
-Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
-Geçerlilik Tarihi
-3 Ocak 2027
-Paycell Müşterileri
-İlginizi Çekebilecek Diğer Kampanyalar
-Sticker Kart’ını aktive edene kart ücreti iade!
-Son Katılım Tarihi: 31 Aralık 2026
-Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
-Detaylı İncele
-Fatura Talimatlarına 300 TL’ye varan nakit iade!
-Son Katılım Tarihi: 31 Aralık 2026
-Fatura Talimatlarına 300 TL’ye varan nakit iade!
-Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Detaylı İncele
-
-
---- PAYCELL KAMPANYA 55/61 ---
+--- PAYCELL KAMPANYA 55/62 ---
 BAŞLIK: TR Karekod Harcamanıza 100 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/tr-karekod-harcamaniza-100-tl-nakit-iade
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 TR Karekod Harcamanıza 100 TL Nakit İade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya kişiye özeldir.
@@ -2475,16 +2471,61 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 56/61 ---
+--- PAYCELL KAMPANYA 56/62 ---
+BAŞLIK: Epic Games Store’da 200 TL Nakit İade!
+LINK: https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler
+SON TARİH: 14 Ocak 2027
+Epic Games Store’da 200 TL Nakit İade!
+Kampanyaya Kimler Katılabilir?
+Kampanyaya tüm Paycell müşterileri katılabilir.
+Kampanya Geçerlilik Tarihi Nedir?
+Kampanya 01.12.2026 - 3.01.2027 tarihleri arasında geçerlidir.
+Kampanyaya Dahil Harcamalar Nelerdir?
+Kampanya sanal ya da fiziksel Paycell Kart’lar ile Epic Games Store’da tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.
+Kampanya Faydası Nedir?
+Paycell Kart ile Epic Games Store’da tek seferde 500 TL ve üzeri harcama yapılması durumunda nakit iade kazanılacaktır. Kampanya dahilinde 500 TL ile 999 TL arası işlem yapanlar 100 TL, 1000 TL ve üzeri işlem yapanlar 200 TL nakit iade kazanacaktır.
+Kampanyadan Nasıl Kazanırım?
+Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.
+Diğer Koşullar
+Kampanya kişiye özeldir.
+Hediyeler Paycell Kart’a işlem sonrası yüklenecektir.
+Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.
+Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.
+Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.
+Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
+Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.
+Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.
+Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT/Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.
+Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.
+Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
+Geçerlilik Tarihi
+3 Ocak 2027
+Paycell Müşterileri
+İlginizi Çekebilecek Diğer Kampanyalar
+Sticker Kart’ını aktive edene kart ücreti iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
+Detaylı İncele
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Detaylı İncele
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
+Detaylı İncele
+
+
+--- PAYCELL KAMPANYA 57/62 ---
 BAŞLIK: Trendyol’da %3.99 ‘dan başlayan avantajlı oranlar Paycell Alışveriş Limiti fırsatı!
 LINK: https://paycell.com.tr/kampanyalar/paycell-alisveris-limiti-ile-trendyolda-36-aya-varan-taksitle-alisveris-imkani
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Trendyol’da %3.99 ‘dan başlayan avantajlı oranlar Paycell Alışveriş Limiti fırsatı!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya Paycell müşterileri katılabilir.
@@ -2527,16 +2568,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 57/61 ---
+--- PAYCELL KAMPANYA 58/62 ---
 BAŞLIK: Netflix Aboneliğinin Yarısı Bizden!
 LINK: https://paycell.com.tr/kampanyalar/netflix-aboneliginin-yarisi-bizden
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Netflix Aboneliğinin Yarısı Bizden!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -2574,16 +2615,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 58/61 ---
+--- PAYCELL KAMPANYA 59/62 ---
 BAŞLIK: PUBG Kart ile Anında 50 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/pubg-kart-ile-aninda-50-tl-hediye
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 PUBG Kart ile Anında 50 TL Nakit İade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
@@ -2625,16 +2666,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 59/61 ---
+--- PAYCELL KAMPANYA 60/62 ---
 BAŞLIK: Turkcell Otomatik Ödeme Talimatınıza Hediye!
 LINK: https://paycell.com.tr/kampanyalar/turkcell-faturaniza-otomatik-odeme-talimatiniza-hediye
-SON TARİH: 31 Aralık 2026
+SON TARİH: 14 Ocak 2027
 Turkcell Otomatik Ödeme Talimatınıza Hediye!
 Detaylı Bilgi
 Kampanyaya Kimler Katılabilir?
@@ -2678,16 +2719,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 60/61 ---
+--- PAYCELL KAMPANYA 61/62 ---
 BAŞLIK: Google Play’de 75 TL hediye para!
 LINK: https://paycell.com.tr/kampanyalar/google-playde-75-tl-hediye-para
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 Google Play’de 75 TL hediye para!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Turkcell müşterileri katılabilir.
@@ -2726,16 +2767,16 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 61/61 ---
+--- PAYCELL KAMPANYA 62/62 ---
 BAŞLIK: App Store Harcamanıza 75 TL Hediye Para!
 LINK: https://paycell.com.tr/kampanyalar/app-store-harcamaniza-75-tl-hediye-para
-SON TARİH: 3 Ocak 2027
+SON TARİH: 14 Ocak 2027
 App Store Harcamanıza 75 TL Hediye Para!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Turkcell müşterileri katılabilir.
@@ -2774,14 +2815,14 @@ Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Son Katılım Tarihi: 31 Aralık 2026
 Fatura Talimatlarına 300 TL’ye varan nakit iade!
 Detaylı İncele
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
-Son Katılım Tarihi: 31 Aralık 2026
-TROY Kartla Chippin’de 1.500 TL’ye varan ChipPuan fırsatı!
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
 === PAYCELL ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ LİNK: 61
-GÜNCEL VEYA TARİHİ BELİRSİZ: 61
+TOPLAM BENZERSİZ LİNK: 62
+GÜNCEL VEYA TARİHİ BELİRSİZ: 62
 SÜRESİ DOLMUŞ: 0
 HATALI: 0
