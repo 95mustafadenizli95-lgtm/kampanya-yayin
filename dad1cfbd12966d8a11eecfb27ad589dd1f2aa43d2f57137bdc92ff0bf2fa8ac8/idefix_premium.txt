@@ -1,9 +1,9 @@
 === IDEFIX PREMIUM GUNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-15T06:54:17.727019+03:00
+KONTROL TARİHİ: 2026-12-16T05:16:23.585960+03:00
 TOPLANAN BENZERSİZ KAMPANYA: 23
 BAŞARIYLA OKUNAN: 23
 OKUNAMAYAN: 0
-IS BIRLIGI: 36
+IS BIRLIGI: 39
 SSS CEVABI: 14
 KAYNAK: https://www.idefix.com/premium
 
@@ -646,51 +646,198 @@ WIRED Türkiye – idefix Premium Özel Kampanya Koşulları
 
 === PREMIUM IS BIRLIKLERI ===
 
-IS BIRLIGI: AutoClub
-ID: 9
-ANAHTAR: AUTOCLUB
+IS BIRLIGI: D&R Cafe
+ID: 5
+ANAHTAR: DRCAFE
+SIPARIS SARTI: True
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Dominos_250k
+ID: 71
+ANAHTAR: Dominos_250k
+SIPARIS SARTI: True
+OGRENCI SARTI: True
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Turna_Uçak
+ID: 21
+ANAHTAR: TurnaUcak
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Biletini Al
-ID: 8
-ANAHTAR: BILETINIAL
+IS BIRLIGI: Turna_Yurt dışı otel
+ID: 20
+ANAHTAR: TurnaYurtdisiOtel
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Muud
-ID: 1
-ANAHTAR: MUUD
+IS BIRLIGI: biletinial_GOK
+ID: 38
+ANAHTAR: biletinial_GOK
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: TİVİBU
-ID: 2
-ANAHTAR: TIVIBU
+IS BIRLIGI: Sigortam.net
+ID: 37
+ANAHTAR: Sigortam.net
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Araç Kiralama
-ID: 6
-ANAHTAR: ARACKIRALAMA
+IS BIRLIGI: ÜçDörtBeş All Star
+ID: 36
+ANAHTAR: allstar
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Jetders
-ID: 3
-ANAHTAR: JETDERS
+IS BIRLIGI: Eslab - Ekim-Aralık
+ID: 35
+ANAHTAR: EslabEkimAralık
+SIPARIS SARTI: True
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Raunt Eğitim Platformu
+ID: 34
+ANAHTAR: Raunt
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Uçak 360
-ID: 7
-ANAHTAR: UCAK360
+IS BIRLIGI: Vitamin Eğitim Platformu
+ID: 33
+ANAHTAR: Vitamin
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: HIZLIGO
+ID: 32
+ANAHTAR: HIZLIGO
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Eslab
+ID: 4
+ANAHTAR: ESLAB
+SIPARIS SARTI: True
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Turna_Yurt içi otel
+ID: 19
+ANAHTAR: TurnaYurticiOtel
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Bin Bin Taksi
+ID: 31
+ANAHTAR: binbin
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: King Elektrikli Ev Aletleri
+ID: 30
+ANAHTAR: King
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Eslab - Aralık sonuna kadar
+ID: 29
+ANAHTAR: Eslab3
+SIPARIS SARTI: True
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Praticar
+ID: 28
+ANAHTAR: Praticar
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Garenta
+ID: 27
+ANAHTAR: Garenta
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Turna - Feribot
+ID: 26
+ANAHTAR: Feribot
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: FLO ayakkabı & giyim
+ID: 25
+ANAHTAR: FLO
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Eslab Ağustos'26
+ID: 24
+ANAHTAR: Eslab2
+SIPARIS SARTI: True
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Rent Go
+ID: 23
+ANAHTAR: RentGo
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Wise & Rise
+ID: 22
+ANAHTAR: Wise&Rise
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Hızlı Çiçek
+ID: 18
+ANAHTAR: HızlıCicek
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Binbin Scooter
+ID: 17
+ANAHTAR: Binbin
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: WIRED Türkiye Dergiv2
+ID: 16
+ANAHTAR: WIREDT
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: WIRED Türkiye Dergi
+ID: 15
+ANAHTAR: WIRED
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: Enterprise Araç Kiralama
+ID: 14
+ANAHTAR: Enterprise
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
@@ -709,37 +856,9 @@ SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: D&R Cafe
-ID: 5
-ANAHTAR: DRCAFE
-SIPARIS SARTI: True
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Eslab
-ID: 4
-ANAHTAR: ESLAB
-SIPARIS SARTI: True
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Enterprise Araç Kiralama
-ID: 14
-ANAHTAR: Enterprise
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: WIRED Türkiye Dergi
-ID: 15
-ANAHTAR: WIRED
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: WIRED Türkiye Dergiv2
-ID: 16
-ANAHTAR: WIREDT
+IS BIRLIGI: Test için
+ID: 11
+ANAHTAR: Test için
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
@@ -751,149 +870,51 @@ SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Binbin Scooter
-ID: 17
-ANAHTAR: Binbin
+IS BIRLIGI: AutoClub
+ID: 9
+ANAHTAR: AUTOCLUB
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Hızlı Çiçek
-ID: 18
-ANAHTAR: HızlıCicek
+IS BIRLIGI: Biletini Al
+ID: 8
+ANAHTAR: BILETINIAL
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Turna_Yurt içi otel
-ID: 19
-ANAHTAR: TurnaYurticiOtel
+IS BIRLIGI: Uçak 360
+ID: 7
+ANAHTAR: UCAK360
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Turna_Yurt dışı otel
-ID: 20
-ANAHTAR: TurnaYurtdisiOtel
+IS BIRLIGI: Araç Kiralama
+ID: 6
+ANAHTAR: ARACKIRALAMA
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Turna_Uçak
-ID: 21
-ANAHTAR: TurnaUcak
+IS BIRLIGI: Jetders
+ID: 3
+ANAHTAR: JETDERS
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Wise & Rise
-ID: 22
-ANAHTAR: Wise&Rise
+IS BIRLIGI: TİVİBU
+ID: 2
+ANAHTAR: TIVIBU
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
-IS BIRLIGI: Rent Go
-ID: 23
-ANAHTAR: RentGo
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: FLO ayakkabı & giyim
-ID: 25
-ANAHTAR: FLO
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Turna - Feribot
-ID: 26
-ANAHTAR: Feribot
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Garenta
-ID: 27
-ANAHTAR: Garenta
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Praticar
-ID: 28
-ANAHTAR: Praticar
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Eslab - Aralık sonuna kadar
-ID: 29
-ANAHTAR: Eslab3
-SIPARIS SARTI: True
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: King Elektrikli Ev Aletleri
-ID: 30
-ANAHTAR: King
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Bin Bin Taksi
-ID: 31
-ANAHTAR: binbin
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: HIZLIGO
-ID: 32
-ANAHTAR: HIZLIGO
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Vitamin Eğitim Platformu
-ID: 33
-ANAHTAR: Vitamin
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Raunt Eğitim Platformu
-ID: 34
-ANAHTAR: Raunt
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Eslab - Ekim-Aralık
-ID: 35
-ANAHTAR: EslabEkimAralık
-SIPARIS SARTI: True
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Sigortam.net
-ID: 37
-ANAHTAR: Sigortam.net
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: Test için
-ID: 11
-ANAHTAR: Test için
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: ÜçDörtBeş All Star
-ID: 36
-ANAHTAR: allstar
+IS BIRLIGI: Muud
+ID: 1
+ANAHTAR: MUUD
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
