@@ -1,6 +1,6 @@
-=== PAYCELL GÜNCEL KAMPANYA HAVUZU (16/12/2026 04:42) ===
+=== PAYCELL GÜNCEL KAMPANYA HAVUZU (17/12/2026 04:45) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 61
-KONTROL TARİHİ: 16 Aralık 2026
+KONTROL TARİHİ: 17 Aralık 2026
 
 
 --- PAYCELL KAMPANYA 1/61 ---
@@ -2296,51 +2296,6 @@ Detaylı İncele
 
 
 --- PAYCELL KAMPANYA 52/61 ---
-BAŞLIK: STEAM’de 200 TL Nakit İade!
-LINK: https://paycell.com.tr/kampanyalar/steamde-200-tlye-varan-nakit-iade
-SON TARİH: 14 Ocak 2027
-STEAM’de 200 TL Nakit İade!
-Kampanyaya Kimler Katılabilir?
-Kampanyaya tüm Paycell müşterileri katılabilir.
-Kampanya Geçerlilik Tarihi Nedir?
-Kampanya 01.12.2026 - 3.01.2027 tarihleri arasında geçerlidir.
-Kampanyaya Dahil Hacamalar Nelerdir?
-Kampanya sanal ya da fiziksel Paycell Kart’lar ile Steam’de tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.
-Kampanya Faydası Nedir?
-Paycell Kart ile Steam’de tek seferde 500 TL ve üzeri harcama yapılması durumunda nakit iade kazanılacaktır. Kampanya dahilinde 500 TL ile 999 TL arası işlem yapanlar 100 TL, 1000 TL ve üzeri işlem yapanlar 200 TL nakit iade kazanacaktır.
-Kampanyadan Nasıl Kazanırım?
-Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.
-Diğer Koşullar
-Kampanya kişiye özeldir.
-Hediyeler Paycell Kart’a işlem sonrası yüklenecektir.
-Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.
-Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.
-Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.
-Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
-Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.
-Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.
-Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT/Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.
-Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.
-Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
-Geçerlilik Tarihi
-3 Ocak 2027
-Paycell Müşterileri
-İlginizi Çekebilecek Diğer Kampanyalar
-Sticker Kart’ını aktive edene kart ücreti iade!
-Son Katılım Tarihi: 31 Aralık 2026
-Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
-Detaylı İncele
-Fatura Talimatlarına 300 TL’ye varan nakit iade!
-Son Katılım Tarihi: 31 Aralık 2026
-Fatura Talimatlarına 300 TL’ye varan nakit iade!
-Detaylı İncele
-Odi Yemek Harcamalarında %50 Nakit İade
-Son Katılım Tarihi: 14 Ocak 2027
-Odi Yemek Harcamalarında %50 Nakit İade
-Detaylı İncele
-
-
---- PAYCELL KAMPANYA 53/61 ---
 BAŞLIK: Pasaj’da 36 Aya Varan Taksitle Alışveriş İmkanı!
 LINK: https://paycell.com.tr/kampanyalar/paycell-alisveris-limiti-ile-pasajda-0-faizle-taksitli-alisveris-imkani
 SON TARİH: 14 Ocak 2027
@@ -2387,30 +2342,31 @@ Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 54/61 ---
-BAŞLIK: Paycell Kart'la Trendyol'da 250 TL nakit iade!
-LINK: https://paycell.com.tr/kampanyalar/paycell-kartla-trendyolda-250-tl-nakit-iade
+--- PAYCELL KAMPANYA 53/61 ---
+BAŞLIK: STEAM’de 200 TL Nakit İade!
+LINK: https://paycell.com.tr/kampanyalar/steamde-200-tlye-varan-nakit-iade
 SON TARİH: 14 Ocak 2027
-Paycell Kart'la Trendyol'da 250 TL nakit iade!
+STEAM’de 200 TL Nakit İade!
 Kampanyaya Kimler Katılabilir?
 Kampanyaya tüm Paycell müşterileri katılabilir.
 Kampanya Geçerlilik Tarihi Nedir?
 Kampanya 01.12.2026 - 3.01.2027 tarihleri arasında geçerlidir.
-Kampanyaya Dahil Harcamalar Nelerdir?
-Kampanya sanal ya da fiziksel Paycell Kart’lar ile Trendyol’da tek seferde yapılacak 1.250 TL ve üzeri harcamalarda geçerlidir. Paycell Kart ile Trendyol, Trendyol Yemek ve Trendyolmilla’da yapılacak harcamalarda geçerlidir.
+Kampanyaya Dahil Hacamalar Nelerdir?
+Kampanya sanal ya da fiziksel Paycell Kart’lar ile Steam’de tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.
 Kampanya Faydası Nedir?
-Paycell Kart’la yapılacak 1.250 TL ve üzeri harcamalarda 250 TL nakit iade kazanılacaktır.
+Paycell Kart ile Steam’de tek seferde 500 TL ve üzeri harcama yapılması durumunda nakit iade kazanılacaktır. Kampanya dahilinde 500 TL ile 999 TL arası işlem yapanlar 100 TL, 1000 TL ve üzeri işlem yapanlar 200 TL nakit iade kazanacaktır.
 Kampanyadan Nasıl Kazanırım?
 Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.
 Diğer Koşullar
 Kampanya kişiye özeldir.
-Harcama hedeflerinin gerçekleştirilmesi durumunda hediyeler, Paycell Kart’a işlem sonrası yüklenecektir.
+Hediyeler Paycell Kart’a işlem sonrası yüklenecektir.
+Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.
 Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.
 Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.
 Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
 Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.
 Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.
-Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT / Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.
+Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT/Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.
 Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.
 Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
 Geçerlilik Tarihi
@@ -2431,7 +2387,7 @@ Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
---- PAYCELL KAMPANYA 55/61 ---
+--- PAYCELL KAMPANYA 54/61 ---
 BAŞLIK: Epic Games Store’da 200 TL Nakit İade!
 LINK: https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler
 SON TARİH: 14 Ocak 2027
@@ -2476,17 +2432,60 @@ Odi Yemek Harcamalarında %50 Nakit İade
 Detaylı İncele
 
 
+--- PAYCELL KAMPANYA 55/61 ---
+BAŞLIK: Paycell Kart'la Trendyol'da 250 TL nakit iade!
+LINK: https://paycell.com.tr/kampanyalar/paycell-kartla-trendyolda-250-tl-nakit-iade
+SON TARİH: 14 Ocak 2027
+Paycell Kart'la Trendyol'da 250 TL nakit iade!
+Kampanyaya Kimler Katılabilir?
+Kampanyaya tüm Paycell müşterileri katılabilir.
+Kampanya Geçerlilik Tarihi Nedir?
+Kampanya 01.12.2026 - 3.01.2027 tarihleri arasında geçerlidir.
+Kampanyaya Dahil Harcamalar Nelerdir?
+Kampanya sanal ya da fiziksel Paycell Kart’lar ile Trendyol’da tek seferde yapılacak 1.250 TL ve üzeri harcamalarda geçerlidir. Paycell Kart ile Trendyol, Trendyol Yemek ve Trendyolmilla’da yapılacak harcamalarda geçerlidir.
+Kampanya Faydası Nedir?
+Paycell Kart’la yapılacak 1.250 TL ve üzeri harcamalarda 250 TL nakit iade kazanılacaktır.
+Kampanyadan Nasıl Kazanırım?
+Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.
+Diğer Koşullar
+Kampanya kişiye özeldir.
+Harcama hedeflerinin gerçekleştirilmesi durumunda hediyeler, Paycell Kart’a işlem sonrası yüklenecektir.
+Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.
+Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.
+Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
+Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.
+Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.
+Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT / Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.
+Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.
+Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.
+Geçerlilik Tarihi
+3 Ocak 2027
+Paycell Müşterileri
+İlginizi Çekebilecek Diğer Kampanyalar
+Sticker Kart’ını aktive edene kart ücreti iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Sticker Kart’ını Paycell Uygulamasına ekleyerek aktive et, kart ücreti iade olsun!
+Detaylı İncele
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Son Katılım Tarihi: 31 Aralık 2026
+Fatura Talimatlarına 300 TL’ye varan nakit iade!
+Detaylı İncele
+Odi Yemek Harcamalarında %50 Nakit İade
+Son Katılım Tarihi: 14 Ocak 2027
+Odi Yemek Harcamalarında %50 Nakit İade
+Detaylı İncele
+
+
 --- PAYCELL KAMPANYA 56/61 ---
-BAŞLIK: Trendyol’da %3.99 ‘dan başlayan avantajlı oranlar Paycell Alışveriş Limiti fırsatı!
+BAŞLIK: Trendyol’da 36 Aya Varan Taksit Fırsatı
 LINK: https://paycell.com.tr/kampanyalar/paycell-alisveris-limiti-ile-trendyolda-36-aya-varan-taksitle-alisveris-imkani
 SON TARİH: 14 Ocak 2027
-Trendyol’da %3.99 ‘dan başlayan avantajlı oranlar Paycell Alışveriş Limiti fırsatı!
+Trendyol’da 36 Aya Varan Taksit Fırsatı
 Kampanyaya Kimler Katılabilir?
 Kampanyaya Paycell müşterileri katılabilir.
 Kampanya Geçerlilik Tarihi Nedir?
 Kampanya 31.12.2026 tarihine kadar geçerlidir.
 Kampanya Faydası Nedir?
-12 ay vadeye özel, Paycell Alışveriş Limiti ile yapılacak alışverişlerde %3.99 avantajlı faiz oranı fırsatı. Kampanya, 2.000 adet kredi kullanımı ile sınırlıdır.
 Turkcell Finansman A.Ş. tarafından sunulan Paycell Alışveriş Limiti ile Trendyol.com veya Trendyol uygulaması üzerinden minimum 500 TL, maksimum 100.000 TL’lik alışverişlerinizi anında 36 aya kadar taksitlendirebilirsiniz.
 Kullanım Kriteri Nedir?
 Turkcell Finansman A.Ş. tarafından sunulan bu kredi hizmetinden 18 yaşından büyük, Paycell’de kimlik tespiti yapmış olan herkes faydalanabilir. Kimlik doğrulaması yapılmamış müşteriler için aşağıdaki evraklar ile birlikte Turkcell Mağazaları’na gidip Paycell Kimlik Doğrulama yapılmasının talep edilmesi halinde işleminiz gerçekleştirilecektir. Gerekli evraklar aşağıdaki gibidir.
