@@ -1,11 +1,11 @@
 ==========================================================================================
 KAYNAK DOSYA: biöğrenci.txt
-SON GÜNCELLEME (UTC): 2026-12-19T01:05:28.457652+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:05:31.436249+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
 
 
-=== BIÖĞRENCİ TAM DETAY KAMPANYA HAVUZU (19/12/2026 03:30) ===
+=== BIÖĞRENCİ TAM DETAY KAMPANYA HAVUZU (20/12/2026 03:30) ===
 TOPLANAN BENZERSİZ KAMPANYA SAYISI: 115
 
 
@@ -14,7 +14,7 @@ BAŞLIK: Fiba Salon İKSV’de %50 Öğrenci İndirimi
 LINK: https://biogrenci.com/firsat/iksv-ogrenci-indirimi
 Fiba Salon İKSV’de %50 Öğrenci İndirimi
 SPOR & SANAT
-1.662 öğrenci faydalandı
+1.758 öğrenci faydalandı
 Fiba Salon İKSV’de %50 Öğrenci İndirimi
 Fiba Salon İKSV’de Fiba Öğrenci biletleriyle konserden tiyatroya, söyleşiden performanslara merak ettiğin ne varsa %50 indirimle keşfet!
 Fiba Öğrenci kapsamında sunulan indirimden yararlanmak için Passo üyeliği oluşturulmalı ve biletler passo.com.tr veya Passo satış noktalarından satın alınmalıdır. Satın alma sırasında kampanya ekranındaki kod alanına “fibaögrenci” yazılmalıdır.
@@ -48,7 +48,7 @@ BAŞLIK: MUBI tüm öğrencilere 90 gün ücretsiz
 LINK: https://biogrenci.com/firsat/mubi-ogrenci-uyeligi-hediye
 MUBI tüm öğrencilere 90 gün ücretsiz
 SPOR & SANAT
-10.746 öğrenci faydalandı
+10.962 öğrenci faydalandı
 MUBI tüm öğrencilere 90 gün ücretsiz
 Gelmiş geçmiş en büyük sinemacılardan günümüzün heyecan verici yönetmenlerine, kült klasiklerden yeni keşiflere. MUBI Öğrencileri Harika Filmler İzler. Sen de 90 gün ücretsiz izleyerek başla.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -82,7 +82,7 @@ BAŞLIK: Yves Rocher'de Öğrencilere Özel Ekstra 100TL veya 250TL İNDİRİM!
 LINK: https://biogrenci.com/firsat/yves-rocher-ogrenci-indirimi
 Yves Rocher'de Öğrencilere Özel Ekstra 100TL veya 250TL İNDİRİM!
 MODA & KOZMETİK
-87.450 öğrenci faydalandı
+87.774 öğrenci faydalandı
 Yves Rocher'de Öğrencilere Özel Ekstra 100TL veya 250TL İNDİRİM!
 İndirimlere ek 100TL & 250TL indirim kuponları mağaza ve onlineda seni bekliyor. Üstelik kargo bedava!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -115,7 +115,7 @@ BAŞLIK: Giyim & Aksesuarda 1.000 TL’ye 300 TL İndirim Fırsatı!
 LINK: https://biogrenci.com/firsat/n11-ogrenci-indirimi-giyim-aksesuar
 Giyim & Aksesuarda 1.000 TL’ye 300 TL İndirim Fırsatı!
 MODA & KOZMETİK
-52.206 öğrenci faydalandı
+52.506 öğrenci faydalandı
 Giyim & Aksesuarda 1.000 TL’ye 300 TL İndirim Fırsatı!
 n11 mobil uygulaması ve n11.com’da seçili Giyim & Aksesuar ürünlerinde 1.000 TL ve üzeri alışverişlerde 300 TL indirim fırsatını kaçırma! Üstelik seçili ürünlerde peşin fiyatına 6 taksit avantajı seni bekliyor.
 Ekranda yer alan indirim kodunu kopyala.
@@ -162,7 +162,7 @@ BAŞLIK: Trendyol'da Samsung Ürünlerinde Ekstra %5 Öğrenci İndirimi
 LINK: https://biogrenci.com/firsat/trendyol-ogrenci-indirimi
 Trendyol'da Samsung Ürünlerinde Ekstra %5 Öğrenci İndirimi
 TEKNOLOJİ
-71.154 öğrenci faydalandı
+71.322 öğrenci faydalandı
 Trendyol'da Samsung Ürünlerinde Ekstra %5 Öğrenci İndirimi
 Trendyol'da seçili Samsung ürünlerinde geçerli %5 öğrenci indirim kodun seni bekliyor!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -196,7 +196,7 @@ BAŞLIK: Flormar'dan Öğrencilere Özel 399 TL üzerine %60 İndirim
 LINK: https://biogrenci.com/firsat/flormar-ogrenci-indirimi
 Flormar'dan Öğrencilere Özel 399 TL üzerine %60 İndirim
 MODA & KOZMETİK
-46.686 öğrenci faydalandı
+47.220 öğrenci faydalandı
 Flormar'dan Öğrencilere Özel 399 TL üzerine %60 İndirim
 Sadece öğrencilere özel 399 TL üzerine %60 indirim kampanyasından sen de yararlanan!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -229,7 +229,7 @@ BAŞLIK: İstanbulkart Öğrenci Abonman harcamalarının %50’si iade!
 LINK: https://biogrenci.com/firsat/istanbulkart-ogrenci-indirimi
 İstanbulkart Öğrenci Abonman harcamalarının %50’si iade!
 ULAŞIM
-19.932 öğrenci faydalandı
+20.022 öğrenci faydalandı
 İstanbulkart Öğrenci Abonman harcamalarının %50’si iade!
 Ayda 1 kez İstanbulkart mobil uygulamasından UPTION Kart ile yapacağın İstanbulkart Öğrenci Abonman harcamalarının %50’si iade.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -267,7 +267,7 @@ BAŞLIK: Muscent ‘ten Öğrencilere Özel %20 İndirim!
 LINK: https://biogrenci.com/firsat/muscent-ogrenci-indirimi
 Muscent ‘ten Öğrencilere Özel %20 İndirim!
 MODA & KOZMETİK
-103.608 öğrenci faydalandı
+104.370 öğrenci faydalandı
 Muscent ‘ten Öğrencilere Özel %20 İndirim!
 50’ye yakın mağazamızda ve web sitemizde, sen neredeysen Muscent Parfümleri seninle!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -303,7 +303,7 @@ BAŞLIK: Ayakkabı & Çantada 3.500 TL’ye 600 TL İndirim Fırsatı!
 LINK: https://biogrenci.com/firsat/n11-ogrenci-indirimi-ayakkabi-canta
 Ayakkabı & Çantada 3.500 TL’ye 600 TL İndirim Fırsatı!
 MODA & KOZMETİK
-10.674 öğrenci faydalandı
+10.740 öğrenci faydalandı
 Ayakkabı & Çantada 3.500 TL’ye 600 TL İndirim Fırsatı!
 n11 mobil uygulaması ve n11.com’da seçili Ayakkabı & Çanta ürünlerinde 3.500 TL ve üzeri alışverişlerde 600 TL indirim fırsatını kaçırma! Üstelik seçili ürünlerde peşin fiyatına 6 taksit avantajı seni bekliyor.
 Ekranda yer alan indirim kodunu kopyala.
@@ -350,7 +350,7 @@ BAŞLIK: Seçili Elektronik Ürünlerinde %3 İndirim Fırsatı!
 LINK: https://biogrenci.com/firsat/n11-ogrenci-indirimi-elektronik
 Seçili Elektronik Ürünlerinde %3 İndirim Fırsatı!
 TEKNOLOJİ
-23.304 öğrenci faydalandı
+23.418 öğrenci faydalandı
 Seçili Elektronik Ürünlerinde %3 İndirim Fırsatı!
 n11 mobil uygulaması ve n11.com’da seçili elektronik ürünlerinde %3 indirim fırsatını kaçırma! Üstelik seçili ürünlerde peşin fiyatına 6 taksit avantajı seni bekliyor.
 Ekranda yer alan indirim kodunu kopyala.
@@ -397,7 +397,7 @@ BAŞLIK: Öğrencilere ve Eğitim Çalışanlarına Özel Seçili ASUS Dizüstü
 LINK: https://biogrenci.com/firsat/asus-ogrenci-indirimi
 Öğrencilere ve Eğitim Çalışanlarına Özel Seçili ASUS Dizüstü Bilgisayarlarda %5 İndirim!
 TEKNOLOJİ
-5.652 öğrenci faydalandı
+5.682 öğrenci faydalandı
 Öğrencilere ve Eğitim Çalışanlarına Özel Seçili ASUS Dizüstü Bilgisayarlarda %5 İndirim!
 ASUS dizüstü bilgisayarlarda %5 indirim fırsatını kaçırma.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -433,7 +433,7 @@ BAŞLIK: Yemeksepeti'nden Tüm Öğrencilere 270 TL Öğrenci İndirimi!
 LINK: https://biogrenci.com/firsat/yemeksepeti-ogrenci-indirimi
 Yemeksepeti'nden Tüm Öğrencilere 270 TL Öğrenci İndirimi!
 YEME & İÇME
-533.976 öğrenci faydalandı
+537.528 öğrenci faydalandı
 Yemeksepeti'nden Tüm Öğrencilere 270 TL Öğrenci İndirimi!
 Yemeksepeti’nden son bir yılda vereceğin ilk yemek siparişinde 360TL'lik sepette 270 TL indirimin tadını çıkar!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -470,7 +470,7 @@ BAŞLIK: Digiturk Yıldız Dolu Paket Öğrencilere Sadece 199 TL/Ay!
 LINK: https://biogrenci.com/firsat/digiturk-ogrenci-indirimi
 Digiturk Yıldız Dolu Paket Öğrencilere Sadece 199 TL/Ay!
 SPOR & SANAT
-40.638 öğrenci faydalandı
+40.710 öğrenci faydalandı
 Digiturk Yıldız Dolu Paket Öğrencilere Sadece 199 TL/Ay!
 Süper Lig maçları, Premier Lig, Ligue 1, Formula 1 ve çok daha fazlası bu pakette!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -508,7 +508,7 @@ BAŞLIK: Arby's®'ten Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/arbys-ogrenci-indirimi
 Arby's®'ten Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-94.050 öğrenci faydalandı
+94.620 öğrenci faydalandı
 Arby's®'ten Tüm Öğrencilere İndirimli Menü!
 Arby's® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Roast Beef Deluxe menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -547,7 +547,7 @@ BAŞLIK: S Sport Plus Öğrencilere Yıllık Sadece 1.999TL!
 LINK: https://biogrenci.com/firsat/ssport-plus-ogrenci-indirimi
 S Sport Plus Öğrencilere Yıllık Sadece 1.999TL!
 SPOR & SANAT
-10.842 öğrenci faydalandı
+10.884 öğrenci faydalandı
 S Sport Plus Öğrencilere Yıllık Sadece 1.999TL!
 EuroLeague, LaLiga, Bundesliga, Serie A, NBA, UFC, ATP Masters 1000, MotoGP ve dünyanın önde gelen birçok spor organizasyonunu S Sport Plus ayrıcalığıyla ister Smart TV’den ister webten ister cepten 2.799 TL yerine 1.999 TL’ye 1 yıl izleyebilirsiniz.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -584,7 +584,7 @@ BAŞLIK: Burger King®'den Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/burger-king-ogrenci-indirimi
 Burger King®'den Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-236.946 öğrenci faydalandı
+237.864 öğrenci faydalandı
 Burger King®'den Tüm Öğrencilere İndirimli Menü!
 Burger King® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Double King Chicken® menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -624,7 +624,7 @@ BAŞLIK: Üniversiteli Akbanklı’ya özel Ücretsiz ISIC Sanal Öğrenci Kart�
 LINK: https://biogrenci.com/firsat/universiteli-akbankli-ucretsiz-isic-sanal-ogrenci-karti
 Üniversiteli Akbanklı’ya özel Ücretsiz ISIC Sanal Öğrenci Kartı
 KARİYER & EĞİTİM
-14.382 öğrenci faydalandı
+14.400 öğrenci faydalandı
 Üniversiteli Akbanklı’ya özel Ücretsiz ISIC Sanal Öğrenci Kartı
 Üniversiteli Akbank'lı programına katıl, Akbank Mobil’den aldığın kampanya koduyla UNESCO tarafından onaylanan, uluslararası alanda kabul edilen ISIC kartına hemen sahip ol!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -659,7 +659,7 @@ BAŞLIK: Öğrencilere 1 GB Değerinde Hediye, Ücretsiz Dil Eğitimi ve Burs Av
 LINK: https://biogrenci.com/firsat/ogrencilere-1-gb-degerinde-hediye-ucretsiz-dil-egitimi-ve-burs-avantajlari
 Öğrencilere 1 GB Değerinde Hediye, Ücretsiz Dil Eğitimi ve Burs Avantajları!
 KARİYER & EĞİTİM
-32.898 öğrenci faydalandı
+32.922 öğrenci faydalandı
 Öğrencilere 1 GB Değerinde Hediye, Ücretsiz Dil Eğitimi ve Burs Avantajları!
 Bi'öğrenci ve British Centre' iş birliğiyle İstanbul’daki üniversite öğrencilerine özel bu kampanyada, herkese 1 GB değerinde hediye, ücretsiz dil eğitimi, ücretsiz Speaking Club ve burs imkanları.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -698,7 +698,7 @@ BAŞLIK: Popeyes®'tan Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/popeyes-ogrenci-indirimi
 Popeyes®'tan Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-226.092 öğrenci faydalandı
+227.028 öğrenci faydalandı
 Popeyes®'tan Tüm Öğrencilere İndirimli Menü!
 Popeyes® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Popchicken menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -737,7 +737,7 @@ BAŞLIK: Geleceğin Çocuk Uzmanlarına Dev Destek: %100 Burslu Eğitim Programl
 LINK: https://biogrenci.com/firsat/gelecegin-cocuk-uzmanlarina-dev-destek-100-burslu-egitim-programlari-basliyor
 Geleceğin Çocuk Uzmanlarına Dev Destek: %100 Burslu Eğitim Programları Başlıyor!
 KARİYER & EĞİTİM
-6.570 öğrenci faydalandı
+6.594 öğrenci faydalandı
 Geleceğin Çocuk Uzmanlarına Dev Destek: %100 Burslu Eğitim Programları Başlıyor!
 Çocuk Bilimleri Enstitüsü’nden seçili bölümlerdeki lisans öğrencilerine özel, mesleki gelişimi destekleyen sertifika programları şimdi Bi’öğrenci’de tamamen ücretsiz.
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -768,7 +768,7 @@ BAŞLIK: Usta Pideci®'den Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/usta-pideciden-tum-ogrencilere-indirimli-menu
 Usta Pideci®'den Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-30.618 öğrenci faydalandı
+30.774 öğrenci faydalandı
 Usta Pideci®'den Tüm Öğrencilere İndirimli Menü!
 Usta Pideci® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Kıymalı Patatesli Pide menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -806,7 +806,7 @@ BAŞLIK: Usta Dönerci®'den Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/usta-donerciden-tum-ogrencilere-indirimli-menu
 Usta Dönerci®'den Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-43.338 öğrenci faydalandı
+43.566 öğrenci faydalandı
 Usta Dönerci®'den Tüm Öğrencilere İndirimli Menü!
 Usta Dönerci® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Ekmek Arası Tavuk Döner menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -845,7 +845,7 @@ BAŞLIK: SBARRO®'dan Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/sbarro-ogrenci-indirimi
 SBARRO®'dan Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-29.268 öğrenci faydalandı
+29.364 öğrenci faydalandı
 SBARRO®'dan Tüm Öğrencilere İndirimli Menü!
 SBARRO® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Küçük Boy Eko Sucuklu Pizza siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -884,7 +884,7 @@ BAŞLIK: SUBWAY®'den Tüm Öğrencilere İndirimli Menü!
 LINK: https://biogrenci.com/firsat/subway-ogrenci-indirimi
 SUBWAY®'den Tüm Öğrencilere İndirimli Menü!
 YEME & İÇME
-33.468 öğrenci faydalandı
+33.594 öğrenci faydalandı
 SUBWAY®'den Tüm Öğrencilere İndirimli Menü!
 SUBWAY® restoranlarında veya Tıkla Gelsin® Sana Gelsin'de vereceğin Teriyaki Tavuk Sandviç (15 cm.) menü siparişinde geçerli öğrenci indirimi kodunu hemen al!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -923,7 +923,7 @@ BAŞLIK: lifebox 100GB Saklama Alanı Tüm Öğrencilere 2 Ay ÜCRETSİZ!
 LINK: https://biogrenci.com/firsat/lifebox-100gb-saklama-alani-tum-ogrencilere-2-ay-ucretsiz
 lifebox 100GB Saklama Alanı Tüm Öğrencilere 2 Ay ÜCRETSİZ!
 TEKNOLOJİ
-13.872 öğrenci faydalandı
+13.878 öğrenci faydalandı
 lifebox 100GB Saklama Alanı Tüm Öğrencilere 2 Ay ÜCRETSİZ!
 Fotoğraf, video ve rehberini yedekle, telefonunda yeni anılara yer aç. Tüm cihazlarından bulut depolama ile verilerine dilediğin zaman dilediğin yerden ulaş!
 Bu fırsattan yararlanmak için giriş yapmalısınız.
@@ -4141,11 +4141,11 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: chippin.txt
-SON GÜNCELLEME (UTC): 2026-12-19T02:14:33.956566+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:53:56.432613+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
 === CHIPPIN GÜNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-19T05:14:33.955225+03:00
+KONTROL TARİHİ: 2026-12-20T04:53:56.431499+03:00
 TOPLANAN BENZERSİZ KAMPANYA: 78
 BAŞARIYLA OKUNAN: 78
 OKUNAMAYAN: 0
@@ -7084,11 +7084,11 @@ Chippin ve Pocket eSIM kampanya koşullarını değiştirme ve kampanyayı durdu
 
 ==========================================================================================
 KAYNAK DOSYA: enpara.txt
-SON GÜNCELLEME (UTC): 2026-12-19T02:15:41.002083+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:55:00.681804+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
 === ENPARA KAMPANYALARI ===
-KONTROL TARİHİ: 2026-12-19T05:14:35.168955+03:00
+KONTROL TARİHİ: 2026-12-20T04:53:57.587415+03:00
 TOPLAM KAMPANYA: 27
 BAŞARIYLA OKUNAN: 27
 OKUNAMAYAN: 0
@@ -7927,12 +7927,12 @@ Nelere dikkat etmelisiniz?
 
 ==========================================================================================
 KAYNAK DOSYA: garanti.txt
-SON GÜNCELLEME (UTC): 2026-12-19T01:34:15.457764+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:30:11.003654+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== GARANTİ BONUS GÜNCEL KAMPANYA HAVUZU (19/12/2026 04:15) ===
+=== GARANTİ BONUS GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:15) ===
 TOPLANAN BENZERSİZ DETAY LİNKİ: 240
-KONTROL TARİHİ: 19 Aralık 2026
+KONTROL TARİHİ: 20 Aralık 2026
 
 
 --- GARANTİ KAMPANYA 1/240 ---
@@ -16773,11 +16773,11 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: hayhay.txt
-SON GÜNCELLEME (UTC): 2026-12-19T02:14:31.489547+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:53:54.069606+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
 === HAYHAY GÜNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-19T05:14:31.488487+03:00
+KONTROL TARİHİ: 2026-12-20T04:53:54.069182+03:00
 TOPLANAN BENZERSİZ KAMPANYA: 31
 BAŞARIYLA OKUNAN: 31
 OKUNAMAYAN: 0
@@ -17413,11 +17413,11 @@ Bu hizmet Hayhay Elektronik Para ve Ödeme Hizmetleri A.Ş. tarafından verilmek
 
 ==========================================================================================
 KAYNAK DOSYA: idefix_premium.txt
-SON GÜNCELLEME (UTC): 2026-12-19T02:14:35.057575+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:53:57.488616+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
 === IDEFIX PREMIUM GUNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-19T05:14:35.057230+03:00
+KONTROL TARİHİ: 2026-12-20T04:53:57.488201+03:00
 TOPLANAN BENZERSİZ KAMPANYA: 23
 BAŞARIYLA OKUNAN: 23
 OKUNAMAYAN: 0
@@ -18480,12 +18480,12 @@ Turkuvaz Müzik Kitap Mağ. Paz. A.Ş. kampanya koşullarını değiştirme ve i
 
 ==========================================================================================
 KAYNAK DOSYA: iyzico.txt
-SON GÜNCELLEME (UTC): 2026-12-19T01:34:35.599246+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:30:33.411602+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== IYZICO GÜNCEL KAMPANYA HAVUZU (19/12/2026 04:34) ===
+=== IYZICO GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:30) ===
 TOPLANAN BENZERSİZ DETAY LİNKİ: 3
-KONTROL TARİHİ: 19 Aralık 2026
+KONTROL TARİHİ: 20 Aralık 2026
 
 
 --- IYZICO KAMPANYA 1/3 ---
@@ -18566,12 +18566,12 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: masterpass.txt
-SON GÜNCELLEME (UTC): 2026-12-19T01:36:56.266257+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:32:48.358397+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (19/12/2026 04:34) ===
+=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:30) ===
 TOPLANAN BENZERSİZ KAMPANYA: 48
-KONTROL TARİHİ: 19 Aralık 2026
+KONTROL TARİHİ: 20 Aralık 2026
 
 
 --- MASTERPASS KAMPANYA 1/48 ---
@@ -18666,7 +18666,6 @@ Kupon al
 17.01.2027
 Xiaomi 18 Pro Serisi'nde %15'e varan indirim
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -18712,7 +18711,6 @@ Kupon al
 17.01.2027
 Xiaomi 18 Pro Serisi'nde %15'e varan indirim
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -18766,7 +18764,6 @@ Kupon al
 31.01.2027
 CarrefourSA'da 150 TL CarrefourSA Puan hediye
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -18857,7 +18854,7 @@ Mastercard
 Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
 Detaylı bilgi
 Benzer kampanyalar
-Son 4 gün
+Son 3 gün
 Starbucks'ta 1 içecek hediye
 Hemen katıl
 İhtiyaç duyduğunda yanındayız
@@ -18904,7 +18901,6 @@ Kupon al
 17.01.2027
 Xiaomi 18 Pro Serisi'nde %15'e varan indirim
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -19122,7 +19118,6 @@ Kupon al
 17.01.2027
 Xiaomi 18 Pro Serisi'nde %15'e varan indirim
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -19169,7 +19164,6 @@ Kupon al
 17.01.2027
 Xiaomi 18 Pro Serisi'nde %15'e varan indirim
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -19259,7 +19253,6 @@ Kupon al
 17.01.2027
 Xiaomi 18 Pro Serisi'nde %15'e varan indirim
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -19685,7 +19678,6 @@ Kupon al
 17.01.2027
 Xiaomi 18 Pro Serisi'nde %15'e varan indirim
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -19766,7 +19758,6 @@ Kupon al
 17.01.2027
 Xiaomi 18 Pro Serisi'nde %15'e varan indirim
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -20248,7 +20239,6 @@ Kupon al
 17.01.2027
 Xiaomi 18 Pro Serisi'nde %15'e varan indirim
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -20662,7 +20652,6 @@ Kupon al
 17.01.2027
 Xiaomi 18 Pro Serisi'nde %15'e varan indirim
 Kupon al
-Yeni
 28.02.2027
 Homemade Aromaterapi'de 1000 TL indirim
 Kupon al
@@ -20679,12 +20668,12 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: milesandsmiles.txt
-SON GÜNCELLEME (UTC): 2026-12-19T01:44:03.717697+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:39:48.586577+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== MILES&SMILES GÜNCEL KAMPANYA HAVUZU (19/12/2026 04:37) ===
+=== MILES&SMILES GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:33) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 142
-KONTROL TARİHİ: 19 Aralık 2026
+KONTROL TARİHİ: 20 Aralık 2026
 
 
 --- MILES&SMILES KAMPANYA 1/142 ---
@@ -24961,10 +24950,10 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: on_kredi_karti.txt
-SON GÜNCELLEME (UTC): 2026-12-19T01:52:57.446820+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:48:47.238740+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== ON GÜNCEL KAMPANYA HAVUZU (19/12/2026 04:52) ===
+=== ON GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:48) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 63
 BAŞARIYLA OKUNAN KAMPANYA: 63
 HATALI KAMPANYA LİNKİ: 0
@@ -24975,68 +24964,25 @@ NOT: Bu dosya ON'un güncel kampanyalar sayfasında listelenen kampanyaları iç
 --- ON KAMPANYA 1/63 ---
 BAŞLIK: ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi!
 LINK: https://on.com.tr/kampanyalar/on-dijitalde-yeni-musterilere-ozel-vadeli-hesap-faizi
-KART / ÜRÜN SINIFI: ON Kredi Kartı
+KART / ÜRÜN SINIFI: ON Alışveriş Kredisi / kredi kampanyası
 DETAY:
 ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi!
-Starbucks® Kampanyası
-Maximum Kampanyası
-Migros Yemek Kampanyası
-Migros Online Kampanyası
-Biletinial Kampanyası
-Pluxee Kampanyası
-Apsiyon Kampanyası
-ON Prestige Hediye Kahve Ayrıcalığı
-ON Prime Hediye Kahve Ayrıcalığı
-Europcar Kampanyası
-Bambu Çiçek Kampanyası
-Nota Çiçek Kampanyası
-Yoyo %50 İndirim Kampanyası
-Yoyo %20 İndirim Kampanyası
-Petlebi Kampanyası
-Mr Usta Kampanyası
-Adile Sultan Ev Yemekleri
-n11 Kampanyası
-Obilet Kampanyası
-Otomatik Fatura Talimatı Kampanyası
-ON Kredi Kartı ve Banka Kartı Pamukkale Seyahat İndirim Kampanyası
-ON Kredi Kartı ChatGPT Kampanyası
-ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası
-ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
-ON Extra
-Bellona Kampanyası
-Troy Club Üyelerine Özel Kampanya
-ON Banka Kartı Akaryakıt Kampanyası
-ON Banka Kartı Market Kampanyası
-Kasko Akaryakıt Kampanyası
-ON Kredi Kartı İstanbulkart Kampanyası
-ON Kredi Kartı İzmir Ulaşım Kampanyası
-ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
-Trafik Sigortası Akaryakıt Kampanyası
-ON Kredi Kartı Market Kampanyası
-%0 Komisyon Kampanyası
-ON Maximum Mobilya-Dekorasyon Taksit Kampanyaları
-ON Kredi Kartı Ankara Ulaşım Kampanyası
-ON Maximum Zara Home Taksit Kampanyası
-ON Maximum Yatsan Taksit Kampanyası
-ON Maximum E-Ticaret Taksit Kampanyaları
-Giyim Elektronik ve Kozmetik Kampanyası
-Xiaomi Kampanyası
-Vatan Kampanyası
-Mieko Kampanyası
-Özturanlar Mobilya Kampanyası
-Gündoğdu Mobilya Kampanyası
-Modalife Kampanyası
 Türk Lirası birikimlerinize özel faiz kazanmak için hemen ON Dijital’e gelin. Avantajlar Dünyası’ndan kampanyaya katılın ve aynı gün 17:30’a kadar TL Vadeli Hesabınızı açarak size özel oranlardan yararlanın.
-Kampanya Koşulları
-Kampanya, 1 Aralık 2026 - 31 Aralık 2026 tarihleri arasında geçerli olacaktır. Bu tarihler arasında müşteri olma sürecinin ve vadeli hesap açılışının tamamlanması gerekmektedir.
-ON Dijital mobil uygulaması üzerinden ilk kez müşteri olanlar, dijital kanallardan yeni açacakları TL mevduat hesaplarında avantajlı faiz oranlarından faydalanabilir.
-Avantajlı faiz oranından yararlanabilmek için ON Dijital’e giriş yapıp “Kampanyaya Katıl’’ butonuna tıklayarak kampanyaya kaydolunması gerekmektedir.
-Kampanyadan hesap açılış bakiyesi minimum 500 TL ve maksimum 10.000.000 TL olan hesaplar yararlanabilir.
-Kampanyalı faiz oranı yıllık %39,50’yi aşmayacaktır.
-TL vadeli hesaplarda 32-91 gün vade aralığında; 500 TL–1.000.000 TL tutar aralığı için yıllık %39,00; 1.000.000 TL–2.500.000 TL tutar aralığı için yıllık %39,00; 2.500.000 TL–5.000.000 TL tutar aralığı için yıllık %39,00; 5.000.000 TL–7.500.000 TL tutar aralığı için yıllık %39,00; 7.500.000 TL–10.000.000 TL tutar aralığı için yıllık %39,50 faiz oranı uygulanır.
-Vade tarihinden önce hesabın kapatılması durumunda vade bozulur ve faiz getirisi elde edilemez. Kampanya süresi sona erdikten sonra açılan yeni hesaplar bu kampanya kapsamı dışında kalacaktır.
-Faiz oranları gün içinde değişiklik gösterebilir. Hesap açılışından önce ON Dijital üzerinden güncel faiz oranlarının kontrol edilmesi önerilmektedir
-ON Dijital Burgan Bank kampanyayı değiştirme ve durdurma hakkını saklı tutar.
+Detaylı Bilgi
+Bellona Kampanyası
+Bellona mağazalarından yapacağın alışverişe özel %0 faizli, ilk taksiti 3 ay ertelemeli Alışveriş Kredisi ON'da!
+Detaylı Bilgi
+Gündoğdu Mobilya Kampanyası
+Gündoğdu mağazalarından yapacağın alışverişe özel %0 faizli, ilk taksiti 3 ay ertelemeli Alışveriş Kredi fırsatı ON'da!
+Detaylı Bilgi
+ON Maximum Zara Home Taksit Kampanyası
+Zara Home mağazalarında vade farksız 6 taksit!
+Detaylı Bilgi
+Önceki
+Sonraki
+0850 222 29 10
+ON İletişim Merkezi
+Ürün ve Hizmet Ücretleri
 
 
 --- ON KAMPANYA 2/63 ---
@@ -25085,70 +25031,22 @@ LINK: https://on.com.tr/kampanyalar/maximum-kampanyasi
 KART / ÜRÜN SINIFI: ON Kredi Kartı
 DETAY:
 Maximum Kampanyası
-Migros Yemek Kampanyası
-Migros Online Kampanyası
-Biletinial Kampanyası
-Pluxee Kampanyası
-Apsiyon Kampanyası
-ON Prestige Hediye Kahve Ayrıcalığı
-ON Prime Hediye Kahve Ayrıcalığı
-Europcar Kampanyası
-Bambu Çiçek Kampanyası
-Nota Çiçek Kampanyası
-Yoyo %50 İndirim Kampanyası
-Yoyo %20 İndirim Kampanyası
-Petlebi Kampanyası
-Mr Usta Kampanyası
-Adile Sultan Ev Yemekleri
-n11 Kampanyası
-Obilet Kampanyası
-Otomatik Fatura Talimatı Kampanyası
-ON Kredi Kartı ve Banka Kartı Pamukkale Seyahat İndirim Kampanyası
-ON Kredi Kartı ChatGPT Kampanyası
-ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası
-ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
-ON Extra
-Bellona Kampanyası
-Troy Club Üyelerine Özel Kampanya
-ON Banka Kartı Akaryakıt Kampanyası
-ON Banka Kartı Market Kampanyası
-Kasko Akaryakıt Kampanyası
-ON Kredi Kartı İstanbulkart Kampanyası
-ON Kredi Kartı İzmir Ulaşım Kampanyası
-ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
-Trafik Sigortası Akaryakıt Kampanyası
-ON Kredi Kartı Market Kampanyası
-%0 Komisyon Kampanyası
-ON Maximum Mobilya-Dekorasyon Taksit Kampanyaları
-ON Kredi Kartı Ankara Ulaşım Kampanyası
-ON Maximum Zara Home Taksit Kampanyası
-ON Maximum Yatsan Taksit Kampanyası
-ON Maximum E-Ticaret Taksit Kampanyaları
-Giyim Elektronik ve Kozmetik Kampanyası
-Xiaomi Kampanyası
-Vatan Kampanyası
-Mieko Kampanyası
-Özturanlar Mobilya Kampanyası
-Gündoğdu Mobilya Kampanyası
-Modalife Kampanyası
-ON Kredi Kartı şimdi Maximum özellikleriyle daha avantajlı!
 ON Kredi Kartı’nın avantajları büyüyor! Maximum özellikleriyle artık alışverişlerinizde daha fazla fırsat, daha fazla kazanç sizi bekliyor.
-Üstelik ON’un çok sevdiğiniz ücretsizliği ve iade avantajları da aynen devam ediyor.
-ON Kredi Kartı’yla Çok Avantajlısınız!
-Kart Ücreti Yok 5 Farklı Renk İade Fırsatları Maximum’la Taksit MaxiPuan Avantajı
-Maximum dünyasının avantajları artık ON’da!
-ON Kredi Kartınızla İş Bankası üye işyerlerinde bulunan Maximum özellikli POS cihazları üzerinden yapacağınız alışverişlerde taksit fırsatlarından yararlanabilir, harcadıkça MaxiPuan kazanabilir ve alışverişlerinizi daha avantajlı hale getirebilirsiniz.
-ON Kredi kartının dahil olduğu kampanyalara, aşağıdaki başlıklar altından ulaşacağınız kampanya sayfalarındaki "Kampanyaya dâhil olmayan kartlar ve işlemler" alanından kontrol edebilirsiniz.
-FAYDALANABİLECEĞİNİZ MAXİMUM TAKSİT KAMPANYALARI
-Harcadıkça iade kazanın!
-Avantajlar Dünyası’nda farklı sektörlerde sunulan indirim ve iade kampanyalarını takip edin; günlük ihtiyaçlardan seyahate, restorandan alışverişe uzanan fırsatlarla harcadıkça kazanın.
-Dünya döndükçe yıllık kart ücreti yok!
-ON Kredi Kartı’nda yıllık kart ücreti ödemezsiniz. Bugün değil, bir süreliğine değil; dünya döndükçe kart ücreti ON’da yok.
-Tarzınıza uygun rengi seçin!
-ON Kredi Kartınızı 5 farklı renk seçeneği arasından tarzınıza en uygun olanıyla kullanın. Kartınız da sizin kadar size özel olsun.
-Çok Avantajlı ON Kredi Kartı’na Hemen Başvurun
-ON Dijital’i indirin Görüntülü görüşmeyle müşterimiz olun Maximum avantajlı ON Kredi Kartı’na hemen başvurun.
-Hemen ON Dijital’e girin, ON Kredi Kartı’na başvurun; Maximum avantajlarından yararlanmaya başlayın!
+Detaylı Bilgi
+Kasko Akaryakıt Kampanyası
+ON KASKO ayrıcalığıyla bir depo yakıt ON’dan! 01 Temmuz 2026 - 31 Aralık 2026 tarihleri arasında ON Dijital’den kaskonu yaptır, Petrol Ofisi’nden 2.500 TL değerinde yakıt kazanma fırsatını yakala.
+Detaylı Bilgi
+ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
+Elektrikli Şarj İstasyonlarında tek seferde yapacağın her ödemede %20, toplam 500 TL’ye varan iade fırsatını kaçırma!
+Detaylı Bilgi
+Petlebi Kampanyası
+ON’lulara özel Petlebi’de 2.000 TL ve üzeri alışverişlerde 240 TL indirim
+Detaylı Bilgi
+Önceki
+Sonraki
+0850 222 29 10
+ON İletişim Merkezi
+Ürün ve Hizmet Ücretleri
 
 
 --- ON KAMPANYA 4/63 ---
@@ -25733,43 +25631,16 @@ LINK: https://on.com.tr/kampanyalar/on-kredi-karti-saglik-sonradan-taksitlendirm
 KART / ÜRÜN SINIFI: ON Kredi Kartı
 DETAY:
 ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası
-ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası
-ON Extra
-Bellona Kampanyası
-Troy Club Üyelerine Özel Kampanya
-ON Banka Kartı Akaryakıt Kampanyası
-ON Banka Kartı Market Kampanyası
-Kasko Akaryakıt Kampanyası
-ON Kredi Kartı İstanbulkart Kampanyası
-ON Kredi Kartı İzmir Ulaşım Kampanyası
-ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
-Trafik Sigortası Akaryakıt Kampanyası
-ON Kredi Kartı Market Kampanyası
-%0 Komisyon Kampanyası
-ON Maximum Mobilya-Dekorasyon Taksit Kampanyaları
-ON Kredi Kartı Ankara Ulaşım Kampanyası
-ON Maximum Zara Home Taksit Kampanyası
-ON Maximum Yatsan Taksit Kampanyası
-ON Maximum E-Ticaret Taksit Kampanyaları
-Giyim Elektronik ve Kozmetik Kampanyası
-Xiaomi Kampanyası
-Vatan Kampanyası
-Mieko Kampanyası
-Özturanlar Mobilya Kampanyası
-Gündoğdu Mobilya Kampanyası
+31 Aralık'a kadar Hastane ve Eczane sektöründe ON Kredi Kartı’nla 1.000 TL ile 100.000 TL arasında yapacağın ilk harcamana 3 Taksit imkanı için hemen kampanyaya katıl.
+Detaylı Bilgi
 Modalife Kampanyası
-Hastane ve Eczanede yapacağınız ilk harcamanıza 3 taksit imkanı!
-Kampanya Koşulları
-Kampanya 01.12.2026 00:01 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.
-Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den "Hemen Katıl" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.
-Kampanya sadece Hastane ve Eczane sektöründe yapılacak harcamalar için geçerlidir.
-Kampanya kapsamında 1.000 TL ve 100.000 TL arasında yapılan ilk fiziki işlem dikkate alınacaktır.
-İşlem Fiziki veya Sanal ON Kredi Kartı ile yapılabilir.
-Taksitlendirme işlemi alışverişiniz sonrasında, provizyonda bekleyen işleminiz dönem içine yansıdıktan sonra otomatik olarak taksitlendirilecektir.
-Taksitlendirmeye uygun bir işlem gerçekleştirilip sonrasında işlem iptal veya iade edilirse müşteri kampanyadan yararlanma hakkını kullanmış kabul edilir.
-Kampanya kapsamında bir müşteri en fazla 1 kez yararlanabilir.
-İşlemin yapıldığı tarihle ekstre kesim tarihi aynı ise kampanyadan yararlanılamaz.
-ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar. Bu durumda müşteriler hiçbir hak iddia etmeyeceklerini kabul eder.
+ON'lulara özel avantajlı alışveriş kredisi Modalife mağazalarında! Modalife mağazalarından yapacağın alışverişe özel %0 faizli, ilk taksiti 3 ay ertelemeli Alışveriş Kredisi ON'da!
+Detaylı Bilgi
+Önceki
+Sonraki
+0850 222 29 10
+ON İletişim Merkezi
+Ürün ve Hizmet Ücretleri
 
 
 --- ON KAMPANYA 27/63 ---
@@ -39738,12 +39609,12 @@ Sitemizden en iyi şekilde faydalanabilmeniz için çerezler kullanılmaktadır.
 
 ==========================================================================================
 KAYNAK DOSYA: paycell.txt
-SON GÜNCELLEME (UTC): 2026-12-19T01:49:08.116854+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:44:50.683153+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== PAYCELL GÜNCEL KAMPANYA HAVUZU (19/12/2026 04:46) ===
+=== PAYCELL GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:42) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 61
-KONTROL TARİHİ: 19 Aralık 2026
+KONTROL TARİHİ: 20 Aralık 2026
 
 
 --- PAYCELL KAMPANYA 1/61 ---
@@ -42526,14 +42397,14 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: qnb_gspara.txt
-SON GÜNCELLEME (UTC): 2026-12-19T01:50:11.891428+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:45:55.166304+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (19/12/2026 04:49) ===
+=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:45) ===
 QNB'DEN TOPLANAN: 3
 GSPARA'DAN TOPLANAN: 21
 BİRLEŞİK BENZERSİZ: 24
-KONTROL TARİHİ: 19 Aralık 2026
+KONTROL TARİHİ: 20 Aralık 2026
 
 
 --- QNB_GSPARA KAMPANYA 1/24 ---
@@ -43090,12 +42961,12 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: troy.txt
-SON GÜNCELLEME (UTC): 2026-12-19T01:53:12.181938+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:49:02.616781+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== TROY GÜNCEL KAMPANYA HAVUZU (19/12/2026 04:53) ===
+=== TROY GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:48) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 8
-KONTROL TARİHİ: 19 Aralık 2026
+KONTROL TARİHİ: 20 Aralık 2026
 
 
 --- TROY KAMPANYA 1/8 ---
@@ -43389,587 +43260,29 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: turkiyefinans_happycard.txt
-SON GÜNCELLEME (UTC): 2026-12-19T02:09:43.899167+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:49:05.893790+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== TÜRKİYE FİNANS HAPPY CARD GÜNCEL KAMPANYA HAVUZU (19/12/2026 04:53) ===
-TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 18
-KONTROL TARİHİ: 19 Aralık 2026
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 3/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/yolcu360.aspx
-TARİH BİLGİSİ: 04 Mart - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/Yolcu360'da Happy Kart'la Araç Kiralamak Daha Avantajlı
-Yolcu360'da Happy Kart'la Araç Kiralamak Daha Avantajlı
-Facebook
-Twitter
-LinkedIn
-04 Mart - 31 Aralık Turizm/Seyahat 12 Gün kaldı
-Happy Kart ile Yolcu 360'dan yapılacak araç kiralama harcamalarında:
-5.000 TL ve üzeri harcamaya 250 TL Bonus,
-TF360 kodu ile
-Yurt içi araç kiralamada net %10 indirim,
-Yurt dışı araç kiramalada net %15 indirim
-Kampanya detayları:
-Bonus:
-Happy Bonus Kart ile Yolcu360'da tek seferde yapılacak 5.000 TL ve üzeri işleme 250 TL Bonus kazanabilirsiniz.
-Kampanya kapsamında bir müşteri kampanyanın olduğu ay en fazla 250 TL Bonus kazanabilir.
-Bonuslar, kampanyayı takip eden ayın 8'inde kartlara yansıyacaktır. Bonus'ların kullanım süresi 15 gündür. 15 gün sonunda kullanılmayan Bonus'lar geri alınır.
-Kampanyaya, Bireysel Âlâ, Happy Kart Silver, Gold, Platinum, Happy Zero kart ve ek kartlar dahildir.
-Happy Bonus Business, Türkiye Finans Siftah Kart, On Numara, On Numara Plus ve Ticari Kartlar kampanyaya dahil değildir.
-Kampanyaya katılacak ve Bonus kazanan müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibariyla kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
-Araç Kiralama:
-Kampanya Türkiye Finans müşterilerine özeldir.
-Kampanya yurtiçi ve yurtdışı kiralamalarda geçerlidir.
-Yurtiçi araç kiralama da %10, yurtdışı araç kiralama da net %15 indirim sağlamaktadır.
-Kampanyadan faydalanmak için https://yolcu360.com/arac-kiralama internet sitesi veya Yolcu360 mobil uygulamasından ilgili Türkiye Finans kampanya sayfasına tıklayarak, TF360 kodunu girerek indirimli fiyatları listeleyebilir ve kiralama işlemini gerçekleştirebilirsiniz. ( https://yolcu360.com/kampanya/turkiye-finans )
-Ayrıca 0850 360 5 360 Yolcu360 Misafir Merkezini arayıp Yolcu360 indirimli fiyatlardan kiralama işleminizi yapabilirsiniz.
-İndirim 1-29 gün arası kiralamalarda geçerlidir. Aylık ve uzun dönem kiralamaları kapsamamaktadır.
-İndirim fiyatları, günlük net araç kiralama fiyatları üzerinden indirimli olarak hesaplanır.
-Araç kiralama ücreti dışında yapılan ödemeler Kampanya kapsamı dışındadır (depozito, sigorta, muadil araç, drop, farklı yerde bırakma ücreti vs).
-İlgili araç grubuna ait teminat tutarları (depozito) kiralama başlangıcında misafirin şahsi kredi kartından tahsil edilmektedir.
-İndirim, kampanyaya katılım sağlayan araç kiralama firmalarında geçerlidir.
-Diğer:
-İndirim dahilinde rezervasyon yapılan aracın tesliminde ilgili firmanın kullanım koşulları geçerli olup, kiralayan kişi bu koşulları sağlamalıdır.
-Koşulların sağlanmadığı durumda yapılacak değişimlerde İndirimi koşulları geçersiz sayılacaktır.
-İndirim başka bir kampanya veya indirim kodu ile birleştirilemez.
-Bahsedilen araç modelleri; ilgili grubun örneği olarak kabul edilmekte olup kiralama anında ilgili araç grubundan başka muadil bir araç ile hizmet verilebilir.
-Araç gruplarına göre kiralama işlemleri minimum 21 yaş en az 1 yıllık ehliyet gerektirmektedir.
-Yolcu360 ve Türkiye Finans önceden haber vermeksizin kampanya koşullarında değişiklik yapma ve/veya kampanyayı iptal etme hakkını saklı tutar.
-Harcamanın gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin hatalı ya da kampanya dahilinde olmaması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
-Web sayfaları, e-posta ya da SMS'lerdeki yazım hataları bağlayıcı değildir.
-Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
-Başvuru Kanalları
-Mobil
-HappyCard - SameCampaigns
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 4/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/petidi_.aspx
-TARİH BİLGİSİ: 01 Mart - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/Sevimli Dostlarınız için Petidi.com’da 250 TL İndirim Fırsatı!
-Sevimli Dostlarınız için Petidi.com’da 250 TL İndirim Fırsatı!
-Facebook
-Twitter
-LinkedIn
-01 Mart - 31 Aralık Bonus Kampanyaları 12 Gün kaldı
-Kampanya, Türkiye Finans müşterilerine özeldir.
-31 Aralık 2026 tarihine kadar kampanya devam etmektedir.
-Petidi.com üzerinden TF32026 kodu ile 2.000 TL ve üzeri yapılan alışverişlerde anında 250 TL indirim uygulanır.
-İndirim kodu sadece Petidi.com'da, e-ticaret işleminde geçerlidir.
-Kampanyaya, Bireysel Âlâ, Happy Kart Silver, Gold, Platinum, Happy Zero kart ve ek kartlar dahildir.
-Happy Bonus Business, Türkiye Finans Siftah Kart, On Numara, On Numara Plus ve Ticari Kartlar kampanyaya dahil değildir.
-Kampanyaya katılacak kartının açık durumda olması ve kampanya tarihi itibariyle kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
-Harcamanın gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin hatalı ya da kampanya dahilinde olmaması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
-Türkiye Finans Katılım Bankası A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
-Web sayfaları, e-posta ya da SMS'lerdeki yazım hataları bağlayıcı değildir.
-Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 5/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/Halalbooking.aspx
-TARİH BİLGİSİ: 01 Ocak - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/Happy Bonus Kartınıza Halalbooking Ayrıcalığı
-Happy Bonus Kartınıza Halalbooking Ayrıcalığı
-Facebook
-Twitter
-LinkedIn
-01 Ocak - 31 Aralık Turizm/Seyahat 12 Gün kaldı
-Halalbooking'den Happy Karta özel %15'e varan indirim! İster Umre, ister Erken Rezervasyon, ister Sömestr tatili; aradığınız tüm konaklamalarda Platinum fırsatları sizi bekliyor.
-Happy Bonus kartı ile %15'ye varan indirimlerden yararlanın. Halalbooking Loyalty Club (HBLC) statünüzü bir yıllığına ücretsiz yükseltin.
-Happy Bonus kredi kartı sahipleri, Halalbooking'e özel açılan (https://halalbooking.com/tr/partners/turkiyefinans) sayfadan giriş yapmalıdır.
-İndirim kampanyası Halalbooking'e ilk defa kayıt olan müşteriler için geçerlidir.
-Kart numarası ve e-posta ile yapılan kayıt sonrası, müşteriye kredi kartı seviyesine uygun HB statüsü tanımlanır.
-Tüm Happy Kart sahipleri Platinium statü kazanır.
-Kullanım Şartları:
-HB Loyalty Club'a kayıt olmanız ve Kartınızın ön yüzünde yazan ilk 8 haneli numarayı girmeniz gerekmektedir.
-Teklif sadece TÜRKİYE FİNANS HAPPY GOLD, SILVER,PLATINIUM kredi kartı sahipleri için geçerlidir.
-PLATINUM avantajlarından yararlanabilmek için Halalbooking platformunda HBLC hesabınızda oturum açmış durumdayken rezervasyon yapmanız gerekmektedir.
-HB Loyalty Club'ın son şart ve koşulları geçerlidir.
-Bu işbirliği teklifinin ''Arkadaşını Davet Et'' Programımız da dahil olmak üzere başka herhangi bir işbirliği veya teklifle birleştirilemeyeceğini lütfen unutmayın.
-Halalbooking'in genel Şart ve Koşullar tüm konaklama rezervasyonları için geçerlidir.
-İndirim Halalbooking tarafından yapılacaktır.
-Türkiye Finans Katılım Bankası A.Ş oluşacak hatadan sorumlu değildir.
-Türkiye Finans Katılım Bankası A.Ş teklifin şart ve koşullarını kendi takdirine bağlı olarak değiştirme hakkını saklı tutar.
-Kampanyaya katılacak müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibari ile kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
-Henüz kredi kartı sahibi değilseniz Mobil > Başvurular > Kredi Kartı Başvurusu adımını takip ederek başvurunuzu yapabilirsiniz.
-Türkiye Finans Katılım Bankası A.Ş kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 6/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/ofot.aspx
-TARİH BİLGİSİ: 01 Aralık - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/Otomatik Ödeme Talimatınıza 500 TL'ye Varan Bonus!
-Otomatik Ödeme Talimatınıza 500 TL'ye Varan Bonus!
-Facebook
-Twitter
-LinkedIn
-01 Aralık - 31 Aralık Bonus Kampanyaları 12 Gün kaldı
-Kampanya ayın ilk ve son günleri arasında geçerlidir.
-Happy Bonus kartınızdan her fatura için 100 TL toplam 500 TL Bonus kazanılacaktır.
-Her müşteri kampanyadan sadece 1 kez yararlanabilir.
-Otomatik fatura ödeme Kampanyadan Bonus kazanılabilmesi için; talimatın tanımlandığı ayı takip eden ay içinde faturaların otomatik olarak ödenmesi gerekir.
-Hak edilen Bonus'lar ödeme yapıldıktan sonraki ayın 15'inde kredi kartına yüklenir.
-Bonusların kullanım süresi, yüklendiği tarihten sonraki 15 gündür.
-Kullanılmayan bonuslar son kullanım tarihinin ertesi günü silinir.
-Bireysel Happy Kart Silver, Happy Kart Gold, Happy Kart Platinum ve Happy Zero kart kampanyaya dahildir.
-Âlâ,Türkiye Finans Siftah Kart, Happy Bonus Business Kart, On Numara, On Numara Plus ve Ticari Kart kampanyaya dahil değildir.
-Faturaların sistemde bilgilerinin hatalı olması veya kampanya kapsamı dışında kalması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
-Bu kampanya ilgili üye işyerinde devam etmekte olan bir başka Türkiye Finans Katılım Bankası A.Ş. kampanyası ile birleştirilemez.
-Kampanyaya katılacak ve Bonus kazanan müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibari ile kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
-Harcamanın gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin hatalı ya da kampanya dahilinde olmaması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
-Hakkında haciz işlemi başlatılmış, bir dönemden fazla borç gecikmesi olan kredi kartı hesapları, bu ve benzeri durumlardan doğan idari ve kanuni takipteki hesaplar, kart sahibinin vefat bildirimi yapılmış hesaplar ve aynı tarihte tüm kartlarında iptal kart blokesi bulunan kişiler kampanyaya katılamaz.
-Web sayfaları, e-posta ya da SMSlerdeki yazım hataları bağlayıcı değildir.
-Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
-Türkiye Finans Katılım Bankası A.Ş kampanya koşullarını dilediği zaman durdurma ve değiştirme hakkına sahiptir.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 7/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/yenikart.aspx
-SON TARİH: 31 Aralık 2026
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/Happy ile 2.500 TL Bonus kazanın!
-Happy ile 2.500 TL Bonus kazanın!
-Facebook
-Twitter
-LinkedIn
-01 Aralık - 31 Aralık Bonus Kampanyaları 12 Gün kaldı
-Şimdi Kredi kartına başvurun, hemen kullanmaya başlayın, ay sonuna kadar toplam 5.000 TL ve üzeri harcama yaparak 2.500 TL'ye varan Bonus fırsatını yakalayın!
-Kampanya 1-31 Aralık 2026 tarihleri arasında geçerlidir.
-Kampanya bankamızda kredi kartı olmayan ve yeni kredi kartı başvurusu yapacak müşterilere özeldir.
-Kampanyaya müşterinin mobil, çağrı merkezi veya şube aracılığı ile katılması gerekmektedir.
-Mevcut kredi kartı iptal edilerek yapılacak olan başvurular kapsam dışındadır.
-Mevcut kredi kartına ilave olarak yapılan yeni kart başvuruları kapsam dışındadır.
-Bonus kampanyayı takip eden ayın 8.01.2027 tarihinde kartlara yüklenecektir.
-Happy Kartların bonusların kullanım süresi 15 gündür. Kullanılmayan puanlar ayın 23.01.2027 tarihinde geri alınacaktır.
-POS üzerinden fiziki veya temassız/QR ile yapılan harcamalar ile internet harcamaları kampanya kapsamındadır.
-Nakit avans çekimleri kampanya kapsamında değildir.
-Kısmen veya tamamen Bonus kullanımı ile yapılan harcamalar kampanyaya dahil değildir.
-Yurtdışı harcamalar kampanyaya dahil değildir.
-Kampanya müşteri bazındadır ve bir müşteri, yalnızca 1 kez, en fazla 2.500 TL Bonus kazanabilir.
-Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
-Bireysel Happy Kart Silver, Happy Kart Gold, Happy Kart Platinum ve Happy Zero kart kampanyaya dahildir.
-Business Kart, Siftah Kart, On Numara Kart ve Ticari Kartlar kampanyaya dahil değildir.
-Bu kampanya ilgili üye işyerinde devam etmekte olan bir başka Türkiye Finans Katılım Bankası A.Ş. kampanyası ile birleştirilemez.
-Kampanyaya katılacak ve Bonus kazanan müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibari ile kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
-Harcamanın gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin hatalı ya da kampanya dahilinde olmaması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
-Türkiye Finans Katılım Bankası A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
-Web sayfaları, e-posta ya da SMSlerdeki yazım hataları bağlayıcı değildir.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 8/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/dijital-ekstre.aspx
-TARİH BİLGİSİ: 01 Ekim - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/Dijital Ekstreniz Hep Elinizin Altında!
-Dijital Ekstreniz Hep Elinizin Altında!
-Facebook
-Twitter
-LinkedIn
-01 Ekim - 31 Aralık Alışveriş/Eğlence 12 Gün kaldı
-Kredi kartı ekstrelerinize kesildiği anda, dilediğiniz yerden ulaşmanın kolaylığını keşfedin! Posta beklemeden ekstrelerinizi görüntüleyin, geçmiş harcamalarınızı kolayca takip edin. Üstelik kağıt tüketimini azaltarak doğaya katkıda bulunun.
-Dijital ekstrenize ekstreniz kesildiği anda bulunduğunuz her yerden ulaşabilirsiniz.
-Mobilde hesap kart -Kredi Kartları -Kart Ayarları- Ekstre Gönderim Yöntemi alanından değiştirebilirsiniz.
-Hesap/Kart > Kredi Kartları > Ekstre ve Hareketler sayfasından kolayca görüntüleyebilirsiniz.
-Ekstre tutarınızı öğrenmek için posta sürecini beklemenize gerek kalmaz.
-Ekstreleriniz kolaylıkla arşivlenmiş olur. Böylece daha sonra ihtiyacınız olduğunda ekstrenizi aramak zorunda kalmazsınız.
-Dijital ekstreye geçtiğinizde kağıt tüketiminizi azaltarak doğayı korumuş olursunuz.
-Türkiye Finans Katılım Bankası A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
-Web sayfaları, e-posta ya da SMSlerdeki yazım hataları bağlayıcı değildir.
-Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 9/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/TROYDR.aspx
-SON TARİH: 31 Aralık 2026
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/TROY Kartınızla D&R Fırsatını kaçırmayın!
-TROY Kartınızla D&R Fırsatını kaçırmayın!
-Facebook
-Twitter
-LinkedIn
-25 Kasım - 31 Aralık BKM Express Kampanyaları 12 Gün kaldı
-TROY kartla D&R'da 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın!
-Nasıl Kullanırım?
-D&R mağazalarında 200 TL indirimden faydalanmak için ödeme esnasında TROY kartının kasa personeline gösterilmesi ve ödemenin POS cihazına fiziki olarak takılarak ve manuel kart şifresi girilerek TROY logolu kart ile yapılması gerekmektedir.
-D&R internet sitesi ve mobil uygulamasından 200 TL indirimden faydalanmak için:
-D&R internet sitesi veya mobil uygulamasına üye olunması gereklidir. “Üye Olmadan Devam Et" seçeneğinde indirim geçerli değildir.
-TROY indirimine hak kazanmak için; üyelik girişi yapılarak kargo bedeli hariç sepet tutarı tek seferde 1.000 TL ve üzeri olmalıdır.
-TROY200 kodu, D&R internet sitesi veya mobil uygulamasında sipariş aşaması tamamlanmadan önce sepette "İndirim Kodu" alanına manuel olarak girilmelidir.
-Kampanya Koşulları
-Kampanya 13 Kasım 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 arasında geçerlidir. Kampanya döneminde D&R mağazalarında, www.dr.com.tr ve D&R mobil uygulamasında TROY kart ile tek seferde yapılacak 1.000 TL ve üzeri alışverişlerde anında 200 TL indirim sağlanır. Her bir TROY kart sahibi için maksimum beş (5) kez indirim sağlanabilir.
-Kampanya bireysel ve ticari tüm TROY logolu banka kartı, kredi kartı ve ön ödemeli kartlar için geçerlidir.
-Mağazalardan yapılacak alışverişlerde sanal kartlar kampanyaya dahil değildir ancak www.dr.com.tr ve D&R mobil uygulama üzerinden yapılacak alışverişlerde sanal kartlar kampanyaya dahildir.
-D&R mağazalarında indirimden yararlanmak için ödeme esnasında TROY kartın kasa personeline gösterilmesi ve ödemenin POS cihazına fiziki olarak takılarak manuel kart şifresi girilerek TROY logolu kart ile yapılması gerekmektedir.
-D&R mağazalarında temassız kart ile yapılan temassız işlemler kampanyaya dahil değildir.
-D&R internet sitesi veya mobil uygulamasından yapılacak alışverişlerde üye olunması gereklidir. “Üye Olmadan Devam Et" seçeneğinde indirim geçerli değildir.
-www.dr.com.tr veya D&R mobil uygulama üzerinden yapılan alışverişlerde 200 TL indirime hak kazanabilmek için, kargo bedeli hariç sepet tutarının tek seferde 1.000 TL ve üzeri olması gerekmektedir.
-TROY200 kodu, D&R internet sitesi veya mobil uygulamasında sipariş aşaması tamamlanmadan önce sepette "İndirim Kodu" alanına manuel olarak girilmelidir.
-TROY'a özel 200 TL kupon kodu ile kampanya süresi boyunca bir müşteri kampanyadan maksimum 5 kez faydalanabilir.
-İndirimin uygulanabilmesi için ödemenin TROY logolu kart ile yapılması zorunludur. Ödeme aşamasında TROY logolu kart numarası girilmemesi/ibraz edilmemesi durumunda indirim uygulanmaz.
-Temassız yapılan işlemler ve/veya QR kod okutularak yapılan işlemlerde kampanya geçerli değildir.
-Kampanya, D&R mağazalarında, D&R mobil uygulamasında ve www.dr.com.tr internet sitesinde yapılacak alışverişlerde geçerlidir.
-Kampanya başka kampanyalarla birleştirilebilir; ancak TROY'a özel kupon başka kuponlar ile birlikte kullanılamaz.
-Kampanya kapsamında tek seferde farklı ödeme tipleri kullanılamaz. Alışveriş tutarının tamamı tek seferde TROY kart ile yapılmalıdır.
-Kupon kodu bölünemez, devredilemez ve paraya çevrilemez.
-Garanti Pay, World Pay vb. dijital cüzdanlar üzerinden kullanılan TROY kart ile yapılan ödemeler kampanya kapsamının dışındadır.
-Kampanya D&R Cafelerinde, D&R Dış Hatlar Havalimanı Mağazalarında, Outlet ve Fuar Mağazalarında geçerli olmayacaktır.
-Kampanyaya katılan herkes kampanya koşullarını kabul etmiş sayılır.
-Kampanya ile ilgili bilgilendirme, www.dr.com.tr web sitesi veya mobil uygulaması üzerinden yapılacaktır.
-Katılım koşullarını www.dr.com.tr web sitesi ve/veya mobil uygulamasından takip etmek kullanıcının sorumluluğundadır.
-Müşterinin satın aldığı ürün veya ürünlerin tamamının iptal veya iade edilmesi durumunda kullanıcının ödediği tutar iade edilir; müşteri kampanyadan faydalanmamış sayılır.
-Kampanya kapsamında birden fazla ürünün satın alınması halinde, 200 TL tutarındaki indirim kuponu, satın alınan ürünlere eşit tutarlarda dağıtılarak uygulanır. Satın alınan ürünlerden bir veya birkaçının iptal veya iade edilmesi söz konusu olduğunda (kısmi iade), indirim tutarının ürünler arasında paylaştırılmış olması nedeniyle, müşterinin kampanya kapsamında kazanmış olduğu indirim hakkı tamamen iptal edilemez.
-Türkiye'nin Ödeme Yöntemi TROY hakkında daha fazla bilgi almak için https://www.troyodeme.com ziyaret edebilirsiniz.
-Bankalararası Kart Merkezi (BKM) ve D&R her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
-Hizmetin verilmesi ve/veya indirimlerin yansıtılması ile ilgili yaşanabilecek teknik ya da operasyonel sorun ve aksaklıklardan BKM, TROY ve iştirakleri sorumlu değildir.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 10/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/TROYGETIR.aspx
-SON TARİH: 31 Aralık 2026
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/TROY Kartınızla Getir Market fırsatını kaçırmayın!!
-TROY Kartınızla Getir Market fırsatını kaçırmayın!!
-Facebook
-Twitter
-LinkedIn
-01 Aralık - 31 Aralık BKM Express Kampanyaları 12 Gün kaldı
-TROY kart sahipleri Getir market alışverişinde 250 TL, GetirBüyük market alışverişinde 500 TL indirim kazanıyor!
-TROY kart ile Getir market alışverişinde 750 TL'ye 250 TL indirim, GetirBüyük market alışverişinde 2.000 TL'ye 500 TL indirim fırsatı!
-Nasıl Kullanırım?
-Getir mobil uygulamasında ve web sitesinde sipariş aşamasını tamamlamadan önce ödeme ekranında “Kampanyalar -> Kampanya Seç -> Koşulları Sağlayıp Uygula" butonuna tıklayarak ilgili alana ekleyin.
-İndirimden yararlanmak için ödemeniz Getir mobil uygulanmasından ve web sitesinden TROY logolu kart ile yapılmalı ve sipariş tutarınız teslimat ücreti hariç tek seferde ilgili kampanyaya göre Getir market alışverişinde 750 TL, GetirBüyük market alışverişinde 2.000 TL üzerinde olmalıdır.
-Kampanya Koşulları
-Kampanya, 01 Aralık 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 tarihleri arasında geçerlidir.
-Kampanya döneminde, TROY logolu kart ile Getir market alışverişinde tek seferde yapılacak 750 TL ve üzeri alışverişte 250 TL indirim kuponu ve GetirBüyük market alışverişinde tek seferde yapılacak 2.000 TL ve üzeri alışverişte 500 TL indirim kuponu kullanılabilir.
-Her kullanıcı, bir tekliften sadece bir (1) kez olmak üzere, kampanya süresince toplamda iki n(2) tekliften yararlanabilir.
-Kampanyadan yararlanabilmek için kampanya koşullarında belirtilen şartlara uygun sepet oluşturulması ve sipariş aşaması tamamlanmadan önce ödeme ekranında “Kampanyalar -> Kampanya Seç -> Koşulları Sağlayıp Uygula" butonuna tıklanarak TROY indirim kuponunun seçilerek uygulanması zorunludur.
-Kampanya bireysel ve ticari tüm TROY logolu banka kartı, kredi kartı ve ön ödemeli kartlar için geçerlidir. Kampanyaya sanal kartlar da dahildir.
-Kampanya toplamda 120.000 adet kupon ile sınırlıdır. Kullanım sınırına ulaşıldığı takdirde kampanya ilan edilmiş bitiş tarihinden önce sona erdirilecektir.
-Getir mobil uygulamasında yer alan “Getir Yemek by Uber Eats", “Getir Çarşı", “Getir Finans", “Getir Su" ve “Getir Bitaksi" siparişleri kampanyaya dahil değildir.
-Kampanyaya “İstanbul Kart ile Öde" ödeme yöntemi ile yapılan alışverişler dâhil değildir.
-Kampanya www.getir.com üzerinden verilecek siparişlerde de geçerlidir.
-Kuponun kullanılabilmesi için gerekli minimum sipariş tutarına teslimat ücreti dâhil değildir. Kampanyaya dâhil üye işyerlerinden sipariş verebilmek için karşılanması gereken minimum sepet tutarı, kampanya için karşılanması gereken minimum sipariş tutarından farklılık gösterebilir.
-Kampanyadan faydalanabilmek için Getir uygulamasının güncel sürümü kullanılmalıdır.
-Siparişin iptal olması durumunda, yalnızca kullanıcının ödediği tutarın iadesi yapılacak ve kullanıcı kampanyadan faydalanmamış sayılacaktır.
-Kampanyaya katılan herkes kampanya koşullarını kabul etmiş sayılır.
-Kampanya ile ilgili bilgilendirme, www.getir.com web sitesi veya Getir mobil uygulaması üzerinden yapılacaktır.
-Katılım koşullarını www.getir.com web sitesi ve/veya Getir mobil uygulamasından takip etmek kullanıcının sorumluluğundadır.
-İndirim kampanyası, Getir kupon indirimleri ve/veya kullanıcının hesabında tanımlı diğer farklı kampanyalar ile birleştirilemez.
-Türkiye'nin Ödeme Yöntemi TROY hakkında daha fazla bilgi almak için https://www.troyodeme.com 'uziyaret edebilirsiniz.
-Bankalararası Kart Merkezi (BKM) ve Getir her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
-Getir hesabındaki bilgiler kişiye özeldir, Getir güvenlik şüphesi doğuran kullanıcı işlemlerinden dolayı ilgili kullanıcıların kampanyadan yararlanmasını önleyebilir, durdurabilir, geçici süreli önlemler alabilir.
-Kampanya kapsamında çıkabilecek her türlü uyuşmazlıkta Getir'in kayıtları esas alınacaktır.
-Katılımcıların kampanya koşullarına uyup uymadıklarının denetim ve değerlendirmesi, katılımcıların beyanları çerçevesinde, münhasıran Getir tarafından yapılacaktır.
-Hizmetin verilmesi ve/veya indirimlerin yansıtılması ile ilgili yaşanabilecek teknik ya da operasyonel sorun ve aksaklıklardan BKM sorumlu değildir.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 11/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/taksit2026.aspx
-SON TARİH: 31 Aralık 2026
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/Türkiye Finans Katılım Bankası Happy Kart ile Harcamalarınıza Kâr Paysız Taksit Fırsatı!
-Türkiye Finans Katılım Bankası Happy Kart ile Harcamalarınıza Kâr Paysız Taksit Fırsatı!
-Facebook
-Twitter
-LinkedIn
-01 Aralık - 31 Aralık Taksit Kampanyaları 12 Gün kaldı
-Happy Kart ile kampanya kapsamındaki eğitim, sağlık, vergi ve fatura ödemelerinize kâr paysız taksit fırsatı!
-Kampanyadan Nasıl Yararlanırım?
-Harcamanızı gerçekleştirdikten sonra Türkiye Finans Mobil veya İnternet Şubesi üzerinden Kredi Kartları > Taksitle/Ötele > Taksitle adımlarını izleyerek ya da Müşteri İletişim Merkezimizi arayarak taksitlendirme talebinde bulunabilirsiniz.
-Kampanya Detayı:
-1‑31 Aralık 2026 tarihleri arasında geçerlidir.
-Harcamalar otomatik olarak taksite bölünmez; her müşteri harcamasını kampanya koşullarında belirtilen kanallardan biri aracılığıyla kendisi bölmelidir.
-“Taksitle / Ötele" adımında görünmeyen işlemler taksitlendirilebilecek işlemler kapsamında değildir.
-Eğitim harcamaları: 1.000 TL – 500.000 TL tutar aralığındaki işlemler 2 taksite kadar kâr paysız taksitlendirilebilir. MCC grupları: 8211, 8220, 8241, 8244, 8249, 8299'dir.
-Sağlık harcamaları: 1.000 TL – 500.000 TL tutar aralığındaki işlemler 2 taksite kadar kâr paysız taksitlendirilebilir. MCC kodları: 0742, 4119, 5912, 5975, 5976, 8011, 8021, 8031, 8041, 8042, 8043, 8049, 8050, 8062, 8071, 8099 'dir.
-Vergi harcamaları: 1.000 TL – 500.000 TL tutar aralığındaki uygun işlemler 2 taksite kadar kâr paysız taksitlendirilebilir.
-Fatura ödemeleri: 1.000 TL – 10.000 TL tutar aralığındaki uygun işlemler 3 taksite kadar kâr paysız taksitlendirilebilir. MCC kodları: 4900
-Sigorta ödemeleri: 1.000 TL – 15.000 TL tutar aralığındaki işlemler 3 taksite taksite kadar kâr paysız taksitlendirilebilir. MCC kodları: 6363, 6300, 5960
-Bir kampanya döneminde tüm sektörlerde en fazla 3 işlem yapılabilir.
-Bireysel Happy Kart Silver, Gold, Platinum kartları dahildir.
-Happy Zero, Happy Bonus Business, Siftah Kart, On Numara/On Numara Plus ve ticari kartlar kampanya dışındadır.
-Telefon faturaları sonradan taksitlendirme kapsamına dahil değildir.
-Ecza depoları üzerinden yapılan harcamalar kampanya kapsamında değildir.
-Kırtasiye harcamaları kampanya kapsamında değildir.
-Her işlem için kart sahibinin ayrıca taksitlendirme talebinde bulunması gerekir; otomatik taksitlendirme yapılmaz.
-Mobil/İnternet Şube üzerinden Kredi Kartları > Taksitle/Ötele > Taksitle adımları veya 0850 222 22 44 Müşteri İletişim Merkezi aracılığıyla gerçekleştirilebilir.
-Harcamalar ekstre kesim tarihinden önce ve kampanya tarihleri içinde taksitlendirilebilir; ekstre kesildikten sonra talep yapılamaz.
-Kredi kartı limitini aşan işlemler sonradan taksitlendirilemez.
-Yurt dışı harcamaları kampanya kapsamına dahil değildir.
-Bu kampanya diğer Türkiye Finans Katılım Bankası A.Ş. kampanyalarıyla birleştirilemez.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 12/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/eticaretaralik.aspx
-SON TARİH: 31 Aralık 2026
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/E-Ticaret Harcamalarınıza 1.000 TL’ye Varan Bonus!
-E-Ticaret Harcamalarınıza 1.000 TL’ye Varan Bonus!
-Facebook
-Twitter
-LinkedIn
-Happy Bonus kredi kartınızla internet üzerinden farklı günlerde, tek seferde yapacağınız 3.500 TL ve üzeri her harcamanıza 100 TL Bonus, toplamda 1.000 TL'ye varan Bonus kazanma fırsatından yararlanın!
-Kampanya 7-31 Aralık 2026 tarihleri arasında geçerlidir bitecektir.
-Kampanyaya katılmak için müşterilerimizin harcamadan önce Mobilden katılmaları gerekmektedir.
-Kampanyadan kazanılacak olan Bonuslar 3.01.2027 kartlara yüklenecektir.
-Bonusların kullanım süresi 15 gündür. Kullanılmayan Bonuslar ayın 18.01.2027 geri alınacaktır.
-Kampanyaya Happy Bonus sanal kartlar, internetten yapılan harcamalar, MoTo (Mail order, Telephone order), işlemler dahildir.
-Fiziki POS'tan yapılan harcamalar kampanyaya dahil değildir.
-Kısmen veya tamamen Bonus kullanılarak yapılan harcamalar kampanyaya dahil değildir.
-Yurtdışı harcamalar kampanyaya dahil değildir.
-Kampanya müşteri bazındadır ve bir müşteri en fazla 1.000 TL Bonus kazanabilir.
-Kampanyaya peşin veya taksitli yapılan harcamalar dahildir.
-Aynı gün yapılan harcamaların sadece ilki kampanyaya dahil edilecektir.
-Nakit çekim işlemleri, seyahat, araba kiralama, konaklama, akaryakıt harcamaları, EFT/havale, fon alım/satım, BES İşlemleri, düzenli ödeme talimatı, otomatik ödemeler, Bonus kullanımları, vergi ödemeleri, fatura ödemeleri ve limit aşım işlemler kampanyaya dâhil değildir.
-Tüm kartlar için SMS ile katılım yapıldığında Bankadan katılımın yapıldığında dair SMS dönüşü alındıktan sonra, Türkiye Finans Mobil/İnternet Şube katılımlarında ise “Kampanyaya Katıl" butonuna tıklandıktan sonraki işlemler dikkate alınır.
-Ek kartlarla yapılan harcamalar kampanyaya dahildir.
-Âla Kart, Business Kart, Siftah Kart, On Numara Kart ve Ticari Kartlar kampanyaya dahil değildir.
-Bireysel Happy Kart Silver, Happy Kart Gold, Happy Kart Platinum ve Happy Zero kart kampanyaya dahildir.
-Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
-Kampanyaya sadece yurtiçinde yapılan harcamalar dahildir.
-Bu kampanya ilgili üye işyerinde devam etmekte olan bir başka Türkiye Finans Katılım Bankası A.Ş. kampanyası ile birleştirilemez.
-Kampanyaya katılacak ve Bonus kazanan müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibari ile kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
-Harcamanın gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin hatalı ya da kampanya dahilinde olmaması durumunda sorumluluk Türkiye Finans Katılım Bankası A.Ş.'ye ait değildir.
-Hakkında haciz işlemi başlatılmış, bir dönemden fazla borç gecikmesi olan kredi kartı hesapları, bu ve benzeri durumlardan doğan idari ve kanuni takipteki hesaplar, kart sahibinin vefat bildirimi yapılmış hesaplar ve aynı tarihte tüm kartlarında iptal kart blokesi bulunan kişiler kampanyaya katılamaz.
-Türkiye Finans Katılım Bankası A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
-Web sayfaları, e-posta ya da SMS'lerdeki yazım hataları bağlayıcı değildir.
-Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 13/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/pttavm.aspx
-SON TARİH: 31 Aralık 2026
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/TROY Kartınızla PttAVM fırsatını kaçırmayın!
-TROY Kartınızla PttAVM fırsatını kaçırmayın!
-Facebook
-Twitter
-LinkedIn
-07 Aralık - 31 Aralık BKM Express Kampanyaları 12 Gün kaldı
-TROY kartla PttAVM'de 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanabilirsiniz.
-Nasıl Kullanırım?
-PttAVM internet sitesi ve mobil uygulamasından 200 TL indirimden faydalanmak için:
-PttAVM internet sitesi veya mobil uygulamasına üye olunması gereklidir. “Üyeliksiz Alışverişe Devam Et" seçeneğinde indirim geçerli değildir.
-TROY indirimine hak kazanmak için; üyelik girişi yapılarak kargo bedeli hariç sepet tutarı tek seferde 1.000 TL ve üzeri olmalıdır.
-TROY200 kodu, PttAVM internet sitesi veya mobil uygulamasında sipariş aşaması tamamlanmadan önce sepette "Hediye Çeki / Kupon Kodu" alanına manuel olarak girilmelidir.
-Kampanya Koşulları
-Kampanya 7 Aralık 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 arasında geçerlidir. Kampanya döneminde www.pttavm.com ve PttAVM mobil uygulamasında TROY kart ile tek seferde yapılacak 1.000 TL ve üzeri alışverişlerde anında 200 TL indirim sağlanır. Her bir TROY kart sahibi için maksimum beş (5) kez indirim sağlanabilir.
-Kampanya bireysel ve ticari tüm TROY logolu banka kartı, kredi kartı ve ön ödemeli kartlar için geçerlidir.
-PttAVM internet sitesi veya mobil uygulamasından yapılacak alışverişlerde üye olunması gereklidir. “Üyeliksiz Alışverişe Devam Et" seçeneğinde indirim geçerli değildir.İndirim kuponunun ilk kez kullanımında, ürün sayfasında yer alan indirim kuponu seçilerek sepette uygulanabilir veya alternatif olarak sepette 'Hediye Çeki/Kupon Kodu' alanına TROY200 kodu girilerek kullanılabilir.
-İndirim kuponunun sonraki kullanımlarında ise sepette 'Hediye Çeki/Kupon Kodu' alanına TROY200 kodu girilmesi gereklidir.
-Bir kullanıcının kampanya kapsamında elde edebileceği toplam indirim tutarı 1.000 TL ile sınırlıdır.
-200 TL indirime hak kazanabilmek için, kargo bedeli hariç sepet tutarının tek seferde 1.000 TL ve üzeri olması gerekmektedir.
-Kampanyadan yararlanabilmek için, PttAVM'nin web sitesi veya mobil uygulaması üzerinden alışveriş yapılırken sepet sayfasında yer alan kupon alanından TROY'a özel kuponun seçilmesi gerekmektedir.
-İndirimin uygulanabilmesi için ödemenin TROY logolu kart ile yapılması zorunludur. Ödeme aşamasında TROY logolu kart seçilmemesi durumunda indirim uygulanmaz.
-Kampanya, PttAVM mobil uygulaması, mobil web sitesi ve www.pttavm.com web sitesi üzerinden yapılan çevrim içi alışverişlerde geçerlidir.
-İndirim kodu bölünemez, devredilemez ve paraya çevrilemez.
-Havale / EFT, Alışveriş Kredisi, Garanti Pay ile Öde, Link ile Ödeme ile yapılan ödemeler kampanya kapsamının dışındadır.
-Kampanya, altın (külçe ve ziynet altın) ile dijital ürün alışverişlerinde geçerli değildir.
-Kampanya başka kampanyalarla birleştirilebilir; ancak TROY'a özel kupon başka kuponlar ile birlikte kullanılamaz.
-İptal veya iade edilen siparişler kampanya kapsamına dâhil değildir. Siparişin iptal edilmesi durumunda yalnızca kullanıcının ödediği tutar iade edilir; kullanıcı kampanyadan faydalanmamış sayılır.
-Kampanya, seçili ürün ve markalarda geçerli olup stoklarla sınırlıdır.
-Kampanyaya katılan herkes bu kampanya koşullarını kabul etmiş sayılır.
-Pttem A.Ş. ve Bankalararası Kart Merkezi A.Ş. (BKM), kampanyayı değiştirme ve/veya iptal etme hakkını saklı tutar.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 14/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/turkcelpasaj.aspx
-TARİH BİLGİSİ: 01 Aralık - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/TROY Kartınızla Tukcell Pasaj fırsatını kaçırmayın!
-TROY Kartınızla Tukcell Pasaj fırsatını kaçırmayın!
-Facebook
-Twitter
-LinkedIn
-01 Aralık - 31 Aralık BKM Express Kampanyaları 12 Gün kaldı
-TROY kartla Turkcell Pasaj'da 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kartla 50.000 TL ve üzeri alışverişe 2.000 TL indirim!
-TROY kart sahiplerine özel, Turkcell Pasaj'da 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kart sahiplerine özel ise 50.000 TL ve üzeri alışverişe 2.000 TL indirim fırsatından yararlanın. Kuponunuzu sepetinize uygulayın, indirimi yakalayın.
-Kampanya Koşulları
-Kampanya 1 Aralık 2026 saat 09:00 – 31 Aralık 2026 saat 23:59 arasında geçerlidir.
-Kampanya kapsamında, TROY logolu kart ile Turkcell Pasaj'da tek seferde yapılacak 5.000 TL ve üzeri alışverişte 500 TL indirim, TROY logolu ticari kart ile Turkcell Pasaj'da tek seferde yapılacak 50.000 TL ve üzeri alışverişte 2.000 TL indirim uygulanacaktır.
-Kampanyadan yararlanabilmek için kampanya koşullarında belirtilen şartlara uygun sepet oluşturulması ve sipariş aşaması tamamlanmadan önce "Kampanya Kodu Ekle" alanına TROY logolu tüm kartlarınız için TROY500, TROY logolu ticari kartınızla yapacağınız 50.000 TL ve üzeri alışveriş için TROY2000 kupon kodunun manuel olarak eklenip uygulanması zorunludur.
-500 TL indirime hak kazanabilmek için kargo bedeli hariç ve diğer indirimler düşüldükten sonra ödenecek sepet tutarının tek seferde 5.000 TL veya üzeri, 2.000 TL indirime hak kazanabilmek için ise kargo bedeli hariç ve diğer indirimler düşüldükten sonra ödenecek sepet tutarının tek seferde 50.000 TL veya üzeri olması gerekmektedir.
-İndirimin uygulanabilmesi için ödemenin TROY logolu banka kartı, kredi kartı veya ön ödemeli kart ile yapılması zorunludur. Kampanyaya sanal kartlar da dâhildir.
-Kampanyadan her bireysel kart kullanıcısı bir kez faydalanarak maksimum 500 TL indirim kazanabilir. Her ticari kart kullanıcısı ise hem 500 TL hem 2.000 TL indirim kampanyasından faydalanabilir.
-Kampanya, toplamda 5.000 adet kupon ile sınırlıdır.
-Kampanyaya “Turkcell Faturanıza Ek" ve “Peşine Kontratlı" ödeme yöntemi ile yapılan alışverişler dâhil değildir.
-İndirim kuponu bölünemez, devredilemez ve paraya çevrilemez.
-Kampanya, dijital kod ve serviscell kategorilerinde geçerli değildir.
-Kampanya yalnızca seçili ürün ve markalarda geçerlidir ve stoklarla sınırlıdır.
-Kampanya, Turkcell Pasaj kod indirimleri ve/veya kullanıcının hesabında tanımlı diğer farklı kampanyalar ile birleştirilemez.
-Kampanya başka kampanyalarda geçerli değildir. TROY'a özel kuponlar (TROY500 ve TROY2000) aynı siparişte birbiriyle veya diğer ödeme kuponları ile birlikte kullanılamaz.
-İptal veya iade edilen siparişler kampanya kapsamına dâhil değildir. Siparişin iptal edilmesi durumunda yalnızca kullanıcının ödediği tutar iade edilir; kullanıcı kampanyadan faydalanmamış sayılır. Kısmi iade sonucunda kalan sepet tutarının kampanya alt limitinin altına düşmesi halinde, sağlanan indirim tutarı iade edilecek tutardan mahsup edilir.
-Kampanyaya katılan herkes bu kampanya koşullarını kabul etmiş sayılır.
-Kodun kullanılabilmesi için gerekli minimum sipariş tutarına teslimat ücreti dâhil değildir. Kampanyaya dâhil üye işyerlerinden sipariş verebilmek için karşılanması gereken minimum sepet tutarı, kampanya için karşılanması gereken minimum sipariş tutarından farklılık gösterebilir.
-Siparişin iptal olması durumunda, yalnızca kullanıcının ödediği tutarın iadesi yapılacak ve kullanıcı kampanyadan faydalanmamış sayılacaktır.
-Kampanya ile ilgili bilgilendirme, www.turkcell.com.tr/pasaj web sitesi, Turkcell mobil uygulaması üzerinden yapılacaktır.
-Katılım koşullarını www.turkcell.com.tr/pasaj web sitesi, Turkcell mobil uygulamasından takip etmek kullanıcının sorumluluğundadır.
-Türkiye'nin Ödeme Yöntemi TROY hakkında daha fazla bilgi almak için https://www.troyodeme.com ziyaret edebilirsiniz.
-Turkcell Satış A.Ş., kampanya süresi boyunca ürünlerle ilgili değişiklik yapma hakkını saklı tutar.
-Bankalararası Kart Merkezi A.Ş. (BKM) ve Turkcell Pasaj her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
-Hizmetin verilmesi ve/veya indirimlerin yansıtılması ile ilgili yaşanabilecek teknik ya da operasyonel sorun ve aksaklıklardan BKM sorumlu değildir.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 15/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/idefix.aspx
-SON TARİH: 31 Aralık 2026
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/TROY Kartınızla İdefix Fırsatını kaçırmayın!
-TROY Kartınızla İdefix Fırsatını kaçırmayın!
-Facebook
-Twitter
-LinkedIn
-01 Aralık - 31 Aralık BKM Express Kampanyaları 12 Gün kaldı
-TROY kartla idefix'te 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kartla 50.000 TL ve üzeri alışverişe 2.000 TL indirim!
-TROY kart sahiplerine özel, idefix'te 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kart sahiplerine özel ise 50.000 TL ve üzeri alışverişe 2.000 TL indirim fırsatından yararlanın. Kuponunuzu sepetinize uygulayın, indirimi yakalayın.
-Kampanya Koşulları
-Kampanya, 1 Aralık 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 tarihleri arasında geçerlidir.
-Kampanya kapsamında, TROY logolu kart ile idefix'te tek seferde yapılacak 5.000 TL ve üzeri alışverişte 500 TL indirim, TROY logolu ticari kart ile idefix'te tek seferde yapılacak 50.000 TL ve üzeri alışverişte 2.000 TL indirim uygulanacaktır.
-Kampanyadan yararlanabilmek için ürün sayfasındaki kampanya kuponunun seçilmesi veya sepet sayfasında yer alan "İndirim Kodum Var" alanına TROY logolu tüm kartlarınız için TROY500TL, TROY logolu ticari kartınızla yapacağınız 50.000 TL ve üzeri alışveriş için TROY2000TL kupon kodunun girilmesi gerekmektedir.
-500 TL indirime hak kazanabilmek için kargo bedeli hariç ve diğer indirimler düşüldükten sonra ödenecek sepet tutarının tek seferde 5.000 TL veya üzeri, 2.000 TL indirime hak kazanabilmek için ise kargo bedeli hariç ve diğer indirimler düşüldükten sonra ödenecek sepet tutarının tek seferde 50.000 TL veya üzeri olması gerekmektedir
-İndirimin uygulanabilmesi için ödemenin TROY logolu banka kartı, kredi kartı veya ön ödemeli kart ile yapılması zorunludur. Kampanyaya sanal kartlar da dâhildir.
-Kampanyadan her bireysel kart kullanıcısı bir kez faydalanarak maksimum 500 TL indirim kazanabilir. Her ticari kart kullanıcısı ise hem 500 TL hem 2.000 TL indirim kampanyasından faydalanabilir.
-Kampanya, toplamda 12.000 adet kupon ile sınırlıdır.
-Kampanya, idefix mobil uygulaması, mobil web sitesi ve web sitesi üzerinden yapılan çevrim içi alışverişlerde geçerlidir
-Worldpay ve Garantipay dijital ödeme yöntemleri kullanılarak yapılan alışverişler bu kampanya kapsamında değerlendirilmemektedir.
-İndirim kuponu bölünemez, devredilemez ve paraya çevrilemez.
-Kampanya, altın (külçe ve ziynet altın) ile dijital ürün alışverişlerinde geçerli değildir.
-Kampanya yalnızca seçili ürün ve markalarda geçerlidir ve stoklarla sınırlıdır.
-Kampanya başka kampanyalarla birleştirilebilir; ancak TROY'a özel kuponlar (TROY500TL ve TROY2000TL) aynı siparişte birbiriyle veya diğer ödeme kuponları ile birlikte kullanılamaz.
-İptal veya iade edilen siparişler kampanya kapsamına dâhil değildir. Siparişin iptal edilmesi durumunda yalnızca kullanıcının ödediği tutar iade edilir; kullanıcı kampanyadan faydalanmamış sayılır. Kısmi iade sonucunda kalan sepet tutarının kampanya alt limitinin altına düşmesi halinde, sağlanan indirim tutarı iade edilecek tutardan mahsup edilir.
-Kampanyaya katılan herkes bu kampanya koşullarını kabul etmiş sayılır.
-Turkuvaz Müzik Kitap Mağazacılık Pazarlama A.Ş. ve Bankalararası Kart Merkezi (BKM), kampanyayı değiştirme ve/veya iptal etme hakkını saklı tutar.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 17/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/chippin.aspx
-TARİH BİLGİSİ: 01 Aralık - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/TROY Kartınızla Chippin fırsatını kaçırmayın!!
-TROY Kartınızla Chippin fırsatını kaçırmayın!!
-Facebook
-Twitter
-LinkedIn
-01 Aralık - 31 Aralık BKM Express Kampanyaları 12 Gün kaldı
-TROY kartla Chippin üye işyerlerinden Chippin üzerinden yapılan alışverişlerde 1.500 TL'ye varan ChipPuan kazanma fırsatı!
-1. Kampanya Teklifi: 1.000 - 5.000 TL arasına 250 TL ChipPuan
-2. Kampanya Teklifi: 5.000 - 15.000 TL arasına 750 TL ChipPuan
-3. Kampanya Teklifi: 15.000 - 30.000 TL arasına 1.500 TL ChipPuan
-Nasıl Kullanırım?
-Chippin ücretsiz bir mobil uygulamadır. Chippin uygulaması Google Play, AppStore veya Huawei Store'dan indirilmelidir.
-Kampanyadan yararlanmak için Chippin uygulamasına TROY logolu kart eklenmesi gerekmektedir.
-Kampanya kapsamında kazanılan ChipPuanların harcamaya açılma süresi, puan kazanılan markanın belirlediği süreye bağlı olarak değişkenlik gösterebilir.
-Chippin anlaşmalı üye işyeri fiziksel mağaza ödemelerinde:
-Chippin anlaşmalı üye işyeri fiziksel mağazalarından yapılacak ödeme için kasa görevlisine ödemenin Chippin ile gerçekleştirileceği belirtilmelidir.
-Chippin uygulamasının ana sayfasında yer alan “Ödeme Yap" butonuna basılarak açılan ekrandaki Chippin numarası kasa görevlisi ile paylaşılmalıdır.
-Kasa görevlisinin Chippin numarasını ilgili alana girmesinin ardından, uygulamada görüntülenen ödeme onay ekranından işlem onaylanarak ödeme başarılı şekilde tamamlanmalıdır.
-Chippin anlaşmalı üye işyeri online mağaza ödemelerinde:
-Chippin anlaşmalı üye işyeri online mağazalarından yapılacak ödeme sırasında ödeme yöntemi olarak Chippin ile ödemenin gerçekleştirilmesi gereklidir.
-Chippin uygulamasının ana sayfasında yer alan “Ödeme Yap" butonuna basılarak açılan ekrandaki Chippin numarası ödeme ekranına girilmelidir.
-Chippin numarasını ilgili alana girmesinin ardından, uygulamada görüntülenen ödeme onay ekranından işlem onaylanarak ödeme başarılı şekilde tamamlanmalıdır.
-Kampanya Koşulları
-Kampanya 1 Aralık 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 arasında geçerlidir.
-Kampanyadan yararlanmak için Chippin uygulamasına TROY logolu kart eklenmesi gerekmektedir.
-Chippin üye iş yerlerinde Chippin uygulamasına ekli TROY logolu kart ile tek seferde yapılacak ödemelerde 1.000 TL ve 5.000 TL arasına 250 ChipPuan, 5.000 TL ve 15.000 TL arasına 750 ChipPuan, 15.000 TL ve 30.000 TL arasına 1.500 ChipPuan kazanımı sağlanacaktır.
-Kampanya bireysel ve ticari tüm TROY logolu banka kartı, kredi kartı ve ön ödemeli kartlar için geçerlidir. Kampanyaya sanal kartlar da dâhildir.
-Her kullanıcı, kampanya süresince tekliflerin her birinden sadece bir (1) kez olmak üzere, kampanyadan toplamda üç (3) kez yararlanabilir.
-Kampanyaya katılan herkes kampanya koşullarını kabul etmiş sayılır.
-ChipPuan harcayarak yapılan ödemeler üzerinden tekrar ChipPuan kazanılamaz.
-Kampanya kapsamında kazanılan ChipPuanlar anında yüklenecek olup, kazanılan ChipPuanlarıın harcamaya açılma süresi, puan kazanılan markanın belirlediği süreye bağlı olarak değişkenlik gösterebilir.
-Kazanılan ChipPuanların kullanım süresi, harcamaya açıldığı tarihten itibaren 1 (bir) aydır. Bu süre içerisinde kullanılmayan ChipPuanlar, sürenin sonunda silinecektir.
-Kampanya kapsamında kazanılan ChipPuanların kullanılabilmesi için, ChipPuan ile yapılan ödemelerde kalan tutarın kredi kartıyla tamamlanması durumunda, ödemenin TROY logolu kredi kartı ile gerçekleştirilmesi gerekmektedir.
-Kampanyaya Opet,Aygaz ve Otogaz'dan yapılan harcamalar dahil değildir.
-Alışverişin iptal veya iade edilmesi durumunda yüklenen puanlar geri alınacaktır.
-Kampanya ile ilgili bilgilendirme, www.chippin.com web sitesi veya Chippin mobil uygulaması üzerinden yapılacaktır.
-Katılım koşullarını www.chippin.com web sitesi ve/veya Chippin mobil uygulamasından takip etmek kullanıcının sorumluluğundadır.
-Türkiye'nin Ödeme Yöntemi TROY hakkında daha fazla bilgi almak için https://www.troyodeme.com 'u ziyaret edebilirsiniz.
-Chippin anlaşmalı üye işyeri mağazalarından yapılacak ödeme sırasında kasa görevlisine ödemenin Chippin ile gerçekleştirileceği belirtilmelidir. Ardından, Chippin uygulamasının ana sayfasında yer alan “Ödeme Yap" butonuna basılarak açılan ekrandaki Chippin numarası kasa görevlisiyle paylaşılmalıdır. Kasa görevlisinin Chippin numarasını ilgili alana girmesinin ardından, uygulamada görüntülenen ödeme onay ekranından işlemin onaylanmasıyla ödeme tamamlanacaktır.
-Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan dışı/suistimal niteliğinde gerçekleştirilen işlemler kampanya kapsamında dikkate alınmaz; bu tür işlemler tespit edildiğinde kazanım hakkı doğmaz, ilgili işlemler kampanya değerlendirmesine dahil edilmez.
-Bankalararası Kart Merkezi A.Ş. (BKM) ve Chippin her zaman, önceden herhangi bir bildirimde bulunmaksızın kampanyayı iptal etme, katılım koşullarını değiştirme hakkını saklı tutar.
-
-
---- TÜRKİYE FİNANS HAPPY CARD KAMPANYA 18/18 ---
-BAŞLIK: Kampanyalar
-LINK: https://www.happycard.com.tr/kampanyalar/Sayfalar/rentgo.aspx
-TARİH BİLGİSİ: 01 Mart - 31 Aralık (KESİN BİTİŞ TARİHİ AYRIŞTIRILAMADI)
-Kampanyalar
-Skip Navigation Links
-Anasayfa/Kampanyalar/RentGo’da %40 İndirim ve 750 TL Bonus!
-RentGo’da %40 İndirim ve 750 TL Bonus!
-Facebook
-Twitter
-LinkedIn
-01 Mart - 31 Aralık Bonus Kampanyaları 12 Gün kaldı
-Kampanya her ayın 1. günü başlayıp, ay sonunda bitecektir.
-Kampanya ay bazlı takip edilerek 31.12.2026 tarihine kadar her ay yenilenecektir
-Araç teslimi sırasında Happy Bonus Kredi Kartınızı RentGo ofislerine ibraz etmeniz gerekmektedir.
-Kampanya kapsamında %40 indirim, araç kiralama esnasında anında uygulanacaktır.
-·Kampanya sadece yurtiçi günlük (1-29 Gün) kiralamalarda geçerlidir. Aylık veya uzun dönem kiralamalarda geçerli değildir.
-Kampanyalı fiyatlar, günlük araç kiralama ofiste öde-liste fiyatları üzerinden %40 indirim uygulanacaktır.
-750 TL Bonus kazanımı sadece yeni müşterilere özeldir.
-Kazanımlar RentGo'dan ilk işlem yapılan ayı takip eden ayın 7. Gününde yüklenecektir.
-Bonusların kullanım süresi 15 gündür. Kullanılmayan Bonuslar geri alınacaktır.
-Kampanyaya tüm bireysel Happy Card'lar ve bu kartların sanal ile ek kartları dahildir.
-Kısmen veya tamamen Bonus kullanılarak yapılan harcamalar kampanyaya dahil değildir.
-Business Kart, Siftah Kart, On Numara Kart ve Ticari Kartlar kampanyaya dahil değildir.
-Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.
-Bu kampanya ilgili üye işyerinde devam etmekte olan bir başka Türkiye Finans Katılım Bankası A.Ş. kampanyası ile birleştirilemez.
-Kampanyaya katılacak ve Bonus kazanan müşterilerimizin kartının açık durumda olması ve kampanya tarihi itibari ile kredi kartlarını kullanmasını engelleyen herhangi bir durumun olmaması gerekmektedir.
-Hakkında haciz işlemi başlatılmış, bir dönemden fazla borç gecikmesi olan kredi kartı hesapları, bu ve benzeri durumlardan doğan idari ve kanuni takipteki hesaplar, kart sahibinin vefat bildirimi yapılmış hesaplar ve aynı tarihte tüm kartlarında iptal kart blokesi bulunan kişiler kampanyaya katılamaz.
-Türkiye Finans Katılım Bankası A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
-Web sayfaları, e-posta ya da SMSlerdeki yazım hataları bağlayıcı değildir.
-Harcama yapılan işyerlerinin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Türkiye Finans Katılım Bankası A.Ş. sorumlu tutulamaz.
+=== TÜRKİYE FİNANS HAPPY CARD GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:49) ===
+TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 0
+KONTROL TARİHİ: 20 Aralık 2026
 
 
 === TÜRKİYE FİNANS HAPPY CARD ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ LİNK: 18
-GÜNCEL VEYA TARİHİ BELİRSİZ: 15
-SÜRESİ DOLMUŞ: 1
-HATALI: 2
+TOPLAM BENZERSİZ LİNK: 0
+GÜNCEL VEYA TARİHİ BELİRSİZ: 0
+SÜRESİ DOLMUŞ: 0
+HATALI: 0
 
 
 ==========================================================================================
 KAYNAK DOSYA: uption.txt
-SON GÜNCELLEME (UTC): 2026-12-19T02:10:27.726550+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:49:49.826909+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== UPTION GÜNCEL KAMPANYA HAVUZU (19/12/2026 05:09) ===
+=== UPTION GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:49) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 19
-KONTROL TARİHİ: 19 Aralık 2026
+KONTROL TARİHİ: 20 Aralık 2026
 
 
 --- UPTION KAMPANYA 1/19 ---
@@ -44328,13 +43641,13 @@ HATALI: 0
 
 ==========================================================================================
 KAYNAK DOSYA: yapikredi_play.txt
-SON GÜNCELLEME (UTC): 2026-12-19T02:11:37.077140+00:00
+SON GÜNCELLEME (UTC): 2026-12-20T01:50:59.781103+00:00
 ESKİ VERİ UYARISI: HAYIR
 ==========================================================================================
-=== YAPI KREDİ PLAY GÜNCEL KAMPANYA HAVUZU (19/12/2026 05:10) ===
+=== YAPI KREDİ PLAY GÜNCEL KAMPANYA HAVUZU (20/12/2026 04:50) ===
 HEDEF SİTE: https://www.yapikrediplay.com.tr/kampanyalar
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 16
-KONTROL TARİHİ: 19 Aralık 2026
+KONTROL TARİHİ: 20 Aralık 2026
 
 
 --- YAPI KREDİ PLAY KAMPANYA 1/16 ---
