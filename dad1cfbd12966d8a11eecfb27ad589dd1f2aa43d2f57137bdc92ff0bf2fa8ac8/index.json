@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-20T01:55:00.780284+00:00",
-  "generated_at_istanbul": "2026-12-20T04:55:00.869329+03:00",
+  "generated_at_utc": "2026-12-21T02:17:20.520013+00:00",
+  "generated_at_istanbul": "2026-12-21T05:17:20.619314+03:00",
   "source_directory": "/home/ubuntu/kampanya-botlari/botlar",
   "published_file_count": 18,
   "stale_after_hours": 36,
@@ -9,99 +9,99 @@
     {
       "name": "biöğrenci.txt",
       "url": "./biöğrenci.txt",
-      "size_bytes": 279038,
-      "modified_at_utc": "2026-12-20T01:05:31.436249+00:00",
-      "age_hours": 0.82,
+      "size_bytes": 281583,
+      "modified_at_utc": "2026-12-21T01:05:53.554695+00:00",
+      "age_hours": 1.19,
       "stale": false,
-      "sha256": "07b1ffdb9e837a1d9259bd5a4401bbe719a00ce9efea1fbd12140bf1f111115d"
+      "sha256": "d0ce38d417413eb1ef0b09443cd0337d8a94e823d47d24fcdafdbcd5e0b06c2a"
     },
     {
       "name": "chippin.txt",
       "url": "./chippin.txt",
       "size_bytes": 209638,
-      "modified_at_utc": "2026-12-20T01:53:56.432613+00:00",
+      "modified_at_utc": "2026-12-21T02:16:14.333463+00:00",
       "age_hours": 0.02,
       "stale": false,
-      "sha256": "e5aaed60cde25b9f323e5f72984b9f704dc4352fef612fc4084a1cee2a0430d2"
+      "sha256": "34d913273d5de2b8dd5fd3ebce515151cb9b048421662013d6e1a12e37c2c57a"
     },
     {
       "name": "enpara.txt",
       "url": "./enpara.txt",
       "size_bytes": 101189,
-      "modified_at_utc": "2026-12-20T01:55:00.681804+00:00",
+      "modified_at_utc": "2026-12-21T02:17:20.420763+00:00",
       "age_hours": 0.0,
       "stale": false,
-      "sha256": "18578572b52182012a7d4d060e714b43534039c3ba9dc72b971c2fee55bf8dee"
+      "sha256": "12becea52d856044b41a284d85373900cd5e8133a3f663a4393afb01b4174dbf"
     },
     {
       "name": "garanti.txt",
       "url": "./garanti.txt",
-      "size_bytes": 658382,
-      "modified_at_utc": "2026-12-20T01:30:11.003654+00:00",
-      "age_hours": 0.41,
+      "size_bytes": 660953,
+      "modified_at_utc": "2026-12-21T01:33:14.490579+00:00",
+      "age_hours": 0.74,
       "stale": false,
-      "sha256": "58ed67e60e2fc522b92ad4f26cd95a21251fd46b8b03a243e09866e95ae2d800"
+      "sha256": "efca6ed2c0d59e3d968d6750cb8ac8a83aa46ce443171e0eea403519138a2fc8"
     },
     {
       "name": "hayhay.txt",
       "url": "./hayhay.txt",
       "size_bytes": 42105,
-      "modified_at_utc": "2026-12-20T01:53:54.069606+00:00",
+      "modified_at_utc": "2026-12-21T02:16:12.190454+00:00",
       "age_hours": 0.02,
       "stale": false,
-      "sha256": "59a3384b517f92693772ecb6f2643cb140e2d48edcc36dd60b3c40a495815eac"
+      "sha256": "a62035793293f15059925ba298402631a916da430b6cf165ccf6d938096e8d30"
     },
     {
       "name": "idefix_premium.txt",
       "url": "./idefix_premium.txt",
       "size_bytes": 57629,
-      "modified_at_utc": "2026-12-20T01:53:57.488616+00:00",
+      "modified_at_utc": "2026-12-21T02:16:15.392468+00:00",
       "age_hours": 0.02,
       "stale": false,
-      "sha256": "7b397264178ad4c1d8f032efa794d7162a037ce672dbfe107ccd8480c76c31b2"
+      "sha256": "262833cf330517ca736b3ccc2151a0f6895a0504386bcbb6ac4dd3fc87002c10"
     },
     {
       "name": "iyzico.txt",
       "url": "./iyzico.txt",
-      "size_bytes": 8573,
-      "modified_at_utc": "2026-12-20T01:30:33.411602+00:00",
-      "age_hours": 0.41,
+      "size_bytes": 11752,
+      "modified_at_utc": "2026-12-21T01:33:40.473672+00:00",
+      "age_hours": 0.73,
       "stale": false,
-      "sha256": "72ed6d6189e02c55d02a6ab058a6ef1dcded153d76f88457ca3c56e2ad58a48c"
+      "sha256": "3e8d0d71ad66d6b823870462a38983bdeb724e931e44b2be5b1dbb6f886bd2e6"
     },
     {
       "name": "masterpass.txt",
       "url": "./masterpass.txt",
-      "size_bytes": 148018,
-      "modified_at_utc": "2026-12-20T01:32:48.358397+00:00",
-      "age_hours": 0.37,
+      "size_bytes": 148066,
+      "modified_at_utc": "2026-12-21T01:36:02.074210+00:00",
+      "age_hours": 0.69,
       "stale": false,
-      "sha256": "4ac5c372110727db3cf964878077c5cf84f807dd54e671d1db9133fd5c0f0f84"
+      "sha256": "bb1d46a02db2940f9eca18e3afb463cb4e172dbb1d04a6421c470f6197ceb8ac"
     },
     {
       "name": "milesandsmiles.txt",
       "url": "./milesandsmiles.txt",
-      "size_bytes": 356463,
-      "modified_at_utc": "2026-12-20T01:39:48.586577+00:00",
-      "age_hours": 0.25,
+      "size_bytes": 359157,
+      "modified_at_utc": "2026-12-21T01:43:12.241038+00:00",
+      "age_hours": 0.57,
       "stale": false,
-      "sha256": "3fe3cbbda253f0f6c48f43a90aa4ad76f814101d67496663800bd46ba651dc8a"
+      "sha256": "cfa090a181ddc04820e0c3fe6ebb2fca0c8b5e33773124c9eeacc4374f99b361"
     },
     {
       "name": "on_kredi_karti.txt",
       "url": "./on_kredi_karti.txt",
-      "size_bytes": 146478,
-      "modified_at_utc": "2026-12-20T01:48:47.238740+00:00",
-      "age_hours": 0.1,
+      "size_bytes": 153205,
+      "modified_at_utc": "2026-12-21T01:54:33.964219+00:00",
+      "age_hours": 0.38,
       "stale": false,
-      "sha256": "12721bdbd0c3f320aa1f20ba11b677faebad26f523250de202e275f3883ddbdc"
+      "sha256": "8479ea96b6731c83644015aa0324ff18c2b2d2789fc728ed17a402806b9f18d5"
     },
     {
       "name": "Paraf_Temiz_Kampanyalar.txt",
       "url": "./Paraf_Temiz_Kampanyalar.txt",
       "size_bytes": 695790,
       "modified_at_utc": "2026-12-09T02:03:44.949943+00:00",
-      "age_hours": 263.85,
+      "age_hours": 288.23,
       "stale": true,
       "sha256": "7218d3f0b29e24dd7735156d266f067838d5f6bd9eec3b602bb201e5e4642b8d"
     },
@@ -109,62 +109,62 @@
       "name": "paycell.txt",
       "url": "./paycell.txt",
       "size_bytes": 190729,
-      "modified_at_utc": "2026-12-20T01:44:50.683153+00:00",
-      "age_hours": 0.17,
+      "modified_at_utc": "2026-12-21T01:48:21.862458+00:00",
+      "age_hours": 0.48,
       "stale": false,
-      "sha256": "d5ffc2eee2cf945378eefa3ab5ed4ae7b220d07adf8b8898153ff4d20b6883e7"
+      "sha256": "698fa793138b5cc52585b403ff5b202c1de0dce0821c05b94b2da292f7a50949"
     },
     {
       "name": "qnb_gspara.txt",
       "url": "./qnb_gspara.txt",
-      "size_bytes": 58210,
-      "modified_at_utc": "2026-12-20T01:45:55.166304+00:00",
-      "age_hours": 0.15,
+      "size_bytes": 51771,
+      "modified_at_utc": "2026-12-21T01:49:24.606751+00:00",
+      "age_hours": 0.47,
       "stale": false,
-      "sha256": "2867afbc2d3de7a596d5f88859841458648312bb88fad8527ce8975f9891a10c"
+      "sha256": "70e6f5fbd3df00332769c645aae4266fd08cd5f278b9b3267c626b2c96ce021d"
     },
     {
       "name": "troy.txt",
       "url": "./troy.txt",
       "size_bytes": 30811,
-      "modified_at_utc": "2026-12-20T01:49:02.616781+00:00",
-      "age_hours": 0.1,
+      "modified_at_utc": "2026-12-21T01:54:48.685289+00:00",
+      "age_hours": 0.38,
       "stale": false,
-      "sha256": "a73083a89c4b1396d063dcd36493aaa7fe12e9da32aecebfe062bf683017fb65"
+      "sha256": "8f9318ea73523a2df542249579a6410477f72e63b65701ab0895be04d0ee56fe"
     },
     {
       "name": "turkiyefinans_happycard.txt",
       "url": "./turkiyefinans_happycard.txt",
-      "size_bytes": 302,
-      "modified_at_utc": "2026-12-20T01:49:05.893790+00:00",
+      "size_bytes": 53566,
+      "modified_at_utc": "2026-12-21T02:11:23.201160+00:00",
       "age_hours": 0.1,
       "stale": false,
-      "sha256": "93d3f61e373100b0ca7e021628a3e67e9e3a57c6b8dbafec3f5b35db6a36cea0"
+      "sha256": "04b7321be26537eb5293c5a0b11d52bdbd762effa9f16a1d3ee5aec8e7073bfe"
     },
     {
       "name": "uption.txt",
       "url": "./uption.txt",
       "size_bytes": 33978,
-      "modified_at_utc": "2026-12-20T01:49:49.826909+00:00",
+      "modified_at_utc": "2026-12-21T02:12:07.493356+00:00",
       "age_hours": 0.09,
       "stale": false,
-      "sha256": "0d9ad63c9f8ab87f1ef7bcd50449ee614544263ed7d867cd618963410e2234dc"
+      "sha256": "dd4dc22c0bb81725a951d429b2b157bf0f6bd945e4935885b560546e1949301f"
     },
     {
       "name": "yapikredi_play.txt",
       "url": "./yapikredi_play.txt",
       "size_bytes": 55679,
-      "modified_at_utc": "2026-12-20T01:50:59.781103+00:00",
+      "modified_at_utc": "2026-12-21T02:13:17.653669+00:00",
       "age_hours": 0.07,
       "stale": false,
-      "sha256": "91339facfe41602572b70d87e903daf55f62efaeeaf16a5507b8d697dbe5aea8"
+      "sha256": "3e82572eec734e81fd636f58440854a2617111d942e410a95461427d1d306d92"
     },
     {
       "name": "Ziraat_Kampanya.txt",
       "url": "./Ziraat_Kampanya.txt",
       "size_bytes": 504360,
       "modified_at_utc": "2026-12-09T02:42:26.556599+00:00",
-      "age_hours": 263.21,
+      "age_hours": 287.58,
       "stale": true,
       "sha256": "e8e04043757788e8196e259b54cc42349de62ddd69709a049036e02e391e8ca7"
     }
