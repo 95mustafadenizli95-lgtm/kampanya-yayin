@@ -1,7 +1,7 @@
 === CHIPPIN GÜNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-21T05:16:14.331297+03:00
-TOPLANAN BENZERSİZ KAMPANYA: 78
-BAŞARIYLA OKUNAN: 78
+KONTROL TARİHİ: 2026-12-22T05:17:06.086326+03:00
+TOPLANAN BENZERSİZ KAMPANYA: 79
+BAŞARIYLA OKUNAN: 79
 OKUNAMAYAN: 0
 KAYNAK: https://www.chippin.com/kampanyalar
 
@@ -14,7 +14,7 @@ NOTLAR:
 - Listelenen her kampanya aktif kabul edilmemelidir.
 - SON TARİH alanı ve koşullar birlikte kontrol edilmelidir.
 
---- CHIPPIN KAMPANYA 1/78 ---
+--- CHIPPIN KAMPANYA 1/79 ---
 BAŞLIK: TROY Kartınla Öde, 1.500 TL'ye Varan ChipPuan Kazan
 MARKA: Chippin
 SEKTÖR: Chippin
@@ -59,7 +59,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle TROY logolu kartını Chippin'e eklemen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 2/78 ---
+--- CHIPPIN KAMPANYA 2/79 ---
 BAŞLIK: Arçelik'te %3 ChipPuan, toplamda 5.550 TL'ye varan Puan hediye
 MARKA: Arçelik
 SEKTÖR: Beyaz Eşya
@@ -103,7 +103,7 @@ Kampanyaya Worldpuan ile yapılan alışverişler dahil değildir. Alışverişi
 YKB,Chippin ve Arçelik kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 3/78 ---
+--- CHIPPIN KAMPANYA 3/79 ---
 BAŞLIK: Beko'da Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL'ye varan avantaj
 MARKA: Beko
 SEKTÖR: Beyaz Eşya
@@ -138,7 +138,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 4/78 ---
+--- CHIPPIN KAMPANYA 4/79 ---
 BAŞLIK: World'e özel Arçelik'te 125.000 TL ve üzeri alışverişlerinizde çay makinesi hediye. Üstelik peşin fiyatına 8 taksit
 MARKA: Arçelik
 SEKTÖR: Beyaz Eşya
@@ -195,7 +195,7 @@ Yapı Kredi tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
 Yazım hataları bağlayıcı değildir. World Üye İşyerleri' nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
 
 
---- CHIPPIN KAMPANYA 5/78 ---
+--- CHIPPIN KAMPANYA 5/79 ---
 BAŞLIK: Kahve Dünyası'nda 250 TL ve üzeri alışverişe toplam 75 TL Puan hediye
 MARKA: Kahve Dünyası
 SEKTÖR: Yeme-İçme
@@ -247,7 +247,7 @@ Chippin, Yapı ve Kredi Bankası A.Ş. ve Altınkılıçlar Kahve Kakao Ürünle
 Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz 1-31 Aralık 2026 tarihleri arasında, Bankalara ait sanal POS'lardan toplanacaktır. Kişisel verileriniz, kampanya koşullarını sağlayıp sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş (""Yapı Kredi"") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/haberler/detay/52207
 
 
---- CHIPPIN KAMPANYA 6/78 ---
+--- CHIPPIN KAMPANYA 6/79 ---
 BAŞLIK: Opet istasyonlarında 450 TL Opet Puan hediye!
 MARKA: Opet
 SEKTÖR: Akaryakıt & LPG
@@ -278,7 +278,7 @@ Kampanya dahilindeki Opet Puan kazanımları uygulamaya eklenen ve ödeme yapıl
 Kampanya kart bazında değil müşteri bazında geçerlidir. Chippin'e kayıtlı ek kartlar ile yapılacak harcamalar kampanyaya dahil olup, puan yüklemeleri asıl karta yapılmaktadır. Nakit çekim, iade ve puan kullanımı işlemleri dahil değildir.
 
 
---- CHIPPIN KAMPANYA 7/78 ---
+--- CHIPPIN KAMPANYA 7/79 ---
 BAŞLIK: World'e özel Beko'da 125.000 TL ve üzeri alışverişlerinizde çay makinesi hediye. Üstelik peşin fiyatına 8 taksit
 MARKA: Beko
 SEKTÖR: Beyaz Eşya
@@ -331,7 +331,7 @@ Yapı Kredi tüm kampanyalarda değişiklik yapma hakkını saklı tutar.
 Yazım hataları bağlayıcı değildir. World Üye İşyerleri' nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
 
 
---- CHIPPIN KAMPANYA 8/78 ---
+--- CHIPPIN KAMPANYA 8/79 ---
 BAŞLIK: Beko'da %3 ChipPuan, toplamda 5.550 TL'ye varan Puan hediye
 MARKA: Beko
 SEKTÖR: Beyaz Eşya
@@ -375,7 +375,7 @@ Kampanyaya Worldpuan ile yapılan alışverişler dahil değildir. Alışverişi
 YKB,Chippin ve Arçelik kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 9/78 ---
+--- CHIPPIN KAMPANYA 9/79 ---
 BAŞLIK: Altınyıldız Classics'te 500 TL ChipPuan hesabında
 MARKA: Altınyıldız Classics
 SEKTÖR: Giyim
@@ -406,7 +406,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 10/78 ---
+--- CHIPPIN KAMPANYA 10/79 ---
 BAŞLIK: Koçtaş'ta 3.500 TL ve üzeri alışverişlerde 335 TL Worldpuan hediye
 MARKA: Koçtaş
 SEKTÖR: Ev Dekorasyon
@@ -442,7 +442,7 @@ World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek
 YKB ve Koçtaş kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 11/78 ---
+--- CHIPPIN KAMPANYA 11/79 ---
 BAŞLIK: World'ün 35.Yılına Özel LC Waikiki'de 1.035 TL'ye varan Worldpuan hediye
 MARKA: LC Waikiki
 SEKTÖR: Giyim
@@ -479,7 +479,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 12/78 ---
+--- CHIPPIN KAMPANYA 12/79 ---
 BAŞLIK: Machka'da 6.000 TL ve üzeri alışverişlerde 950 TL Machka Puan kazan
 MARKA: Machka
 SEKTÖR: Giyim
@@ -528,7 +528,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 13/78 ---
+--- CHIPPIN KAMPANYA 13/79 ---
 BAŞLIK: NetWork'te 3.000 TL'ye varan Worldpuan hediye
 MARKA: NetWork
 SEKTÖR: Giyim
@@ -569,7 +569,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 14/78 ---
+--- CHIPPIN KAMPANYA 14/79 ---
 BAŞLIK: Burger King®, Popeyes®, Arby's®, Sbarro®, Subway®, Usta Dönerci®, Usta Pideci®'de 200 TL üzeri alışverişlerde 100 TL  Worldpuan kazan
 MARKA: Burger King
 SEKTÖR: Yeme-İçme
@@ -614,7 +614,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 15/78 ---
+--- CHIPPIN KAMPANYA 15/79 ---
 BAŞLIK: Beko'da seçili ürünlerde 2.900 TL'ye varan avantaj
 MARKA: Beko
 SEKTÖR: Beyaz Eşya
@@ -645,7 +645,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 16/78 ---
+--- CHIPPIN KAMPANYA 16/79 ---
 BAŞLIK: Arçelik'te seçili ürünlerde 2.900 TL'ye varan avantaj
 MARKA: Arçelik
 SEKTÖR: Beyaz Eşya
@@ -674,7 +674,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 17/78 ---
+--- CHIPPIN KAMPANYA 17/79 ---
 BAŞLIK: Kim Market'te 500 TL ve üzeri alışverişlerde toplam 250 TL Puan hediye
 MARKA: Kim Market
 SEKTÖR: Gıda Market
@@ -724,7 +724,7 @@ Kim Market, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampa
 World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek hatalardan Yapı Kredi sorumlu tutulamaz.
 
 
---- CHIPPIN KAMPANYA 18/78 ---
+--- CHIPPIN KAMPANYA 18/79 ---
 BAŞLIK: Divarese'de 10.000 TL ve üzeri alışverişe 1.000 TL Worldpuan hediye
 MARKA: Divarese
 SEKTÖR: Giyim
@@ -765,7 +765,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 19/78 ---
+--- CHIPPIN KAMPANYA 19/79 ---
 BAŞLIK: Evidea'da her ödemede %2 ChipPuan'a ek 1.250 TL ve üzeri alışverişe toplam 250 TL puan
 MARKA: Evidea
 SEKTÖR: Ev Dekorasyon
@@ -817,7 +817,7 @@ Kampanyanın adil şekilde yürütülmesini teminen, ticari amaçla veya olağan
 Detaylar World Mobil'de.
 
 
---- CHIPPIN KAMPANYA 20/78 ---
+--- CHIPPIN KAMPANYA 20/79 ---
 BAŞLIK: Arçelik'te Kurutmalı Çamaşır Makinesi alışverişine 3.000 TL avantaj
 MARKA: Arçelik
 SEKTÖR: Beyaz Eşya
@@ -852,7 +852,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 21/78 ---
+--- CHIPPIN KAMPANYA 21/79 ---
 BAŞLIK: Ipekyol'da 4.500 TL üzeri alışverişlerde 800 TL Ipekyol Puan hediye
 MARKA: Ipekyol
 SEKTÖR: Giyim
@@ -901,7 +901,7 @@ NASIL ÖDENİR?
  Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 22/78 ---
+--- CHIPPIN KAMPANYA 22/79 ---
 BAŞLIK: Happy Center'da 500 TL ve üzeri alışverişlerde toplam 250 TL puan hediye
 MARKA: Happy Center
 SEKTÖR: Gıda Market
@@ -949,7 +949,7 @@ Happy Center, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kam
 Detaylar World Mobil'de.
 
 
---- CHIPPIN KAMPANYA 23/78 ---
+--- CHIPPIN KAMPANYA 23/79 ---
 BAŞLIK: Kiğılı'da 5.000 TL ve üzeri alışverişlerde 250 TL ChipPuan hediye
 MARKA: Kiğılı
 SEKTÖR: Giyim
@@ -978,7 +978,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 24/78 ---
+--- CHIPPIN KAMPANYA 24/79 ---
 BAŞLIK: Hotiç'te 250 TL ChipPuan hesabında
 MARKA: Hotiç Ayakkabı
 SEKTÖR: Giyim
@@ -1009,7 +1009,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 25/78 ---
+--- CHIPPIN KAMPANYA 25/79 ---
 BAŞLIK: Koçtaş'ta %2,99 Faizli World Pay Alışveriş Kredisi Fırsatı
 MARKA: Koçtaş
 SEKTÖR: Ev Dekorasyon
@@ -1045,7 +1045,7 @@ Kredi başvuruları, bankamız kredi politikaları çerçevesinde değerlendiril
 Yapı Kredi, Chippin ve Koçtaş tüm kampanyalarda değişiklik yapma ve durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 26/78 ---
+--- CHIPPIN KAMPANYA 26/79 ---
 BAŞLIK: Arçelik'te Hava Soğutucu alışverişine 1.100 TL'ye varan avantaj
 MARKA: Arçelik
 SEKTÖR: Beyaz Eşya
@@ -1084,7 +1084,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 27/78 ---
+--- CHIPPIN KAMPANYA 27/79 ---
 BAŞLIK: Mudo'da her ödemede %2 ChipPuan hediye
 MARKA: Mudo
 SEKTÖR: Giyim
@@ -1110,7 +1110,7 @@ Kazanılan ChipPuan'lar 30 gün sonra kullanılabilir.
 Chippin ve Mudo kampanya koşullarını değiştirme hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 28/78 ---
+--- CHIPPIN KAMPANYA 28/79 ---
 BAŞLIK: Arçelik'te Isıtıcı alışverişine 1.300 TL avantaj
 MARKA: Arçelik
 SEKTÖR: Beyaz Eşya
@@ -1149,7 +1149,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 29/78 ---
+--- CHIPPIN KAMPANYA 29/79 ---
 BAŞLIK: Beko'da Isıtıcı alışverişine 1.300 TL avantaj
 MARKA: Beko
 SEKTÖR: Beyaz Eşya
@@ -1188,7 +1188,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 30/78 ---
+--- CHIPPIN KAMPANYA 30/79 ---
 BAŞLIK: Migros'ta 1.000 TL ve üzeri alışverişlerde toplam 150 TL Worldpuan hediye
 MARKA: Migros
 SEKTÖR: Gıda Market
@@ -1234,7 +1234,7 @@ Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi kartı, bank
 Migros, Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 31/78 ---
+--- CHIPPIN KAMPANYA 31/79 ---
 BAŞLIK: Abdullah Kiğılı'da 8.000 TL ve üzeri alışverişlerde 400 TL ChipPuan hediye
 MARKA: Abdullah Kiğılı
 SEKTÖR: Giyim
@@ -1263,7 +1263,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan ""Ödeme Yap"" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 32/78 ---
+--- CHIPPIN KAMPANYA 32/79 ---
 BAŞLIK: Adore Mobilya'da 25.000 TL ve üzeri alışverişe 1.000 TL Worldpuan
 MARKA: Adore Mobilya
 SEKTÖR: Ev Dekorasyon
@@ -1319,7 +1319,7 @@ Kampanya kapsamındaki işlemler mutlaka World Üye İşyerlerindeki Yapı Kredi
 Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi kartı, banka kartı ve sanal kart işlem verileriniz, Kampanya 1-31 Aralık 2026 tarihleri arasında, Bankalara ait fiziki ve sanal POS'lardan toplanacaktır. Kişisel verileriniz, kampanya koşullarını sağlayıp -sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş ("Yapı Kredi") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/haberler/detay/52207
 
 
---- CHIPPIN KAMPANYA 33/78 ---
+--- CHIPPIN KAMPANYA 33/79 ---
 BAŞLIK: World'ün 35. yılına özel Kiğılı'da 635 TL Worldpuan hediye
 MARKA: Kiğılı
 SEKTÖR: Giyim
@@ -1357,7 +1357,7 @@ Business kartlar, Eko Kartlar ve Worldpuan kullanılarak yapılan alışverişle
 Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir. Yapı ve Kredi Bankası A.Ş. ve Kiğılı Giyim Ticaret A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar. Yazım hataları bağlayıcı değildir. Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz Kişisel verileriniz, kampanya koşullarını sağlayıp sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş ("Yapı Kredi") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/kvkk
 
 
---- CHIPPIN KAMPANYA 34/78 ---
+--- CHIPPIN KAMPANYA 34/79 ---
 BAŞLIK: 4.000 TL üzeri alışverişlerde 500 TL'ye varan ChipPuan hediye
 MARKA: Madame Coco
 SEKTÖR: Ev Tekstil
@@ -1392,7 +1392,7 @@ Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen
 Chippin ve Madame Coco kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 35/78 ---
+--- CHIPPIN KAMPANYA 35/79 ---
 BAŞLIK: Civil'de 75 TL ChipPuan kazan
 MARKA: Civil
 SEKTÖR: Giyim
@@ -1416,7 +1416,7 @@ ChipPuan'ların kullanım süresi 1 (bir) aydır. 1 (bir) ayın sonunda kullanı
 Chippin ve Civil kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 36/78 ---
+--- CHIPPIN KAMPANYA 36/79 ---
 BAŞLIK: World Pay alışveriş kredisiyle 12 ay vadeye kadar %2,99 faiz imkanı
 MARKA: Setur
 SEKTÖR: Turizm
@@ -1454,7 +1454,7 @@ Yapı Kredi, Chippin ve Setur kampanyayı dilediği zaman durdurma, süresini uz
 Katılım koşullarını siteden takip etmek kullanıcının sorumluluğundadır.
 
 
---- CHIPPIN KAMPANYA 37/78 ---
+--- CHIPPIN KAMPANYA 37/79 ---
 BAŞLIK: Beko'da Hava Soğutucu alışverişine 1.100 TL'ye varan avantaj
 MARKA: Beko
 SEKTÖR: Beyaz Eşya
@@ -1493,7 +1493,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 38/78 ---
+--- CHIPPIN KAMPANYA 38/79 ---
 BAŞLIK: CarrefourSA'da 1.000 TL üzeri alışverişlerde toplam 150 TL Worldpuan hediye
 MARKA: CarrefourSA
 SEKTÖR: Gıda Market
@@ -1543,7 +1543,7 @@ Yapı ve Kredi Bankası A.Ş. ve CarrefourSA Carrefour Sabancı Ticaret Merkezi 
 Detaylı kampanya koşulları World Mobil uygulamasında yer almaktadır.
 
 
---- CHIPPIN KAMPANYA 39/78 ---
+--- CHIPPIN KAMPANYA 39/79 ---
 BAŞLIK: Mudo Concept'te her ödemede %2 ChipPuan hediye
 MARKA: Mudo Concept
 SEKTÖR: Ev Dekorasyon
@@ -1569,7 +1569,7 @@ Kazanılan ChipPuan'lar 30 gün sonra kullanılabilir.
 Chippin ve Mudo kampanya koşullarını değiştirme hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 40/78 ---
+--- CHIPPIN KAMPANYA 40/79 ---
 BAŞLIK: Vivense'de 25.000 TL ve üzeri alışverişe 1.000 TL Worldpuan
 MARKA: Vivense
 SEKTÖR: Ev Dekorasyon
@@ -1615,7 +1615,7 @@ Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi kartı, bank
 Vivense Chippin ve Yapı Kredi kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar. Yazım hataları bağlayıcı
 
 
---- CHIPPIN KAMPANYA 41/78 ---
+--- CHIPPIN KAMPANYA 41/79 ---
 BAŞLIK: Twist'te 4.500 TL ve üzeri alışverişlerde 800 TL Twist Puan
 MARKA: Twist
 SEKTÖR: Giyim
@@ -1664,7 +1664,7 @@ NASIL ÖDENİR?
 Chippin ile ödeme yapabilmek için öncelikle kredi kartını Chippin'e eklemen ya da masterpass hesabını Chippin ile eşleştirmen gerekmektedir. Ödeme anında kasa görevlisine ödemeyi Chippin ile yapacağını söyledikten sonra Chippin ana sayfada bulunan "Ödeme Yap" butonuna basıp açılacak ekranda yer alan Chippin numaranı kasa görevlisine söylemen gerekmektedir. Kasa görevlisi Chippin numaranı kasada ilgili alana girdikten sonra gelecek ödeme onay ekranından işlemi onayladıktan sonra ödeme tamamlanacak.
 
 
---- CHIPPIN KAMPANYA 42/78 ---
+--- CHIPPIN KAMPANYA 42/79 ---
 BAŞLIK: World'ün 35. yılına özel Abdullah Kiğılı'da 1.035 TL Worldpuan hediye
 MARKA: Abdullah Kiğılı
 SEKTÖR: Giyim
@@ -1702,7 +1702,7 @@ Business kartlar, Eko Kartlar ve Worldpuan kullanılarak yapılan alışverişle
 Kampanya kapsamındaki işlemlerin, kampanyaya dahil olan Yapı Kredi World Üye İşyerindeki, Yapı Kredi Bankası World POS Sistemi üzerinden geçmesi gerekmektedir. Yapı ve Kredi Bankası A.Ş. ve Kiğılı Giyim Ticaret A.Ş. tüm kampanyalarda değişiklik yapma hakkını saklı tutar. Yazım hataları bağlayıcı değildir. Bu kampanyamıza katılımınızla birlikte, tarafınıza ait kredi ve banka kartı işlem verileriniz Kişisel verileriniz, kampanya koşullarını sağlayıp sağlamadığınızı tespit ve takip edebilmek ve kampanya koşulları doğrultusunda sizi kampanyadan yararlandırabilmek amacıyla veri sorumlusu sıfatıyla Yapı ve Kredi Bankası A.Ş ("Yapı Kredi") tarafından işlenecektir. Kişisel verilerinizin işlenmesi ile ilgili ayrıntılı bilgi için Yapı ve Kredi Bankası Müşterileri Kişisel Verilerin İşlenmesi Aydınlatma Metni'ni okuyabilirsiniz. Metni okumak için: https://www.yapikredi.com.tr/yapi-kredi-hakkinda/kvkk
 
 
---- CHIPPIN KAMPANYA 43/78 ---
+--- CHIPPIN KAMPANYA 43/79 ---
 BAŞLIK: Enza Home, Hayata Enza Dokunuşu
 MARKA: Enza Home
 SEKTÖR: Ev Dekorasyon
@@ -1730,7 +1730,7 @@ TÜM PUANLARINI KOLAYCA HARCA!
 Ödeme esnasında ekranda birikmiş ChipPuan tutarını ve eğer Yapı Kredi World Kart ile ödüyorsan, Worldpuan'ını da göreceksin. Varsa daha önce kazandığın puanlarını kolayca kullanabilirsin.
 
 
---- CHIPPIN KAMPANYA 44/78 ---
+--- CHIPPIN KAMPANYA 44/79 ---
 BAŞLIK: Yataş'ta her ödemede %1 ChipPuan'a ek, 30.000 TL ve üzeri alışverişlerde Chippin'e özel toplam 1.000 TL Puan hediye
 MARKA: Enza Home
 SEKTÖR: Ev Dekorasyon
@@ -1774,7 +1774,7 @@ World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek
 Detaylı bilgi Yapı Kredi World Mobil'de.
 
 
---- CHIPPIN KAMPANYA 45/78 ---
+--- CHIPPIN KAMPANYA 45/79 ---
 BAŞLIK: Mudo Home'da her ödemede %2 ChipPuan hediye
 MARKA: Mudo Home
 SEKTÖR: Ev Tekstil
@@ -1800,7 +1800,7 @@ Kampanya boyunca her kullanıcı en fazla 1.000 TL, 1 yıl içerisinde maximum 1
 Chippin ve Mudo Home kampanya koşullarını değiştirme hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 46/78 ---
+--- CHIPPIN KAMPANYA 46/79 ---
 BAŞLIK: Tıkla Gelsin'de 300 TL ve üzeri Gel Al siparişlerine özel 75 TL indirim
 MARKA: Tıkla Gelsin
 SEKTÖR: Belirtilmemiş
@@ -1832,7 +1832,7 @@ Kupon kullanılarak verilen siparişin iptal veya iade edilmesi durumunda, kulla
 Chippin ve Tıkla Gelsin, kampanya şartlarında değişiklik yapma, kampanyayı sonlandırma veya durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 47/78 ---
+--- CHIPPIN KAMPANYA 47/79 ---
 BAŞLIK: English Home'da 1.500 TL ve üzeri alışverişlere özel %15 indirim
 MARKA: English Home
 SEKTÖR: Ev Tekstil
@@ -1874,8 +1874,8 @@ Görseller temsilidir.
 Chippin ve English Home, kampanya süresini ve koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 48/78 ---
-BAŞLIK: Digiturk'ten, Chippin'e özel Yıldız Dolu Full Paket 199 TL/Ay
+--- CHIPPIN KAMPANYA 48/79 ---
+BAŞLIK: Digiturk'ten, Chippin'e özel Yıldız Dolu Full Paket 259 TL /Ay başlayan fiyatlarla
 MARKA: Digiturk
 SEKTÖR: Belirtilmemiş
 KAMPANYA ID: O2LC1BE8UCJBFBUFOVVUA5YJNR49Z90Y
@@ -1883,15 +1883,16 @@ LINK: https://www.chippin.com/kampanyalar
 SON TARİH: 2026-12-31T23:59:00
 
 KAMPANYA KOŞULLARI:
-Kampanya 05 Haziran - 31 Aralık 2026 tarihleri arasında geçerlidir.
+Kampanya 31.05.2027 tarihine kadar geçerlidir.
 
 Chippin'lilere özel üyelik fiyatları aşağıdaki gibidir:
 
-Kutusuz Öğrenci Paketi (Cep & Tablet): Kredi kartıyla 199 TL/ay
-Kutusuz Yıldız Dolu Paket (beIN CONNECT): Kredi kartıyla 589 TL/ay
-Kutulu Yıldız Dolu Paket (Uydu Alıcısı + beIN CONNECT): Kredi kartıyla 669 TL/ay veya faturalı 769 TL/ay
+Kutusuz Genç Paketi (Cep & Tablet): Kredi kartıyla 259 TL/ay
+Kutusuz Taraftar Paketi (beIN CONNECT): Kredi kartıyla 479 TL/ay
+Kutusuz Yıldız Dolu Paketi (beIN CONNECT): Kredi kartıyla 589 TL/ay
+Kutulu Yıldız Dolu Paketi (Uydu Alıcısı): Kredi kartıyla 669 TL/ay veya faturalı 769 TL/ay
 
-Paket kapsamında Trendyol Süper Lig, Trendyol 1. Lig, İngiltere Premier Lig, Fransa Ligue 1 ve Ligue 2, Portekiz Ligi, Türkiye Basketbol Ligi, WTA ve Formula 1 yayınlarının yanı sıra film, dizi, belgesel, spor ve çocuk kanallarına erişim sağlanabilir.
+Tercih edilen paket kapsamında Trendyol Süper Lig, Trendyol 1. Lig, İngiltere Premier Lig, Fransa Ligue 1 ve Ligue 2, Portekiz Ligi, Türkiye Basketbol Ligi, WTA ve Formula 1 yayınlarının yanı sıra film, dizi, belgesel, spor ve çocuk kanallarına erişim sağlanabilir.
 
 Kampanya kapsamında kutulu ve kutusuz paket seçeneklerinden yararlanılabilir.
 
@@ -1901,7 +1902,9 @@ Kampanya yalnızca yeni üyeliklerde geçerlidir.
 
 Kampanya kapsamında sunulan fiyatlar, 12 ay abonelik taahhüdü verilmesi durumunda geçerlidir.
 
-beIN CONNECT paketleri web, cep telefonu, tablet ve Smart TV üzerinden izlenebilir. Kutusuz Öğrenci Paketi yalnızca cep telefonu ve tablet üzerinden izlenebilir.
+beIN CONNECT paketleri web, cep telefonu, tablet ve Smart TV üzerinden izlenebilir. Kutusuz Genç Paketi yalnızca cep telefonu ve tablet üzerinden izlenebilir. 
+
+Kampanya kapsamında Full HD yayın kalitesi sunulmaktadır.
 
 Kampanya kapsamında aktivasyon ücretsizdir.
 
@@ -1910,7 +1913,7 @@ Aboneliğin taahhüt süresi sona ermeden iptal edilmesi veya kampanya koşullar
 Chippin ve Digiturk, kampanya koşullarını değiştirme veya kampanyayı sonlandırma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 49/78 ---
+--- CHIPPIN KAMPANYA 49/79 ---
 BAŞLIK: Digiturk'ten Chippin'e özel İnternet Paketi 719 TL/Ay
 MARKA: Digiturk
 SEKTÖR: Belirtilmemiş
@@ -1946,7 +1949,7 @@ Digiturk, kanal veya paket içeriğini değiştirme hakkını saklı tutar.
 Chippin ve Digiturk, kampanya koşullarını değiştirme ve kampanyayı sonlandırma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 50/78 ---
+--- CHIPPIN KAMPANYA 50/79 ---
 BAŞLIK: Divanev, Yaşam Alanına Tarz Katar
 MARKA: Divanev
 SEKTÖR: Ev Dekorasyon
@@ -1974,7 +1977,7 @@ TÜM PUANLARINI KOLAYCA HARCA!
 Ödeme esnasında ekranda birikmiş ChipPuan tutarını ve eğer Yapı Kredi World Kart ile ödüyorsan, Worldpuan'ını da göreceksin. Varsa daha önce kazandığın puanlarını kolayca kullanabilirsin.
 
 
---- CHIPPIN KAMPANYA 51/78 ---
+--- CHIPPIN KAMPANYA 51/79 ---
 BAŞLIK: Aygaz'da ek 2.500 TL indirim
 MARKA: Aygaz
 SEKTÖR: Akaryakıt & LPG
@@ -2004,7 +2007,7 @@ Kampanya süresince verilen siparişlerde herhangi bir değişiklik (sipariş ip
 Kampanya stoklarla sınırlıdır.
 
 
---- CHIPPIN KAMPANYA 52/78 ---
+--- CHIPPIN KAMPANYA 52/79 ---
 BAŞLIK: Çelebi Platinum lounge hizmetinde geçerli %20 indirim
 MARKA: Çelebi Platinum
 SEKTÖR: Belirtilmemiş
@@ -2030,7 +2033,7 @@ Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşı
 Chippin ve Çelebi Platinum kampanyayı durdurma, sona erdirme, kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 53/78 ---
+--- CHIPPIN KAMPANYA 53/79 ---
 BAŞLIK: Chippin kullanıcıları Trafik'te %2, Kasko'da %4 ve Sağlık (TSS-ÖSS) sigortalarında %10 indirim kazanıyor
 MARKA: sigortam.net
 SEKTÖR: Sigortacılık
@@ -2068,7 +2071,7 @@ Kampanya, Sigortam.net'in farklı kampanyaları ile birleştirilemez.
 Sigortam.net ve Chippin kampanya koşullarında değişiklik yapma ve kampanyayı sonlandırma hakları saklıdır.
 
 
---- CHIPPIN KAMPANYA 54/78 ---
+--- CHIPPIN KAMPANYA 54/79 ---
 BAŞLIK: Yataş'ta her ödemede %1 ChipPuan'a ek, 30.000 TL ve üzeri alışverişlerde Chippin'e özel toplam 1.000 TL Puan hediye
 MARKA: Divanev
 SEKTÖR: Ev Dekorasyon
@@ -2112,7 +2115,7 @@ World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek
 Detaylı bilgi Yapı Kredi World Mobil'de.
 
 
---- CHIPPIN KAMPANYA 55/78 ---
+--- CHIPPIN KAMPANYA 55/79 ---
 BAŞLIK: Migros Hemen'de 600 TL ve üzeri alışverişe 300 TL indirim
 MARKA: Migros Hemen
 SEKTÖR: Belirtilmemiş
@@ -2152,7 +2155,35 @@ Migros Hemen (Dijital Platform Gıda Hizmetleri A.Ş.) ve Chippin kampanya koşu
 Detaylı bilgi için Migros uygulaması içerisindeki Canlı Yardım alanından destek alabilirsiniz.
 
 
---- CHIPPIN KAMPANYA 56/78 ---
+--- CHIPPIN KAMPANYA 56/79 ---
+BAŞLIK: Decorelax'ta Chippin'lilere özel 200 TL indirim
+MARKA: Decorelax
+SEKTÖR: Belirtilmemiş
+KAMPANYA ID: TN7DM98J42YR9W1531D6JCHOVBPSVMLZ
+LINK: https://www.chippin.com/kampanyalar
+SON TARİH: 2026-12-31T23:59:00
+
+KAMPANYA KOŞULLARI:
+Kampanya 21 -31 Aralık 2026 tarihleri arasında geçerlidir.
+
+Chippin'lilere özel, Decorelax'ta 1.500 TL ve üzeri alışverişlerde 200 TL indirim fırsatı sunulmaktadır.
+
+Kampanya yalnızca www.decorelax.com üzerinden gerçekleştirilen alışverişlerde geçerlidir.
+
+Kampanyadan yararlanmak için Chippin üzerinden alınan kampanya kodunun, Decorelax web sitesinde sepet tamamlama aşamasında yer alan "Hediye Çeki Kullan" alanına girilmesi gerekmektedir.
+
+Her kullanıcı kampanyadan yalnızca bir kez yararlanabilir.
+
+Kampanya tüm ürünlerde geçerlidir.
+
+Kampanya, Decorelax web sitesinde yer alan diğer tüm kampanyalarla birleştirilebilir.
+
+Kampanya kodunun kullanımı sırasında yaşanabilecek sorunlar için 0532 139 47 59 numaralı telefon veya info@decorelax.com e-posta adresi üzerinden Decorelax ile iletişime geçilebilir.
+
+Chippin ve Decorelax, kampanya koşullarını değiştirme veya kampanyayı sonlandırma hakkını saklı tutar.
+
+
+--- CHIPPIN KAMPANYA 57/79 ---
 BAŞLIK: FLO mağazalarında geçerli %15 indirim
 MARKA: FLO
 SEKTÖR: Giyim
@@ -2186,7 +2217,7 @@ Kod kullanım esnasında, teknik bir sorun ile karşılaşılması halinde 0850 
 Chippin ve FLO kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 57/78 ---
+--- CHIPPIN KAMPANYA 58/79 ---
 BAŞLIK: FLO'da 3.000 TL ve üzeri alışverişlerde 500 TL indirim
 MARKA: FLO
 SEKTÖR: Giyim
@@ -2220,7 +2251,7 @@ Kod kullanım esnasında, teknik bir sorun ile karşılaşılması halinde 0850 
 Chippin ve FLO kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 58/78 ---
+--- CHIPPIN KAMPANYA 59/79 ---
 BAŞLIK: Hoş geldin Dürümle
 MARKA: Dürümle
 SEKTÖR: Yeme-İçme
@@ -2250,7 +2281,7 @@ TÜM PUANLARINI KOLAYCA HARCA!
 Ödeme esnasında ekranda birikmiş ChipPuan tutarını ve eğer Yapı Kredi World Kart ile ödüyorsan, Worldpuan'ını da göreceksin. Varsa daha önce kazandığın puanlarını kolayca kullanabilirsin.
 
 
---- CHIPPIN KAMPANYA 59/78 ---
+--- CHIPPIN KAMPANYA 60/79 ---
 BAŞLIK: Aygaz Mobil'de %15 İndirim
 MARKA: Aygaz
 SEKTÖR: Akaryakıt & LPG
@@ -2278,7 +2309,7 @@ Kampanyadan aynı üründen en fazla 3, aynı sepette ve toplamda en fazla 10 ad
 Aygaz ve Chippin kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 60/78 ---
+--- CHIPPIN KAMPANYA 61/79 ---
 BAŞLIK: Türkasistans 10'lu İç-Dış Araç Yıkama Paketi 7.500 TL yerine sadece 3.990 TL
 MARKA: Türkasistans
 SEKTÖR: Belirtilmemiş
@@ -2312,7 +2343,7 @@ Kod kullanımı veya ödeme işlemi sırasında yaşanabilecek sorunlar için 08
 Chippin ve Türkasistans, kampanyayı durdurma veya sona erdirme, kampanya kapsamı ve koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 61/78 ---
+--- CHIPPIN KAMPANYA 62/79 ---
 BAŞLIK: Puma'da %15 indirim
 MARKA: Puma
 SEKTÖR: Giyim
@@ -2340,7 +2371,7 @@ Kampanyaya Fenerbahçe Spor Kulübü, Galatasaray Spor Kulübü, Türkiye Voleyb
 Chippin ve Puma kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 62/78 ---
+--- CHIPPIN KAMPANYA 63/79 ---
 BAŞLIK: Aygaz'da ek 1.000 TL indirim
 MARKA: Aygaz
 SEKTÖR: Akaryakıt & LPG
@@ -2370,7 +2401,7 @@ Kampanya süresince verilen siparişlerde herhangi bir değişiklik (sipariş ip
 Kampanya stoklarla sınırlıdır.
 
 
---- CHIPPIN KAMPANYA 63/78 ---
+--- CHIPPIN KAMPANYA 64/79 ---
 BAŞLIK: Türkasistans Periyodik Bakım Paketi 15.000 TL yerine 9.900 TL üstelik 8 Taksitle
 MARKA: Türkasistans
 SEKTÖR: Belirtilmemiş
@@ -2424,7 +2455,7 @@ Kod kullanımı veya ödeme işlemi sırasında yaşanabilecek sorunlar için 08
 Chippin ve Türkasistans, kampanyayı durdurma veya sona erdirme, kampanya kapsamı ve koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 64/78 ---
+--- CHIPPIN KAMPANYA 65/79 ---
 BAŞLIK: Migros Sanal Market'te 1.000 TL ve üzeri alışverişe 300 TL indirim
 MARKA: Migros Sanal Market
 SEKTÖR: Belirtilmemiş
@@ -2466,7 +2497,7 @@ Migros Sanal Market (Dijital Platform Gıda Hizmetleri AŞ) ve Chippin kampanya 
 Detaylı bilgi için Migros uygulaması içerisindeki Canlı Yardım alanından destek alabilirsiniz.
 
 
---- CHIPPIN KAMPANYA 65/78 ---
+--- CHIPPIN KAMPANYA 66/79 ---
 BAŞLIK: Reebok'ta 4.500 TL ve üzeri alışverişlerde 700 TL indirim
 MARKA: Reebok
 SEKTÖR: Giyim
@@ -2500,7 +2531,7 @@ Kod kullanım esnasında, teknik bir sorun ile karşılaşılması halinde 0850 
 Chippin ve Reebok kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 66/78 ---
+--- CHIPPIN KAMPANYA 67/79 ---
 BAŞLIK: Bilet.com'dan 10.000 TL ve üzeri otel rezervasyonunda 2.500 TL indirim
 MARKA: bilet.com
 SEKTÖR: Turizm
@@ -2526,7 +2557,7 @@ Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşı
 Chippin ve Bilet.com kampanyayı durdurma, sona erdirme, kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 67/78 ---
+--- CHIPPIN KAMPANYA 68/79 ---
 BAŞLIK: Yataş Bedding, Uyku Uzmanı
 MARKA: Yataş Bedding
 SEKTÖR: Ev Dekorasyon
@@ -2554,7 +2585,7 @@ TÜM PUANLARINI KOLAYCA HARCA!
 Ödeme esnasında ekranda birikmiş ChipPuan tutarını ve eğer Yapı Kredi World Kart ile ödüyorsan, Worldpuan'ını da göreceksin. Varsa daha önce kazandığın puanlarını kolayca kullanabilirsin.
 
 
---- CHIPPIN KAMPANYA 68/78 ---
+--- CHIPPIN KAMPANYA 69/79 ---
 BAŞLIK: Yataş'ta her ödemede %1 ChipPuan'a ek, 30.000 TL ve üzeri alışverişlerde Chippin'e özel toplam 1.000 TL Puan hediye
 MARKA: Yataş Bedding
 SEKTÖR: Ev Dekorasyon
@@ -2598,7 +2629,7 @@ World Üye İşyerleri'nin bildirdiği kampanya bilgilerinde meydana gelebilecek
 Detaylı bilgi Yapı Kredi World Mobil'de.
 
 
---- CHIPPIN KAMPANYA 69/78 ---
+--- CHIPPIN KAMPANYA 70/79 ---
 BAŞLIK: Budget araç kiralamalarında geçerli Chippin'lilere özel %30 indirim
 MARKA: Budget
 SEKTÖR: Otomotiv
@@ -2662,7 +2693,7 @@ Kampanya; yalnızca kısa dönem günlük kiralamalarda geçerli olup uzun döne
 *Liste Fiyatı: Budget web sitesi ve Budget mobil uygulama içerisinde ana sayfada "ofiste ödeme fiyatı" olarak da ifade edilmektedir.
 
 
---- CHIPPIN KAMPANYA 70/78 ---
+--- CHIPPIN KAMPANYA 71/79 ---
 BAŞLIK: Bilet.com'dan transfer rezervasyonunda %20 indirim
 MARKA: bilet.com
 SEKTÖR: Turizm
@@ -2688,7 +2719,7 @@ Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşı
 Chippin ve Bilet.com kampanyayı durdurma, sona erdirme, kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 71/78 ---
+--- CHIPPIN KAMPANYA 72/79 ---
 BAŞLIK: DOGO Store'da %20 indirim
 MARKA: dogostore.com
 SEKTÖR: Giyim
@@ -2714,7 +2745,7 @@ Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşı
 Chippin ve DOGO Store kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 72/78 ---
+--- CHIPPIN KAMPANYA 73/79 ---
 BAŞLIK: Sigortam.net'ten vademde hatırlat fırsatı
 MARKA: sigortam.net
 SEKTÖR: Sigortacılık
@@ -2728,7 +2759,7 @@ Vademde Hatırlat ile, henüz vade tarihi gelmemiş Chippin kullanıcıları for
 Formu doldurarak Vademde Hatırlat hizmetinden yararlanmak için ''VADEMDE HATIRLAT'' butonuna tıklayın.
 
 
---- CHIPPIN KAMPANYA 73/78 ---
+--- CHIPPIN KAMPANYA 74/79 ---
 BAŞLIK: Yayla Bakliyat'ta 1.000 TL ve üzeri alışverişlerde 250 TL indirim
 MARKA: Yayla
 SEKTÖR: Gıda Market
@@ -2758,7 +2789,7 @@ Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşı
 Chippin ve Yayla Bakliyat kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 74/78 ---
+--- CHIPPIN KAMPANYA 75/79 ---
 BAŞLIK: Bilet.com'dan Yunanistan feribot biletlerinde 300 TL indirim
 MARKA: bilet.com
 SEKTÖR: Turizm
@@ -2788,7 +2819,7 @@ Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşı
 Chippin ve Bilet.com kampanyayı durdurma, sona erdirme, kampanya kapsamını ve koşullarını değiştirme hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 75/78 ---
+--- CHIPPIN KAMPANYA 76/79 ---
 BAŞLIK: Chippin'e özel Europcar araç kiralamalarında %30'a varan indirim fırsatı
 MARKA: Europcar
 SEKTÖR: Otomotiv
@@ -2818,7 +2849,7 @@ Kod kullanarak ödeme işlemi sırasında herhangi bir problem ile karşılaşı
 Chippin ve Europcar kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 76/78 ---
+--- CHIPPIN KAMPANYA 77/79 ---
 BAŞLIK: TakeASim'de %30 indirim
 MARKA: TakeASim
 SEKTÖR: Belirtilmemiş
@@ -2850,7 +2881,7 @@ Satın alma veya ödeme işlemleri sırasında yaşanabilecek teknik sorunlar i�
 TakeASim ve Chippin, kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.
 
 
---- CHIPPIN KAMPANYA 77/78 ---
+--- CHIPPIN KAMPANYA 78/79 ---
 BAŞLIK: Avis araç kiralamalarında %30 indirim
 MARKA: AVIS
 SEKTÖR: Otomotiv
@@ -2912,7 +2943,7 @@ Kampanya; yalnızca kısa dönem günlük kiralamalarda geçerli olup uzun döne
 *Liste Fiyatı: Avis web sitesi ve Avis mobil uygulama içerisinde ana sayfada "ofiste ödeme fiyatı" olarak da ifade edilmektedir.
 
 
---- CHIPPIN KAMPANYA 78/78 ---
+--- CHIPPIN KAMPANYA 79/79 ---
 BAŞLIK: Pocket eSIM'de %25 indirim
 MARKA: Pocket eSİM
 SEKTÖR: Elektronik
