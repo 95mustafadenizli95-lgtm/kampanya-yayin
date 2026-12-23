@@ -1,9 +1,9 @@
-=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (22/12/2026 04:34) ===
-TOPLANAN BENZERSİZ KAMPANYA: 49
-KONTROL TARİHİ: 22 Aralık 2026
+=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (23/12/2026 04:34) ===
+TOPLANAN BENZERSİZ KAMPANYA: 52
+KONTROL TARİHİ: 23 Aralık 2026
 
 
---- MASTERPASS KAMPANYA 1/49 ---
+--- MASTERPASS KAMPANYA 1/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/uefa-champions-league-kosullar-c125
 KAYNAK: DETAY SAYFASI
@@ -21,7 +21,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 2/49 ---
+--- MASTERPASS KAMPANYA 2/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/yeni-yil-trendyol-surpriz-indirim-c145
 KAYNAK: DETAY SAYFASI
@@ -39,7 +39,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 3/49 ---
+--- MASTERPASS KAMPANYA 3/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/lc-waikikida-500-tl-indirim-c121
 KAYNAK: DETAY SAYFASI
@@ -57,7 +57,25 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 4/49 ---
+--- MASTERPASS KAMPANYA 4/52 ---
+BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
+LINK: https://www.masterpassturkiye.com/kampanya/vakkorama-alisverislerinde-yuzde10-indirim-c143
+KAYNAK: DETAY SAYFASI
+SON TARİH BELİRTİLMEMİŞ
+Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
+Sayın Kullanıcımız,
+Masterpass ve Masterpass+ hizmetleri kapsamında işlenen kişisel verilerinize ilişkin veri sorumlusu, Mastercard Europe SA'dan Mastercard Middle East Africa FZ-LLC'ye geçmiştir. Bu değişiklik kapsamında Kullanım Koşulları ve Aydınlatma Metni güncellenmiştir.
+Değişikliklere ilişkin bilgilendirme, sistemimizde kayıtlı iletişim bilginiz olan cep telefonu numaranıza SMS yoluyla iletilmiştir. Bu bilgilendirme, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 10. maddesinde düzenlenen aydınlatma yükümlülüğünün yerine getirilmesi amacıyla yapılmıştır.
+Güncellenen metinlere aşağıdaki bağlantılar üzerinden ulaşabilirsiniz:
+Kullanım Koşulları | Masterpass Türkiye
+Kişisel Verilerin Korunması | Masterpass Türkiye
+Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayınız.
+Saygılarımızla,
+Masterpass
+Tamam
+
+
+--- MASTERPASS KAMPANYA 5/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/carrefoursada-150-tl-carrefoursa-puan-hediye-c119
 KAYNAK: DETAY SAYFASI
@@ -75,7 +93,25 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 5/49 ---
+--- MASTERPASS KAMPANYA 6/52 ---
+BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
+LINK: https://www.masterpassturkiye.com/kampanya/vakko-alisverislerinde-yuzde10-indirim-c137
+KAYNAK: DETAY SAYFASI
+SON TARİH BELİRTİLMEMİŞ
+Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
+Sayın Kullanıcımız,
+Masterpass ve Masterpass+ hizmetleri kapsamında işlenen kişisel verilerinize ilişkin veri sorumlusu, Mastercard Europe SA'dan Mastercard Middle East Africa FZ-LLC'ye geçmiştir. Bu değişiklik kapsamında Kullanım Koşulları ve Aydınlatma Metni güncellenmiştir.
+Değişikliklere ilişkin bilgilendirme, sistemimizde kayıtlı iletişim bilginiz olan cep telefonu numaranıza SMS yoluyla iletilmiştir. Bu bilgilendirme, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 10. maddesinde düzenlenen aydınlatma yükümlülüğünün yerine getirilmesi amacıyla yapılmıştır.
+Güncellenen metinlere aşağıdaki bağlantılar üzerinden ulaşabilirsiniz:
+Kullanım Koşulları | Masterpass Türkiye
+Kişisel Verilerin Korunması | Masterpass Türkiye
+Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayınız.
+Saygılarımızla,
+Masterpass
+Tamam
+
+
+--- MASTERPASS KAMPANYA 7/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/xiaomi-yuzde-onbese-varan-indirim-c128
 KAYNAK: DETAY SAYFASI
@@ -93,7 +129,25 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 6/49 ---
+--- MASTERPASS KAMPANYA 8/52 ---
+BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
+LINK: https://www.masterpassturkiye.com/kampanya/w-collectionda-yuzde-10-indirim-c144
+KAYNAK: DETAY SAYFASI
+SON TARİH BELİRTİLMEMİŞ
+Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
+Sayın Kullanıcımız,
+Masterpass ve Masterpass+ hizmetleri kapsamında işlenen kişisel verilerinize ilişkin veri sorumlusu, Mastercard Europe SA'dan Mastercard Middle East Africa FZ-LLC'ye geçmiştir. Bu değişiklik kapsamında Kullanım Koşulları ve Aydınlatma Metni güncellenmiştir.
+Değişikliklere ilişkin bilgilendirme, sistemimizde kayıtlı iletişim bilginiz olan cep telefonu numaranıza SMS yoluyla iletilmiştir. Bu bilgilendirme, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 10. maddesinde düzenlenen aydınlatma yükümlülüğünün yerine getirilmesi amacıyla yapılmıştır.
+Güncellenen metinlere aşağıdaki bağlantılar üzerinden ulaşabilirsiniz:
+Kullanım Koşulları | Masterpass Türkiye
+Kişisel Verilerin Korunması | Masterpass Türkiye
+Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayınız.
+Saygılarımızla,
+Masterpass
+Tamam
+
+
+--- MASTERPASS KAMPANYA 9/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/homemade-aromaterapide-1000-tl-indirim-c131
 KAYNAK: DETAY SAYFASI
@@ -111,7 +165,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 7/49 ---
+--- MASTERPASS KAMPANYA 10/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/yemeksepetinde-150-tl-indirim-c101
 KAYNAK: DETAY SAYFASI
@@ -129,7 +183,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 8/49 ---
+--- MASTERPASS KAMPANYA 11/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/letgo-plus-platinum-yuzde60-indirimli-c124
 KAYNAK: DETAY SAYFASI
@@ -147,7 +201,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 9/49 ---
+--- MASTERPASS KAMPANYA 12/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/gulshada-1000-tl-indirim-c120
 KAYNAK: DETAY SAYFASI
@@ -165,7 +219,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 10/49 ---
+--- MASTERPASS KAMPANYA 13/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-restoran-harcamalarinda-yuzde-15-indirim-c97
 KAYNAK: DETAY SAYFASI
@@ -183,7 +237,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 11/49 ---
+--- MASTERPASS KAMPANYA 14/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-duty-free-harcamalarinda-yuzde-15-indirim-c96
 KAYNAK: DETAY SAYFASI
@@ -201,7 +255,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 12/49 ---
+--- MASTERPASS KAMPANYA 15/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/fashfed-1000-tl-indirim-c93
 KAYNAK: DETAY SAYFASI
@@ -219,7 +273,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 13/49 ---
+--- MASTERPASS KAMPANYA 16/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/galataportta-otopark-1-tl-c2
 KAYNAK: DETAY SAYFASI
@@ -237,7 +291,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 14/49 ---
+--- MASTERPASS KAMPANYA 17/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/starbucks-1icecek-c116
 KAYNAK: DETAY SAYFASI
@@ -255,7 +309,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 15/49 ---
+--- MASTERPASS KAMPANYA 18/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/enuygunda-ucak-biletlerinde-1000-tlye-varan-indirim-c19
 KAYNAK: DETAY SAYFASI
@@ -273,7 +327,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 16/49 ---
+--- MASTERPASS KAMPANYA 19/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/google-play-harcamalarinda-yuzde-50-indirim-c1
 KAYNAK: DETAY SAYFASI
@@ -291,7 +345,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 17/49 ---
+--- MASTERPASS KAMPANYA 20/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/yurt-disi-otel-harcamalarinda-yuzde-10-indirim-c37
 KAYNAK: DETAY SAYFASI
@@ -309,7 +363,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 18/49 ---
+--- MASTERPASS KAMPANYA 21/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-hizli-gecis-c33
 KAYNAK: DETAY SAYFASI
@@ -327,7 +381,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 19/49 ---
+--- MASTERPASS KAMPANYA 22/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-buggy-hizmeti-c32
 KAYNAK: DETAY SAYFASI
@@ -345,7 +399,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 20/49 ---
+--- MASTERPASS KAMPANYA 23/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/igada-gecerli-ucretsiz-otopark-ve-vale-hizmeti-c31
 KAYNAK: DETAY SAYFASI
@@ -363,7 +417,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 21/49 ---
+--- MASTERPASS KAMPANYA 24/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/atelier-rebulde-1000-tl-indirim-c35
 KAYNAK: DETAY SAYFASI
@@ -381,7 +435,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 22/49 ---
+--- MASTERPASS KAMPANYA 25/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/sabiha-gokcen-dis-hatlarda-mastercarda-ozel-hizli-gecis-c16
 KAYNAK: DETAY SAYFASI
@@ -399,7 +453,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 23/49 ---
+--- MASTERPASS KAMPANYA 26/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/sabiha-gokcen-ic-hatlarda-mastercarda-ozel-hizli-gecis-c17
 KAYNAK: DETAY SAYFASI
@@ -417,7 +471,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 24/49 ---
+--- MASTERPASS KAMPANYA 27/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/marti-super-uye-paketi-alimlarinda-200-tl-indirim-c5
 KAYNAK: DETAY SAYFASI
@@ -435,7 +489,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 25/49 ---
+--- MASTERPASS KAMPANYA 28/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/progo-ile-havalimani-transferi-1500-tl-c10
 KAYNAK: DETAY SAYFASI
@@ -453,7 +507,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 26/49 ---
+--- MASTERPASS KAMPANYA 29/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/galataport-istanbul-deniz-dolmuslarinda-yuzde-50-indirim-c15
 KAYNAK: DETAY SAYFASI
@@ -471,7 +525,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 27/49 ---
+--- MASTERPASS KAMPANYA 30/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-sahiplerine-ozel-ucretsiz-dijital-kimlik-koruma-c18
 KAYNAK: DETAY SAYFASI
@@ -489,7 +543,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 28/49 ---
+--- MASTERPASS KAMPANYA 31/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/zorlu-psmde-mastercard-sahiplerine-bir-bilet-alana-ikinci-bilet-hediye-c20
 KAYNAK: DETAY SAYFASI
@@ -507,7 +561,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 29/49 ---
+--- MASTERPASS KAMPANYA 32/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/bookingcom-rezervasyonlarinda-yuzde-yediye-varan-cuzdan-kredisi-c80
 KAYNAK: DETAY SAYFASI
@@ -525,7 +579,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 30/49 ---
+--- MASTERPASS KAMPANYA 33/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/the-mastercard-collection-ile-tanisin-c79
 KAYNAK: DETAY SAYFASI
@@ -543,7 +597,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 31/49 ---
+--- MASTERPASS KAMPANYA 34/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ile-communitede-loyalty-statu-yukseltme-c110
 KAYNAK: DETAY SAYFASI
@@ -561,7 +615,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 32/49 ---
+--- MASTERPASS KAMPANYA 35/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-secili-havalimanlarinda-hizli-gecis-ucretsiz-c23
 KAYNAK: DETAY SAYFASI
@@ -579,7 +633,7 @@ Masterpass
 Tamam
 
 
---- MASTERPASS KAMPANYA 33/49 ---
+--- MASTERPASS KAMPANYA 36/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-secili-havalimanlarinda-lounge-girisi-ucretsiz-c24
 KAYNAK: DETAY SAYFASI
@@ -595,9 +649,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 34/49 ---
+--- MASTERPASS KAMPANYA 37/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-istanbul-havalimaninda-vale-hizmeti-ucretsiz-c21
 KAYNAK: DETAY SAYFASI
@@ -613,9 +672,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 35/49 ---
+--- MASTERPASS KAMPANYA 38/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-istanbul-havalimaninda-mastercarda-ozel-hizli-gecis-alanlarinda-sinirsiz-hizli-gecis-hakki-ucretsiz-c26
 KAYNAK: DETAY SAYFASI
@@ -631,9 +695,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 36/49 ---
+--- MASTERPASS KAMPANYA 39/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-uluslararasi-bilet-platformlarinda-cesitli-ayricaliklar-c42
 KAYNAK: DETAY SAYFASI
@@ -649,9 +718,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 37/49 ---
+--- MASTERPASS KAMPANYA 40/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-rezervasyon-uygulamalarinda-cesitli-ayricaliklar-c43
 KAYNAK: DETAY SAYFASI
@@ -667,9 +741,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 38/49 ---
+--- MASTERPASS KAMPANYA 41/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-kart-sahiplerine-iksv-kirmizi-lale-kart-ucretsiz-c27
 KAYNAK: DETAY SAYFASI
@@ -685,9 +764,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 39/49 ---
+--- MASTERPASS KAMPANYA 42/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/the-bulumsta-yuzde-20-indirim-c76
 KAYNAK: DETAY SAYFASI
@@ -703,9 +787,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 40/49 ---
+--- MASTERPASS KAMPANYA 43/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/mastercard-world-legend-sahiplerine-uber-ile-yurtdisi-seyahatlerde-yuzde-20-indirim-c41
 KAYNAK: DETAY SAYFASI
@@ -721,9 +810,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 41/49 ---
+--- MASTERPASS KAMPANYA 44/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/galeries-lafayette-haussmann-harcamalarinda-30-eur-nakit-iade-c102
 KAYNAK: DETAY SAYFASI
@@ -739,9 +833,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 42/49 ---
+--- MASTERPASS KAMPANYA 45/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/wl-telefon-sigortasi-ucretsiz-c105
 KAYNAK: DETAY SAYFASI
@@ -757,9 +856,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 43/49 ---
+--- MASTERPASS KAMPANYA 46/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ile-passoda-biletlerde-4000-tl-indirim-c99
 KAYNAK: DETAY SAYFASI
@@ -775,9 +879,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 44/49 ---
+--- MASTERPASS KAMPANYA 47/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-iga-buggy-c107
 KAYNAK: DETAY SAYFASI
@@ -793,9 +902,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 45/49 ---
+--- MASTERPASS KAMPANYA 48/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/muzeverse-1000-tl-indirim-c112
 KAYNAK: DETAY SAYFASI
@@ -811,9 +925,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 46/49 ---
+--- MASTERPASS KAMPANYA 49/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/birlesik-kralliktaki-annouskha-magazalarinda-percent-4-nakit-iade-c104
 KAYNAK: DETAY SAYFASI
@@ -829,9 +948,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 47/49 ---
+--- MASTERPASS KAMPANYA 50/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/world-legend-ucretsiz-istanbul-modern-aile-uyeligi-c111
 KAYNAK: DETAY SAYFASI
@@ -847,9 +971,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 48/49 ---
+--- MASTERPASS KAMPANYA 51/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/pamukkale-otobus-biletlerinde-600-tlye-varan-indirim-c117
 KAYNAK: DETAY SAYFASI
@@ -865,9 +994,14 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
---- MASTERPASS KAMPANYA 49/49 ---
+--- MASTERPASS KAMPANYA 52/52 ---
 BAŞLIK: Masterpass ve Masterpass+ Veri Sorumlusu Değişikliği Duyurusu
 LINK: https://www.masterpassturkiye.com/kampanya/boynerde-5000-tl-uzeri-alisverislerde-1000-tl-indirim-c7
 KAYNAK: DETAY SAYFASI
@@ -883,10 +1017,15 @@ Masterpass'e kart kaydını destekleyen işyerlerinin listesi için tıklayını
 Saygılarımızla,
 Masterpass
 Tamam
+Biz nasıl çerez kullanıyoruz ve sizin onayınız
+Web sitelerimizde, onları iyileştirmek, performanslarını ölçmek, kitlemizi anlamak ve kullanıcı deneyimini artırmak için çerezler ve benzer teknolojiler ('Çerezler') kullanıyoruz. Bazı sitelerde, kullanıcıların site ve diğer sitelerdeki tarama aktivitelerine ve ilgilerine dayalı olarak reklam göstermek için de Çerez kullanıyoruz. Hangi çerezleri bu sitede neden kullandığımızı öğrenmek için aşağıdaki 'Çerezleri Yönet' seçeneğini tıklayın. Ekranın altında 'Çerezleri Yönet' aracını kullanarak onay tercihlerinizi her zaman değiştirebilirsiniz (bazı sitelerde düğme yerine bir bağlantı olarak mevcuttur). Bu, sitenin çalışması için kesinlikle gerekli olanlar dışında bazı veya tüm Çerezleri reddetmeyi içerir.
+Çerezleri kabul et
+Hepsini reddet
+Çerezleri yönet
 
 
 === MASTERPASS ÇEKİM ÖZETİ ===
-TOPLAM BENZERSİZ KAMPANYA: 49
-GÜNCEL VEYA TARİHİ BELİRSİZ: 49
+TOPLAM BENZERSİZ KAMPANYA: 52
+GÜNCEL VEYA TARİHİ BELİRSİZ: 52
 SÜRESİ DOLMUŞ: 0
 HATALI: 0
