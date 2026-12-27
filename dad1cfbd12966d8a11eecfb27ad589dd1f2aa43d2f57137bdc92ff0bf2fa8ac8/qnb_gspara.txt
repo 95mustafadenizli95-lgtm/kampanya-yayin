@@ -1,8 +1,8 @@
-=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (23/12/2026 05:00) ===
+=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (27/12/2026 05:33) ===
 QNB'DEN TOPLANAN: 3
 GSPARA'DAN TOPLANAN: 21
 BİRLEŞİK BENZERSİZ: 24
-KONTROL TARİHİ: 23 Aralık 2026
+KONTROL TARİHİ: 27 Aralık 2026
 
 
 --- QNB_GSPARA KAMPANYA 1/24 ---
@@ -41,7 +41,10 @@ LINK: https://www.qnb.com.tr/kampanyalar/724-kampanyalari/otomatik-fatura-odeme-
 KAYNAK: QNB
 SON TARİH: 30 Haziran 2027
 Otomatik Fatura Ödeme Talimatı ParaPuan Kampanyası
-Ana Sayfa Kampanyalar 7/24 Bankacılık Kampanyaları Otomatik Fatura Ödeme Talimatı ParaPuan Kampanyası
+Ana Sayfa
+Kampanyalar
+7/24 Bankacılık Kampanyaları
+Otomatik Fatura Ödeme Talimatı ParaPuan Kampanyası
 Kazandıran talimatlar QNB’de! 5 yeni fatura talimatınıza toplam 1.500 TL ParaPuan kazanma fırsatı!
 QNB bireysel kredi kartınız veya QNB vadesiz hesabınızdan 1- 31 Aralık 2026 tarihleri arasında vereceğiniz her yeni otomatik fatura ödeme talimatı için 300 TL, toplamda 1.500 TL’ye varan 25 gün geçerli ParaPuan kazanma fırsatı!
 Hesaptan Otomatik Fatura Ödeme Talimatı Verme Koşulları
@@ -66,16 +69,14 @@ Kampanya süresi içinde iptal edilip yeniden verilen talimatlardan ödül kazan
 ParaPuan kampanyasına dahil olan faturalar ile başka kampanyalara katılım gerçekleştirilemez.
 QNB Şubelerinden, Çağrı Merkezi, QNB Mobil veya Bireysel İnternet Bankacılığından otomatik fatura ödeme talimatı verilebilir.
 Kampanya sadece QNB ve QNB First logolu bireysel kredi kartları ile verilen talimatlar için geçerlidir. QNB Ticari, QNB Fix, Sanal Kartlar ve Miles&Smiles QNB kredi kartları üzerinden vereceğiniz talimatlar kampanyaya dahil değildir.
-Dijital Bankacılık
-Satılık Gayrimenkuller
-Yatırımcı İlişkileri
-Sözleşmeler
-Bireysel Sigortalar
-Kredi Kartı
-Sürdürülebilirlik
-Bizi Tanıyın
-İnsan Kaynakları
-Bilgi Toplumu Hizmetleri
+Arama (En az 3 karakter giriniz.) Ara
+Lütfen en az 3 karakter giriniz
+HIZLI LİNKLER
+Birikim yapmak istiyorum
+Nakite ihtiyacım var
+Kredi kartı almak istiyorum
+Sigorta yaptırmak istiyorum
+login
 
 
 --- QNB_GSPARA KAMPANYA 3/24 ---
@@ -164,18 +165,19 @@ Bankamız, piyasa koşullarına ve banka politikalarına göre uygun görmediği
 GSPara, her hakkı QNB Bank A.Ş.’ye aittir.
 GSPara ihtiyaç kredilerinde sigortalı ve sigortasız kredi tercihi sunmaktadır. Poliçenizi GSPara aracılığı ile düzenletmeniz durumunda sigorta primi müşteri demografik bilgilerine göre hesaplanacaktır. Hayat sigortası primi, kredi tutarı ve vadeye göre de değişim göstermektedir. Poliçenizi QNB’nin belirlediği teminatlar dahilinde başka bir sigorta şirketinden düzenletip daini-i mürtein QNB olacak şekilde QNB şubesine ibraz etmeniz de mümkündür.
 * Yıllık toplam maliyet oranlarına kredi için tahsil edilen kredi tahsis ücreti ve vergiler dahildir. Sigorta prim tutarı hariç tutulmuştur. İki taksit dönemi arası 30 gün baz alınmıştır.
+login
 
 
 --- QNB_GSPARA KAMPANYA 6/24 ---
-BAŞLIK: Özel Oran Kredisi aylık %3.29’dan başlayan faiz oranlarıyla GSPara’da!
-LINK: https://www.gspara.com.tr/ayricaliklar/ozel-oran-kredisi-aylik-329dan-baslayan-faiz-oranlariyla-gsparada-11436
+BAŞLIK: Özel Oran Kredisi aylık %3.19’dan başlayan faiz oranlarıyla GSPara’da!
+LINK: https://www.gspara.com.tr/ayricaliklar/ozel-oran-kredisi-aylik-319dan-baslayan-faiz-oranlariyla-gsparada-11436
 KAYNAK: GSPARA
 SON TARİH BELİRTİLMEMİŞ
-Özel Oran Kredisi aylık %3.29’dan başlayan faiz oranlarıyla GSPara’da!
+Özel Oran Kredisi aylık %3.19’dan başlayan faiz oranlarıyla GSPara’da!
 Krediyle tanışmak hiç bu kadar kolay olmadı. Daha önce kredi kullanmamış müşterilere özel krediyle tanışma fırsatımızı kaçırma!
 Kampanya; son 1 yıl içinde QNB ve GSPara'dan kredi kullanmamış ve başvuru anında 1 yıldan uzun süredir bankada açık kredisi bulunmayan müşteriler için geçerlidir.
 GSPara Mobil uygulamasından müşteri olup Özel Oran Kredi’sine başvurabilirsin.
-125.000 TL tutarlı 36 ay vadede kullanılacak 6.866,65 TL taksit tutarlı aylık %3.29 faiz oranlı Özel Oran Kredisi için alınacak ücretlerden Kredi Tahsis Ücreti (BSMV dahil) 718,75 TL iken Sigorta Primi* ise 10.419,24 TL**’dir. Bu koşullara sahip Özel Oran Kredisinin Yıllık Toplam Maliyet Oranı** %66.1079’dur.
+125.000 TL tutarlı 36 ay vadede kullanılacak 6.746,06 TL taksit tutarlı aylık %3.19 faiz oranlı Özel Oran Kredisi için alınacak ücretlerden Kredi Tahsis Ücreti (BSMV dahil) 718,75 TL iken Sigorta Primi* ise 9.669,96 TL**’dir. Bu koşullara sahip Özel Oran Kredisinin Yıllık Toplam Maliyet Oranı** %63.6331’dir.
 QNB piyasa koşullarına göre kredi başvurusunu serbestçe değerlendirme ve uygun görmediği başvuruları reddetme hak ve yetkisine sahiptir. Tahsis edilecek kredi tutarı müşteri özelinde değişkenlik gösterebilir.
 Yukarıda belirtilen kredi tutarları ve vadeler, örnek olarak belirtilmiştir. Müşteri özelinde değişiklik gösterebilir. Diğer kredi tutarları ve vade koşulları için detaylı bilgiye GSPara Mobil uygulamamızdan ulaşabilirsiniz.
 74 yaşın üzerindeki müşterilerimiz, bankamız kredi tahsis politikaları gereğince yeni müşterilere özel faizsiz kredi kampanyasından yararlanamamaktadırlar. İhtiyaç Kredisi başvurusu için 18 yaşından büyük olma koşulu aranmaktadır
@@ -184,6 +186,7 @@ GSPara, her hakkı QNB Bank A.Ş.’ye aittir.
 * QNB Bank kredi politikaları gereği kampanya koşullarında değişiklik yapabilir/sonlandırabilir. Tahsis edilecek kredi tutarı müşteri özelinde değişkenlik gösterebilir. Bankamız tarafından, kredi taleplerinin değerlendirilmesi sonucunda, hem kredilerin ödenebilirliğini güvence altına almak hem de müşterilerimizin maruz kalabilecekleri riskler nedeniyle kendilerinin ve yakınlarının mağdur duruma düşmesini önlemek amacıyla müşterilerimize teminat olarak sigorta yaptırmaları teklif edilebilmektedir. Hayat sigortanızı bankamızdan yaptırabileceğiniz gibi, poliçenizi bankamızın belirlediği teminatlar dahilinde başka bir sigorta şirketinden düzenletip dain-i mürtehin bankamız olacak şekilde şubemize ibraz da edebilirsiniz. QNB Bank başvuruları serbestçe değerlendirme hakkına sahiptir. Bilgi için www.qnb.com.tr.
 **GSPara ihtiyaç kredilerinde sigortalı ve sigortasız kredi tercihi sunmaktadır. Poliçenizi GSPara aracılığı ile düzenletmeniz durumunda sigorta primi müşteri demografik bilgilerine göre hesaplanacaktır. Yukarıda verilen hayat sigortası primi ortalama 40 yaşında bir müşteri için yaklaşık olarak hesaplanan hayat sigortası primi örnek tutarı olup, müşterinin demografik bilgilerine göre değişim gösterebilir. Poliçenizi QNB’nin belirlediği teminatlar dahilinde başka bir sigorta şirketinden düzenletip daini-i mürtein QNB olacak şekilde QNB şubesine ibraz etmeniz de mümkündür.
 ***Yıllık toplam maliyet oranlarına kredi için tahsil edilen kredi tahsis ücreti ve vergiler dahildir. Sigorta prim tutarı hariç tutulmuştur. İki taksit dönemi arası 30 gün baz alınmıştır.
+login
 
 
 --- QNB_GSPARA KAMPANYA 7/24 ---
@@ -201,6 +204,7 @@ Kampanya kapsamında satın alınan ürünlerle ilgili her türlü sorun, itiraz
 Kampanya kapsamında satın alınan ürün ve hizmetlerin iptal ya da iade edilmesi durumunda, kazanılan ParaPuan’lar ürünün tutarıyla orantılı olarak geri alınacaktır.
 Kampanyadan çıkış yapmak istemeniz durumunda 0850 202 1905 numaralı Çağrı Merkezi’mizi arayarak çıkış işleminizi gerçekleştirebilirsiniz.
 QNB kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar. Kampanya içeriğinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabilir.
+login
 
 
 --- QNB_GSPARA KAMPANYA 8/24 ---
@@ -228,6 +232,7 @@ Kampanya kapsamında kazanılan nakit iade tutarları işlem sonrasında müşte
 İade veya iptal edilen işlemler için nakit iade kazanımı gerçekleşmez.
 Karta yansıtılan nakit iade tutarları başka bir hesaba transfer edilemez ve nakit olarak çekilemez.
 Banka, kampanya koşullarında değişiklik yapma veya kampanyayı durdurma hakkını saklı tutar.
+login
 
 
 --- QNB_GSPARA KAMPANYA 9/24 ---
@@ -254,6 +259,7 @@ Kampanya kapsamında kazanılan nakit iade tutarları işlem sonrasında müşte
 İade veya iptal edilen işlemler için nakit iade kazanımı gerçekleşmez.
 Karta yansıtılan nakit iade tutarları başka bir hesaba transfer edilemez ve nakit olarak çekilemez.
 Banka, kampanya koşullarında değişiklik yapma veya kampanyayı durdurma hakkını saklı tutar.
+login
 
 
 --- QNB_GSPARA KAMPANYA 10/24 ---
@@ -277,6 +283,7 @@ Sanal kartlarla yapılan alışverişler kampanyaya dahildir.
 İade veya iptal edilen işlemler için nakit iade kazanımı gerçekleşmez.
 Karta yansıtılan nakit iade tutarları başka bir hesaba transfer edilemez ve nakit olarak çekilemez.
 Banka, kampanya koşullarında değişiklik yapma veya kampanyayı durdurma hakkını saklı tutar.
+login
 
 
 --- QNB_GSPARA KAMPANYA 11/24 ---
@@ -313,6 +320,7 @@ Kampanya kapsamında satın alınan ürünlerle ilgili her türlü sorun, itiraz
 Sanal ve ek kartlar ile yapılan harcamalar kampanya kapsamında değildir.
 Kampanyadan çıkış yapmak istemeniz durumunda 0850 202 1905 numaralı Çağrı Merkezi’mizi arayarak çıkış işleminizi gerçekleştirebilirsiniz.
 QNB kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar. Kampanya içeriğinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabilir.
+login
 
 
 --- QNB_GSPARA KAMPANYA 13/24 ---
@@ -340,6 +348,7 @@ Detaylı bilgi ve sorularınız için 0850 202 1905 numaralı Çağrı Merkezimi
 Haziran ayında 120 TL Spotify ve 220 TL Netflix harcaması yaptığınızı varsayalım. Toplam harcamanız 300 TL limitini geçtiği için kampanya kapsamında 150 TL iade kazanırsınız.
 Örnek 2:
 Temmuz ayında yalnızca 160 TL tutarında YouTube Premium harcaması yaptığınızı varsayalım. Bu durumda hesabınıza 80 TL iade yatırılır.
+login
 
 
 --- QNB_GSPARA KAMPANYA 14/24 ---
@@ -365,6 +374,7 @@ Kampanya kapsamında bankamıza iletilen kredi kartı başvuru ve Taksitli Nakit
 Banka kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar.
 Kampanya içeriğinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabilir.
 GSPara, her hakkı QNB Bank A.Ş.’ye aittir.
+login
 
 
 --- QNB_GSPARA KAMPANYA 15/24 ---
@@ -381,6 +391,7 @@ Kampanya müşteri bazında olup kampanyadan yalnızca 1 kez yararlanılabilir.
 Kampanya başlangıç tarihi itibariyle açık statülü GSPara Kredi Kartı bulunan veya kampanya döneminde mevcut kartını kapatıp yeniden başvuru yapan müşteriler kampanyadan faydalanamaz.
 Kampanyadan çıkış yapmak istemeniz durumunda 0850 202 1905 numaralı Çağrı Merkezi’mizi arayarak çıkış işleminizi gerçekleştirebilirsiniz.
 QNB kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar. Kampanya içeriğinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabilir.
+login
 
 
 --- QNB_GSPARA KAMPANYA 16/24 ---
@@ -396,6 +407,7 @@ Avantajlı faiz oranı, hesabınızın açıldığı gün geçerli olan orandır
 Avantajlı faiz hesabınızın açılış günü baz alınarak 32-120 gün vade ile uygulanır.
 Avantajlı faiz oranı, hesabınızı açmak istediğiniz vadeye ve bakiyeye göre değişkenlik gösterebilir.
 Avantajlı faiz oranından faydalanmak için hesap açılış bakiyenizin minimum 10,000 TL olması gerekir.
+login
 
 
 --- QNB_GSPARA KAMPANYA 17/24 ---
@@ -425,6 +437,7 @@ Kampanyadan faydalanılması halinde bu kampanya kapsamında yapılan harcamalar
 Üye marka, taksit ve kampanya içeriklerinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabileceği hususu göz önünde bulundurulmalıdır.
 Trendyol'un sunduğu diğer kampanyalar için detaylı bilgiyi www.trendyol.com/ sitesinde bulabilirsiniz. QNB Bank A.Ş’nin bu kampanyalar ile ilgili bir sorumluluğu bulunmamaktadır.Kampanya kapsamında www.trendyol.com/ ’dan satın alınan ürünlerle ilgili olarak yaşanabilecek her türlü sorun, itiraz ve şikayetler www.trendyol.com/ ’un müşteri hizmetleri hattına iletilebilir.
 QNB Bank A.Ş.; kampanya koşullarında ve geçerlilik tarihlerinde değişiklik yapma, kampanyayı tamamen veya geçici olarak durdurma hakkını saklı tutar.
+login
 
 
 --- QNB_GSPARA KAMPANYA 19/24 ---
@@ -447,6 +460,7 @@ QNB Bank A.Ş.; kampanya koşullarında ve geçerlilik tarihlerinde değişiklik
 1.000 TL ve üzeri alışverişlerde peşin fiyatına 3 taksit, 3 taksit üzerindeki taksitlerde vade farkı uygulanmaktadır.
 LCD Televizyonlarda vade farksız en fazla 3 taksit yapılabilmektedir.
 Hepsiburada satıcılı Xiaomi (Tablet hariç ) markalı ürünler vade farksız taksit kampanyasına dahil değildir.
+login
 
 
 --- QNB_GSPARA KAMPANYA 20/24 ---
@@ -464,6 +478,7 @@ Kampanyadan faydalanılması halinde bu kampanya kapsamında yapılan harcamalar
 Amazon'un sunduğu diğer kampanyalar için detaylı bilgiyi www.amazon.com.tr/ sitesinde bulabilirsiniz. QNB Bank A.Ş’nin bu kampanyalar ile ilgili bir sorumluluğu bulunmamaktadır.
 Kampanya kapsamında www.amazon.com.tr/ satın alınan ürünlerle ilgili olarak yaşanabilecek her türlü sorun, itiraz ve şikayetler www.amazon.com.tr/ ’un müşteri hizmetleri hattına iletilebilir.
 QNB Bank A.Ş.; kampanya koşullarında ve geçerlilik tarihlerinde değişiklik yapma, kampanyayı tamamen veya geçici olarak durdurma hakkını saklı tutar.
+login
 
 
 --- QNB_GSPARA KAMPANYA 21/24 ---
@@ -480,6 +495,7 @@ Kampanya GSStore’un devam eden diğer indirim veya kampanyaları ile birleşti
 İndirim kart bilgilerini girdikten sonra sepet tutarı üzerinden gerçekleşecektir.
 GSStore indiriminden faydalanabilmen için, ödeme ekranında yer alan “Kredi Kartı” bölümünü seçerek GSPara kart bilgilerin ile işlemini tamamlaman gerekmektedir.
 QNB Bank A.Ş. değişen koşullar dahilinde kampanyalarda değişiklik yapabilir/sonlandırabilir.
+login
 
 
 --- QNB_GSPARA KAMPANYA 22/24 ---
@@ -496,6 +512,7 @@ Taksitli Nakit Avans işlemlerinde yürürlükte olan azami akdi faiz oranı ge�
 Taksit tutarları, ekstrenin son ödeme tarihine kadar ödenebilir. Son ödeme tarihine kadar ödeme yapmadığınız ya da taksit tutarından daha az ödeme yaptığınız durumlarda gecikme faizi işleme kuralları geçerli olur.
 Taksitli Nakit Avans devam ettiği sürece hesap kesim tarihi değişikliği yapılamayacaktır.
 Erken kapama taleplerinizi 0850 202 1905 numaralı Çağrı Merkezi’miz aracılığıyla iletebilirsiniz.
+login
 
 
 --- QNB_GSPARA KAMPANYA 23/24 ---
@@ -523,6 +540,7 @@ GSPara uygulamasından kazanılan puanların parasal bir değeri bulunmamaktadı
 Aktarılan puanlar iade edilmez.
 GSPlus, Galatasaray Spor Kulübü’nün taraftar uygulamasıdır.
 GSPara kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar.
+login
 
 
 --- QNB_GSPARA KAMPANYA 24/24 ---
@@ -546,6 +564,7 @@ ParaPuan kampanyasına dahil olan faturalar ile başka kampanyalara katılım ge
 GSPara uygulamasından veya 0850 202 1905 numaralı çağrı merkezimizden otomatik fatura ödeme talimatı verilebilir.
 Bankamız, piyasa koşullarına ve banka politikalarına göre uygun görmediği başvuruları reddetme, kampanya koşullarını değiştirme, gerekli görmesi halinde ek bilgi ve belge talebinde bulunma ve kampanyayı sonlandırma hakkını saklı tutar.
 GSPara, her hakkı QNB Bank A.Ş.’ye aittir.
+login
 
 
 === QNB & GSPARA ÇEKİM ÖZETİ ===

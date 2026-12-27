@@ -1,6 +1,6 @@
-=== TROY GÜNCEL KAMPANYA HAVUZU (23/12/2026 05:06) ===
+=== TROY GÜNCEL KAMPANYA HAVUZU (27/12/2026 05:43) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 8
-KONTROL TARİHİ: 23 Aralık 2026
+KONTROL TARİHİ: 27 Aralık 2026
 
 
 --- TROY KAMPANYA 1/8 ---
@@ -12,7 +12,6 @@ Anasayfa
 Bireysel
 Kampanya ve Fırsatlar
 D&R'da TROY Kartla 1.000 TL'ye Varan İndirim!
-Paylaş
 TROY kartla D&R’da 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın!
 Nasıl Kullanırım?
 D&R mağazalarında 200 TL indirimden faydalanmak için ödeme esnasında TROY kartının kasa personeline gösterilmesi ve ödemenin POS cihazına fiziki olarak takılarak ve manuel kart şifresi girilerek TROY logolu kart ile yapılması gerekmektedir.
@@ -54,7 +53,6 @@ Anasayfa
 Bireysel
 Kampanya ve Fırsatlar
 TROY Kartla PttAVM’de 1.000 TL'ye Varan İndirim Fırsatı
-Paylaş
 TROY kartla PttAVM’de 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın!
 Nasıl Kullanırım?
 PttAVM internet sitesi ve mobil uygulamasından 200 TL indirimden faydalanmak için:
@@ -90,7 +88,6 @@ Anasayfa
 Bireysel
 Kampanya ve Fırsatlar
 TROY Kart ile Turkcell Pasaj'da Anında İndirim!
-Paylaş
 TROY kartla Turkcell Pasaj’da 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kartla 50.000 TL ve üzeri alışverişe 2.000 TL indirim!
 TROY kart sahiplerine özel, Turkcell Pasaj’da 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kart sahiplerine özel ise 50.000 TL ve üzeri alışverişe 2.000 TL indirim fırsatından yararlanın. Kuponunuzu sepetinize uygulayın, indirimi yakalayın.
 Kampanya Koşulları
@@ -124,7 +121,6 @@ Anasayfa
 Bireysel
 Kampanya ve Fırsatlar
 TROY kartla Avansas'ta 1.500 TL'ye Varan İndirim!
-Paylaş
 TROY kartla Avansas.com’da 6.000 TL ve üzeri alışverişlerinize 1.000 TL indirim, Avansaspro.com’da 15.000 TL ve üzeri alışverişlerinize 1.500 TL indirim kazanma fırsatını kaçırmayın!
 Nasıl Kullanırım?
 Avansas.com internet sitesinde 1.000 TL indirimden faydalanmak için kurumsal hesap ile sipariş tamamlanmadan önce “Promosyon Kodu” alanına TROY1000 kodunun manuel olarak eklenip uygulanması gerekmektedir.
@@ -156,7 +152,6 @@ Anasayfa
 Bireysel
 Kampanya ve Fırsatlar
 Getir ve GetirBüyük Market Alışverişinde İndirim Fırsatı!
-Paylaş
 TROY kart sahipleri Getir market alışverişinde 250 TL, GetirBüyük market alışverişinde 500 TL indirim kazanıyor!
 TROY kart ile Getir market alışverişinde 750 TL’ye 250 TL indirim, GetirBüyük market alışverişinde 2.000 TL’ye 500 TL indirim fırsatı!
 Nasıl Kullanırım?
@@ -190,7 +185,6 @@ Anasayfa
 Bireysel
 Kampanya ve Fırsatlar
 TROY Kartla idefix'te 2.000 TL'ye varan İndirim!
-Paylaş
 TROY kartla idefix'te 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kartla 50.000 TL ve üzeri alışverişe 2.000 TL indirim!
 TROY kart sahiplerine özel, idefix'te 5.000 TL ve üzeri alışverişe 500 TL, Ticari TROY kart sahiplerine özel ise 50.000 TL ve üzeri alışverişe 2.000 TL indirim fırsatından yararlanın. Kuponunuzu sepetinize uygulayın, indirimi yakalayın.
 Kampanya Koşulları
@@ -221,7 +215,6 @@ Anasayfa
 Bireysel
 Kampanya ve Fırsatlar
 Chippin ile 1.500 TL’ye varan ChipPuan kazanma fırsatı!
-Paylaş
 TROY kartla Chippin üye işyerlerinden Chippin üzerinden yapılan alışverişlerde 1.500 TL’ye varan ChipPuan kazanma fırsatı!
 1. Kampanya Teklifi: 1.000 - 5.000 TL arasına 250 TL ChipPuan
 2. Kampanya Teklifi: 5.000 - 15.000 TL arasına 750 TL ChipPuan
@@ -267,8 +260,6 @@ TROY’la Öde, %20 İndirimli Al!
 Anasayfa
 Bireysel
 Kampanya ve Fırsatlar
-TROY’la Öde, %20 İndirimli Al!
-Paylaş
 TROY’la Öde, %20 İndirimli Al!
 3 Ağustos – 31 Aralık tarihleri arasında, üzerinde TROY logolu kampanya görseli bulunan MATİK otomatlarında ödemenizi TROY kartla yapın, ürünleri %20 indirimli satın alın.
 Kampanya Koşulları

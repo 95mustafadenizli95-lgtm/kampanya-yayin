@@ -1,5 +1,5 @@
 === ENPARA KAMPANYALARI ===
-KONTROL TARİHİ: 2026-12-23T05:36:24.903811+03:00
+KONTROL TARİHİ: 2026-12-27T06:33:35.338537+03:00
 TOPLAM KAMPANYA: 27
 BAŞARIYLA OKUNAN: 27
 OKUNAMAYAN: 0
@@ -79,10 +79,10 @@ LISTE BASLIGI: ChatGPT ve Gemini üyelik ücretlerinizin 250 TL’si bizden!
 LINK: https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi
 KAMPANYA KOSULLARI:
 ChatGPT ve Gemini üyelik ücretlerinizin 250 TL’si bizden!
-31 Aralık 2026’ya kadar her ay, ChatGPT ve Gemini üyelikleriniz için Enpara Kredi Kartı’nız veya Encard’ınız ile ay boyunca yapacağınız toplam 500 TL’ye kadar olan harcamalarınızın %50’si bizden!
+31 Ocak 2027'ye kadar her ay, ChatGPT ve Gemini üyelikleriniz için Enpara Kredi Kartı’nız veya Encard’ınız ile ay boyunca yapacağınız toplam 500 TL’ye kadar olan harcamalarınızın %50’si bizden!
 Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!
 Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
+01 Şubat 2026 - 31 Ocak 2027
 Kimler kullanabilir?
 Ayın Enparalıları
 Kampanyadan nasıl yararlanabilirsiniz?
@@ -92,10 +92,10 @@ Kampanyadan yararlanabilmek için:
 Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
 Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
 Nelere dikkat etmelisiniz?
-- Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı’nız veya Encard’ınız ile ChatGPT ve Gemini üyelik ödemeleri kapsamında yapılan harcamalar için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)
+- Kampanya 1 Şubat 2026 – 31 Ocak 2027 tarihleri arasında her ay Enpara Kredi Kartı’nız veya Encard’ınız ile ChatGPT ve Gemini üyelik ödemeleri kapsamında yapılan harcamalar için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)
 - Google Play Store ve App Store üzerinden yapılan harcamalar kampanyaya dahildir.
 - Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekir.
-- Kampanya boyunca toplam 500 TL'ye kadar yapılan harcamalar için %50 iade kazanılır. Ay içinde toplamda 500 TL üzerinde harcama yapılması durumunda, 500 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 250 TL, kampanya bitimine kadar ise toplamda en fazla 2.750 TL iade alınabilir.
+- Kampanya boyunca toplam 500 TL'ye kadar yapılan harcamalar için %50 iade kazanılır. Ay içinde toplamda 500 TL üzerinde harcama yapılması durumunda, 500 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 250 TL, kampanya bitimine kadar ise toplamda en fazla 3.000 TL iade alınabilir.
 - Kampanyaya ChatGPT Go, Plus ve Pro ile Gemini Plus, Pro ve Ultra üyelik paketleri dahildir.
 - Kampanya boyunca her ay, her platform üzerinden bir üyeliğiniz için iadeye hak kazanabilirsiniz. Aynı platform üzerinden birden fazla üyelik için harcamanızın bulunması durumunda, en yüksek tutarlı olan işleminiz dikkate alınır.
 - Örnek 1: Şubat ayı içerisinde 719.99 TL tutarında Gemini ve 249.99 TL tutarında ChatGPT harcaması yaptığınızı ve toplam harcama tutarınızın 500 TL üzerinde olduğunu varsayalım. Kampanyadan yararlanıp 9 Mart’ta 250 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.
@@ -133,6 +133,7 @@ Nelere dikkat etmelisiniz?
 - Birden fazla çocuğu için Encard Genç kartı oluşturan müşterilerimizin her bir çocuğu kampanyadan şartların sağlanması durumunda ayrı ayrı yararlanabilir.
 - Kazanılan iadeler bir sonraki ayın 7. gününde Encard Genç kartının bağlı olduğu Encard Genç Hesabı’na yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.
 - Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikayeti ilgili firmanın müşteri hizmetleri kanallarına iletebilirsiniz. Enpara, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.
+- 1 Ocak 2027 itibariyle kampanya kapsamındaki nakit iade oranı %5 olarak güncellenecek ve 7 Şubat 2027'den itibaren yapılacak iadeler yeni iade oranı üzerinden gerçekleştirilecektir.
 - Enpara kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
@@ -174,9 +175,9 @@ LISTE BASLIGI: Birikim hesabınıza +%2,00 ek faiz oranı!
 LINK: https://www.enpara.com/kampanyalar/birikim-hesabi-ek-faiz-kampanyasi
 KAMPANYA KOSULLARI:
 Birikim hesabınıza +%2,00 ek faiz oranı!
-31 Aralık 2026’ya kadar “Ayın Enparalısı” olduğunuz sürece Enpara’daki tüm Birikim hesaplarınız ilan ettiğimiz standart Birikim hesabı faiz oranına ek yıllık +%2,00 faiz kazanıyor!
+31 Aralık 2027’ye kadar “Ayın Enparalısı” olduğunuz sürece Enpara’daki tüm Birikim hesaplarınız ilan ettiğimiz standart Birikim hesabı faiz oranına ek yıllık +%2,00 faiz kazanıyor!
 Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
+01 Şubat 2026 - 31 Aralık 2027
 Kimler kullanabilir?
 Ayın Enparalıları
 Kampanyadan nasıl yararlanabilirsiniz?
@@ -186,7 +187,7 @@ Kampanyadan yararlanabilmek için:
 Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
 Birikim hesabıyla ilgili detaylı bilgi almak için tıklayınız.
 Nelere dikkat etmelisiniz?
-- Kampanya 1 Şubat 2026 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+- Kampanya 1 Şubat 2026 - 31 Aralık 2027 tarihleri arasında geçerlidir.
 - Kampanyadan yararlanabilmeniz için “Ayın Enparalısı” olmanız yeterli.
 - Kampanya kapsamında Enpara’daki tüm Birikim hesaplarınız, “Ayın Enparalısı” olduğunuz günden itibaren bir sonraki ayın son gününe kadar her gün web sitemizin Birikim hesabı sayfasında açıklanan standart yıllık brüt Birikim hesabı faiz oranına ek yıllık brüt +%2,00 faiz kazanır.
 - Örneğin; 15 Şubat 2026 tarihinde Ayın Enparalısı olduğunuzu var sayalım. Enpara’da açık olan veya yeni açacağınız tüm Birikim hesaplarınız, 15 Şubat gecesinden itibaren 31 Mart gecesine kadar (31 Mart gecesi de dahil) her gece yıllık +%2,00 ek faiz kazanır. Mart ayı içinde “Ayın Enparalısı” olamamanız durumunda ise, Birikim hesaplarınız 1 Nisan gecesi itibarıyla standart faiz oranını kazanmaya başlar ve siz tekrar “Ayın Enparalısı” olana dek bu şekilde devam eder.
@@ -201,10 +202,10 @@ LISTE BASLIGI: Dizi, film, müzik keyfinizin 150 TL’si bizden!
 LINK: https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi
 KAMPANYA KOSULLARI:
 Dizi, film, müzik keyfinizin 150 TL’si bizden!
-31 Aralık 2026’ya kadar her ay, Netflix, Spotify ve Youtube Premium üyelikleriniz için Enpara Kredi Kartı’nızla ay boyunca yapacağınız toplam 300 TL’ye kadar olan harcamalarınızın %50’si bizden!
+31 Ocak 2027'ye kadar her ay, Netflix, Spotify ve Youtube Premium üyelikleriniz için Enpara Kredi Kartı’nızla ay boyunca yapacağınız toplam 300 TL’ye kadar olan harcamalarınızın %50’si bizden!
 Kampanyadan yararlanmak için harcama yaptığınız ay Ayın Enparalısı olmanız yeterli!
 Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
+01 Şubat 2026 - 31 Ocak 2027
 Kimler kullanabilir?
 Ayın Enparalıları
 Kampanyadan nasıl yararlanabilirsiniz?
@@ -214,9 +215,9 @@ Kampanyadan yararlanabilmek için:
 Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
 Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
 Nelere dikkat etmelisiniz?
-- Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı ile Netflix, Spotify ve Youtube Premium platformları üzerinden yapılan harcamalar için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)
+- Kampanya 1 Şubat 2026 – 31 Ocak 2027 tarihleri arasında her ay Enpara Kredi Kartı ile Netflix, Spotify ve Youtube Premium platformları üzerinden yapılan harcamalar için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)
 - Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekir.
-- Kampanya boyunca toplam 300 TL'ye kadar yapılan harcamalar için %50 iade kazanılır. Ay içinde toplamda 300 TL üzerinde harcama yapılması durumunda, 300 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.650 TL iade alınabilir.
+- Kampanya boyunca toplam 300 TL'ye kadar yapılan harcamalar için %50 iade kazanılır. Ay içinde toplamda 300 TL üzerinde harcama yapılması durumunda, 300 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.800 TL iade alınabilir.
 - Kampanyaya Netflix, Spotify ve Youtube Premium platformlarında yer alan tüm üyelik paketleri dahildir.
 - Örnek 1: Şubat ayı içerisinde 99 TL tutarında Spotify ve 289,99 TL tutarında Netflix harcaması yaptığınızı ve toplam harcama tutarınızın 300 TL üzerinde olduğunu varsayalım. Kampanyadan yararlanıp 9 Mart’ta 150 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.
 - Örnek 2: Şubat ayı içerisinde yalnızca 159.99 TL tutarında Youtube Premium harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 80 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.
@@ -266,10 +267,10 @@ LISTE BASLIGI: Uber yolculuklarınızın 200 TL’si bizden!
 LINK: https://www.enpara.com/kampanyalar/uber-kampanyasi
 KAMPANYA KOSULLARI:
 Uber yolculuklarınızın 200 TL’si bizden!
-31 Aralık 2026’ya kadar her ay Uber uygulaması üzerinden Enpara Kredi Kartı’nız ile yapacağınız toplam 1.000 TL’ye kadar olan harcamalarınızın %20’si bizden!
+31 Ocak 2027'ye kadar her ay Uber uygulaması üzerinden Enpara Kredi Kartı’nız ile yapacağınız toplam 1.000 TL’ye kadar olan harcamalarınızın %20’si bizden!
 Kampanyadan yararlanmak için harcama yaptığınız ay Ayın Enparalısı olmanız yeterli!
 Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
+01 Şubat 2026 - 31 Ocak 2027
 Kimler kullanabilir?
 Ayın Enparalıları
 Kampanyadan nasıl yararlanabilirsiniz?
@@ -279,11 +280,11 @@ Kampanyadan yararlanabilmek için:
 Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
 Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
 Nelere dikkat etmelisiniz?
-- Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı ile Uber uygulaması üzerinden yapılan harcamalar için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)
+- Kampanya 1 Şubat 2026 – 31 Ocak 2027 tarihleri arasında her ay Enpara Kredi Kartı ile Uber uygulaması üzerinden yapılan harcamalar için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)
 - Kampanyadan yararlanabilmeniz için harcama yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekir.
 - Örneğin; Uber uygulaması üzerinden 15 Şubat’ta 225 TL, 25 Şubat’ta ise 135 TL ulaşım harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta toplam harcamanızın %20’si olan 72 TL iadenizi alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.
 - Kampanyadan yararlanabilmek için Enpara Kredi Kartı’nızı Uber uygulamasında yer alan “Cüzdan > Ödeme yöntemleri” adımını kullanarak kaydetmeniz ve ödeme seçeneği olarak tanımladığınız kredi kartı olarak seçmeniz gerekmektedir.
-- Kampanya boyunca aylık toplam 1.000 TL'ye kadar yapılan harcamalar için %20 iade kazanılır. Ay içinde toplamda 1.000 TL üzerinde harcama yapılması durumunda, 1.000 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 200 TL, kampanya bitimine kadar ise toplamda en fazla 2.200 TL iade alınabilir.
+- Kampanya boyunca aylık toplam 1.000 TL'ye kadar yapılan harcamalar için %20 iade kazanılır. Ay içinde toplamda 1.000 TL üzerinde harcama yapılması durumunda, 1.000 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 200 TL, kampanya bitimine kadar ise toplamda en fazla 2.400 TL iade alınabilir.
 - Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.
 - Kampanya kapsamında satın alınan hizmetle ilgili her türlü sorun, itiraz ve şikâyeti Uber uygulamasında yer alan “Yardım” adımından iletebilirsiniz. Enpara, satın alınan hizmetle ilgili herhangi bir sorumluluk taşımaz.
 - Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
@@ -295,10 +296,10 @@ LISTE BASLIGI: Oyun keyfinizin 150 TL’si bizden!
 LINK: https://www.enpara.com/kampanyalar/oyun-kampanyasi
 KAMPANYA KOSULLARI:
 Oyun keyfinizin 150 TL’si bizden!
-31 Aralık 2026'ya kadar her ay Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) üzerinden Enpara Kredi Kartı’nız ile tek seferde yapacağınız 750 TL ve üzeri ilk harcamanızın 150 TL’si bizden!
+31 Ocak 2027'ye kadar her ay Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) üzerinden Enpara Kredi Kartı’nız ile tek seferde yapacağınız 750 TL ve üzeri ilk harcamanızın 150 TL’si bizden!
 Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!
 Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
+01 Şubat 2026 - 31 Ocak 2027
 Kimler kullanabilir?
 Ayın Enparalıları
 Kampanyadan nasıl yararlanabilirsiniz?
@@ -308,11 +309,11 @@ Kampanyadan yararlanabilmek için:
 Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
 Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
 Nelere dikkat etmelisiniz?
-- Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı ile Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) üzerinden tek seferde yapılan 750 TL ve üzeri ilk harcama için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)
+- Kampanya 1 Şubat 2026 – 31 Ocak 2027 tarihleri arasında her ay Enpara Kredi Kartı ile Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) üzerinden tek seferde yapılan 750 TL ve üzeri ilk harcama için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)
 - Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekir.
-- Kampanya boyunca ilgili ay yapılan 750 TL ve üzeri ilk harcama için 150 TL iade kazanılır. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.650 TL iade alınabilir.
+- Kampanya boyunca ilgili ay yapılan 750 TL ve üzeri ilk harcama için 150 TL iade kazanılır. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.800 TL iade alınabilir.
 - Kampanyaya Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) platformlarından yapılan tüm harcamalar dahildir.
-- Örneğin; Şubat ayı içerisinde tek seferde 850 TL tutarında Steam harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 150 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.<
+- Örneğin; Şubat ayı içerisinde tek seferde 850 TL tutarında Steam harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 150 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.
 - Kampanya, Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) platformlarının kendi mobil uygulamaları ile web siteleri üzerinden Enpara Kredi Kartı ile yaptığınız tüm harcamalarda geçerlidir. Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.) ve ödeme yöntemleri (ör: telekomünikasyon şirketi üzerinden faturalandırma) aracılığıyla yapılan harcamalar kampanyaya dahil değildir.
 - Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.
 - Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi ve bu iptal/iade sonrasında alışveriş tutarının 750 TL’nin altına düşmesi durumunda, ilgili alışverişten iade alınmaz. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.
@@ -391,10 +392,10 @@ LISTE BASLIGI: Trendyol Plus üyelik ücretiniz bizden :)
 LINK: https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden
 KAMPANYA KOSULLARI:
 Trendyol Plus üyelik ücretiniz bizden :)
-31 Aralık 2026 tarihine kadar her ay, Enpara Kredi Kartı’nız ile ödediğiniz Trendyol Plus üyelik ücretiniz bizden!
+31 Ocak 2027 tarihine kadar her ay, Enpara Kredi Kartı’nız ile ödediğiniz Trendyol Plus üyelik ücretiniz bizden!
 Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!
 Geçerlilik tarihi
-01 Ekim 2026 - 31 Aralık 2026
+01 Ekim 2026 - 31 Ocak 2027
 Kimler kullanabilir?
 Ayın Enparalıları
 Kampanyadan nasıl yararlanabilirsiniz?
@@ -404,7 +405,7 @@ Kampanyadan yararlanabilmek için:
 Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
 Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
 Nelere dikkat etmelisiniz?
-- Kampanya 1 Ekim 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı’nız ile yapacağınız Trendyol Plus üyelik ücreti ödemesi için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)
+- Kampanya 1 Ekim 2026 – 31 Ocak 2027 tarihleri arasında her ay Enpara Kredi Kartı’nız ile yapacağınız Trendyol Plus üyelik ücreti ödemesi için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)
 - Kampanyadan yararlanmak için ödeme yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekir.
 - Trendyol’dan yaptığınız alışverişleriniz sırasında sepetinize dahil edilerek yapılan üyelik ücreti ödemeleri kampanya kapsamında değildir. Kampanya sadece alışverişlerinizden bağımsız olarak yapılan üyelik ücret ödemeleri için geçerlidir.
 - Trendyol Plus üyelik satın alım sürecinde tahsil edilen 1 TL tutarındaki ilk ödeme kampanya kapsamına dahil değildir.
@@ -449,9 +450,9 @@ LISTE BASLIGI: “Öğrenci” paketi üyelik ücretiniz + 500 TL bizden!
 LINK: https://www.enpara.com/kampanyalar/ogrenci-kampanyasi
 KAMPANYA KOSULLARI:
 “Öğrenci” paketi üyelik ücretiniz + 500 TL bizden!
-Spotify Premium “Öğrenci” veya Youtube Premium “Öğrenci” paketlerinden en az bir tanesine üye olan ve aynı zamanda Encard veya Enpara Kredi Kartı ile aylık en az 7.500 TL harcama yapan öğrencilerin, 31 Aralık 2026’ya kadar her ay, hem “Öğrenci” paketi aylık üyelik ücretlerini hem de ek olarak harcamalarının 500 TL’sini iade ediyoruz.
+Spotify Premium “Öğrenci” veya Youtube Premium “Öğrenci” paketlerinden en az bir tanesine üye olan ve aynı zamanda Encard veya Enpara Kredi Kartı ile aylık en az 7.500 TL harcama yapan öğrencilerin, 31 Ocak 2027'ye kadar her ay, hem “Öğrenci” paketi aylık üyelik ücretlerini hem de ek olarak harcamalarının 500 TL’sini iade ediyoruz.
 Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
+01 Şubat 2026 - 31 Ocak 2027
 Kimler kullanabilir?
 Öğrenci Müşterilerimiz
 Kampanyadan nasıl yararlanabilirsiniz?
@@ -461,14 +462,14 @@ Kampanyadan yararlanabilmek için:
 - Harcama yaptığınız ay Enpara Kredi Kartı veya Encard’ınız ile en az bir adet Youtube Premium Öğrenci veya Spotify Premium Öğrenci paketi üyeliği ödemesi yapmış olmanız yeterli.
 Kampanya boyunca her ay alacağınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
 Nelere dikkat etmelisiniz?
-- Kampanya, 1 Şubat 2026 - 31 Aralık 2026 tarihleri arasında Enpara Kredi Kartı ya da Encard’nızla yapacağınız harcamalar için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)
+- Kampanya, 1 Şubat 2026 - 31 Ocak 2027 tarihleri arasında Enpara Kredi Kartı ya da Encard’nızla yapacağınız harcamalar için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)
 - Kampanyadan yararlanabilmek için ay boyunca Enpara Kredi Kartı ya da Encard’ınızla yapacağınız toplam harcamaların en az 7.500 TL olması ve aynı zamanda ay içinde Spotify Premium “Öğrenci” veya Youtube Premium “Öğrenci” paketlerinden en az bir tanesine ödeme yapmanız gerekir.
 - Kampanya sadece sistemlerimizdeki çalışma durumu “Öğrenci” olan ve 01.01.2003 ve sonrasında doğan müşterilerimiz için geçerlidir. Encard Genç ile yapılan harcamalar kampanya kapsamında değildir.
 - Kampanya kapsamında satın alınan ürün veya ürünlerin iptal edilmesi durumunda, net harcamalarınızın toplamda 7.500 TL’nin altına düşmesi durumunda kampanyadan yararlanamazsınız.
 - Aynı ay içerisinde hem Youtube Premium Öğrenci hem de Spotify Premium Öğrenci paketi veya birden çok kez öğrenci paketi üyeliği ödemesi yapmanız durumunda, sadece en yüksek tutarlı bir adet “Öğrenci” paketi üyeliğinize ait ücretin iadesini alırsınız.
 - Örnek: Şubat ayı boyunca Enpara Kredi Kartı veya Encard’ınız ile toplamda 7.800 TL harcama işlemi yaptığınızı varsayalım. 9 Mart’ta 500 TL ve öğrenci paketi üyelik ücretinizin iadesini alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayı içerisinde Enpara Kredi Kartı’nız veya Encard’ınız ile en az bir adet Youtube Premium Öğrenci veya Spotify Premium Öğrenci paketi üyeliği ödemesi gerçekleştirmiş olmanız gerekir.
 - Aylık toplam 7.500 TL harcama tutarına ulaşabilmek için harcamalarınızın bir kısmını Encard’ınız ile bir kısmını ise Enpara Kredi Kartı’nız ile yapabilirsiniz.
-- Kampanya boyunca aylık maksimum 500 TL ve 1 adet Öğrenci Paketi üyelik ücreti kadar, kampanya bitimine kadar ise toplamda 5.500 TL ve 11 adet Öğrenci Paketi üyelik ücreti kadar iade kazanılabilir.
+- Kampanya boyunca aylık maksimum 500 TL ve 1 adet Öğrenci Paketi üyelik ücreti kadar, kampanya bitimine kadar ise toplamda 6.000 TL ve 12 adet Öğrenci Paketi üyelik ücreti kadar iade kazanılabilir.
 - Kampanya, Youtube Premium’un kendi web sitesinden ve Spotify’ın mobil uygulamaları ve web siteleri üzerinden Enpara Kredi Kartı’nız veya Encard’ınız ile yaptığınız Öğrenci paketleri harcamalarında geçerlidir. Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.) ve ödeme yöntemleri (ör: telekomünikasyon şirketi üzerinden faturalandırma) aracılığıyla yapılan harcamalar veya öğrenci aboneliği dışındaki paket tutarları kampanyaya dahil değildir.
 - Ay boyunca yapılan harcamalara ait iadeler bir sonraki takip eden ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip edilen ilk iş gününde gerçekleştirilir. İade alan müşteriler Enpara tarafından aynı gün gönderilen bir mobil bildirim ile bilgilendirilir.
 - Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi durumunda, oluşan net harcama tutarlarınız kampanya kapsamında değerlendirilir. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.
@@ -484,13 +485,13 @@ KAMPANYA KOSULLARI:
 Eğitim/sağlık harcamalarınızı ve vergi/sigorta ödemelerinizi faizsiz sonradan taksitlendirin!
 Her ekstre döneminde Enpara Kredi Kartı’nız ile yurt içinde yapacağınız 3 adet eğitim/sağlık harcamanızı ve vergi/sigorta ödemenizi toplamda 15.000 TL’ye kadar herhangi bir faiz ya da ücret ödemeden İnternet veya Cep Şube'mizi kullanarak sonradan taksitlendirebilirsiniz.
 Geçerlilik tarihi
-01 Nisan 2024 - 31 Aralık 2026
+01 Nisan 2024 - 31 Aralık 2027
 Kimler kullanabilir?
 Tüm Enpara Müşterileri
 Kampanyadan nasıl yararlanabilirsiniz?
 Kampanyadan yararlanabilmek için Enpara Kredi Kartı’nız ile eğitim/sağlık harcaması ve/veya vergi/sigorta ödemesi yapmanız yeterli.
 Nelere dikkat etmelisiniz?
-- Kampanya 31 Aralık 2026’ya kadar geçerlidir.
+- Kampanya 31 Aralık 2027'ye kadar geçerlidir.
 - Sonradan taksitlendirme kampanyamız sadece yurt içi eğitim/sağlık harcamalarınız ile vergi/sigorta ödemeleriniz için geçerlidir.
 - Kampanya kapsamında Enpara Kredi Kartı’nız ile her ekstre dönemi boyunca yapacağınız 3 adet taksitsiz eğitim/sağlık harcamanızı ve vergi/sigorta ödemenizi toplamda 15.000 TL’ye kadar herhangi bir faiz ya da ücret ödemeden 6 aya kadar taksitlendirilebilirsiniz. (Sanal kredi kartı ile yapılan harcamalar da aynı limitler dahilinde taksitlendirilebilir, sanal kredi kartı için ek taksitlendirme hakkı yoktur.)
 - Taksitlendirme işlemleri İnternet veya Cep Şube'mizde yer alan "Kredi Kartı > Güncel dönem borcu" veya "Kredi Kartı > Harcama taksitlendirme" adımları kullanılarak yapılabilir.
@@ -511,13 +512,13 @@ KAMPANYA KOSULLARI:
 Vadeli TL mevduatlarınıza “İyi ki bizimlesiniz” faizi!
 Tüm müşterilerimize Enpara müşterisi olma yıl dönümlerinde bir ay boyunca Vadeli TL mevduat hesapları için “İyi ki bizimlesiniz” faizi!
 Geçerlilik tarihi
-01 Kasım 2022 - 31 Aralık 2026
+01 Kasım 2022 - 31 Aralık 2027
 Kimler kullanabilir?
 Tüm Enpara müşterileri
 Kampanyadan nasıl yararlanabilirsiniz?
 Kampanyadan yararlanabilmek için müşteri olma yıl dönümlerinizde yenileyeceğiniz veya yeni açacağınız en az 1 adet Vadeli TL mevduat hesabınızın olması yeterli.
 Nelere dikkat etmelisiniz?
-- Kampanya 1 Kasım 2022 - 31 Aralık 2026 tarihleri arasında geçerlidir.
+- Kampanya 1 Kasım 2022 - 31 Aralık 2027 tarihleri arasında geçerlidir.
 - Enpara müşterisi olma yıl dönümlerinizde sizin için geçerli olan "İyi ki bizimlesiniz" faizi oranlarını İnternet veya Cep Şube'mizden inceleyebilirsiniz. Ayrıca, yıl dönümünüz yaklaştığında Enpara tarafından e-posta, SMS veya mobil bildirim yoluyla bilgilendirilirsiniz.
 - ”İyi ki bizimlesiniz” faiz oranlarımız, geçerli olduğu süre boyunca piyasa şartlarına bağlı olarak değişkenlik gösterebilir. Ancak, “İyi ki bizimlesiniz” faiz oranlarımızın web sitemizde Vadeli TL mevduat hesapları için ilan ettiğimiz faiz oranlarından her zaman daha yüksek olacağını bilmenizi isteriz.
 - Enpara müşterisi olmanızın her yıl dönümünde 1 ay boyunca yeni açacağınız ve vadesi yenilenecek tüm Vadeli TL mevduat hesaplarınıza otomatik olarak "İyi ki bizimlesiniz" faizi oranları uygulanır, sizin ek olarak herhangi bir şey yapmanıza gerek yoktur.
