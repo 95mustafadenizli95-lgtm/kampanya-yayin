@@ -1,8 +1,8 @@
-=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (28/12/2026 05:03) ===
+=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (29/12/2026 03:59) ===
 QNB'DEN TOPLANAN: 3
 GSPARA'DAN TOPLANAN: 21
 BİRLEŞİK BENZERSİZ: 24
-KONTROL TARİHİ: 28 Aralık 2026
+KONTROL TARİHİ: 29 Aralık 2026
 
 
 --- QNB_GSPARA KAMPANYA 1/24 ---
@@ -196,7 +196,7 @@ KAYNAK: GSPARA
 SON TARİH: 31 Aralık 2026
 GSPara Banka Kartın’da 500 TL’ye varan ParaPuan fırsatı!
 01 Kasım -31 Aralık 2026 tarihleri arasında harcamadan önce kampanyaya otomatik kayıt olacak GSPara Banka Kartın ile aynı gün farklı iş yerlerinde tek seferde yapacağın 500 TL ve üzeri her harcamanda 50 TL, kampanya dönemi boyunca toplam 500 TL’ye varan 30 gün geçerli ParaPuan kazanma fırsatı!
-Kampanyadan yalnızca 01 Kasım-31 Aralık 2026 tarihlerinde ilk defa GSPara Banka Kartı sahibi olan ve kampanyaya katılımının başarılı olduğu SMS ile bildirilen GSPara Banka Karthipleri faydalanabilir.
+Kampanyadan yalnızca 01 Kasım-31 Aralık 2026 tarihlerinde ilk defa GSPara Banka Kartı sahibi olan ve kampanyaya katılımının başarılı olduğu SMS ile bildirilen GSPara Banka Kart'ı sahipleri faydalanabilir.
 Kampanyaya katılım sağlanan tarihten itibaren 60 gün boyunca gerçekleştireceğiniz 500 TL ve üzeri harcamalarının her birinde 50 TL ParaPuan kazanma fırsatı sunulmaktadır. Kampanya kapsamında kazanılabilecek toplam ParaPuan tutarı 500 TL ile sınırlıdır. Kampanya aynı gün aynı iş yerinden yapılan ilk işlemde geçerlidir.
 Kampanya kapsamında kazanılan ParaPuan’lar, kazanıldıkları tarihten itibaren 30 gün boyunca kullanılabilecektir. Bu süre içerisinde kullanılmayan ParaPuan’lar geri alınacaktır.
 Kampanya kapsamında kazanılan ParaPuan’lar QNB üye işyerlerinde fiziksel POS üzerinden kullanılabilecektir.
@@ -266,10 +266,10 @@ login
 BAŞLIK: GSStore Alışverişlerinizde %20 Nakit İade Fırsatı GSPara Kredi Kartı'nda!
 LINK: https://www.gspara.com.tr/ayricaliklar/gsstore-alisverislerinizde-20-nakit-iade-firsati-gspara-kredi-kartinda-11405
 KAYNAK: GSPARA
-SON TARİH: 31 Aralık 2026
+SON TARİH: 31 Ocak 2027
 GSStore Alışverişlerinizde %20 Nakit İade Fırsatı GSPara Kredi Kartı'nda!
-24 Ağustos-31 Aralık 2026 tarihleri arasında GSStore mağazalarında GSPara Kredi Kartı ile yapılacak ilk yurt içi alışverişte %20, en fazla 1.000 TL, nakit iade kazanma fırsatı sizi bekliyor
-Kampanya yalnızca 01.09.2026 – 31.12.2026 tarihleri arasında SMS ile katılım sağlayıp GSPara Kredi Kartı ile yapılan alışverişlerde geçerlidir.
+24 Ağustos-31 Ocak 2027 tarihleri arasında GSStore mağazalarında GSPara Kredi Kartı ile yapılacak ilk yurt içi alışverişte %20, en fazla 1.000 TL, nakit iade kazanma fırsatı sizi bekliyor
+Kampanya yalnızca 01.09.2026 – 31.01.2027 tarihleri arasında SMS ile katılım sağlayıp GSPara Kredi Kartı ile yapılan alışverişlerde geçerlidir.
 Kampanyaya katılmak için harcama yapmadan önce bankada kayıtlı cep telefonu numarasından GSSTORE20 yazıp 2273’e SMS gönderilmesi gerekmektedir.
 Kampanya katılımı, belirtilen kısa mesajın QNB’ye ulaşması ve kart sahibine QNB tarafından kampanyaya kayıt olduğu bilgisinin verilmesinden sonra sağlanır.
 Harcamanın kayıt olduktan sonra gerçekleştirilmesi gerekmektedir. Kampanyadan geçmişe yönelik yararlandırma olmayacaktır.
@@ -278,12 +278,12 @@ Kampanya GSStore online mağazası ile yurt içindeki GSStore fiziksel mağazala
 Kampanya kapsamında yapılan ilk alışverişte kazanılacak nakit iade tutarı alışverişin %20’si olmak üzere en fazla 1.000 TL ile sınırlıdır. Alt harcama limiti bulunmamaktadır.
 Kampanya yalnızca ilk yapılan alışveriş için geçerlidir. Müşteriler kampanyadan yalnızca bir kez faydalanabilir.
 Kampanya kapsamında kazanılan nakit iade tutarları işlem sonrasında müşterinin kredi kartına yansıtılacaktır. Kazanılan nakit iade, işlemin gerçekleştirildiği karta iade edilecektir.
-Kampanya yalnızca 24.08.2026 – 31.12.2026 tarihleri arasında GSPara Kredi Kartı ile yapılan alışverişlerde geçerlidir.
+Kampanya yalnızca 24.08.2026 – 31.01.2027 tarihleri arasında GSPara Kredi Kartı ile yapılan alışverişlerde geçerlidir.
 Sanal kartlarla yapılan alışverişler kampanyaya dahildir.
 İade veya iptal edilen işlemler için nakit iade kazanımı gerçekleşmez.
 Karta yansıtılan nakit iade tutarları başka bir hesaba transfer edilemez ve nakit olarak çekilemez.
 Banka, kampanya koşullarında değişiklik yapma veya kampanyayı durdurma hakkını saklı tutar.
-login
+31.12.2026 tarihine kadar geçerli olan GSStore %20 Nakit İade kampanyasına katılım sağlayan müşterilerimiz bu kampanyaya katılım sağlayamayacaktır.
 
 
 --- QNB_GSPARA KAMPANYA 11/24 ---
@@ -309,7 +309,7 @@ KAYNAK: GSPARA
 SON TARİH BELİRTİLMEMİŞ
 İlk alışverişinde 750 TL ParaPuan hediye!
 GSPara Kredi Kartı’n ile yapacağın ilk alışverişinde 750 TL ParaPuan hediye!
-31 Aralık 2026 tarihine kadar ilk kez GSPara Kredi Kartı’na başvuran ve başvurusu onaylanan müşterilerimize özel, 30 gün içinde yapacakları ilk alışverişlerinde 30 gün geçerli 750 TL değerinde ParaPuan hediye!
+31 Ocak 2027 tarihine kadar ilk kez GSPara Kredi Kartı’na başvuran ve başvurusu onaylanan müşterilerimize özel, 30 gün içinde yapacakları ilk alışverişlerinde 30 gün geçerli 750 TL değerinde ParaPuan hediye!
 Kampanya kapsamında kazanılan ParaPuan’lar, GSPara Kredi Kartı başvurunuz onaylandıktan sonra 30 gün içinde yapacağınız ilk alışveriş sonrasında anında yüklenecek olup, 30 gün içinde kullanılabilecektir. Kullanılmayan ParaPuan'lar yükleme yapılan tarihten itibaren 30. günde geri alınacaktır.
 Kampanyadan yalnızca kredi kartı başvurusu onaylandıktan sonra kampanyaya katılımının başarılı olduğu SMS ile bildirilen GSPara Kredi Kartı sahipleri faydalanabilir.
 Bir müşteri kampanyadan, kampanyaya tanımlı GSPara Kredi Kartı ile yalnızca bir kere yararlanabilecek olup, bu kart ile toplamda en fazla 750 TL değerinde ParaPuan kazanabilecektir.
@@ -320,17 +320,16 @@ Kampanya kapsamında satın alınan ürünlerle ilgili her türlü sorun, itiraz
 Sanal ve ek kartlar ile yapılan harcamalar kampanya kapsamında değildir.
 Kampanyadan çıkış yapmak istemeniz durumunda 0850 202 1905 numaralı Çağrı Merkezi’mizi arayarak çıkış işleminizi gerçekleştirebilirsiniz.
 QNB kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar. Kampanya içeriğinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabilir.
-login
 
 
 --- QNB_GSPARA KAMPANYA 13/24 ---
 BAŞLIK: Netflix, Spotify ve YouTube Premium keyfinizin %50’si GSPara’dan!
 LINK: https://www.gspara.com.tr/ayricaliklar/netflix-spotify-ve-youtube-premium-keyfinizin-50si-gsparadan-11393
 KAYNAK: GSPARA
-SON TARİH: 31 Aralık 2026
+SON TARİH: 31 Mart 2027
 Netflix, Spotify ve YouTube Premium keyfinizin %50’si GSPara’dan!
-4 Haziran – 31 Aralık 2026 tarihleri arasında kampanyaya kayıt olarak aynı tarihler arasında Netflix, Spotify ve YouTube Premium üyelikleriniz için GSPara Kredi Kartı’nız ile ay boyunca yapacağınız harcamalarınızın %50’si, aylık toplam 150 TL’ye kadar iade!
-Kampanyadan sadece 4 Haziran – 31 Aralık 2026 tarihleri arasında GSFUN50 yazıp 2273’e gönderen ve sonrasında kampanyaya katıldığına dair SMS ile bilgilendirilen GSPara Kredi Kartı sahipleri faydalanabilir.
+4 Haziran 2026 – 31 Mart 2027 tarihleri arasında kampanyaya kayıt olarak aynı tarihler arasında Netflix, Spotify ve YouTube Premium üyelikleriniz için GSPara Kredi Kartı’nız ile ay boyunca yapacağınız harcamalarınızın %50’si, aylık toplam 150 TL’ye kadar iade!
+Kampanyadan sadece 4 Haziran – 31 Mart 2027 tarihleri arasında GSFUN50 yazıp 2273’e gönderen ve sonrasında kampanyaya katıldığına dair SMS ile bilgilendirilen GSPara Kredi Kartı sahipleri faydalanabilir.
 Kampanya yalnızca Netflix, Spotify ve YouTube Premium platformlarında GSPara Kredi Kartı ile yapılan üyelik ödemelerinde geçerlidir ve kampanyaya tüm üyelik paketleri dahildir.
 Kampanya kapsamında ay boyunca yapılan harcamaların %50’si, aylık toplam 150 TL’ye kadar iade edilir. Ay içerisinde toplam harcamanın 300 TL’yi aşması durumunda, 300 TL üzerindeki harcamalar için iade yapılmaz.
 Kampanya kapsamında iadeler kampanyaya katılım sağlanıldıktan sonra gerçekleşecek harcamalar içindir. Kampanya katılımı öncesindeki harcamaları kapsamaz.
@@ -348,18 +347,17 @@ Detaylı bilgi ve sorularınız için 0850 202 1905 numaralı Çağrı Merkezimi
 Haziran ayında 120 TL Spotify ve 220 TL Netflix harcaması yaptığınızı varsayalım. Toplam harcamanız 300 TL limitini geçtiği için kampanya kapsamında 150 TL iade kazanırsınız.
 Örnek 2:
 Temmuz ayında yalnızca 160 TL tutarında YouTube Premium harcaması yaptığınızı varsayalım. Bu durumda hesabınıza 80 TL iade yatırılır.
-login
 
 
 --- QNB_GSPARA KAMPANYA 14/24 ---
 BAŞLIK: Yeni GSPara Kredi Kartlılara özel %0 faizli 25.000 TL!
 LINK: https://www.gspara.com.tr/ayricaliklar/nakit-ihtiyacinda-gspara-yaninda-11339
 KAYNAK: GSPARA
-SON TARİH: 31 Aralık 2026
+SON TARİH: 31 Aralık 2027
 Yeni GSPara Kredi Kartlılara özel %0 faizli 25.000 TL!
 Nakit ihtiyacında GSPara Kredi Kartı’n ile %0 faizli 3 taksitli 25.000 TL nakit avans fırsatı!
-Kampanya 31.12.2026 tarihine kadar geçerlidir.
-Kampanyadan GSPara Kredi Kartı’na 22.09.2025-31.12.2026 tarihleri arasında başvuran ve onaylanan yeni GSPara ve QNB müşterileri yararlanabilir.
+Kampanya 31.12.2027 tarihine kadar geçerlidir.
+Kampanyadan GSPara Kredi Kartı’na 22.09.2025-31.12.2027 tarihleri arasında başvuran ve onaylanan yeni GSPara ve QNB müşterileri yararlanabilir.
 Kampanya daha önce GSPara ve QNB Kredi Kartı sahibi olmuş müşterilerimiz için geçerli değildir.
 GSPara Kredi Kartı başvurusu onaylanan müşterilerimiz, kartlarını teslim aldıktan sonra başvuru onay tarihinden itibaren 1 ay içinde kampanyadan 1 kez faydalanabilecektir.
 Kampanyaya katılım şartlarını sağlayan yeni kart sahibi müşterilerimize 2 gün içerisinde kampanya katılım SMS’i gelecektir. SMS geldikten sonra nakit avans limitiniz dahilinde faizsiz taksitli nakit avansınızı kullanabilirsiniz.
@@ -374,7 +372,6 @@ Kampanya kapsamında bankamıza iletilen kredi kartı başvuru ve Taksitli Nakit
 Banka kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar.
 Kampanya içeriğinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabilir.
 GSPara, her hakkı QNB Bank A.Ş.’ye aittir.
-login
 
 
 --- QNB_GSPARA KAMPANYA 15/24 ---
@@ -384,14 +381,13 @@ KAYNAK: GSPARA
 SON TARİH BELİRTİLMEMİŞ
 GSParalılara özel ilk yıl kredi kartı yıllık üyelik ücreti yok!
 GSParalılar avantajlardan yararlanıyor, ilk yıl kredi kartı yıllık üyelik ücreti ödemiyor.
-31 Aralık 2026 tarihine kadar GSPara Kredi Kartı başvurusu onaylanan tüm GSParalılardan, ilk yıl kredi kartı yıllık üyelik ücreti alınmayacaktır. Takip eden her yıl güncel yıllık üyelik ücreti hesap özetine yansıtılacaktır.
-Kampanya 31 Aralık 2026 tarihine kadar GSPara Uygulaması, GSPara Kredi Kartı İnternet Sayfası ve Çağrı Merkezi üzerinden alınan kredi kartlarında geçerli olacaktır.
+31 Ocak 2027 tarihine kadar GSPara Kredi Kartı başvurusu onaylanan tüm GSParalılardan, ilk yıl kredi kartı yıllık üyelik ücreti alınmayacaktır. Takip eden her yıl güncel yıllık üyelik ücreti hesap özetine yansıtılacaktır.
+Kampanya 31 Ocak 2027 tarihine kadar GSPara Uygulaması, GSPara Kredi Kartı İnternet Sayfası ve Çağrı Merkezi üzerinden alınan kredi kartlarında geçerli olacaktır.
 Kampanyadan yalnızca ilk kez GSPara Kredi Kartı sahibi olan müşteriler yararlanabilir. Birden fazla GSPara Kredi Kartı sahipliklerinde kampanyadan yararlanılamaz.
 Kampanya müşteri bazında olup kampanyadan yalnızca 1 kez yararlanılabilir.
 Kampanya başlangıç tarihi itibariyle açık statülü GSPara Kredi Kartı bulunan veya kampanya döneminde mevcut kartını kapatıp yeniden başvuru yapan müşteriler kampanyadan faydalanamaz.
 Kampanyadan çıkış yapmak istemeniz durumunda 0850 202 1905 numaralı Çağrı Merkezi’mizi arayarak çıkış işleminizi gerçekleştirebilirsiniz.
 QNB kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar. Kampanya içeriğinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabilir.
-login
 
 
 --- QNB_GSPARA KAMPANYA 16/24 ---

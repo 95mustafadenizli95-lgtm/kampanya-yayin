@@ -1,5 +1,5 @@
 === IDEFIX PREMIUM GUNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-28T06:38:23.991764+03:00
+KONTROL TARİHİ: 2026-12-29T04:28:12.691303+03:00
 TOPLANAN BENZERSİZ KAMPANYA: 23
 BAŞARIYLA OKUNAN: 23
 OKUNAMAYAN: 0
@@ -262,14 +262,14 @@ LINK: https://www.idefix.com/premium
 MARKA LINKI: https://www.carrefoursa.com/
 ETIKET: CarrefourSA
 BASLANGIC: 2026-05-04T00:00:00+03:00
-SON TARİH: 2026-12-31T23:59:00+03:00
+SON TARİH: 2027-03-31T23:59:00+03:00
 AKTIF: True
 WEBDE GIZLI: False
 MOBILDE GIZLI: False
 
 KAMPANYA KOSULLARI:
 Kampanya Koşulları:
-- 31 Ekim 2026 tarihine kadar idefix Premium üzerinden alınan kod ile Payfour kullanılarak CarrefourSA mağazalarında gerçekleştirilecek 1.500 TL ve üzeri alışverişlerde 200 TL CarrefourSA Puan kazanılacaktır.
+- 31 Mart 2027 tarihine kadar idefix Premium üzerinden alınan kod ile Payfour kullanılarak CarrefourSA mağazalarında gerçekleştirilecek 1.500 TL ve üzeri alışverişlerde 200 TL CarrefourSA Puan kazanılacaktır.
 - Payfour hesabı olan kullanıcılar, ana sayfanın sağ üst köşesinde yer alan profil sayfasındaki “Kampanya Kodu” sekmesine girip aldıkları kodu eklemelidir.
 - Payfour hesabı olmayan kullanıcılar https://tura.tel/_MsWVase linkinden veya App Store ya da Google Play üzerinden Payfour uygulamasını indirerek üye olmalıdır.
 - Alışverişin kampanyaya dahil olabilmesi için alışverişlerin Payfour ile ödenmesi gerekmektedir.
@@ -646,18 +646,18 @@ WIRED Türkiye – idefix Premium Özel Kampanya Koşulları
 
 === PREMIUM IS BIRLIKLERI ===
 
-IS BIRLIGI: D&R Cafe
-ID: 5
-ANAHTAR: DRCAFE
-SIPARIS SARTI: True
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
 IS BIRLIGI: Dominos_250k
 ID: 71
 ANAHTAR: Dominos_250k
 SIPARIS SARTI: True
 OGRENCI SARTI: True
+PAKET TIPI: monthly_yearly
+
+IS BIRLIGI: D&R Cafe
+ID: 5
+ANAHTAR: DRCAFE
+SIPARIS SARTI: True
+OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
 IS BIRLIGI: Turna_Uçak
@@ -684,13 +684,6 @@ PAKET TIPI: monthly_yearly
 IS BIRLIGI: Sigortam.net
 ID: 37
 ANAHTAR: Sigortam.net
-SIPARIS SARTI: False
-OGRENCI SARTI: False
-PAKET TIPI: monthly_yearly
-
-IS BIRLIGI: ÜçDörtBeş All Star
-ID: 36
-ANAHTAR: allstar
 SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
@@ -919,6 +912,13 @@ SIPARIS SARTI: False
 OGRENCI SARTI: False
 PAKET TIPI: monthly_yearly
 
+IS BIRLIGI: ÜçDörtBeş All Star
+ID: 36
+ANAHTAR: allstar
+SIPARIS SARTI: False
+OGRENCI SARTI: False
+PAKET TIPI: monthly_yearly
+
 === PREMIUM SIKCA SORULAN SORULAR ===
 
 SORU: idefix Premium nedir ve kimler katılabilir?
@@ -1033,7 +1033,7 @@ Yükleme: Sipariş puanları teslimattan 15 gün sonra, yorum puanları ise onay
 -
 Geçerlilik: Kazanılan puanların 15 gün içinde kupona dönüştürülmesi gerekir. Dönüştürülen kuponlar ise 7 gün içinde kullanılmalıdır.
 -
-Limit: Puan dönüşümü için bir alt limit yoktur; ancak tek seferde oluşturulabilecek maksimum kupon tutarı 200TL’dir.
+Limit: Puan dönüşümü için bir alt limit yoktur; ancak tek seferde oluşturulabilecek maksimum kupon tutarı 200TL’dir. Kupon; altın, cep telefonu, dijital ürünler, süpermarket, oto lastik, pet shop, A4 Fotokopi Kağıdı, Moda/Saat kategorilerinde ve U.S. Polo Assn. Pierre Cardin satıcılarında geçerli değildir.
 
 SORU: idefix Premium'lu olduktan sonra kahve ikramımı nasıl alırım?
 AKTIF: True

@@ -1,5 +1,5 @@
 === CHIPPIN GÜNCEL KAMPANYA HAVUZU ===
-KONTROL TARİHİ: 2026-12-28T06:38:20.405734+03:00
+KONTROL TARİHİ: 2026-12-29T04:28:11.386690+03:00
 TOPLANAN BENZERSİZ KAMPANYA: 78
 BAŞARIYLA OKUNAN: 78
 OKUNAMAYAN: 0
@@ -1770,7 +1770,7 @@ MARKA: Digiturk
 SEKTÖR: Belirtilmemiş
 KAMPANYA ID: O2LC1BE8UCJBFBUFOVVUA5YJNR49Z90Y
 LINK: https://www.chippin.com/kampanyalar
-SON TARİH: 2026-12-31T23:59:00
+SON TARİH: 2027-05-31T23:59:00
 
 KAMPANYA KOŞULLARI:
 Kampanya 31.05.2027 tarihine kadar geçerlidir.
@@ -1809,10 +1809,10 @@ MARKA: Digiturk
 SEKTÖR: Belirtilmemiş
 KAMPANYA ID: 5KAZNT31YB10XB6ZJTI2PHXHVPUWVLUK
 LINK: https://www.chippin.com/kampanyalar
-SON TARİH: 2026-12-31T23:59:00
+SON TARİH: 2027-05-31T23:59:00
 
 KAMPANYA KOŞULLARI:
-Kampanya 01 Eylül - 31 Aralık 2026 tarihleri arasında geçerlidir.
+Kampanya 31 Mayıs 2027 tarihine kadar geçerlidir.
 
 Chippin'lilere özel İnternet + Kutusuz TV paketleri 719 TL/ay'dan, İnternet + Kutulu TV paketleri ise 889 TL/ay'dan başlayan fiyatlarla sunulmaktadır.
 
