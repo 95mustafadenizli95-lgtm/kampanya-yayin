@@ -1,8 +1,8 @@
-=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (29/12/2026 03:59) ===
+=== QNB & GSPARA GÜNCEL KAMPANYA HAVUZU (30/12/2026 03:52) ===
 QNB'DEN TOPLANAN: 3
 GSPARA'DAN TOPLANAN: 21
 BİRLEŞİK BENZERSİZ: 24
-KONTROL TARİHİ: 29 Aralık 2026
+KONTROL TARİHİ: 30 Aralık 2026
 
 
 --- QNB_GSPARA KAMPANYA 1/24 ---
@@ -284,6 +284,7 @@ Sanal kartlarla yapılan alışverişler kampanyaya dahildir.
 Karta yansıtılan nakit iade tutarları başka bir hesaba transfer edilemez ve nakit olarak çekilemez.
 Banka, kampanya koşullarında değişiklik yapma veya kampanyayı durdurma hakkını saklı tutar.
 31.12.2026 tarihine kadar geçerli olan GSStore %20 Nakit İade kampanyasına katılım sağlayan müşterilerimiz bu kampanyaya katılım sağlayamayacaktır.
+login
 
 
 --- QNB_GSPARA KAMPANYA 11/24 ---
@@ -320,6 +321,7 @@ Kampanya kapsamında satın alınan ürünlerle ilgili her türlü sorun, itiraz
 Sanal ve ek kartlar ile yapılan harcamalar kampanya kapsamında değildir.
 Kampanyadan çıkış yapmak istemeniz durumunda 0850 202 1905 numaralı Çağrı Merkezi’mizi arayarak çıkış işleminizi gerçekleştirebilirsiniz.
 QNB kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar. Kampanya içeriğinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabilir.
+login
 
 
 --- QNB_GSPARA KAMPANYA 13/24 ---
@@ -347,6 +349,7 @@ Detaylı bilgi ve sorularınız için 0850 202 1905 numaralı Çağrı Merkezimi
 Haziran ayında 120 TL Spotify ve 220 TL Netflix harcaması yaptığınızı varsayalım. Toplam harcamanız 300 TL limitini geçtiği için kampanya kapsamında 150 TL iade kazanırsınız.
 Örnek 2:
 Temmuz ayında yalnızca 160 TL tutarında YouTube Premium harcaması yaptığınızı varsayalım. Bu durumda hesabınıza 80 TL iade yatırılır.
+login
 
 
 --- QNB_GSPARA KAMPANYA 14/24 ---
@@ -372,6 +375,7 @@ Kampanya kapsamında bankamıza iletilen kredi kartı başvuru ve Taksitli Nakit
 Banka kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar.
 Kampanya içeriğinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabilir.
 GSPara, her hakkı QNB Bank A.Ş.’ye aittir.
+login
 
 
 --- QNB_GSPARA KAMPANYA 15/24 ---
@@ -388,6 +392,7 @@ Kampanya müşteri bazında olup kampanyadan yalnızca 1 kez yararlanılabilir.
 Kampanya başlangıç tarihi itibariyle açık statülü GSPara Kredi Kartı bulunan veya kampanya döneminde mevcut kartını kapatıp yeniden başvuru yapan müşteriler kampanyadan faydalanamaz.
 Kampanyadan çıkış yapmak istemeniz durumunda 0850 202 1905 numaralı Çağrı Merkezi’mizi arayarak çıkış işleminizi gerçekleştirebilirsiniz.
 QNB kampanyayı durdurma ve değiştirme/sonlandırma hakkını saklı tutar. Kampanya içeriğinde meydana gelebilecek değişikliklerin internet sitemize yansıtılmasında kısa süreli gecikmeler yaşanabilir.
+login
 
 
 --- QNB_GSPARA KAMPANYA 16/24 ---
