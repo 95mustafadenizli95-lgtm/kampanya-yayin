@@ -1,6 +1,6 @@
-=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (30/12/2026 03:40) ===
+=== MASTERPASS GÜNCEL KAMPANYA HAVUZU (31/12/2026 03:44) ===
 TOPLANAN BENZERSİZ KAMPANYA: 50
-KONTROL TARİHİ: 30 Aralık 2026
+KONTROL TARİHİ: 31 Aralık 2026
 
 
 --- MASTERPASS KAMPANYA 1/50 ---
@@ -69,11 +69,11 @@ Kupon al
 BAŞLIK: Vakkorama alışverişlerinde %10 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/vakkorama-alisverislerinde-yuzde10-indirim-c143
 KAYNAK: DETAY SAYFASI
-SON TARİH: 31 Aralık 2026
+SON TARİH: 4 Ocak 2027
 Yeni
-Vakkaroma alışverişlerinde
+Vakkorama alışverişlerinde
 tüm indirimlere ek %10 indirim
-Bitiş Tarihi: 31.12.2026
+Bitiş Tarihi: 04.01.2027
 Vakkorama mağazalarında ve Online Shop’ta yapılan alışverişlerde tüm indirimlere ek %10 indirim
 Kupon al
 Kuponunu kullan
@@ -83,10 +83,10 @@ Kuponunu kullan
 BAŞLIK: Vakko alışverişlerinde %10 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/vakko-alisverislerinde-yuzde10-indirim-c137
 KAYNAK: DETAY SAYFASI
-SON TARİH: 31 Aralık 2026
+SON TARİH: 4 Ocak 2027
 Vakko alışverişlerinde
 tüm indirimlere ek %10 indirim
-Bitiş Tarihi: 31.12.2026
+Bitiş Tarihi: 04.01.2027
 Vakko, Vakko Boutique mağazalarında ve Online Shop’ta yapılan alışverişlerde tüm indirimlere ek %10 indirim!
 Kupon al
 Kuponunu kullan
@@ -96,10 +96,10 @@ Kuponunu kullan
 BAŞLIK: W Collection alışverişlerinde %10 indirim
 LINK: https://www.masterpassturkiye.com/kampanya/w-collectionda-yuzde-10-indirim-c144
 KAYNAK: DETAY SAYFASI
-SON TARİH: 31 Aralık 2026
+SON TARİH: 4 Ocak 2027
 W Collection alışverişlerinde
 tüm indirimlere ek %10 indirim
-Bitiş Tarihi: 31.12.2026
+Bitiş Tarihi: 04.01.2027
 W Collection mağazalarında ve Online Shop’ta yapılan alışverişlerde tüm indirimlere ek %10 indirim!
 Kupon al
 Kuponunu kullan
@@ -360,7 +360,7 @@ Mastercard
 Bu kampanyada geçerli indirim ve avantajlar seni bekliyor.
 Detaylı bilgi
 Benzer kampanyalar
-Son 1 gün
+23:13:04
 Starbucks'ta 2 içecek hediye
 Hemen katıl
 
@@ -820,7 +820,7 @@ Mastercard
 Silver logolu Mastercard'ını ekle, ayrıcalıklardan yararlan
 Detaylı bilgi
 Benzer kampanyalar
-07.01.2027
+Son 7 gün
 UEFA Champions League'de devlerle sahaya çıkma şansı
 Keşfet
 31.03.2027
@@ -1152,7 +1152,7 @@ Mastercard
 Silver logolu Mastercard'ını ekle, ayrıcalıklardan yararlan
 Detaylı bilgi
 Benzer kampanyalar
-07.01.2027
+Son 7 gün
 UEFA Champions League'de devlerle sahaya çıkma şansı
 Keşfet
 

@@ -1,4 +1,4 @@
-=== ON GÜNCEL KAMPANYA HAVUZU (30/12/2026 03:55) ===
+=== ON GÜNCEL KAMPANYA HAVUZU (31/12/2026 03:53) ===
 TOPLANAN BENZERSİZ KAMPANYA LİNKİ: 67
 BAŞARIYLA OKUNAN KAMPANYA: 67
 HATALI KAMPANYA LİNKİ: 0
@@ -743,16 +743,25 @@ Banka kampanyayı durdurma, kampanya ödüllerini değiştirme hakkını saklı 
 --- ON KAMPANYA 29/67 ---
 BAŞLIK: Sürpriz Trendyol İndirim Kupon Kampanyası
 LINK: https://on.com.tr/kampanyalar/trendyol-indirim-mc
-KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
+KART / ÜRÜN SINIFI: ON Kredi Kartı + yeni müşteri/edinim şartı
 DETAY:
 Sürpriz Trendyol İndirim Kupon Kampanyası
 Mastercard logolu ON Maximum Kredi Kartı ve Banka Kartınla Trendyol'da geçerli 3.000TL'ye varan sürpriz indirim kuponları!
 Detaylı Bilgi
-Yoyo %20 İndirim Kampanyası
-Yoyo Özel Şoförlü Ulaşımda ON’lulara Özel %20 indirim!
+Starbucks® Mobil Yüklemenize 2 İçecek Hediye!
+ON Maximum Kredi Kartı veya ON Banka Kartı'nızla Starbucks Mobil uygulamasına 500 TL ve üzeri para yükleyin, 2 içecek değerindeki 30 yıldızı kazanın!
 Detaylı Bilgi
-ON Prestige Hediye Kahve Ayrıcalığı
-Aralık ayına özel favori Starbucks® kahveleriniz ON Prestige’den!
+ON Kredi Kartı Elektrikli Araç Şarj Kampanyası
+Elektrikli Şarj İstasyonlarında tek seferde yapacağın her ödemede %20, toplam 500 TL’ye varan iade fırsatını kaçırma!
+Detaylı Bilgi
+ON Dijital’de Yeni Müşterilere Özel Hoş Geldin Faizi!
+Türk Lirası birikimlerinize özel faiz kazanmak için hemen ON Dijital’e gelin. Avantajlar Dünyası’ndan kampanyaya katılın ve aynı gün 17:30’a kadar TL Vadeli Hesabınızı açarak size özel oranlardan yararlanın.
+Detaylı Bilgi
+Apsiyon Kampanyası
+APSIYON davet kodu ile hemen ON’lu olun! ON Maximum Kredi Kartı ile yapacağınız aidat ödemelerinin %50’si iade!
+Detaylı Bilgi
+ON Banka Kartı Market Kampanyası
+Market sektöründe tek seferde yapacağın 1500 TL ve üzeri dördüncü harcamana 400 TL nakit iade kazanma fırsatını kaçırma.
 Detaylı Bilgi
 
 
@@ -1095,7 +1104,7 @@ LINK: https://on.com.tr/troy-clup-uyelerine-ozel-kampanya
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
 Kampanya Detayları
-Kampanya 9 Aralık 2025 10:00 – 31 Aralık 2026 22:00 tarihleri arasında geçerlidir.
+Kampanya 9 Aralık 2025 10:00 – 31 Ocak 2027 22:00 tarihleri arasında geçerlidir.
 Kampanya, Troy Clup üyelerine özel (Gold, Gold Plus, Black, Black Plus) tüm Iphone cep telefonu alışverişlerinde geçerli olup, maksimum 3 ay vadeye kadar kredi kullandırımlarında geçerlidir.
 Kredi tutarı minimum 1.000 TL, Maksimum 600.000 TL’dir.
 Aylık %0 faiz oranı Troy mağazalarından yapılacak alışverişlerinde 3 ay vade için geçerli olup, vadelere göre faiz oranı değişiklik göstermektedir.
@@ -1439,14 +1448,14 @@ LINK: https://on.com.tr/kampanyalar/xiaomi-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
 Kampanya Detayları
-Kampanya 15 Haziran 12:00 – 31 Aralık 2026 23:59 tarihleri arasında geçerlidir.
-Kredi tutarı minimum 1.000 TL, Maksimum 400.000 TL’dir.
+Kampanya 15 Haziran 12:00 – 31 Ocak 2027 23:59 tarihleri arasında geçerlidir.
+Kredi tutarı minimum 1.000 TL, Maksimum 600.000 TL’dir.
 %0 faiz oranlı kredi avantajı, Mieko mağazalarından yapılacak alışverişlerde, seçili ürünlerde ve 3 ay vade için geçerlidir.
 Banka uygun görmediği başvuruları onaylamama, üst sınır belirleme ve koşullarda değişiklik yapma hakkını saklı tutar. Aylık ve yıllık maliyet oranları, faiz oranı, vade ve tutara göre değişiklik göstermektedir.
 Cep telefonu dışındaki diğer elektronik ürünlerde yasal vade kısıtlarına bağlı olarak maksimum 36 ay vadeye kadar taksitlendirilebilir.
 Kampanya seçili Mİ Mağazalarında geçerlidir. Mağaza listesine buradan ulaşabilirsiniz.
 Kredi faiz oranları piyasa şartlarına göre değişiklik gösterebilir.
-Burgan Bank A.Ş ve MİEKO kampanyayı değiştirme – sonlandırma hakkını saklı tutar.
+ON Dijital Burgan Bank ve MİEKO kampanyayı değiştirme – sonlandırma hakkını saklı tutar.
 Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı Aylık Maliyet Oranı
 50.000 TL 3 ay 0% 16.666,66 TL 50.000 TL
 0% 0%
@@ -1458,7 +1467,7 @@ LINK: https://on.com.tr/kampanyalar/migros-cep-telefonu-alisveris-kredisi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
 Kampanya Detayları
-Kampanya 31 Aralık 2026 tarihine kadar geçerlidir.
+Kampanya 31 Ocak 2027 tarihine kadar geçerlidir.
 Cep telefonu alışverişlerinde maksimum 6 ay vadeye kadar kredi kullandırılmaktadır.
 Fiyatı 40.000 TL’ye kadar olan cep telefonlarında 6 ay vade, 40.000 TL’nin üzerinde olan tutarlarda 3 ay vade uygulanmaktadır.
 Kredi tutarı minimum 1.000 TL, Maksimum 250.000 TL’dir.
@@ -1475,7 +1484,7 @@ LINK: https://on.com.tr/kampanyalar/modalife-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
 Kampanya Detayları
-Kampanya 1 Aralık 2026 10:00 – 31 Aralık 2026 19:00 tarihleri arasında geçerlidir.
+Kampanya 1 Aralık 2026 10:00 – 31 Ocak 2027 19:00 tarihleri arasında geçerlidir.
 Kampanyada kullandırılan krediler, ilk taksiti 3 ay ertelemeli, 9 taksit şeklinde ödenecektir.
 Kredi tutarı minimum 1.000 TL, Maksimum 600.000 TL’dir.
 %0 faiz oranlı kredi kampanyası ModaLife mağazalarından yapılacak alışverişler için geçerli olup, 9 ay vadeye kadar geçerlidir.
@@ -1494,7 +1503,7 @@ LINK: https://on.com.tr/kampanyalar/gundogdu-mobilya-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
 Kampanya Detayları
-Kampanya 15 Temmuz 10:00 – 31 Aralık 2026 19:00 tarihleri arasında geçerlidir.
+Kampanya 15 Temmuz 10:00 – 31 Ocak 2027 19:00 tarihleri arasında geçerlidir.
 Kampanyada kullandırılan krediler, ilk taksiti 3 ay ertelemeli, 7 taksit şeklinde ödenecektir.
 Kredi tutarı minimum 1.000 TL, Maksimum 600.000 TL’dir.
 %0 faiz oranlı kredi kampanyası Gündoğdu Mobilya mağazalarından yapılacak alışverişler için geçerli olup, 7 ay vade için geçerlidir.
@@ -1532,16 +1541,16 @@ LINK: https://on.com.tr/mieko-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
 Kampanya Detayları
-Kampanya 16 Mart 2026 12:00 – 31 Aralık 2026 23:59 tarihleri arasında geçerlidir.
-Kredi tutarı minimum 1.000 TL, Maksimum 200.000 TL’dir.
-Mieko mağazalarından yapılacak alışverişlerde 12 ay vadeye kadar aylık %4,99 faiz oranı geçerlidir.
+Kampanya 16 Mart 2026 12:00 – 31 Ocak 2027 23:59 tarihleri arasında geçerlidir.
+Kredi tutarı minimum 1.000 TL, Maksimum 600.000 TL’dir.
+Mieko mağazalarından yapılacak alışverişlerde 12 ay vadeye kadar aylık %3,79 faiz oranı geçerlidir.
 Banka uygun görmediği başvuruları onaylamama, üst sınır belirleme ve koşullarda değişiklik yapma hakkını saklı tutar. Aylık ve yıllık maliyet oranları, faiz oranı, vade ve tutara göre değişiklik göstermektedir.
 Cep telefonu dışındaki diğer elektronik ürünlerde yasal vade kısıtlarına bağlı olarak maksimum 36 ay vadeye kadar taksitlendirilebilir.
 Kampanya seçili Mİ Mağazalarında geçerlidir. Mağaza listesine buradan ulaşabilirsiniz.
 Kredi faiz oranları piyasa şartlarına göre değişiklik gösterebilir.
-Burgan Bank A.Ş ve MİEKO kampanyayı değiştirme – sonlandırma hakkını saklı tutar.
+ON Dijital Burgan Bank ve MİEKO kampanyayı değiştirme – sonlandırma hakkını saklı tutar.
 Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı Aylık Maliyet Oranı
-15.000 TL 3 ay 4,99% 5.500,60 TL 16.501,80 TL
+15.000 TL 3 ay 3,79% 5.500,60 TL 16.501,80 TL
 78,0931% 4,9270%
 
 
@@ -1551,7 +1560,7 @@ LINK: https://on.com.tr/troy-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
 Kampanya Detayları
-Kampanya 5 Ocak 2026 12:00 – 31 Aralık 2026 23:59 tarihleri arasında geçerlidir.
+Kampanya 5 Ocak 2026 12:00 – 31 Ocak 2027 23:59 tarihleri arasında geçerlidir.
 Macbook alışverişlerinde maksimum 12 ay vadeye kadar kredi kullandırılmaktadır.
 Kredi tutarı minimum 1.000 TL, Maksimum 250.000 TL’dir.
 Aylık %3,79 faiz oranı Troy mağazalarından yapılacak alışverişlerinde 3 ay vade için geçerli olup, vadelere göre faiz oranı değişiklik göstermektedir.
@@ -1570,15 +1579,15 @@ LINK: https://on.com.tr/vatan-kampanyasi
 KART / ÜRÜN SINIFI: Genel ON avantajı / diğer
 DETAY:
 Kampanya Detayları
-Kampanya 12 Haziran 2025 09:00 – 31 Aralık 2026 23:59 tarihleri arasında geçerlidir.
+Kampanya 12 Haziran 2025 09:00 – 31 Ocak 2027 23:59 tarihleri arasında geçerlidir.
 Cep telefonu alışverişlerinde maksimum 3 ay vadeye kadar kredi kullandırılmaktadır.
-Kredi tutarı minimum 1.000 TL, Maksimum 400.000 TL’dir.
-Aylık %4,99 faiz oranı Vatan mağazalarından yapılacak alışverişlerde 12 ay vadeye kadar geçerlidir.
+Kredi tutarı minimum 1.000 TL, Maksimum 500.000 TL’dir.
+Aylık %3,79 faiz oranı Vatan mağazalarından yapılacak alışverişlerde 12 ay vadeye kadar geçerlidir.
 Banka uygun görmediği başvuruları onaylamama, üst sınır belirleme ve koşullarda değişiklik yapma hakkını saklı tutar. Aylık ve yıllık maliyet oranları, faiz oranı, vade ve tutara göre değişiklik göstermektedir.
 Cep telefonu dışındaki diğer elektronik ürünlerde yasal vade kısıtlarına bağlı olarak maksimum 36 ay vadeye kadar taksitlendirilebilir.
 Kampanya Vatan Mağazalarında geçerlidir. Mağaza listesine buradan ulaşabilirsiniz.
 Kredi faiz oranları piyasa şartlarına göre değişiklik gösterebilir.
-Burgan Bank A.Ş ve Vatan Bilgisayar kampanyayı değiştirme – sonlandırma hakkını saklı tutar.
+ON Dijital Burgan Bank ve Vatan Bilgisayar kampanyayı değiştirme – sonlandırma hakkını saklı tutar.
 Tutar Vade Faiz Oranı Aylık Ödeme Toplam Geri Ödeme Yıllık Maliyet Oranı Aylık Maliyet Oranı
-40.000 TL 3 ay 4,99% 14.668,26 TL 44.004,77 TL
+40.000 TL 3 ay 3,79% 14.668,26 TL 44.004,77 TL
 78,0931% 4,9270%
