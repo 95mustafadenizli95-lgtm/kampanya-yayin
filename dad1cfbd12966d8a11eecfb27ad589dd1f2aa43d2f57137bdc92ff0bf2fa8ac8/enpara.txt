@@ -1,5 +1,5 @@
 === ENPARA KAMPANYALARI ===
-KONTROL TARİHİ: 2026-12-31T04:07:58.117732+03:00
+KONTROL TARİHİ: 2027-01-01T03:50:59.989214+03:00
 TOPLAM KAMPANYA: 27
 BAŞARIYLA OKUNAN: 27
 OKUNAMAYAN: 0
@@ -112,7 +112,7 @@ LISTE BASLIGI: Encard Genç ile yapılan harcamalarda 500 TL’ye kadar iade biz
 LINK: https://www.enpara.com/kampanyalar/encard-genc-kampanyasi
 KAMPANYA KOSULLARI:
 Encard Genç ile yapılan harcamalarda 500 TL’ye kadar iade bizden!
-30 Haziran 2027’ye kadar her ay Encard Genç kartı ile en az 10 adet harcama yapan çocukların toplam harcamalarının %10’unu 500 TL’ye kadar iade ediyoruz.
+30 Haziran 2027’ye kadar her ay Encard Genç kartı ile en az 10 adet harcama yapan çocukların toplam harcamalarının %5'ini 500 TL’ye kadar iade ediyoruz.
 Kampanyadan yararlanmak için 10-17 yaş arasındaki çocuğunuz için cep şubemizden bir Encard Genç oluşturmanız yeterli.
 Geçerlilik tarihi
 01 Eylül 2026 - 30 Haziran 2027
@@ -127,8 +127,8 @@ Nelere dikkat etmelisiniz?
 - Kampanyadan yararlanabilmek için Encard Genç ile harcama yapılan her ay en az 10 adet harcama yapılması gerekir.
 - Kampanya kapsamında aylık maksimum 500 TL, 2026 Eylül itibari ile kampanya süresi boyunca ise toplam 5.000 TL iade kazanılabilir.
 - Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi durumunda, oluşan net harcama tutarı ve iptal/iade işlemleri hariç toplam harcama adedi kampanya kapsamında değerlendirilir. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Encard Genç Hesabı’ndan hesabından geri tahsil edilir.
-- Örnek 1: Eylül ayı boyunca Encard Genç ile toplam 15 adet işlemin sonucunda toplam 2.500 TL harcama yapıldığını varsayalım. Kampanya kapsamında 2.500 TL’nin %10’u olan 250 TL iade edilir.
-- Örnek 2: Eylül ayı boyunca Encard Genç ile toplam 25 adet işlemin sonucunda toplam 6.000 TL harcama yapıldığını varsayalım. Kampanya kapsamında aylık maksimum iade tutarı olan 500 TL iade edilir.
+- Örnek 1: Eylül ayı boyunca Encard Genç ile toplam 15 adet işlemin sonucunda toplam 2.500 TL harcama yapıldığını varsayalım. Kampanya kapsamında 2.500 TL’nin %5'i olan 125 TL iade edilir.
+- Örnek 2: Eylül ayı boyunca Encard Genç ile toplam 25 adet işlemin sonucunda toplam 12.000 TL harcama yapıldığını varsayalım. Kampanya kapsamında aylık maksimum iade tutarı olan 500 TL iade edilir.
 - Örnek 3: Eylül ayı boyunca Encard Genç ile toplam 9 adet işlemin sonucunda toplam 2.000 TL harcama yapıldığını varsayalım. Aylık toplam işlem adedi 10 adedin altında kaldığı için kampanyadan yararlanılamaz.
 - Birden fazla çocuğu için Encard Genç kartı oluşturan müşterilerimizin her bir çocuğu kampanyadan şartların sağlanması durumunda ayrı ayrı yararlanabilir.
 - Kazanılan iadeler bir sonraki ayın 7. gününde Encard Genç kartının bağlı olduğu Encard Genç Hesabı’na yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.
@@ -138,38 +138,6 @@ Nelere dikkat etmelisiniz?
 
 
 --- ENPARA KAMPANYA 5/27 ---
-BAŞLIK: %0 faizli 25.000 TL’ye kadar Taksitli Nakit Avans!
-LISTE BASLIGI: %0 faizli 25.000 TL’ye kadar Taksitli Nakit Avans!
-LINK: https://www.enpara.com/kampanyalar/tna-kampanyasi
-KAMPANYA KOSULLARI:
-%0 faizli 25.000 TL’ye kadar Taksitli Nakit Avans!
-3 ay üst üste Ayın Enparalısı olun, 4. ayda %0 faizli 25.000 TL’ye varan taksitli nakit avans fırsatından yararlanın!
-Kampanyadan yararlanmak için 3 ay üst üste ay Ayın Enparalısı olmanız yeterli!
-Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
-Kimler kullanabilir?
-Ayın Enparalıları
-Kampanyadan nasıl yararlanabilirsiniz?
-Kampanyadan yararlanabilmek için:
-- 3 ay üst üste “Ayın Enparalısı” olmanız,
-- Kampanyadan yararlanacağız tarihte Enpara’ya hiçbir gecikmeli borcunuzun olmaması ve Enpara Kredi Kartı’nızın açık olması yeterli.
-%0 faizli taksitli nakit avans kullanım hakkınız, 3 ay üst üste Ayın Enparalısı olduğunuz ayı takip eden ayın 25. gününde tanımlanır.
-Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
-Nelere dikkat etmelisiniz?
-- Kampanya 01 Şubat 2026 – 31 Aralık 2026 tarihleri arasında 3 ay üst üste Ayın Enparalısı olduğunuz son ayı takip eden 4. ayın 25. gününde, limitiniz dahilinde, en fazla 25.000 TL’ye kadar yapacağınız Taksitli Nakit Avans kullanımlarınız için geçerlidir.
-- Kampanyadan yararlanabilmeniz için Şubat ayından itibaren 3 ay üst üste Ayın Enparalısı olmanız, kampanyadan yararlanacağız gün itibarıyla Enpara’ya gecikmiş herhangi bir borcunuzun olmaması ve Enpara Kredi Kartı’nızın açık olması gerekir.
-- Kampanyadan yararlanabilmeniz için kredi kartınızın son kullanma tarihinin geçmemiş olması gerekir. Son kullanma tarihi yaklaşan veya geçen Enpara Kredi Kartı’nızın yenileme talebini cep şubemizin "Çözüm Merkezi" adımından iletebilirsiniz.
-- Kampanya boyunca %0 faizli Taksitli Nakit Avans fırsatından en fazla 3 defa yararlanabilirsiniz. Kampanyadan bir defa yararlandıktan sonra tekrar yararlanabilmek için yeniden 3 ay üst üste Ayın Enparalısı olmanız gerekir. Eğer 3 ay üst üste Ayın Enparalısı olup 4. ayın 25’inde size tanımlanacak olan %0 faizli Taksitli Nakit Avans fırsatını o gün kullanmazsanız bu hakkınızı daha sonra kullanamazsınız. Fırsatı kaçırmamanız için o gün sizi mobil bildirim yoluyla bilgilendireceğimizi bilmenizi isteriz.
-- Örneğin; Şubat, Mart ve Nisan aylarında Ayın Enparalısı oldunuz ve 25 Mayıs’ta %0 faizli Taksitli Nakit Avans fırsatından yararlandınız. Mayıs, Haziran, Temmuz aylarında tekrar üç ay üst üste Ayın Enparalısı olarak 25 Ağustos’ta kampanyadan tekrar yararlanabilirsiniz.
-- Eğer 3 ay üst üste Ayın Enparalısı olup 4. ayın 25’inde size tanımlanacak olan %0 faizli Taksitli Nakit Avans fırsatını o gün kullanmazsanız bir sonraki 3 aylık dönemde her ay ayın Enparalısı olmanız durumunda 4. ayın 25’inde size tanımlanacaktır.
-- Örneğin; Şubat, Mart ve Nisan aylarında Ayın Enparalısı oldunuz ve 25 Mayıs’ta size tanımlanan %0 faizli Taksitli Nakit Avans’tan yararlanmadınız. Bu durumda Mayıs, Haziran, Temmuz aylarında tekrar üç ay üst üste Ayın Enparalısı olarak 25 Ağustos’ta kampanyadan tekrar yararlanabilirsiniz.
-- Kampanya ilgili ayın 25’inde size tanımlandıktan sonra sizi mobil bildirim yoluyla bilgilendireceğiz, sonrasında cep şubemizin "Kredi kartı > Nakit avans" adımından %0 faizli taksitli nakit avansınızı, limitiniz dahilinde Vadesiz TL hesabınıza aktarabilirsiniz.
-- Kampanya kapsamında yapılan taksitli nakit avans kullanımlarının geri ödemelerinin gecikmesi durumunda güncel gecikme faizi uygulanır.
-- Enpara, banka kredi politikaları gereği nakit avans kullanımınızı kısıtlama hakkına sahiptir. Bu durumda kampanyadan yararlanamazsınız.
-- Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
-
-
---- ENPARA KAMPANYA 6/27 ---
 BAŞLIK: Birikim hesabınıza +%2,00 ek faiz oranı!
 LISTE BASLIGI: Birikim hesabınıza +%2,00 ek faiz oranı!
 LINK: https://www.enpara.com/kampanyalar/birikim-hesabi-ek-faiz-kampanyasi
@@ -196,7 +164,7 @@ Nelere dikkat etmelisiniz?
 - Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- ENPARA KAMPANYA 7/27 ---
+--- ENPARA KAMPANYA 6/27 ---
 BAŞLIK: Dizi, film, müzik keyfinizin 150 TL’si bizden!
 LISTE BASLIGI: Dizi, film, müzik keyfinizin 150 TL’si bizden!
 LINK: https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi
@@ -229,39 +197,7 @@ Nelere dikkat etmelisiniz?
 - Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- ENPARA KAMPANYA 8/27 ---
-BAŞLIK: Uçak biletinizin 250 TL’si bizden!
-LISTE BASLIGI: Uçak biletinizin 250 TL’si bizden!
-LINK: https://www.enpara.com/kampanyalar/ucak-bileti-kampanyasi
-KAMPANYA KOSULLARI:
-Uçak biletinizin 250 TL’si bizden!
-1 Şubat - 31 Aralık 2026 tarihleri boyunca, her ay Enpara Kredi Kartı’nızla aşağıda belirtilen hava yollarının kendi internet siteleri veya mobil uygulamalarından toplam 2.500 TL’ye kadar yapacağınız uçak bileti harcamalarınızın %10’u bizden!
-Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!
-Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
-Kimler kullanabilir?
-Ayın Enparalıları
-Kampanyadan nasıl yararlanabilirsiniz?
-Kampanyadan yararlanabilmek için:
-- Enpara Kredi Kartı’nız ile Türk Hava Yolları, AJet, Sun Express ve Pegasus Hava Yolları’nın kendi internet siteleri veya mobil uygulamaları üzerinden harcama yapmanız,
-- Harcama yaptığınız ay harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.
-Kampanya boyunca her ay alacağınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
-Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
-Nelere dikkat etmelisiniz?
-- Kampanya 1 Şubat – 31 Aralık 2026 tarihleri arasında yapılan harcamalar için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)
-- Kampanya sadece Türk Hava Yolları, AJet, Sun Express ve Pegasus Hava Yolları’nın kendi internet siteleri veya mobil uygulamaları üzerinden yapılan uçak bileti harcamaları için geçerlidir. Bu hava yolu şirketlerinin diğer kanallarından, seyahat acentelerinden veya diğer hava yolu şirketlerinden yapılan alışverişler kampanyaya dahil değildir.
-- Kampanya sadece Enpara Kredi Kartı ile yapılan harcamalar için geçerlidir. Diğer ödeme sistemleri veya para transferi yöntemleri ile yapılan alışverişler kampanyaya dahil değildir.
-- Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekir.
-- Ay içinde toplamda 2.500 TL üzerinde harcama yapılması durumunda, 2.500 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 250 TL, kampanya bitimine kadar ise toplamda en fazla 2.750 TL iade alınabilir.
-- Örnek 1: Şubat ayı içerisinde Enpara Kredi Kartı’nızla, detaylarda belirtilen havayolları firmalarından toplamda 2.000 TL’lik uçak bileti harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta harcamalarınızın %10’u olan 200 TL iadeyi alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.
-- Örnek 2: 3 Şubat’ta Enpara Kredi Kartı’nızla, detaylarda belirtilen havayolları firmalarından toplam 2.700 TL’lik uçak bileti harcaması yaptığınızı ve Şubat ayı içerisinde Ayın Enparalısı olduğunuzu varsayalım. Harcamalarınızın 2.500 TL’nin üzerinde kalan kısmı kampanya kapsamında olmadığı için 250 TL iade alırsınız.
-- Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.
-- Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi durumunda, oluşan net harcama tutarınız kampanya kapsamında değerlendirilir. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.
-- Kampanya kapsamında satın alınan biletlerle ilgili her türlü sorun, itiraz ve şikayeti ilgili hava yolu şirketinin çağrı merkezine iletebilirsiniz. Enpara, satın alınan biletlerle ilgili herhangi bir sorumluluk taşımaz.
-- Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
-
-
---- ENPARA KAMPANYA 9/27 ---
+--- ENPARA KAMPANYA 7/27 ---
 BAŞLIK: Uber yolculuklarınızın 200 TL’si bizden!
 LISTE BASLIGI: Uber yolculuklarınızın 200 TL’si bizden!
 LINK: https://www.enpara.com/kampanyalar/uber-kampanyasi
@@ -290,7 +226,7 @@ Nelere dikkat etmelisiniz?
 - Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- ENPARA KAMPANYA 10/27 ---
+--- ENPARA KAMPANYA 8/27 ---
 BAŞLIK: Oyun keyfinizin 150 TL’si bizden!
 LISTE BASLIGI: Oyun keyfinizin 150 TL’si bizden!
 LINK: https://www.enpara.com/kampanyalar/oyun-kampanyasi
@@ -321,72 +257,7 @@ Nelere dikkat etmelisiniz?
 - Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- ENPARA KAMPANYA 11/27 ---
-BAŞLIK: Kahve keyfinizin 150 TL’si bizden!
-LISTE BASLIGI: Kahve keyfinizin 150 TL’si bizden!
-LINK: https://www.enpara.com/kampanyalar/kahve-kampanyasi
-KAMPANYA KOSULLARI:
-Kahve keyfinizin 150 TL’si bizden!
-1 Şubat 2026 - 31 Aralık 2026 tarihleri arasında her ay Masterpass ile anlaşmalı kahve zincirlerinin kendi mobil uygulamaları üzerinden Enpara Kredi Kartı’nız ya da Encard’ınız ile yapacağınız toplam 750 TL’ye kadar olan harcamalarınızın %20’si bizden!
-Kampanyadan yararlanmak için harcama yaptığınız ay Ayın Enparalısı olmanız yeterli!
-Masterpass ile anlaşmalı kahve zincirlerini görmek için tıklayınız.
-Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
-Kimler kullanabilir?
-Ayın Enparalıları
-Kampanyadan nasıl yararlanabilirsiniz?
-Kampanyadan yararlanabilmek için:
-- Enpara Kredi Kartı’nızın ya da Encard’ınızın Masterpass’e tanımlı olması (henüz tanımlı değilse tercih ettiğiniz kahve zincirinin kendi mobil uygulaması üzerinden harcama/yükleme yaptığınız sırada tanımlayabilirsiniz),
-- Harcama yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.
-Kampanya boyunca her ay alacağınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
-Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
-Nelere dikkat etmelisiniz?
-- Kampanya 1 Şubat 2026 - 31 Aralık 2026 tarihleri arasında her ay, mobil ödeme altyapısı olarak Masterpass’i kullanan kahve zincirlerinin kendi mobil uygulamaları üzerinden, Masterpass’e tanımlı Enpara Kredi Kartı’nızı ya da Encard’ınızı seçerek ay boyunca yapacağınız toplam 750 TL’ye kadar olan harcamalarınız için geçerlidir. (Sanal kredi kartı ve sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)
-- Kampanyadan yararlanabilmeniz için harcama yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekmektedir.
-- Örneğin; tercih ettiğiniz kahve zincirinin kendi mobil uygulaması üzerinden 15 Şubat’ta 500 TL, 20 Şubat’ta ise 250 TL harcama yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 150 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde şubat ayında Ayın Enparalısı olduğunuzu ve o aya ait Enpara Kredi Kartı ya da Encard’ınız ile Masterpass ile anlaşmalı kahve zincirlerinden 750 TL harcamanız olduğunu görmemiz gerekir.
-- Kampanya boyunca aylık toplam 750 TL’ye kadar yapılan harcamalar için %20 iade kazanılır. Ay içinde toplamda 750 TL üzerinde harcama yapılması durumunda, 750 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.650 TL iade alınabilir.
-- Kazanılan iade bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İndirim kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.
-- İlgili kahve zincirlerinin kendi mobil uygulamaları içinden Enpara Kredi Kartı ya da Encard seçilerek yapılan bakiye yükleme işlemleri de kampanya kapsamındadır.
-- İlgili kahve zincirinden içecek ve yiyecek dışında satın alınan ürün veya ürünlerin geri verilmesi durumunda, ilgili harcamanız için iade yapılmaz. Kampanya kapsamında alınan iadenin Vadesiz TL hesaplarına yansıtılmasından sonra geri verilen ürün(ler) için alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.
-- İlgili kahve zincirlerinin mağazalarında yer alan fiziksel POS cihazları üzerinden şifreli ya da temassız olarak yapılan kredi kartı ya da Encard harcamaları kampanya kapsamında değildir.
-- Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikâyeti ilgili şirketin müşteri hizmetleri kanallarına iletebilirsiniz. Enpara, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.
-- Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
-
-
---- ENPARA KAMPANYA 12/27 ---
-BAŞLIK: Kitap keyfinizin 250 TL'si ve 1 kitap bizden!
-LISTE BASLIGI: Kitap keyfinizin 250 TL'si ve 1 kitap bizden!
-LINK: https://www.enpara.com/kampanyalar/kitapyurdu-alisveris-kampanyasi
-KAMPANYA KOSULLARI:
-Kitap keyfinizin 250 TL'si ve 1 kitap bizden!
-31 Aralık 2026’ya kadar her ay, Kitapyurdu’ndan Enpara Kredi Kartı’nız veya Encard’ınız ile tek seferde yapacağınız 750 TL ve üzeri ilk alışverişinizin 250 TL’si bizden. Üstelik 1 adet kitap da hediye! Hediye kitap listesine ulaşmak ve sepetinize eklemek için tıklayabilirsiniz.
-Kampanyadan yararlanmak için alışveriş yaptığınız ay Ayın Enparalısı olmanız yeterli!
-Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
-Kimler kullanabilir?
-Ayın Enparalıları
-Kampanyadan nasıl yararlanabilirsiniz?
-Kampanyadan yararlanabilmek için:
-- Enpara Kredi Kartı veya Encard’ınız ile Kitapyurdu web sitesi veya mobil uygulaması üzerinden tek seferde 750 TL ve üzeri bir harcama yapmanız,
-- Harcama yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.
-Kampanya boyunca her ay alacağınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
-Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
-Nelere dikkat etmelisiniz?
-- Kampanya 01 Şubat 2026 - 31 Aralık 2026 tarihleri arasında her ay, Enpara Kredi Kartı’nız veya Encard’ınızla Kitapyurdu web sitesi veya mobil uygulaması üzerinden tek seferde yapılan ilk 750 TL ve üzeri harcama için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.
-- İade kampanyamızdan yararlanabilmeniz için harcama yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız yeterlidir.
-- Kitap hediyesi Kitapyurdu üyeliği ile giriş yapılması durumunda ve her ay sadece tek seferde yapılan ilk 750 TL ve üzeri alışverişte geçerlidir. Seçebileceğiniz hediye kitaplar aydan aya farklılık gösterebilir.
-- Hediye kitap kampanyasından yararlanmak için Kitapyurdu.com web sitesi ve mobil uygulaması üzerindeki kampanya sayfasında da yer alan kitaplardan birisini sepetinize eklemeniz gerekmektedir. Hediye kitabınızı ekledikten sonra ödeme adımında yer alan kart bilgilerinizi girmeniz ve onay vermeniz durumunda sepetiniz güncellenecek ve indirim sepetinize yansımış olacaktır.
-- Örneğin; 17 Şubat tarihinde Kitapyurdu.com’dan 750 TL ve üzerinde bir alışveriş yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta iadenizi alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında “Ayın Enparalısı” olmuş olmanız gerekir. Eğer Şubat ayı içerisinde "Ayın Enparalısı" olma şartını yerine getiremediyseniz, Kitapyurdu.com’dan yaptığınız ilk 750 TL ve üzeri alışverişiniz için sadece 1 adet hediye kitap faydasından yararlanmış olursunuz.
-- Kampanya kapsamında aylık maksimum 250 TL ve 1 adet hediye kitap, kampanya süresi boyunca ise toplamda 2.750 TL ve 6 adet hediye kitap kazanılabilir.
-- Kampanya, Kitapyurdu web sitesi ve mobil uygulaması üzerinden Enpara Kredi Kartı veya Encard kullanılarak yapılan alışverişler için geçerlidir. Diğer kartlar, para transferi (ör: EFT, havale), kapıda ödeme gibi yöntemlerle yapılan harcamalar kampanyaya dahil değildir.
-- Ay boyunca yapılan harcamalara ait iadeler bir sonraki takip eden ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip edilen ilk iş gününde gerçekleştirilir. İade alan müşteriler Enpara tarafından aynı gün gönderilen bir mobil bildirim ile bilgilendirilir.
-- Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi ve bu iptal/iade sonrasında alışveriş tutarının 750 TL’nin altına düşmesi durumunda, ilgili alışverişten iade alınmaz. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.
-- Kampanya kapsamında satın alınan ürün veya ürünlerin iptal edilmesi durumunda kampanyadan yeniden yararlanabilirsiniz. Ancak ilk siparişinizde hediye kitabınızı almış olduğunuz için yeni siparişinizde tekrar hediye kitap seçiminden faydalanamazsınız.
-- Kampanya kapsamında satın alınan ürünlerle ilgili her türlü sorun, itiraz ve şikayeti editor@kitapyurdu.com adresine e-posta göndererek iletebilirsiniz. Enpara, satın alınan ürünlerle ilgili herhangi bir sorumluluk taşımaz.
-- Enpara ve Kitapyurdu, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
-
-
---- ENPARA KAMPANYA 13/27 ---
+--- ENPARA KAMPANYA 9/27 ---
 BAŞLIK: Trendyol Plus üyelik ücretiniz bizden :)
 LISTE BASLIGI: Trendyol Plus üyelik ücretiniz bizden :)
 LINK: https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden
@@ -415,36 +286,7 @@ Nelere dikkat etmelisiniz?
 - Enpara kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- ENPARA KAMPANYA 14/27 ---
-BAŞLIK: Yurt dışı çıkış harcınızın 250 TL’si bizden!
-LISTE BASLIGI: Yurt dışı çıkış harcınızın 250 TL’si bizden!
-LINK: https://www.enpara.com/kampanyalar/yurt-disi-cikis-harci-kampanyasi
-KAMPANYA KOSULLARI:
-Yurt dışı çıkış harcınızın 250 TL’si bizden!
-31 Aralık 2026’ya kadar her ay Cep Şubesi üzerinden Enpara Kredi Kartı’nızla ay boyunca yapacağınız ilk yurt dışı çıkış harcı ödemenizin %20’si bizden!
-Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!
-Geçerlilik tarihi
-01 Şubat 2026 - 31 Aralık 2026
-Kimler kullanabilir?
-Ayın Enparalıları
-Kampanyadan nasıl yararlanabilirsiniz?
-Kampanyadan yararlanabilmek için:
-- Cep Şubesi üzerinden Enpara Kredi Kartı ile yurt dışı çıkış harcı ödemesi yapmanız,
-- Harcama yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.
-Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
-Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
-Nelere dikkat etmelisiniz?
-- Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Cep Şubesi üzerinden Enpara Kredi Kartı’nızla ay boyunca yapacağınız ilk yurt dışı çıkış harcı ödemeniz için geçerlidir.
-- Kampanyadan yararlanmak için ödeme yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekir.
-- Kampanya boyunca her ay ilk yurt dışı çıkış harcı ödeme işlemi için %20 iade kazanılır. Ay içinde birden fazla yurt dışı çıkış harcı ödeme işlemi yapılması durumunda, ilk işlem dışındaki işlemler için iade yapılmaz. Aylık maksimum 250 TL, kampanya bitimine kadar ise toplamda en fazla 2.750 TL iade alınabilir
-- Kampanyaya sadece Cep Şubesi üzerinden yapacağınız yurt dışı çıkış harcı ödemeleri dahildir.
-- Örneğin; Şubat ayı içerisinde Cep Şubesi üzerinden 1.250 TL tutarında yurt dışı çıkış harcı ödemesi yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 250 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.
-- Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.
-- Kampanya kapsamında yapılan ödemenin iptal edilmesi durumunda, iptal edilen ödeme için kampanya iadesi yapılmaz. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal edilen ödemeden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.
-- Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
-
-
---- ENPARA KAMPANYA 15/27 ---
+--- ENPARA KAMPANYA 10/27 ---
 BAŞLIK: “Öğrenci” paketi üyelik ücretiniz + 500 TL bizden!
 LISTE BASLIGI: “Öğrenci” paketi üyelik ücretiniz + 500 TL bizden!
 LINK: https://www.enpara.com/kampanyalar/ogrenci-kampanyasi
@@ -477,7 +319,7 @@ Nelere dikkat etmelisiniz?
 - Enpara kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- ENPARA KAMPANYA 16/27 ---
+--- ENPARA KAMPANYA 11/27 ---
 BAŞLIK: Eğitim/sağlık harcamalarınızı ve vergi/sigorta ödemelerinizi faizsiz sonradan taksitlendirin!
 LISTE BASLIGI: Eğitim/sağlık harcamalarınızı ve vergi/sigorta ödemelerinizi faizsiz sonradan taksitlendirin!
 LINK: https://www.enpara.com/kampanyalar/egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin
@@ -504,7 +346,7 @@ Nelere dikkat etmelisiniz?
 - Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- ENPARA KAMPANYA 17/27 ---
+--- ENPARA KAMPANYA 12/27 ---
 BAŞLIK: Vadeli TL mevduatlarınıza “İyi ki bizimlesiniz” faizi!
 LISTE BASLIGI: Vadeli TL mevduatlarınıza “İyi ki bizimlesiniz” faizi!
 LINK: https://www.enpara.com/kampanyalar/mevduatlariniza-iyi-ki-bizimlesiniz-faizi
@@ -528,7 +370,7 @@ Nelere dikkat etmelisiniz?
 - Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- ENPARA KAMPANYA 18/27 ---
+--- ENPARA KAMPANYA 13/27 ---
 BAŞLIK: Tavsiyeler sizden, 1.000 TL ödül bizden :)
 LISTE BASLIGI: Tavsiyeler sizden, 1.000 TL ödül bizden :)
 LINK: https://www.enpara.com/kampanyalar/tavsiye-kampanyasi
@@ -563,7 +405,7 @@ Nelere dikkat etmelisiniz?
 - Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- ENPARA KAMPANYA 19/27 ---
+--- ENPARA KAMPANYA 14/27 ---
 BAŞLIK: Enpara Şirketim’i tavsiye edin, 50.000 TL’ye kadar ödül kazanın!
 LISTE BASLIGI: Enpara Şirketim’i tavsiye edin, 50.000 TL’ye kadar ödül kazanın!
 LINK: https://www.enpara.com/kampanyalar/sirketim-tavsiye-kampanyasi
@@ -596,7 +438,7 @@ Nelere dikkat etmelisiniz?
 - Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
---- ENPARA KAMPANYA 20/27 ---
+--- ENPARA KAMPANYA 15/27 ---
 BAŞLIK: "Ayın Enparalısı" nedir ve nasıl olunur?
 LISTE BASLIGI: -
 LINK: https://www.enpara.com/kampanyalar/ayin-enparalisi
@@ -622,6 +464,164 @@ Neden "Ayın Enparalısı" olmalıyım?
 "Ayın Enparalısı" olduğunuzda diğer kampanyalarımıza ek olarak sadece Ayın Enparalılarına sunacağımız özel kampanyalardan da faydalanabileceksiniz.
 "Ayın Enparalısı" olup olmadığımı nasıl takip edebilirim?
 Cep Şube'mizin ana sayfasındaki "Ayın Enparalısı" butonuna basarak "Ayın Enparalısı" olup olmadığınızı ve "Ayın Enparalısı" olmak için kaç adımızın kaldığını kolayca görebilirsiniz.
+
+
+--- ENPARA KAMPANYA 16/27 ---
+BAŞLIK: %0 faizli 25.000 TL’ye kadar Taksitli Nakit Avans!
+LISTE BASLIGI: %0 faizli 25.000 TL’ye kadar Taksitli Nakit Avans!
+LINK: https://www.enpara.com/kampanyalar/tna-kampanyasi
+KAMPANYA KOSULLARI:
+%0 faizli 25.000 TL’ye kadar Taksitli Nakit Avans!
+3 ay üst üste Ayın Enparalısı olun, 4. ayda %0 faizli 25.000 TL’ye varan taksitli nakit avans fırsatından yararlanın!
+Kampanyadan yararlanmak için 3 ay üst üste ay Ayın Enparalısı olmanız yeterli!
+Geçerlilik tarihi
+01 Şubat 2026 - 31 Aralık 2026
+Kimler kullanabilir?
+Ayın Enparalıları
+Kampanyadan nasıl yararlanabilirsiniz?
+Kampanyadan yararlanabilmek için:
+- 3 ay üst üste “Ayın Enparalısı” olmanız,
+- Kampanyadan yararlanacağız tarihte Enpara’ya hiçbir gecikmeli borcunuzun olmaması ve Enpara Kredi Kartı’nızın açık olması yeterli.
+%0 faizli taksitli nakit avans kullanım hakkınız, 3 ay üst üste Ayın Enparalısı olduğunuz ayı takip eden ayın 25. gününde tanımlanır.
+Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
+Nelere dikkat etmelisiniz?
+- Kampanya 01 Şubat 2026 – 31 Aralık 2026 tarihleri arasında 3 ay üst üste Ayın Enparalısı olduğunuz son ayı takip eden 4. ayın 25. gününde, limitiniz dahilinde, en fazla 25.000 TL’ye kadar yapacağınız Taksitli Nakit Avans kullanımlarınız için geçerlidir.
+- Kampanyadan yararlanabilmeniz için Şubat ayından itibaren 3 ay üst üste Ayın Enparalısı olmanız, kampanyadan yararlanacağız gün itibarıyla Enpara’ya gecikmiş herhangi bir borcunuzun olmaması ve Enpara Kredi Kartı’nızın açık olması gerekir.
+- Kampanyadan yararlanabilmeniz için kredi kartınızın son kullanma tarihinin geçmemiş olması gerekir. Son kullanma tarihi yaklaşan veya geçen Enpara Kredi Kartı’nızın yenileme talebini cep şubemizin "Çözüm Merkezi" adımından iletebilirsiniz.
+- Kampanya boyunca %0 faizli Taksitli Nakit Avans fırsatından en fazla 3 defa yararlanabilirsiniz. Kampanyadan bir defa yararlandıktan sonra tekrar yararlanabilmek için yeniden 3 ay üst üste Ayın Enparalısı olmanız gerekir. Eğer 3 ay üst üste Ayın Enparalısı olup 4. ayın 25’inde size tanımlanacak olan %0 faizli Taksitli Nakit Avans fırsatını o gün kullanmazsanız bu hakkınızı daha sonra kullanamazsınız. Fırsatı kaçırmamanız için o gün sizi mobil bildirim yoluyla bilgilendireceğimizi bilmenizi isteriz.
+- Örneğin; Şubat, Mart ve Nisan aylarında Ayın Enparalısı oldunuz ve 25 Mayıs’ta %0 faizli Taksitli Nakit Avans fırsatından yararlandınız. Mayıs, Haziran, Temmuz aylarında tekrar üç ay üst üste Ayın Enparalısı olarak 25 Ağustos’ta kampanyadan tekrar yararlanabilirsiniz.
+- Eğer 3 ay üst üste Ayın Enparalısı olup 4. ayın 25’inde size tanımlanacak olan %0 faizli Taksitli Nakit Avans fırsatını o gün kullanmazsanız bir sonraki 3 aylık dönemde her ay ayın Enparalısı olmanız durumunda 4. ayın 25’inde size tanımlanacaktır.
+- Örneğin; Şubat, Mart ve Nisan aylarında Ayın Enparalısı oldunuz ve 25 Mayıs’ta size tanımlanan %0 faizli Taksitli Nakit Avans’tan yararlanmadınız. Bu durumda Mayıs, Haziran, Temmuz aylarında tekrar üç ay üst üste Ayın Enparalısı olarak 25 Ağustos’ta kampanyadan tekrar yararlanabilirsiniz.
+- Kampanya ilgili ayın 25’inde size tanımlandıktan sonra sizi mobil bildirim yoluyla bilgilendireceğiz, sonrasında cep şubemizin "Kredi kartı > Nakit avans" adımından %0 faizli taksitli nakit avansınızı, limitiniz dahilinde Vadesiz TL hesabınıza aktarabilirsiniz.
+- Kampanya kapsamında yapılan taksitli nakit avans kullanımlarının geri ödemelerinin gecikmesi durumunda güncel gecikme faizi uygulanır.
+- Enpara, banka kredi politikaları gereği nakit avans kullanımınızı kısıtlama hakkına sahiptir. Bu durumda kampanyadan yararlanamazsınız.
+- Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+
+--- ENPARA KAMPANYA 17/27 ---
+BAŞLIK: Uçak biletinizin 250 TL’si bizden!
+LISTE BASLIGI: Uçak biletinizin 250 TL’si bizden!
+LINK: https://www.enpara.com/kampanyalar/ucak-bileti-kampanyasi
+KAMPANYA KOSULLARI:
+Uçak biletinizin 250 TL’si bizden!
+1 Şubat - 31 Aralık 2026 tarihleri boyunca, her ay Enpara Kredi Kartı’nızla aşağıda belirtilen hava yollarının kendi internet siteleri veya mobil uygulamalarından toplam 2.500 TL’ye kadar yapacağınız uçak bileti harcamalarınızın %10’u bizden!
+Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!
+Geçerlilik tarihi
+01 Şubat 2026 - 31 Aralık 2026
+Kimler kullanabilir?
+Ayın Enparalıları
+Kampanyadan nasıl yararlanabilirsiniz?
+Kampanyadan yararlanabilmek için:
+- Enpara Kredi Kartı’nız ile Türk Hava Yolları, AJet, Sun Express ve Pegasus Hava Yolları’nın kendi internet siteleri veya mobil uygulamaları üzerinden harcama yapmanız,
+- Harcama yaptığınız ay harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.
+Kampanya boyunca her ay alacağınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
+Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
+Nelere dikkat etmelisiniz?
+- Kampanya 1 Şubat – 31 Aralık 2026 tarihleri arasında yapılan harcamalar için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)
+- Kampanya sadece Türk Hava Yolları, AJet, Sun Express ve Pegasus Hava Yolları’nın kendi internet siteleri veya mobil uygulamaları üzerinden yapılan uçak bileti harcamaları için geçerlidir. Bu hava yolu şirketlerinin diğer kanallarından, seyahat acentelerinden veya diğer hava yolu şirketlerinden yapılan alışverişler kampanyaya dahil değildir.
+- Kampanya sadece Enpara Kredi Kartı ile yapılan harcamalar için geçerlidir. Diğer ödeme sistemleri veya para transferi yöntemleri ile yapılan alışverişler kampanyaya dahil değildir.
+- Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekir.
+- Ay içinde toplamda 2.500 TL üzerinde harcama yapılması durumunda, 2.500 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 250 TL, kampanya bitimine kadar ise toplamda en fazla 2.750 TL iade alınabilir.
+- Örnek 1: Şubat ayı içerisinde Enpara Kredi Kartı’nızla, detaylarda belirtilen havayolları firmalarından toplamda 2.000 TL’lik uçak bileti harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta harcamalarınızın %10’u olan 200 TL iadeyi alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.
+- Örnek 2: 3 Şubat’ta Enpara Kredi Kartı’nızla, detaylarda belirtilen havayolları firmalarından toplam 2.700 TL’lik uçak bileti harcaması yaptığınızı ve Şubat ayı içerisinde Ayın Enparalısı olduğunuzu varsayalım. Harcamalarınızın 2.500 TL’nin üzerinde kalan kısmı kampanya kapsamında olmadığı için 250 TL iade alırsınız.
+- Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.
+- Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi durumunda, oluşan net harcama tutarınız kampanya kapsamında değerlendirilir. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.
+- Kampanya kapsamında satın alınan biletlerle ilgili her türlü sorun, itiraz ve şikayeti ilgili hava yolu şirketinin çağrı merkezine iletebilirsiniz. Enpara, satın alınan biletlerle ilgili herhangi bir sorumluluk taşımaz.
+- Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+
+--- ENPARA KAMPANYA 18/27 ---
+BAŞLIK: Kahve keyfinizin 150 TL’si bizden!
+LISTE BASLIGI: Kahve keyfinizin 150 TL’si bizden!
+LINK: https://www.enpara.com/kampanyalar/kahve-kampanyasi
+KAMPANYA KOSULLARI:
+Kahve keyfinizin 150 TL’si bizden!
+1 Şubat 2026 - 31 Aralık 2026 tarihleri arasında her ay Masterpass ile anlaşmalı kahve zincirlerinin kendi mobil uygulamaları üzerinden Enpara Kredi Kartı’nız ya da Encard’ınız ile yapacağınız toplam 750 TL’ye kadar olan harcamalarınızın %20’si bizden!
+Kampanyadan yararlanmak için harcama yaptığınız ay Ayın Enparalısı olmanız yeterli!
+Masterpass ile anlaşmalı kahve zincirlerini görmek için tıklayınız.
+Geçerlilik tarihi
+01 Şubat 2026 - 31 Aralık 2026
+Kimler kullanabilir?
+Ayın Enparalıları
+Kampanyadan nasıl yararlanabilirsiniz?
+Kampanyadan yararlanabilmek için:
+- Enpara Kredi Kartı’nızın ya da Encard’ınızın Masterpass’e tanımlı olması (henüz tanımlı değilse tercih ettiğiniz kahve zincirinin kendi mobil uygulaması üzerinden harcama/yükleme yaptığınız sırada tanımlayabilirsiniz),
+- Harcama yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.
+Kampanya boyunca her ay alacağınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
+Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
+Nelere dikkat etmelisiniz?
+- Kampanya 1 Şubat 2026 - 31 Aralık 2026 tarihleri arasında her ay, mobil ödeme altyapısı olarak Masterpass’i kullanan kahve zincirlerinin kendi mobil uygulamaları üzerinden, Masterpass’e tanımlı Enpara Kredi Kartı’nızı ya da Encard’ınızı seçerek ay boyunca yapacağınız toplam 750 TL’ye kadar olan harcamalarınız için geçerlidir. (Sanal kredi kartı ve sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)
+- Kampanyadan yararlanabilmeniz için harcama yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekmektedir.
+- Örneğin; tercih ettiğiniz kahve zincirinin kendi mobil uygulaması üzerinden 15 Şubat’ta 500 TL, 20 Şubat’ta ise 250 TL harcama yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 150 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde şubat ayında Ayın Enparalısı olduğunuzu ve o aya ait Enpara Kredi Kartı ya da Encard’ınız ile Masterpass ile anlaşmalı kahve zincirlerinden 750 TL harcamanız olduğunu görmemiz gerekir.
+- Kampanya boyunca aylık toplam 750 TL’ye kadar yapılan harcamalar için %20 iade kazanılır. Ay içinde toplamda 750 TL üzerinde harcama yapılması durumunda, 750 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.650 TL iade alınabilir.
+- Kazanılan iade bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İndirim kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.
+- İlgili kahve zincirlerinin kendi mobil uygulamaları içinden Enpara Kredi Kartı ya da Encard seçilerek yapılan bakiye yükleme işlemleri de kampanya kapsamındadır.
+- İlgili kahve zincirinden içecek ve yiyecek dışında satın alınan ürün veya ürünlerin geri verilmesi durumunda, ilgili harcamanız için iade yapılmaz. Kampanya kapsamında alınan iadenin Vadesiz TL hesaplarına yansıtılmasından sonra geri verilen ürün(ler) için alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.
+- İlgili kahve zincirlerinin mağazalarında yer alan fiziksel POS cihazları üzerinden şifreli ya da temassız olarak yapılan kredi kartı ya da Encard harcamaları kampanya kapsamında değildir.
+- Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikâyeti ilgili şirketin müşteri hizmetleri kanallarına iletebilirsiniz. Enpara, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.
+- Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+
+--- ENPARA KAMPANYA 19/27 ---
+BAŞLIK: Kitap keyfinizin 250 TL'si ve 1 kitap bizden!
+LISTE BASLIGI: Kitap keyfinizin 250 TL'si ve 1 kitap bizden!
+LINK: https://www.enpara.com/kampanyalar/kitapyurdu-alisveris-kampanyasi
+KAMPANYA KOSULLARI:
+Kitap keyfinizin 250 TL'si ve 1 kitap bizden!
+31 Aralık 2026’ya kadar her ay, Kitapyurdu’ndan Enpara Kredi Kartı’nız veya Encard’ınız ile tek seferde yapacağınız 750 TL ve üzeri ilk alışverişinizin 250 TL’si bizden. Üstelik 1 adet kitap da hediye! Hediye kitap listesine ulaşmak ve sepetinize eklemek için tıklayabilirsiniz.
+Kampanyadan yararlanmak için alışveriş yaptığınız ay Ayın Enparalısı olmanız yeterli!
+Geçerlilik tarihi
+01 Şubat 2026 - 31 Aralık 2026
+Kimler kullanabilir?
+Ayın Enparalıları
+Kampanyadan nasıl yararlanabilirsiniz?
+Kampanyadan yararlanabilmek için:
+- Enpara Kredi Kartı veya Encard’ınız ile Kitapyurdu web sitesi veya mobil uygulaması üzerinden tek seferde 750 TL ve üzeri bir harcama yapmanız,
+- Harcama yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.
+Kampanya boyunca her ay alacağınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
+Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
+Nelere dikkat etmelisiniz?
+- Kampanya 01 Şubat 2026 - 31 Aralık 2026 tarihleri arasında her ay, Enpara Kredi Kartı’nız veya Encard’ınızla Kitapyurdu web sitesi veya mobil uygulaması üzerinden tek seferde yapılan ilk 750 TL ve üzeri harcama için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.
+- İade kampanyamızdan yararlanabilmeniz için harcama yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız yeterlidir.
+- Kitap hediyesi Kitapyurdu üyeliği ile giriş yapılması durumunda ve her ay sadece tek seferde yapılan ilk 750 TL ve üzeri alışverişte geçerlidir. Seçebileceğiniz hediye kitaplar aydan aya farklılık gösterebilir.
+- Hediye kitap kampanyasından yararlanmak için Kitapyurdu.com web sitesi ve mobil uygulaması üzerindeki kampanya sayfasında da yer alan kitaplardan birisini sepetinize eklemeniz gerekmektedir. Hediye kitabınızı ekledikten sonra ödeme adımında yer alan kart bilgilerinizi girmeniz ve onay vermeniz durumunda sepetiniz güncellenecek ve indirim sepetinize yansımış olacaktır.
+- Örneğin; 17 Şubat tarihinde Kitapyurdu.com’dan 750 TL ve üzerinde bir alışveriş yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta iadenizi alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında “Ayın Enparalısı” olmuş olmanız gerekir. Eğer Şubat ayı içerisinde "Ayın Enparalısı" olma şartını yerine getiremediyseniz, Kitapyurdu.com’dan yaptığınız ilk 750 TL ve üzeri alışverişiniz için sadece 1 adet hediye kitap faydasından yararlanmış olursunuz.
+- Kampanya kapsamında aylık maksimum 250 TL ve 1 adet hediye kitap, kampanya süresi boyunca ise toplamda 2.750 TL ve 6 adet hediye kitap kazanılabilir.
+- Kampanya, Kitapyurdu web sitesi ve mobil uygulaması üzerinden Enpara Kredi Kartı veya Encard kullanılarak yapılan alışverişler için geçerlidir. Diğer kartlar, para transferi (ör: EFT, havale), kapıda ödeme gibi yöntemlerle yapılan harcamalar kampanyaya dahil değildir.
+- Ay boyunca yapılan harcamalara ait iadeler bir sonraki takip eden ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip edilen ilk iş gününde gerçekleştirilir. İade alan müşteriler Enpara tarafından aynı gün gönderilen bir mobil bildirim ile bilgilendirilir.
+- Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi ve bu iptal/iade sonrasında alışveriş tutarının 750 TL’nin altına düşmesi durumunda, ilgili alışverişten iade alınmaz. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.
+- Kampanya kapsamında satın alınan ürün veya ürünlerin iptal edilmesi durumunda kampanyadan yeniden yararlanabilirsiniz. Ancak ilk siparişinizde hediye kitabınızı almış olduğunuz için yeni siparişinizde tekrar hediye kitap seçiminden faydalanamazsınız.
+- Kampanya kapsamında satın alınan ürünlerle ilgili her türlü sorun, itiraz ve şikayeti editor@kitapyurdu.com adresine e-posta göndererek iletebilirsiniz. Enpara, satın alınan ürünlerle ilgili herhangi bir sorumluluk taşımaz.
+- Enpara ve Kitapyurdu, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
+
+
+--- ENPARA KAMPANYA 20/27 ---
+BAŞLIK: Yurt dışı çıkış harcınızın 250 TL’si bizden!
+LISTE BASLIGI: Yurt dışı çıkış harcınızın 250 TL’si bizden!
+LINK: https://www.enpara.com/kampanyalar/yurt-disi-cikis-harci-kampanyasi
+KAMPANYA KOSULLARI:
+Yurt dışı çıkış harcınızın 250 TL’si bizden!
+31 Aralık 2026’ya kadar her ay Cep Şubesi üzerinden Enpara Kredi Kartı’nızla ay boyunca yapacağınız ilk yurt dışı çıkış harcı ödemenizin %20’si bizden!
+Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!
+Geçerlilik tarihi
+01 Şubat 2026 - 31 Aralık 2026
+Kimler kullanabilir?
+Ayın Enparalıları
+Kampanyadan nasıl yararlanabilirsiniz?
+Kampanyadan yararlanabilmek için:
+- Cep Şubesi üzerinden Enpara Kredi Kartı ile yurt dışı çıkış harcı ödemesi yapmanız,
+- Harcama yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.
+Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.
+Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız.
+Nelere dikkat etmelisiniz?
+- Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Cep Şubesi üzerinden Enpara Kredi Kartı’nızla ay boyunca yapacağınız ilk yurt dışı çıkış harcı ödemeniz için geçerlidir.
+- Kampanyadan yararlanmak için ödeme yaptığınız ayın sonuna kadar "Ayın Enparalısı" olmanız gerekir.
+- Kampanya boyunca her ay ilk yurt dışı çıkış harcı ödeme işlemi için %20 iade kazanılır. Ay içinde birden fazla yurt dışı çıkış harcı ödeme işlemi yapılması durumunda, ilk işlem dışındaki işlemler için iade yapılmaz. Aylık maksimum 250 TL, kampanya bitimine kadar ise toplamda en fazla 2.750 TL iade alınabilir
+- Kampanyaya sadece Cep Şubesi üzerinden yapacağınız yurt dışı çıkış harcı ödemeleri dahildir.
+- Örneğin; Şubat ayı içerisinde Cep Şubesi üzerinden 1.250 TL tutarında yurt dışı çıkış harcı ödemesi yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 250 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.
+- Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.
+- Kampanya kapsamında yapılan ödemenin iptal edilmesi durumunda, iptal edilen ödeme için kampanya iadesi yapılmaz. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal edilen ödemeden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.
+- Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar.
 
 
 --- ENPARA KAMPANYA 21/27 ---
